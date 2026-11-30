@@ -1,0 +1,686 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T09:50:58+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 25,
+ "papers": [
+  {
+   "id": "2611.35009",
+   "version": 1,
+   "title": "Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection",
+   "abstract": "Time-series anomaly detection is increasingly evaluated under event- and range-aware protocols, yet most detectors---from classical statistical methods to deep models and recent time-series foundation models (TSFMs)---still share a common failure mode: their anomaly scores are often miscalibrated, sensitive to shifts (e.g., missingness, regime changes), and provide little actionable explanation. As a result, detected peaks may not align with true onsets, long events fragment into spikes, and operators lack root-cause cues. We introduce \\textbf{Reasoning-Augmented Anomaly Scoring} (\\textsc{RAAS}), a lightweight plug-in layer that \\emph{calibrates} the output of any base detector via structured reasoning. \\textsc{RAAS} extracts compact evidence signals (change-points, derivative spikes, variance/slope jumps, spectral drift), generates a small set of mechanistic hypotheses (shift, spike, variance burst, trend change, seasonal drift, missingness burst), and uses a compact LLM-based reranker to score hypothesis--evidence consistency. The top hypotheses induce an interpretable reasoning score curve which is fused with the base score, yielding event-consistent alarms and explicit explanations (type, onset, root variables, evidence IDs). On \\textsc{TSB-AD} in both multivariate and univariate settings, \\textsc{RAAS} improves VUS-PR across diverse detector families, including zero-shot TSFMs, with an average gain of \\textbf{+31.9\\%} in multivariate VUS-PR (0.177$\\rightarrow$0.234) while adding minimal overhead. These results indicate that \\textbf{structured reasoning is a missing layer between raw anomaly scores and robust, explainable anomaly decisions.",
+   "authors": [
+    "Ashish Mishra",
+    "Tarun Kumar",
+    "Satish Kumar Mopur",
+    "Suparna Bhattacharya",
+    "Martin Foltin"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-11-20T08:59:27+00:00",
+   "url": "https://arxiv.org/abs/2611.35009",
+   "pdf": "https://arxiv.org/pdf/2611.35009",
+   "score": 0.8241,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6966,
+    "meters": 0.6936,
+    "methods": 0.8241
+   }
+  },
+  {
+   "id": "2611.37341",
+   "version": 1,
+   "title": "Fault Detection under Uncertainty: Evaluation of Observer Designs on a Wind-Farm Benchmark",
+   "abstract": "This paper presents a robust, model-based anomaly detection framework for an offshore wind farm, implemented on a standardized Simulink benchmark for reproducible evaluation. Two observer-based residual generators are compared: an orthogonal-projection filter based on the stable kernel representation of the system, and an Hi-Hinf trade-off filter (sensitivity to faults vs. robustness to disturbances), typically referred to as the unified solution. Parametric uncertainty in the aerodynamic model is propagated through the Riccati solution, gains, and post-filters up to second order. The first-order covariance approximation is used for statistical change detection, while second-order residual bounds are used to assess the effect of nonlinear uncertainty propagation. The two filter designs induce distinct residual behaviours and uncertainty bands; this relationship is analysed. In the detection stage, the residual distribution under parametric uncertainty is explicitly analysed. A first-order approximation leads to a Gaussian characterization and a generalized likelihood ratio test, while second-order terms lead to a generalised Chi2 distribution and motivate alternative, distribution-free thresholding strategies. Overall, the framework provides a benchmarked assessment of observer-based fault detection performance under explicitly quantified model uncertainty.",
+   "authors": [
+    "Alvaro Martin Gomez",
+    "Szymon Gres",
+    "Sina Hassani",
+    "Yerai Pena-Sanchez",
+    "Rafal Wisniewski",
+    "Steven Ding"
+   ],
+   "primary": "eess.SY",
+   "categories": [
+    "eess.SY"
+   ],
+   "published": "2026-11-27T12:15:16+00:00",
+   "url": "https://arxiv.org/abs/2611.37341",
+   "pdf": "https://arxiv.org/pdf/2611.37341",
+   "score": 0.738,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7235,
+    "meters": 0.685,
+    "methods": 0.738
+   }
+  },
+  {
+   "id": "2611.37669",
+   "version": 1,
+   "title": "BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection",
+   "abstract": "Risk assessment on networked entities is essential for credit rating and graph anomaly detection. Traditional tabular approaches focus on isolated node features, overlooking historical transitions and relational context. Graph-based techniques, particularly Graph Neural Networks (GNNs), advance node-level modeling using relational information. However, in real-world benchmarks, topologies span reconstructed bank exposures and heterophilous, disconnected anomaly graphs under shifting priors. Existing GNN and graph-flattening methods, though effective in some scenarios, struggle to separate informative edges from noise. To address these challenges, we propose a novel framework, Bank Rating with Calibrated Ensembles (BRACE), decoupling views from calibrated decisions. Specifically, our approach pairs tabular foundation priors with convex log-score pooling under uncertain graph quality. Banking panels are first converted into ego and historical-transition views, whereas static anomaly graphs form ego, relational, and deflated Beta wavelet views in \\emph{BRACE-Ultra}. Then we cross-fit tabular foundation models, plus cutoff-realigned historical heads on panels, gating views via KKT-certified log-score pooling. Furthermore, bias-corrected temperature scaling, panel MAP-EM, and F1-aligned decoding calibrate imbalanced decisions. Experiments on interbank rating and four anomaly graphs demonstrate that our approach outperforms state-of-the-art models. Additionally, U.S.\\ Call Report transfer and controlled edge-rewiring tests validate BRACE's robustness and practical applicability. Code: https://github.com/AI4DataSynth/BRACE.",
+   "authors": [
+    "Zihe Wei",
+    "Zilong Yang",
+    "Sheng Xiang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.SI"
+   ],
+   "published": "2026-11-27T16:06:34+00:00",
+   "url": "https://arxiv.org/abs/2611.37669",
+   "pdf": "https://arxiv.org/pdf/2611.37669",
+   "score": 0.7378,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6742,
+    "meters": 0.6496,
+    "methods": 0.7378
+   }
+  },
+  {
+   "id": "2611.35202",
+   "version": 1,
+   "title": "An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring: Design and Validation on Three In-Service Bridges",
+   "abstract": "Structural health monitoring of bridge inventories is limited less by sensors or detection algorithms than by the computing architecture that turns continuous vibration streams into operational information. Centralized designs stream raw waveforms to a server, add tens of seconds of delay, scale poorly in cost, and stop working during the network disruptions that accompany the events they are meant to observe. This paper presents a reference architecture that moves anomaly detection to an edge node at the structure and transmits only compact health summaries and anomaly events. The edge tier combines a structure-specific spectrogram front end with a reconstruction-error detector trained on reference-condition windows only and a threshold calibrated per structure. The design is validated on openly licensed data from three in-service bridges of three structural forms: a steel bowstring railway bridge with a documented connection deficiency and retrofit (KW51, Leuven), a riveted steel bascule railway bridge with a verified fracture (Vanersborg, Sweden), and a prestressed concrete box-girder viaduct in normal operation across a 7-26 C temperature range (Chillon, Switzerland). The deployed detector, principal component analysis of the spectrogram, separates the pre- and post-retrofit condition of KW51 with AUC 0.925 at 98.89% specificity, holds 99.44% specificity on Chillon through the temperature range, and does not separate the pre- and post-fracture openings of Vanersborg (AUC 0.620), bounding what a generic spectrogram detector sees of a local fracture. A 34.3M-parameter masked-autoencoding Vision Transformer under the same protocol reaches AUC 0.905 on KW51 and does not exceed the linear detector. In a 4-vCPU, 4 GB container emulating the edge node, the pipeline decides in 59.0 ms mean (284.1 ms for the Transformer). Every number is regenerated from public data by the released code.",
+   "authors": [
+    "Peidong Yan"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.DC",
+    "eess.SY"
+   ],
+   "published": "2026-11-25T20:38:45+00:00",
+   "url": "https://arxiv.org/abs/2611.35202",
+   "pdf": "https://arxiv.org/pdf/2611.35202",
+   "score": 0.7136,
+   "interest": "water",
+   "scores": {
+    "water": 0.7136,
+    "meters": 0.7038,
+    "methods": 0.6713
+   }
+  },
+  {
+   "id": "2611.36512",
+   "version": 1,
+   "title": "Feature Space Novelty Detection for Open-Set Recognition of Root-Pathogen Volatiles with an Electronic Nose",
+   "abstract": "Electronic nose systems classify odors in agriculture, food safety, and environmental monitoring. Conventional classifiers assume a fixed set of known classes and may assign confident but incorrect labels to novel odors. We address this open-set problem with a self-training framework that combines a deep neural network, a support vector machine, and a random forest. The framework accepts a known class label only when all three classifiers agree at a conservative heuristic threshold. It routes other samples to an open-set stage that measures novelty in the learned feature space. Confirmed novel samples enter a quarantine buffer and may support the creation of a new class. We evaluated the framework using volatiles from root pathogens cultured on germinating Quercus robur acorns. Contiguous blocked splitting reduced leakage between adjacent autocorrelated readings, but culture-level independence could not be reconstructed. Known class accuracy and macro-averaged F1 ranged from 0.99 to 1.00. For withheld classes, the softmax confidence score approached chance, with an AUROC of 0.57. OpenMax reached 0.93, while feature space distance reached 0.97. On the Gas Sensor Array Drift Dataset, classifier fusion had a higher mean AUROC than feature space distance. The comparisons after Holm correction were not statistically significant. We also tested the adaptive cycle. The consensus gate produced correct pseudo-labels whenever it accepted samples in the main regime. Agreement between geometric and disparity-network criteria reduced false alarms below 1%, although sensitivity declined. Class creation was triggered in 19 of 25 simulations. Among those 19 completed updates, recognition of the new class on a segment excluded from the stream and update reached 98.2%. The known class retention result is descriptive because its fold was reused during threshold calibration and stream simulation.",
+   "authors": [
+    "Krzysztof Siwek",
+    "Tomasz Grzywacz",
+    "Tran Hoai Linh"
+   ],
+   "primary": "cs.CE",
+   "categories": [
+    "cs.CE"
+   ],
+   "published": "2026-11-26T18:20:22+00:00",
+   "url": "https://arxiv.org/abs/2611.36512",
+   "pdf": "https://arxiv.org/pdf/2611.36512",
+   "score": 0.7134,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6864,
+    "meters": 0.6681,
+    "methods": 0.7134
+   }
+  },
+  {
+   "id": "2611.36399",
+   "version": 1,
+   "title": "An Empirical Evaluation of Validation Practices for Machine Learning-Based Network Intrusion Detection",
+   "abstract": "Machine Learning (ML) techniques have attracted significant research interest in this domain, with numerous studies reporting near-perfect results on widely used intrusion datasets. In this practical experience report, we conduct a systematic evaluation as a reality check of current ML-based intrusion detection approaches reported in the literature,focusing on widely used public datasets under more careful evaluation conditions. We first reproduce representative prior studies using commonly adopted validation practices, highlighting how easily reported results can become biased. The same models are then reevaluated under stricter, leakage-resistant conditions, revealing that performance is frequently inflated by improper partitioning and weak cross-dataset generalization. Model behavior is analyzed across binary, multiclass, and expert detection tasks, as well as under cross-dataset validation, to identify limitations under more realistic assumptions. Overall, our results indicate that the effective detection capability of current MLbased IDS on public flow datasets appears to be substantially more limited than suggested by optimistic benchmark results, highlighting the need for caution when interpreting reported performance and for greater rigor in empirical evaluation.",
+   "authors": [
+    "João R. Campos"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-11-26T17:07:08+00:00",
+   "url": "https://arxiv.org/abs/2611.36399",
+   "pdf": "https://arxiv.org/pdf/2611.36399",
+   "score": 0.7128,
+   "interest": "water",
+   "scores": {
+    "water": 0.7128,
+    "meters": 0.6438,
+    "methods": 0.7113
+   }
+  },
+  {
+   "id": "2611.36817",
+   "version": 1,
+   "title": "A Majorization-Minimization Algorithm for Robust Clustering under the L$_2$E Criterion",
+   "abstract": "The predominant approach to robust clustering relies on trimming data. Unfortunately, trimming performance is sensitive to how one specifies the proportion of discarded data and how one deems points as outliers. This article instead revisits the well-established $L_2 E$ criterion for robust estimation, which adaptively downweights observations in a principled way. The $L_2 E $ criterion has found success in many statistical problems, but has only found limited use in clustering due to its computational demands. We contribute a new optimization framework derived from the majorization-minimization (MM) principle. This leads to a computationally efficient algorithm suitable for multivariate data that builds on a line of work by \\citet{scott2009l2e} that has since lacked an algorithm. Our approach requires fewer parametric assumptions than Gaussian mixture models and yields closed form updates that require no manual tuning of hyperparameters. The merits of the framework are demonstrated on several real and simulated datasets.",
+   "authors": [
+    "Sylvia Vincent",
+    "Kenneth Lange",
+    "Jason Xu"
+   ],
+   "primary": "stat.CO",
+   "categories": [
+    "stat.CO",
+    "stat.ME",
+    "stat.ML"
+   ],
+   "published": "2026-11-27T02:42:10+00:00",
+   "url": "https://arxiv.org/abs/2611.36817",
+   "pdf": "https://arxiv.org/pdf/2611.36817",
+   "score": 0.7093,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6209,
+    "meters": 0.6254,
+    "methods": 0.7093
+   }
+  },
+  {
+   "id": "2611.36116",
+   "version": 1,
+   "title": "Input design for maximizing statistical detection of parametric faults in linear discrete-time systems",
+   "abstract": "Active Fault Detection (AFD) concerns designing controlled inputs that in real time enhance detection and isolation of faults in dynamical systems. The AFD is typically formulated as an optimization problem to maximize a statistical distance metric between a nominal and a faulty system, subject to constraints. While numerous methods have been developed in the area of AFD to account for uncertainty in data and model parameters, many use predefined fault models, or heuristic distance metrics that have no explicit relation with system faults. In this work we propose a closed-loop approach that combines Generalized Likelihood Ratio (GLR) test with a recursive filter that cancels out the dynamics of the monitored fault effects. The GLR test is used in an optimization scheme to design inputs that maximize the detectability of parametric faults. The proposed approach is validated on a simulation of a simple mechanical system, showcasing its effectiveness against the passive fault diagnosis methods.",
+   "authors": [
+    "Jeppe Roden Münster",
+    "Mikkel S. L. Brøndt",
+    "Mohamad Al Ahdab",
+    "Szymon Gres",
+    "Christophe A. N. Biscio",
+    "Rafal Wisniewski"
+   ],
+   "primary": "eess.SY",
+   "categories": [
+    "eess.SY"
+   ],
+   "published": "2026-11-26T14:01:03+00:00",
+   "url": "https://arxiv.org/abs/2611.36116",
+   "pdf": "https://arxiv.org/pdf/2611.36116",
+   "score": 0.7012,
+   "interest": "water",
+   "scores": {
+    "water": 0.7012,
+    "meters": 0.6624,
+    "methods": 0.6806
+   }
+  },
+  {
+   "id": "2611.37736",
+   "version": 1,
+   "title": "Marginal Independence and Sensitivity-Adjusted Residual-Covariance Testing under Additive Measurement Error",
+   "abstract": "Under independent additive measurement error, latent marginal independence implies observable marginal independence, and a dense nonzero set for each error characteristic function makes this relation biconditional for full-support continuous variables. Under noisy conditioning, however, the unadjusted residual covariance leaks confounder association, leading classical tests and the PC algorithm to severe Type-I error inflation. We establish observable confounder leakage envelopes under externally certified directional Signal-to-Noise Ratio (Loewner) bounds, prove the non-identifiability of power under observationally equivalent latent structures, and formulate a noise-aware residual-covariance separation test. Finite-sample Bernstein concentration guarantees Type-I level control over the separation hypothesis. Integrated into the Noise-Aware PC (NA-PC) algorithm with cross-fitted nuisance estimation, the framework guarantees high-dimensional skeleton recovery consistency and unshielded collider orientation under degree-bounded graphs. Benchmarks on synthetic DAGs, Sachs single-cell flow cytometry, and multi-sensor systems demonstrate that the proposed method controls false positive edges where unadjusted procedures fail.",
+   "authors": [
+    "Mohammadjavad Sajadi"
+   ],
+   "primary": "stat.ME",
+   "categories": [
+    "stat.ME",
+    "math.ST",
+    "stat.AP"
+   ],
+   "published": "2026-11-27T16:49:02+00:00",
+   "url": "https://arxiv.org/abs/2611.37736",
+   "pdf": "https://arxiv.org/pdf/2611.37736",
+   "score": 0.6986,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6302,
+    "meters": 0.6152,
+    "methods": 0.6986
+   }
+  },
+  {
+   "id": "2611.35258",
+   "version": 1,
+   "title": "Rapid Detection of Neurological Anomaly using Deep Representation Learning of Normative Molecular MRI",
+   "abstract": "The sharp increase in magnetic resonance imaging (MRI) examinations over the last decade has opened new opportunities for improved medical diagnostics, but has also substantially increased the radiologist workload. Here we show that multiple sclerosis, Parkinson's disease, brain cancer, and aging effects can be automatically detected in mice (n=82, 22% test set) using an unsupervised anomaly detection (UAD) framework that learns the normative distribution of molecular MRI. The framework fuses forward-diffusion noising with a saturation transfer excitation-informed vision transformer to achieve an area under the receiver operating characteristic curve (AUROC) of 0.961 [95% confidence interval (CI): 0.87-1.00] and an area under the precision-recall curve (AUPRC) of 0.982 [95% CI: 0.94-1.00] when fed rapidly acquired semisolid magnetization transfer (MT) image data. Translating the method to clinical scanners at four sites (n=36 subjects, 53% test set), provided an AUROC of 0.964 [95% CI: 0.86-1.00] and an AUPRC of 0.981 [95% CI: 0.93-1.00] for human subject-specific detection of brain cancer and Alzheimer's disease. The framework requires less than 43 seconds for MR data acquisition and less than 6 seconds for inference and can be extended to additional anomalies, to enable automatic flagging of urgent cases and prioritization in clinical workflows.",
+   "authors": [
+    "Sahar Ifrah",
+    "Adi Eliyahu",
+    "Michal Rivlin",
+    "Ruth Ben Chaim",
+    "Hagar Shmuely",
+    "Or Zohar",
+    "Dinorah Friedmann-Morvinski",
+    "Simon Weinmüller",
+    "Moritz Zaiss",
+    "Shelly Gur Zeldich",
+    "Dafna Ben Bashat",
+    "Shlomit Yust-Katz",
+    "Rotem Sivan-Hoffman",
+    "Or Perlman"
+   ],
+   "primary": "physics.med-ph",
+   "categories": [
+    "physics.med-ph",
+    "cs.AI"
+   ],
+   "published": "2026-11-25T22:00:36+00:00",
+   "url": "https://arxiv.org/abs/2611.35258",
+   "pdf": "https://arxiv.org/pdf/2611.35258",
+   "score": 0.6954,
+   "interest": "methods",
+   "scores": {
+    "water": 0.604,
+    "meters": 0.5935,
+    "methods": 0.6954
+   }
+  },
+  {
+   "id": "2611.35071",
+   "version": 1,
+   "title": "How much does pretraining contamination help time series foundation models?",
+   "abstract": "Time series foundation models are judged by their zero-shot accuracy on benchmark data, but their pretraining corpora come from the same public archives as the benchmarks. A benchmark series may have been seen in training (direct leakage), or series closely related to it may have been (indirect leakage). We ask how large a score difference either is associated with. Comparing with certainly unseen data does not answer this, since such data postdates the model and differs for other reasons, so we take two other routes. First, on daily rain-gauge records whose presence in the released Chronos training files we verify value by value, we compare in-corpus gauges with out-of-corpus gauges from the same network and years. Across four Chronos checkpoints the in-corpus windows are harder, not easier. After adjusting for a difference in intrinsic difficulty, the membership-associated gap is below 5.2% of token cross-entropy when stations are resampled and below 5.7% when nearby gauges are resampled together (one-sided 97.5% limits). Five checkpoints from three families that never listed these gauges show the same gap and, as a covariate-free control, bound it at 5.8%. Four loss-based membership scores and an adaptation probe detect nothing on this benchmark. Second, we plant windows in a training corpus at known doses and continue training six checkpoints from four families. Planted exact copies become detectable after 8 to 80 exposures, depending on the checkpoint and its training schedule, and not at all in Moirai; by our estimate from the published sampler, Chronos pretraining shows each day of these records in about one training crop and almost never a whole window. TimesFM is the only family whose planted near-duplicates and blends both pass the share test, and Chronos shows a weak blend signal at 320 exposures. On the benchmark we could audit, the membership-associated gap is small.",
+   "authors": [
+    "Runshi Yang",
+    "Jyotsna Sehgal",
+    "Khashayar Bayati"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-11-25T16:54:32+00:00",
+   "url": "https://arxiv.org/abs/2611.35071",
+   "pdf": "https://arxiv.org/pdf/2611.35071",
+   "score": 0.6911,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5831,
+    "meters": 0.6016,
+    "methods": 0.6911
+   }
+  },
+  {
+   "id": "2611.36890",
+   "version": 1,
+   "title": "Optimal recovery from moments and polynomial-time density estimation for Gaussian location mixtures",
+   "abstract": "We study Gaussian location mixtures with a common spherical covariance from two sides: how accurately a Gaussian convolution can be recovered from finitely many moments of its mixing law, and at what cost the mixture can be learned from samples. Under an exponential tail budget of scale $s$, Hermite truncation diverges uniformly for $s>1$. We show that the minimax total variation error of recovery from moments through degree $N$ has exponential base $\\sqrt{s/(s+2)}$ whenever the dimension is $o(N)$, and we determine its exact order on the line. For mixtures of $k$ components with arbitrary means and weights, we give an improper learner with sample and arithmetic cost polynomial in the dimension, $k$ and the inverse accuracy, in the real-number model and in the bit model. The best previous bound without separation was quasi-polynomial. The learner combines a cover whose radius depends on the component weight, which gives every cell a leakage profile of constant variance, with a conformal summation of the local Hermite series from low-rank moment estimates.",
+   "authors": [
+    "Do Ngoc Tuan",
+    "Dao Quang Hiep"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.LG",
+    "math.ST"
+   ],
+   "published": "2026-11-27T04:45:37+00:00",
+   "url": "https://arxiv.org/abs/2611.36890",
+   "pdf": "https://arxiv.org/pdf/2611.36890",
+   "score": 0.6727,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6108,
+    "meters": 0.5808,
+    "methods": 0.6727
+   }
+  },
+  {
+   "id": "2611.35001",
+   "version": 1,
+   "title": "PRISM: Propagation-based RF Indoor Sensing and Material Detection using Mobile Transmitter",
+   "abstract": "Accurately locating indoor objects and identifying their materials is essential for applications such as 6G networked robotics, mobile healthcare, pervasive security, and mobile edge computing (MEC). Camera-based methods raise privacy concerns and struggle in non-line-of-sight (NLoS) conditions. Radio frequency (RF) propagation maps and digital twins offer an alternative, but prior approaches assume fixed transmitter locations, rely on heavy models, and treat material recognition as a closed-set problem. We present PRISM (Propagation-based RF Indoor Sensing and Material Detection), a lightweight, edge-friendly framework that addresses these limitations. PRISM combines a Vision Transformer (ViT) backbone with a Detection Transformer (DETR)-style set-prediction head. Its global self-attention captures long-range dependencies arising from multipath propagation beyond image-like representations. PRISM introduces location-invariant feature learning for mobile transmitters, few-shot adaptation to new environments using as few as 25 samples, and open-set anomaly rejection through a modified bipartite matching loss that assigns out-of-distribution materials to the background class. Evaluated on Blender-based digital twins with NVIDIA Sionna RT ray tracing, PRISM achieves an overall F1 score of 0.8802 under default inference and 0.9822 using class-specific confidence thresholds selected on independent validation data across concrete, glass, metal, and wood. It rejects 100% of unknown materials. A sim-to-real study shows that co-training with eight real and 40 synthetic maps correctly localizes and identifies all eight objects in two held-out real maps, while maintaining 99.3% detection accuracy on unseen synthetic scenarios. These results demonstrate PRISM's potential for privacy-preserving, resource-efficient RF sensing in MEC-driven indoor environments.",
+   "authors": [
+    "Wentao Gao",
+    "Sunday Amatare",
+    "Xiaojun Shang",
+    "Debashri Roy"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP",
+    "eess.IV"
+   ],
+   "published": "2026-11-13T05:28:30+00:00",
+   "url": "https://arxiv.org/abs/2611.35001",
+   "pdf": "https://arxiv.org/pdf/2611.35001",
+   "score": 0.6541,
+   "interest": "water",
+   "scores": {
+    "water": 0.6541,
+    "meters": 0.6528,
+    "methods": 0.6274
+   }
+  },
+  {
+   "id": "2611.35884",
+   "version": 1,
+   "title": "Discrete proportional-hazards modelling of lithium-ion battery end of life under interval inspection",
+   "abstract": "Capacity-defined battery end of life is observed at discrete inspections, often with incomplete follow-up. We study a penalised complementary-log-log proportional-hazards model for such records and distinguish interval-hazard estimation from fixed-horizon prediction at a prespecified landmark. Six ageing sources provide 493 cells, with 303 harmonised endpoint events and 190 censored trajectories. At the selected ridge penalty, a one-standard-deviation increase in lagged state of health was associated with a hazard ratio of 0.50 (95% whole-cell bootstrap interval 0.47-0.52). In an independent 42-cell MATR evaluation, separate leakage-free landmark cloglog regressions gave Brier scores from 0.0366 to 0.0967; a random forest had a lower mean Brier score over nine matched settings (0.0589 versus 0.0732). In a grouped proportional-hazards simulation, cloglog recovered the generating coefficient with less bias than logit or probit despite similar probability errors. Blind transfer to NMC overpredicted interval risk (0.074 versus 0.026 observed). Absolute-risk calibration should therefore be checked on the target population before the model informs replacement decisions.",
+   "authors": [
+    "Simhaa T. T.",
+    "Sudheesh Kumar Kattumannil"
+   ],
+   "primary": "stat.AP",
+   "categories": [
+    "stat.AP"
+   ],
+   "published": "2026-11-26T10:44:46+00:00",
+   "url": "https://arxiv.org/abs/2611.35884",
+   "pdf": "https://arxiv.org/pdf/2611.35884",
+   "score": 0.6453,
+   "interest": "meters",
+   "scores": {
+    "water": 0.5966,
+    "meters": 0.6453,
+    "methods": 0.6363
+   }
+  },
+  {
+   "id": "2611.35628",
+   "version": 1,
+   "title": "The Vulnerability of AFDM Chirp-Parameter Secrecy to Pilot-Based Estimation",
+   "abstract": "It has been proposed to keep the chirp parameter $c_1$ of affine frequency division multiplexing (AFDM) secret and to measure physical-layer security by the cost of a brute-force search for it. We show that the channel-estimation pilot that AFDM transmits in every frame is itself a chirp at rate $c_1$ and leaks it to a passive eavesdropper. A lag-product search on the public grid followed by dechirp-FFT refinement recovers $c_1$ in 808 FFTs (0.33 s) without exhaustive search, and its root-mean-square error saturates at $2.8\\times10^{-7}$, 4.4 times below the error that a receiver tolerates at 20 dB. In link-level simulations of a 4-path reference channel ($1.16$ Mbit per point), the eavesdropper's bit error rate (BER) stays within 15% of that of the legitimate receiver, which estimates the channel from the pilot; with random delay-Doppler profiles, $c_1$ is still recovered to decoding precision in 88-94% of the channel realizations. Securing the second chirp parameter $c_2$ does not prevent the leak. A per-frame, key-derived phase mask on the whole frame closes it: we prove that the mask makes the distribution of every observation independent of $c_1$, and in simulation the eavesdropper's BER is $0.50$ even when she knows $c_1$ exactly. Channel estimation under the mask costs the legitimate receiver 0.2-0.3 dB at BER from $10^{-1}$ to $10^{-3}$.",
+   "authors": [
+    "Mohammad Tasin",
+    "Muhammad Abdullah Arafat"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-11-26T06:41:10+00:00",
+   "url": "https://arxiv.org/abs/2611.35628",
+   "pdf": "https://arxiv.org/pdf/2611.35628",
+   "score": 0.6396,
+   "interest": "water",
+   "scores": {
+    "water": 0.6396,
+    "meters": 0.537,
+    "methods": 0.5763
+   }
+  },
+  {
+   "id": "2611.35740",
+   "version": 1,
+   "title": "The Graded Kilobyte: Assembling a Commodity Market for AI Inference",
+   "abstract": "Today AI inference is sold in heterogeneous, hard-to-compare units that are not well aligned with buyers' incentives. It is also largely a credence good: buyers cannot reliably judge quality even after the answer arrives. We argue that solving these two problems is enough for a commodity market in AI inference to assemble itself. For measurement, we propose a meter: a price per kilobyte of zstd-compressed output, with input and reasoning unmetered. Anyone can reproduce the measurement, and padding discounts itself. The meter counts volume but never judges, because a meter that judges is a meter that can be argued with. For quality, we propose an expert: an institution that grades models and sellers through procedurally generated benchmarks with no fixed test set that can leak, live probes with known answers mixed into production traffic, and routing informed by both. On this foundation, a market assembles itself. The product is the Graded Kilobyte: output certified statistically rather than by inspection, like a tanker of tested milk, and sold in grades (100, 97, 85) that are re-marked as the frontier moves. On top of that: a live, quality-adjusted index. Forwards and full-requirements service. Then auctions, speculation, and finally an exchange whose forward curve prices the pace of AI progress. Safety is the same credence problem, worse: the public debates it without hard measurements to check. The expert publishes third-party safety measurements. Finally, this new market can inherit a century of commodity regulation rather than wait for new law.",
+   "authors": [
+    "Nicholas R. Sarantinos"
+   ],
+   "primary": "econ.GN",
+   "categories": [
+    "econ.GN",
+    "cs.AI",
+    "cs.GT"
+   ],
+   "published": "2026-11-26T08:20:01+00:00",
+   "url": "https://arxiv.org/abs/2611.35740",
+   "pdf": "https://arxiv.org/pdf/2611.35740",
+   "score": 0.6248,
+   "interest": "meters",
+   "scores": {
+    "water": 0.6105,
+    "meters": 0.6248,
+    "methods": 0.6201
+   }
+  },
+  {
+   "id": "2611.35088",
+   "version": 1,
+   "title": "Conf-Guard: Dynamic Multi-Turn Jailbreak Detection with Conformal Guarantees",
+   "abstract": "As the applications of large language models (LLMs) expand to critical domains, their capacity for abstention becomes increasingly vital. Current methods treat abstention mostly as a single-turn problem, rather than a conversational one. This issue is of particular importance for securing LLMs against adversarial threats, which have recently shifted from single-turn attacks to sophisticated conversational exploits where malicious intent gradually unfolds across multiple turns. Traditional defences struggle to guard against multi-turn attacks and do not offer formal guarantees on the percentage of attacks they block. Here, we propose Conf-Guard, a novel framework that operates by keeping track of a scalar score which dynamically evolves throughout the conversation, and by terminating the conversation if the score breaches a threshold. We show that the threshold can be selected so as to achieve a distribution-free conformal guarantee, which, for jailbreak detection, formally ensures a user-specified percentage of attacks is successfully blocked. We also propose specific choices of score functions obtained by combining leading pre-trained jailbreak detection classifiers with an outlier detection metric. Through extensive empirical experiments, we show that Conf-Guard achieves its conformal guarantee and that our proposed score functions result in improved false refusal rates over their underlying classifiers. Our code is available at https://github.com/layer6ai-labs/conf_guard. Warning: the data we use in this paper contains jailbreak attacks with toxic and offensive language.",
+   "authors": [
+    "Kevin Zhang",
+    "Dae Yon Hwang",
+    "Gabriel Loaiza-Ganem"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "stat.ML"
+   ],
+   "published": "2026-11-25T19:00:01+00:00",
+   "url": "https://arxiv.org/abs/2611.35088",
+   "pdf": "https://arxiv.org/pdf/2611.35088",
+   "score": 0.6223,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6006,
+    "meters": 0.555,
+    "methods": 0.6223
+   }
+  },
+  {
+   "id": "2611.35236",
+   "version": 1,
+   "title": "CephMaestro: A Safety-Gated AI Agent for Natural-Language Ceph Storage Management",
+   "abstract": "Managing Ceph storage clusters is challenging because operators must reason across interacting subsystems such as OSDs, placement groups, pools, CRUSH topology, and recovery behavior, and many tasks require multi-step diagnosis and careful verification. Large language models (LLMs) could reduce this burden through natural-language management, but two challenges arise. First, storage management is safety-critical: incorrect actions can cause outages, data loss, recovery storms, or severe client-I/O disruption. Second, large proprietary LLMs are expensive and slow for interactive operations, motivating designs that work with smaller open-source models. This paper presents CephMaestro, a safety-gated AI agent for natural-language Ceph storage management. CephMaestro uses an LLM to interpret operator intent, select tools, and construct workflows, while separating model-driven planning from deterministic execution control. It exposes 112 typed Ceph tools, combines a fast path for simple requests with a bounded ReAct-style loop for multi-step workflows, and mediates state-changing actions through a deterministic action engine that performs risk classification, confirmation gating, dry-run handling, rate limiting, and audit logging. We evaluate CephMaestro with five locally served open-source models on 122 Ceph management prompts. ReAct-style execution consistently improves workflow completion, with the best model reaching 91.3% goal achievement; deterministic shortcuts raise this to 91.9% while cutting average latency from 90.3s to 3.8s. The safety layer achieves 100% risk-classification accuracy on 95 labeled actions and gates all 37 high-risk workflow cases with zero observed unsafe leaks. These results show that smaller open-source LLMs can support useful Ceph management when model planning is constrained by storage-aware execution control.",
+   "authors": [
+    "Vladislav Esaulov",
+    "Lipeng Wan"
+   ],
+   "primary": "cs.DC",
+   "categories": [
+    "cs.DC",
+    "cs.AI",
+    "cs.OS",
+    "cs.SE"
+   ],
+   "published": "2026-11-25T21:18:45+00:00",
+   "url": "https://arxiv.org/abs/2611.35236",
+   "pdf": "https://arxiv.org/pdf/2611.35236",
+   "score": 0.6217,
+   "interest": "water",
+   "scores": {
+    "water": 0.6217,
+    "meters": 0.5914,
+    "methods": 0.5728
+   }
+  },
+  {
+   "id": "2611.36872",
+   "version": 1,
+   "title": "A Cubic Cramér-Rao Path-Length Law for Scalar-Map Localisation",
+   "abstract": "Map-referenced navigation compares onboard measurements of a terrain, gravity, or magnetic anomaly field with a presurveyed map. A scalar measurement constrains position along the local map gradient, and two-dimensional position becomes identifiable only when the gradient axis turns along the path. Map suitability for navigation is commonly assessed by gradient magnitude. Here we prove that, on a short path of length $L$ with a constant horizontal position error, the Fisher information for the least-informed position component grows at most as $κL^3$, where $κ\\propto(\\|\\nabla B\\|\\,\\|\\nablaθ\\|)^2$ is set by the gradient magnitude $\\|\\nabla B\\|$ and the turning rate $\\|\\nablaθ\\|$ of the gradient angle $θ$ at the start of the path. Across 20,894 and 43,283 locations on two aeromagnetic anomaly maps, we compute the shortest straight-path length $\\ell_{\\rm samp}$ at which the Cramér--Rao lower bound (CRLB) on the least-informed position component reaches 100 m. Without an exhaustive search, $κ$ ranks locations by $\\ell_{\\rm samp}$ with Spearman correlation $|ρ_{\\rm S}|\\geq0.96$, to be compared with $|ρ_{\\rm S}|\\leq0.56$ for $\\|\\nabla B\\|$. The distance predicted from $κ$ lies within a factor 1.5 of $\\ell_{\\rm samp}$ at $\\geq85\\%$ of locations, against $\\approx50\\%$ for distances fitted to $\\|\\nabla B\\|$. In simulation, a maximum-likelihood estimator of the position error reaches 100 m on paths with a median excess of $\\leq11\\%$ over $\\ell_{\\rm samp}$, and hence nearly attains the CRLB. Before a mission, the short-path law allows a navigator to (i) screen map regions for localisation, (ii) choose the initial heading along $\\nablaθ$, and (iii) relate sensor noise to the distance needed for a target accuracy.",
+   "authors": [
+    "Joseph O'Leary",
+    "Bill Moran",
+    "Wenchao Li",
+    "Andrew D. Greentree",
+    "Allison Kealy"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP",
+    "astro-ph.IM",
+    "eess.SY",
+    "physics.geo-ph"
+   ],
+   "published": "2026-11-27T04:13:32+00:00",
+   "url": "https://arxiv.org/abs/2611.36872",
+   "pdf": "https://arxiv.org/pdf/2611.36872",
+   "score": 0.6107,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5978,
+    "meters": 0.5703,
+    "methods": 0.6107
+   }
+  },
+  {
+   "id": "2611.35410",
+   "version": 1,
+   "title": "Limits of Per-Group Privacy Gates for Synthetic Tables: Sample-Size Floors, Pooled Masking, and Three Failed Specifications",
+   "abstract": "A release gate is an automatic pass or fail decision on a synthetic table before it leaves the data owner. We specified one with attack-based privacy scores, per-group scoring and planted controls with known answers, and tested it on Bank Marketing (45,211 rows) and Diabetes 130-US Hospitals (101,766 rows). Three findings stand. (1) Per-group privacy testing has hard sample-size floors: at a 1% false-positive rate and a 5% leak tolerance, a group needs 49 members before a boundary leak yields at least one attack hit with 95% probability, and a clean group needs 152 members to pass 95% of the time. We give the exact binomial construction. (2) A pooled privacy score hides a fully exposed rare class: when every record of a group holding share g of the data is exposed, the pooled leak equals g, so a pooled check with tolerance t fires only when g > t. A planted control exposing every record of a 3% class was recovered in full by a distance attack on both tables, yet passed the pooled check. The rule held on five untouched splits and in an independent reimplementation. Partial leaks are masked too: a SMOTE-rebalanced release exposed 16% of rare-class members and passed at every tolerance. Gaussian copula, CTGAN, TVAE and an MST-style differentially private generator showed no leak above tolerance. (3) Per-group gating, as we specified it, rejects clean data: three successive specifications failed, the last passing 0 of 5 untouched splits when run prospectively. Findings 1 and 2 are not new in kind. Our contribution is worked numbers for the gate setting, a one-line masking rule, and a complete record of three failures, offered as a negative result.",
+   "authors": [
+    "Aniket Tapre"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-11-26T01:57:04+00:00",
+   "url": "https://arxiv.org/abs/2611.35410",
+   "pdf": "https://arxiv.org/pdf/2611.35410",
+   "score": 0.6064,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5963,
+    "meters": 0.5678,
+    "methods": 0.6064
+   }
+  },
+  {
+   "id": "2611.35165",
+   "version": 1,
+   "title": "J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds",
+   "abstract": "Learning versatile representations from unlabelled LiDAR point clouds is crucial for systems that perceive and interact with physical environments. While joint-embedding predictive architectures (JEPAs) have had great success in images and video, prior work on self-supervised learning (SSL) for point clouds has largely focused on invariance-based methods. We address positional information leakage when adapting JEPA for point clouds and introduce a sparse deformable attention layer to build a leakage-free predictor. To improve SSL at scale, we modify existing convolution-transformer hybrid encoder architectures into a pure transformer and train it on a combined corpus of outdoor point clouds. The resulting model, J3PA (Joint 3D-embedding Predictive Architecture), learns robust representations only from raw unlabeled point clouds without other modalities. Our largest model, J3PA-1B, is distilled into two variants, Large and Small with approximately 135M and 42M parameters respectively. Under linear probing, J3PA-1B markedly outperforms state of the art SSL methods and a fully supervised PTv3 across a large set of tasks and datasets, including a dataset unseen during training. We introduce a distillation procedure parametric in the voxel size to obtain models that are highly adaptable to different inference budgets and environments. Our models and training code are publicly released as LiDAR foundation models for autonomous driving. We believe our findings motivate predictive SSL as a viable path towards general foundation models for all point clouds.",
+   "authors": [
+    "Pauline Nässlander",
+    "Willem Verbeke",
+    "Adam Lilja",
+    "Fredrik Kahl",
+    "Lars Hammarstrand"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG",
+    "cs.RO"
+   ],
+   "published": "2026-11-25T19:49:17+00:00",
+   "url": "https://arxiv.org/abs/2611.35165",
+   "pdf": "https://arxiv.org/pdf/2611.35165",
+   "score": 0.6046,
+   "interest": "water",
+   "scores": {
+    "water": 0.6046,
+    "meters": 0.6017,
+    "methods": 0.59
+   }
+  },
+  {
+   "id": "2611.35032",
+   "version": 1,
+   "title": "ADD-Net+: A Leakage-Free and Explainable Deep Learning Framework for Alzheimer's Disease Staging from MRI",
+   "abstract": "Alzheimer's disease (AD) staging from MRI is often benchmarked against ADD-Net, whose evaluation protocol applies SMOTETomek resampling before train/validation/test partitioning. This ordering creates a risk of information leakage across splits that may lead to optimistic estimates of model generalisation. We introduce ADD-Net+, a leakage-free, attention-enhanced, explainable convolutional framework that enforces stratified partitioning before any resampling, embeds Squeeze-and-Excitation attention, and integrates Grad-CAM, t-SNE, Expected Calibration Error (ECE), and Brier score as intrinsic evaluation components rather than post-hoc additions. On a four-class MRI benchmark, ADD-Net+ achieves 89.69% accuracy, 98.75% macro-AUC, perfect ModerateDemented recall, an ECE of 0.0841, and a Brier score of 0.1531. A four-arm ablation shows this gain stems chiefly from the optimisation regime rather than attention alone (55.73% versus 55.62%), and that replicating the original resample-before-split protocol reaches only 64.01%, well below the originally reported 98.63%. Rather than claiming one decisive improvement, ADD-Net+ offers a transparently decomposed, reproducible, and interpretable benchmark for reliable computer-aided AD staging.",
+   "authors": [
+    "Timothy Oluwapelumi Adeyemi"
+   ],
+   "primary": "eess.IV",
+   "categories": [
+    "eess.IV",
+    "cs.LG"
+   ],
+   "published": "2026-11-24T22:46:19+00:00",
+   "url": "https://arxiv.org/abs/2611.35032",
+   "pdf": "https://arxiv.org/pdf/2611.35032",
+   "score": 0.5968,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5482,
+    "meters": 0.5392,
+    "methods": 0.5968
+   }
+  },
+  {
+   "id": "2611.36646",
+   "version": 1,
+   "title": "AskWearables: Computed, Minimum-Necessary Context for AI Agents over Personal Wearable Data",
+   "abstract": "AI agents asked about a person's wearable data either read the whole record or fetch it through unrestricted tools, leaving computation and disclosure to the model. We present AskWearables, a broker in which a large language model (LLM) planner that never sees the stored record turns each question into a typed query over tested code, a policy gate releases the coarsest level that a per-agent, per-purpose grant allows, and the agent receives a short packet with a hash-chained receipt. Holding the agent and planner models fixed, we compare AskWearables with raw context and open tools across 9 models on 100 questions over a synthetic cohort with known ground truth. Pooled accuracy was 14 points higher with AskWearables than with raw context (95% interval 10 to 18), about 7 excluding raw-context runs that hit the output limit and a trend question whose reference matches the broker's rule. Accuracy rose significantly for 5 of 9 models (3 excluding those runs) and fell for none. Raw context put 12.5 times as much of the record in front of the model (for a 45-day export). AskWearables leaked in 1 of 300 privacy runs (raw context 55.0%, open tools 23.7%), with an invented figure: in every scenario the grant or release level withheld each scored quantity. On the Personal Health Insights Agent (PHIA) benchmark, AskWearables refused 84% of out-of-scope questions (raw context 48%) but was less accurate on answerable ones (50% against 56%). After two pre-registered steps, the deployed broker matched raw context on fresh answerable questions as worded (55% against 55%, six open-weight models) but not on PHIA's labels (40% against 47%).",
+   "authors": [
+    "Sai Varun Kodathala",
+    "Prashanth Pollishetty",
+    "Jaylen Cargill"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-11-26T21:05:10+00:00",
+   "url": "https://arxiv.org/abs/2611.36646",
+   "pdf": "https://arxiv.org/pdf/2611.36646",
+   "score": 0.5748,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5368,
+    "meters": 0.5617,
+    "methods": 0.5748
+   }
+  },
+  {
+   "id": "2611.36054",
+   "version": 1,
+   "title": "Aligned, yet distinct: Shared--Private Factorization of Multimodal Representations with Formal Guarantees",
+   "abstract": "Factorizing multimodal representations into shared and private (i.e., modality-specific) information requires capturing all and only cross-modal invariant information in the shared component, while preserving the remainder in private components. We introduce FAnchor, an end-to-end framework that achieves this factorization using lightweight adapters on pretrained embeddings and two complementary objectives. First, AnchorNCE aligns shared representations to a common anchor defined by their arithmetic mean, scaling linearly with the number of modalities. Importantly, it formally guarantees block-identifiability of the shared information, and allows for a fine-grained control of private-to-shared leakage with a single hyperparameter. Second, the private representations are optimized using a Matryoshka-like reconstruction loss with two terms: one that prioritizes reconstruction from the shared anchor alone, and another that refines the reconstruction by capturing modality-specific information in the private representations. Across controlled and real-world benchmarks, FAnchor achieves competitive or superior information preservation--leakage trade-offs over state-of-the-art methods, while improving robustness by nearly halving the retrieval rate of adversarial samples on RoCOCO.",
+   "authors": [
+    "Huyen Vo",
+    "María Martínez-García",
+    "Jonas Fischer",
+    "Isabel Valera"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-11-26T13:11:23+00:00",
+   "url": "https://arxiv.org/abs/2611.36054",
+   "pdf": "https://arxiv.org/pdf/2611.36054",
+   "score": 0.5673,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5212,
+    "meters": 0.5223,
+    "methods": 0.5673
+   }
+  },
+  {
+   "id": "2611.36420",
+   "version": 1,
+   "title": "Demand-Aware Beam Hopping Design for LEO Satellite Communications Using Movable Antennas",
+   "abstract": "Beam hopping (BH) enables low Earth orbit (LEO) satellites to allocate the limited beam resources among cells with uneven traffic demands. In line-of-sight-dominated satellite downlinks, however, fixed-position antenna (FPA) arrays struggle to suppress the inter-cell interference under the time-varying illumination requirements of BH. To address this challenge, this paper proposes a movable antenna (MA)-enabled demand-aware BH design for LEO satellite communications, which jointly optimizes the BH pattern, MA positions, and beamforming vectors to improve the supply-demand matching of each cell. A two-stage algorithm is developed to decompose the original problem into two subproblems. For the binary BH pattern optimization, a demand and aperture aware scheduling (DAAS) strategy is designed, in which a lower bound on the inter-cell channel correlation is derived from the MA movement region and cell directions to serve as a co-slot conflict penalty. By combining this penalty with the residual cell demands, the BH pattern is constructed slot by slot and then refined via cross-slot matching. For the joint beamforming vectors and MA positions optimization under the fixed BH pattern, a penalty dual decomposition-based algorithm is proposed, which decouples the two variables via auxiliary coefficients and solves the resulting augmented Lagrangian problem by block coordinate descent. Simulation results show that: 1) compared with the FPA scheme, the proposed design achieves smaller supply-demand gaps by adjusting the MA positions according to the illumination requirements of each time slot; 2) the adjusted MA positions enable the proposed design to focus the beams more precisely on the target cell centers, thereby reducing the interference leakage to other cells; and 3) the proposed DAAS strategy achieves more accurate demand matching than the round-robin and relaxation-based BH schemes.",
+   "authors": [
+    "Jin Xie",
+    "Qimei Cui",
+    "Xidong Mu",
+    "Xiaofeng Tao",
+    "Michail Matthaiou"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-11-26T17:17:58+00:00",
+   "url": "https://arxiv.org/abs/2611.36420",
+   "pdf": "https://arxiv.org/pdf/2611.36420",
+   "score": 0.5296,
+   "interest": "water",
+   "scores": {
+    "water": 0.5296,
+    "meters": 0.5088,
+    "methods": 0.4747
+   }
+  }
+ ]
+}

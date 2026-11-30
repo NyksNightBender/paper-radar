@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 26 November 2026** (11 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 30 November 2026** (25 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.75 | [Sequential Testing on Complex and High Dimensional Data Streams Leveraging Unsupervised Model Errors](https://arxiv.org/abs/2611.33238) | Time-series anomaly detection |
-| 0.73 | [Doppler RaDAR Single-Frame Anomaly Detection and Consistency Assessment by Velocity-Conditioned Gaussian Spectral Modeling](https://arxiv.org/abs/2611.34639) | Time-series anomaly detection |
-| 0.72 | [Asymptotically Efficient Finite Impulse Response System Identification without Noise Knowledge](https://arxiv.org/abs/2611.34039) | Time-series anomaly detection |
-| 0.71 | [Change Point Detection with Generative Models](https://arxiv.org/abs/2611.34228) | Time-series anomaly detection |
-| 0.68 | [LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting](https://arxiv.org/abs/2611.34296) | Time-series anomaly detection |
+| 0.82 | [Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection](https://arxiv.org/abs/2611.35009) | Time-series anomaly detection |
+| 0.74 | [Fault Detection under Uncertainty: Evaluation of Observer Designs on a Wind-Farm Benchmark](https://arxiv.org/abs/2611.37341) | Time-series anomaly detection |
+| 0.74 | [BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection](https://arxiv.org/abs/2611.37669) | Time-series anomaly detection |
+| 0.71 | [An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring: Design and Validation on Three In-Service Bridges](https://arxiv.org/abs/2611.35202) | Water networks |
+| 0.71 | [Feature Space Novelty Detection for Open-Set Recognition of Root-Pathogen Volatiles with an Electronic Nose](https://arxiv.org/abs/2611.36512) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
