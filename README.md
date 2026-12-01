@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 30 November 2026** (25 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 1 December 2026** (12 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.82 | [Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection](https://arxiv.org/abs/2611.35009) | Time-series anomaly detection |
-| 0.74 | [Fault Detection under Uncertainty: Evaluation of Observer Designs on a Wind-Farm Benchmark](https://arxiv.org/abs/2611.37341) | Time-series anomaly detection |
-| 0.74 | [BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection](https://arxiv.org/abs/2611.37669) | Time-series anomaly detection |
-| 0.71 | [An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring: Design and Validation on Three In-Service Bridges](https://arxiv.org/abs/2611.35202) | Water networks |
-| 0.71 | [Feature Space Novelty Detection for Open-Set Recognition of Root-Pathogen Volatiles with an Electronic Nose](https://arxiv.org/abs/2611.36512) | Time-series anomaly detection |
+| 0.75 | [Multivariate Graphical Platform with Simulation-calibration (GPS) outlier detection procedure](https://arxiv.org/abs/2611.39196) | Time-series anomaly detection |
+| 0.74 | [Prior-Driven Multi-Scale Causal Discovery in Topological Event Sequences for Anomaly Tracing](https://arxiv.org/abs/2611.38677) | Time-series anomaly detection |
+| 0.74 | [GLED-Bench: A Unified Benchmark for Graph-Level Anomalous Event Detection on Dynamic Graphs](https://arxiv.org/abs/2611.38087) | Time-series anomaly detection |
+| 0.72 | [Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems](https://arxiv.org/abs/2611.38480) | Time-series anomaly detection |
+| 0.72 | [Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis](https://arxiv.org/abs/2611.39203) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why

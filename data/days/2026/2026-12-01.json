@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T03:50:13+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 12,
+ "papers": [
+  {
+   "id": "2611.39196",
+   "version": 1,
+   "title": "Multivariate Graphical Platform with Simulation-calibration (GPS) outlier detection procedure",
+   "abstract": "Outlier detection plays a fundamental role in statistics and other disciplines to provide deeper data insights. Regarding false detection rate control, several existing methods focus on scenarios with moderate or large datasets. However, there are still many other applications with small sample sizes, such as monitoring data of ten investigator sites within a clinical trial, yet a proper outlier detection method with accurate error rate control for such cases is still lacking. Moreover, scalability to incorporate multiple variables and effective interpretation are two additional important attributes. Motivated by these features, we propose a simple Graphical Platform with Simulation-calibration (GPS) procedure to detect outliers in multivariate data. It has a numerical layer to fine-tune and calibrate cutoffs by simulation for outlier identification with a satisfactory performance in small-sample data. The graphical layer of GPS for multiple variables greatly improves interpretation of results and facilitates external communications. In two clinical trial applications on weight management, GPS identifies some outliers during investigator site monitoring and facilitates further medical review. An associated R package GPSoutlier is available on CRAN.",
+   "authors": [
+    "Tianyu Zhan",
+    "Yihua Gu",
+    "Xun Chen"
+   ],
+   "primary": "stat.ME",
+   "categories": [
+    "stat.ME",
+    "stat.AP"
+   ],
+   "published": "2026-11-29T01:03:43+00:00",
+   "url": "https://arxiv.org/abs/2611.39196",
+   "pdf": "https://arxiv.org/pdf/2611.39196",
+   "score": 0.7519,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6333,
+    "meters": 0.6514,
+    "methods": 0.7519
+   }
+  },
+  {
+   "id": "2611.38677",
+   "version": 1,
+   "title": "Prior-Driven Multi-Scale Causal Discovery in Topological Event Sequences for Anomaly Tracing",
+   "abstract": "Identifying causal relationships in alarm events is critical for tracing anomalous behavior such as attacks and failures in telecommunications networks. However, existing causal discovery methods either fail to distinguish between long-term and short-term dependencies in anomaly propagation or incur massive computational overhead that cannot meet the real-time processing demands of large-scale alarm event sequences. To address this challenge, we propose a prior-driven multi-scale Granger causal discovery approach for topological event sequences, named PMCDTrace. Specifically, we first design a multi-scale Hawkes process with a piecewise constant approximation to model both short-term rapid propagation and long-term slow propagation. Furthermore, we develop a prior knowledge-driven long-short term constraint mechanism, which ensures the rationality and robustness of the causal structure through sparsity, acyclicity, and alignment constraints. To validate the effectiveness of PMCDTrace, we conduct experiments on 6 synthetic and 3 real-world telecommunication network alarm datasets. Experimental results demonstrate that our method outperforms state-of-the-art (SOTA) approaches in both causal discovery accuracy and computational efficiency.",
+   "authors": [
+    "Jiyu Tian",
+    "Mingchu Li",
+    "Liming Chen",
+    "M-Tahar Kechadi"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CR"
+   ],
+   "published": "2026-11-28T09:19:32+00:00",
+   "url": "https://arxiv.org/abs/2611.38677",
+   "pdf": "https://arxiv.org/pdf/2611.38677",
+   "score": 0.7378,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7044,
+    "meters": 0.664,
+    "methods": 0.7378
+   }
+  },
+  {
+   "id": "2611.38087",
+   "version": 1,
+   "title": "GLED-Bench: A Unified Benchmark for Graph-Level Anomalous Event Detection on Dynamic Graphs",
+   "abstract": "Graph-level anomalous event detection on dynamic graphs is the task of deciding, at each time step of a discrete-time dynamic graph (DTDG), whether the whole snapshot deviates from the routine dynamics of the sequence. The task serves applications from cybersecurity to disaster response, yet it lacks a dedicated benchmark. Existing temporal graph benchmarks target link and node property prediction, dynamic graph anomaly detection benchmarks score individual nodes or edges, and graph-level anomaly detection benchmarks remain static or rely on injected anomalies, so natively labeled event data and a common protocol for this task are missing. We present GLED-Bench, to our knowledge the first step-wise benchmark for the task on DTDGs with native per-step labels. It assembles seven real-world event datasets from four domains, a statistical rule that tags each dataset as stationary, drifting, or periodic by its event process, a causal evaluation protocol with temporal splits and validation-only model selection, and twelve baseline methods in four categories. The evaluation shows that no method or temporal-modeling choice dominates, as the best-performing method changes from dataset to dataset and the best-performing method category differs across regimes on the sequences studied. GLED-Bench provides a common ground for evaluating detectors of graph-level anomalous events.",
+   "authors": [
+    "Suchang Yang",
+    "Hongtao Yu",
+    "Ruiyang Huang",
+    "Ran Li",
+    "Junzheng Li"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-11-26T15:53:44+00:00",
+   "url": "https://arxiv.org/abs/2611.38087",
+   "pdf": "https://arxiv.org/pdf/2611.38087",
+   "score": 0.7372,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7063,
+    "meters": 0.6616,
+    "methods": 0.7372
+   }
+  },
+  {
+   "id": "2611.38480",
+   "version": 1,
+   "title": "Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems",
+   "abstract": "Login traffic to software-as-a-service (SaaS) systems is one of the earliest places an attack becomes visible, but rule-based monitoring struggles with new attack vectors and with slow, low-volume attacks designed to stay under thresholds. We describe a technical framework for authentication threat detection, disclosed in US Patent Application Publication US 2026/0006036 A1, as an architecture and a fully specified reference method rather than a proven detector. It builds logon baselines for each user, user category and device and compares users with their peers; scores new activity with an unsupervised model such as an isolation forest; has subject matter experts turn outliers into tagging rules for threat categories such as brute force, credential checking, reconnaissance, low-and-slow access and misconfiguration, with organizational context filtering out expected activity; and trains a supervised classifier on the rule-labeled data that runs in tandem with the unsupervised model and has an explicit reject option, so anomalies it cannot confidently categorize are still routed to response. Beyond the publication, we give a formal statement of the method, concrete procedures for feature construction, threshold selection, the reject option and baseline updating, a comparison with prior work on authentication anomaly detection, UEBA and analyst-in-the-loop learning, an evaluation protocol, and a proof of concept on the Los Alamos authentication data. There, the framework's detector scored below two simple baselines on real red-team activity (ROC-AUC 0.73 against 0.76). On synthetic attacks injected into real traffic, the categorization stage reached a macro-F1 of 0.88, but the reject option caught most of one held-out category and little of the others. We make no claim that the framework outperforms existing approaches.",
+   "authors": [
+    "Naga Lakshmi Subha Pavan Kumar Ghantasala",
+    "Saibala Lakkaraju",
+    "Srinivas Chava",
+    "Kristine Wetch",
+    "Moshe Adam Van Berg",
+    "Elvis Dang",
+    "Vamsi Kadiyala",
+    "Satish Raj Katakam"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-11-28T03:33:00+00:00",
+   "url": "https://arxiv.org/abs/2611.38480",
+   "pdf": "https://arxiv.org/pdf/2611.38480",
+   "score": 0.7247,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6893,
+    "meters": 0.6455,
+    "methods": 0.7247
+   }
+  },
+  {
+   "id": "2611.39203",
+   "version": 1,
+   "title": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis",
+   "abstract": "Time-series foundation models and large language models (LLMs) are increasingly proposed for machine fault diagnosis, but most reported gains come from evaluations in which training and test windows share recordings and operating conditions. We present a leakage-safe benchmark for broken-rotor-bar diagnosis from stator current (motor current signature analysis, MCSA) on a public laboratory dataset (five severities, eight load levels, ten repetitions), in which every recording is assigned to a single split and generalization to unseen loads is tested explicitly. We compare a compact 1D CNN, the MOMENT foundation model (frozen and LoRA-adapted), an LLM fed with textual signal descriptors, and a learned bridge that maps MOMENT tokens into a small LLM (Qwen3-0.6B) answering typed multiple-choice questions. Within the training loads, nearly all methods classify every test recording correctly. Under load interpolation, the frozen foundation model is the bottleneck: the bridge on frozen MOMENT reaches 0.62 recording-level accuracy on the number of broken bars, whereas adapting MOMENT with LoRA raises the bridge to 0.82, statistically indistinguishable from the CNN (0.82; paired bootstrap difference +0.01, 95% CI [-0.04, 0.06]), at about 500 times the inference latency and with slightly worse calibration. Extrapolating from high to low load fails for every method (0.22-0.40). A spectral analysis links this failure to physical observability: the lower sideband at (1-2s)f separates healthy and four-bar rotors by 17 dB at 4 N m but only 2.4 dB at 0.5 N m, where it lies 0.5 Hz from the fundamental. We also specify a complete evaluation protocol for this question, including the experiments still in progress (leave-one-load-out, a slip-aligned classical MCSA baseline, a bridge-versus-rules ablation, paraphrase consistency and per-load calibration), and mark which results are already available.",
+   "authors": [
+    "Pedro Henrique Oliveira Silva"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "eess.SP"
+   ],
+   "published": "2026-11-29T01:15:42+00:00",
+   "url": "https://arxiv.org/abs/2611.39203",
+   "pdf": "https://arxiv.org/pdf/2611.39203",
+   "score": 0.7155,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6671,
+    "meters": 0.6661,
+    "methods": 0.7155
+   }
+  },
+  {
+   "id": "2611.39151",
+   "version": 1,
+   "title": "CBM-Bench: Hitchhiker's Guide to Evaluating Concept Bottleneck Models",
+   "abstract": "Concept Bottleneck Models (CBMs) aim to make predictions explainable and interventional by routing decisions through human-understandable concepts without sacrificing performance. Recent studies have revealed failure modes that undermine these promises, including information leakage and weak spatial grounding. However, CBMs are still most often judged by concept and task accuracy alone, while complementary properties that probe these failure modes are evaluated only partially and without a unified protocol. Thus, we introduce CBM-Bench, a unified suite of metrics for evaluating CBMs beyond accuracy. For supervised CBMs, CBM-Bench evaluates five key properties: (i) spatial grounding and locality, (ii) information leakage, (iii) purity of learned concepts, (iv) output completeness, and (v) semantic coherence. For unsupervised CBMs, CBM-Bench evaluates four complementary properties: (i) output completeness, (ii) semantic coherence, (iii) polysemanticity, and (iv) dictionary disentanglement. Beyond unifying existing metrics, CBM-Bench introduces new metrics that better capture the purity and monosemanticity of concepts. Applying these metrics to representative supervised and unsupervised CBMs reveals failure modes and trade-offs that are not visible from concept and task accuracy alone. In supervised models, strong concept and task accuracy can coincide with weak spatial grounding, low semantic coherence, and information leakage. In unsupervised models, CBM-Bench highlights the advantages of SAE-based CBMs in discovering more monosemantic and semantically coherent concepts. Overall, our work offers a practical, extensible suite of metrics for analyzing CBM behavior beyond accuracy, enabling interpretability claims to be supported by a standardized suite of complementary metrics. Code is available at: https://github.com/eyad-al-shami/CBM-Bench",
+   "authors": [
+    "Eyad Alshami",
+    "Shashank Agnihotri",
+    "Wolfgang Stammer",
+    "Margret Keuper",
+    "Jonas Fischer",
+    "Bernt Schiele"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-11-28T23:18:02+00:00",
+   "url": "https://arxiv.org/abs/2611.39151",
+   "pdf": "https://arxiv.org/pdf/2611.39151",
+   "score": 0.6478,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6035,
+    "meters": 0.5871,
+    "methods": 0.6478
+   }
+  },
+  {
+   "id": "2611.38585",
+   "version": 1,
+   "title": "Fully Node-Private Gradient Descent",
+   "abstract": "Privacy protections in machine learning systems (ML) are typically analyzed assuming a well-defined map from training examples to individuals. However, for many types of data, each example corresponds to several individuals---e.g., an email thread is ``about'' all of its participants---and each individual may contribute many examples. In such settings, ML models trained with standard, example-level differential privacy (DP) can leak substantial information about individuals. \\emph{Node-level} DP, in contrast, asks that a trained model look similar if we remove an individual and all their attributed examples from the dataset. The terminology comes from viewing the dataset as a graph in which nodes are individuals and examples are viewed as edges connecting individuals. Node DP is known to be challenging to achieve for most graph statistics, and there have thus far been no practical ML training algorithms that satisfy full node DP, though several relaxations have been studied. We design and evaluate the first fully node-private algorithm for gradient descent on examples that correspond to edges in a graph. Our algorithm uses, as a key tool, a variant of a recent node-private algorithm for edge-weight estimation (Aden-Ali et al., 2026). We show how this tool can be adapted for gradient estimation in high dimension via \\emph{Kashin representations}, and integrated into an end-to-end DP optimization pipeline. We run multiple experiments on two datasets using a logistic regression model and a multi-layer neural network. Our experiments isolate the effects of the parameters of our algorithm, and elucidate the costs incurred for greater privacy. Our work provides an important proof of concept and opens the way to scalable, fully node-private model training.",
+   "authors": [
+    "Colin Bobocea",
+    "Adam Smith"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.LG"
+   ],
+   "published": "2026-11-28T06:56:03+00:00",
+   "url": "https://arxiv.org/abs/2611.38585",
+   "pdf": "https://arxiv.org/pdf/2611.38585",
+   "score": 0.6305,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6179,
+    "meters": 0.5917,
+    "methods": 0.6305
+   }
+  },
+  {
+   "id": "2611.38795",
+   "version": 1,
+   "title": "SqlToViz: A Contract-Pinned, Portable Pipeline for Recommending Chartsfrom SQL Queries and Result Sets",
+   "abstract": "Chart recommenders usually start from a table, a corpus of charts, or a natural-language request. Many applications, however, hold only a SQL query and its result set. We describe SqlToViz, a pipeline that recommends one of ten base chart classes (expanded deterministically to twenty visualizations plus a table fallback) from the query text and the executed result. The pipeline is built around a frozen, versioned feature contract (16 lexical SQL features, 16 table-level data features, 28 per-column features), a small ONNX classifier, hard semantic con- straints that fail closed to a table, and cross-runtime parity fixtures so that Python, TypeScript and .NET implementations compute identical features. We report what has been measured: a leakage-audited synthetic benchmark; a held-out evaluation of 100 real queries against the agreement of LLM annotators (three models and one AI-filled workbook of unknown model, not independent of one another); an external evaluation on nvBench, whose labels are human- authored; a feasibility study of role supervision; and parity, latency and numerical-faithfulness measurements. There is no human validation of the recommendations: the reference of the 100-item evaluation is LLM agreement, which is not human judgement. On the external human-authored nvBench labels the experimental models are not validated and perform poorly on accuracy (0.249 for the shipped constrained model against 0.763 for always pre- dicting bar); only macro-F1 is above the baseline. We make no claim of novelty, of superiority over prior systems, or of agreement with human preferences, and the released models remain experimental candidates.",
+   "authors": [
+    "Juan Manuel Castillo Pinto"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-11-28T12:52:25+00:00",
+   "url": "https://arxiv.org/abs/2611.38795",
+   "pdf": "https://arxiv.org/pdf/2611.38795",
+   "score": 0.63,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5556,
+    "meters": 0.6034,
+    "methods": 0.63
+   }
+  },
+  {
+   "id": "2611.38606",
+   "version": 1,
+   "title": "ChromaNest: Stain-Conditioned Nested Graph Attention with Optical-Density Edge Priors for Leakage-Audited H&E Histopathology Classification",
+   "abstract": "Deep-learning classifiers for haematoxylin and eosin (H&E) tiles often report near-ceiling accuracy, yet public benchmarks are frequently split so that near-duplicates of test tiles appear in training, and stain chemistry is treated only as a nuisance. We present ChromaNest, a stain-aware nested graph transformer (5.33M parameters, 3.04 GFLOPs per tile) that uses stain physics inside the network. A non-learned, per-image front-end separates H&E optical densities; stain differences enter windowed attention among 784 patch nodes as learnable edge penalties, stain-conditioned keys softly assign the nodes to 16 compartments, and compartment context returns to every node through zero-initialised feature-wise modulation. We evaluate six public datasets (150,581 images), splitting each at the finest level its metadata allow: patient-grouped cross-validation on BreakHis, source-image grouping on lymphoma, a patient-disjoint external cohort, and otherwise Source-Separated Image Partitioning (SSIP), which groups perceptual-hash near-duplicates before splitting. Hyperparameters, checkpoints and calibration were chosen on validation data only. ChromaNest reached 91.84 +/- 2.37% accuracy under patient-grouped cross-validation on BreakHis and 96.84 +/- 0.14% on the external 50-patient CRC-VAL-HE-7K cohort without adaptation. Random tile splits leaked near-duplicates for 86.9% (LC25000), 100% (lymphoma) and 35.9% (oral cancer) of test images. Under SSIP, five-seed accuracies ranged from 94.66% to 99.88%, with calibration error at most 2.16%. Stain conditioning contributed at least as much macro-F1 as the whole compartment hierarchy, mainly through the optical-density input, and under +/-30% stain drift ChromaNest lost 34-38% less macro-F1 than Swin-Tiny and ConvNeXt-Tiny. Code: https://doi.org/10.5281/zenodo.24403413",
+   "authors": [
+    "Touhid Alam",
+    "Sumaiya Sarkar Shimla",
+    "Md. Manzurul Hasan",
+    "Md. Rafiqul Islam"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-11-28T07:27:53+00:00",
+   "url": "https://arxiv.org/abs/2611.38606",
+   "pdf": "https://arxiv.org/pdf/2611.38606",
+   "score": 0.6146,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5741,
+    "meters": 0.5486,
+    "methods": 0.6146
+   }
+  },
+  {
+   "id": "2611.38539",
+   "version": 1,
+   "title": "Enhanced Magnetic-Inertial Odometry via Invariant Error-State Kalman Filtering with Scaled Magnetic-Field Coefficient-Bias Compensation",
+   "abstract": "Magnetic-inertial odometry (MIO) exploits spatially varying magnetic anomalies to aid inertial navigation, enabling indoor navigation without a preconstructed magnetic-field map. Conventional MIO methods employ an error-state Kalman filter (ESKF) whose error-state equations are derived through first-order linearization around the current nominal estimate. Consequently, the linearized model may deviate from actual error propagation when this estimate is inaccurate. To address this issue, the attitude, velocity, and position are jointly formulated as elements of the Lie group SE2(3), and a right-invariant error is defined exactly on this group. In addition, a scaled magnetic-field polynomial-model coefficient bias is introduced to compensate for errors in propagating the polynomial-model coefficient. The strapdown inertial navigation system (SINS) error-state propagation and the magnetic-field model error-state propagation are rederived accordingly to construct a right-invariant error-state Kalman filter for MIO (RSE-KF-MIO). Experiments are conducted on public magnetometer-array datasets. Compared with the state-of-the-art open-source magnetic-field-aided inertial navigation system (MAINS), RSE-KF-MIO reduces the horizontal position, velocity, and attitude root-mean-square errors by approximately 28%-46% with position aiding, where short-term position measurements are provided by an additional positioning source, and by approximately 44%-63% without position aiding. Furthermore, sensor-count sweep experiments confirm the advantage of the proposed RSE-KF-MIO across different sensor configurations, and the ablation study further demonstrates the individual contributions of the right-invariant error modeling and the coefficient-bias compensation.",
+   "authors": [
+    "Chengdan Tan",
+    "Lubin Chang",
+    "Qiang Bian",
+    "Yude Tong"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-11-28T05:18:05+00:00",
+   "url": "https://arxiv.org/abs/2611.38539",
+   "pdf": "https://arxiv.org/pdf/2611.38539",
+   "score": 0.5983,
+   "interest": "meters",
+   "scores": {
+    "water": 0.5971,
+    "meters": 0.5983,
+    "methods": 0.5892
+   }
+  },
+  {
+   "id": "2611.38198",
+   "version": 1,
+   "title": "Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations",
+   "abstract": "In this paper, we propose a robust, mesh-free deep learning framework based on physics-informed neural networks (PINNs) to solve the full inverse problem governed by the Fredholm integral equation of the first kind. The proposed architecture consists of two jointly trained neural networks: one parameterizes the continuous energy spectrum using Fourier features, and the second network adaptively corrects the uncertainty in the empirical integral kernel (e.g., the Tabata-Ito formula for electron-beam attenuation). The method evaluates the Fredholm integral operator directly within a differentiable framework using Gauss-Legendre quadrature, eliminating the need for experimental data interpolation. We rigorously validate the method on synthetic multi-peak spectra, demonstrating high structural stability and accurate peak recovery even under 10 % random noise and significant data sparsification. We also apply the framework to experimental attenuation data from a nanosecond vacuum diode, revealing complex multi-peak spectral features and anomalous high-energy electrons. The proposed methodology provides a powerful, uncertainty-aware diagnostic tool for indirect charged-particle beam spectroscopy and for solving other ill-posed measurement problems.",
+   "authors": [
+    "Vasily Yu. Kozhevnikov",
+    "Victor F. Tarasenko",
+    "Andrey V. Kozyrev",
+    "Evgenii Kh. Baksht",
+    "Vladislav S. Igumnov"
+   ],
+   "primary": "physics.plasm-ph",
+   "categories": [
+    "physics.plasm-ph",
+    "physics.comp-ph",
+    "physics.data-an",
+    "physics.ins-det"
+   ],
+   "published": "2026-11-27T19:19:12+00:00",
+   "url": "https://arxiv.org/abs/2611.38198",
+   "pdf": "https://arxiv.org/pdf/2611.38198",
+   "score": 0.594,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5788,
+    "meters": 0.557,
+    "methods": 0.594
+   }
+  },
+  {
+   "id": "2611.38236",
+   "version": 1,
+   "title": "Can We Share Speech Data With Differential Privacy?",
+   "abstract": "We study whether speech can be shared with formal privacy guarantees. We present speaker anonymization mechanisms with local differential privacy, acting on the speaker embedding of a zero-shot TTS system: one adds calibrated Laplace noise, the other selects a surrogate identity from a public donor pool via the exponential mechanism. We find that additive noise requires prohibitively large privacy budgets, whereas selection reaches the same empirical privacy at far smaller budgets. Our analysis identifies practical operating points for differential privacy in speech, reveals worst-case acoustic identity leakage, and quantifies the impact of informed adversaries.",
+   "authors": [
+    "Efthymios Tsaprazlis",
+    "Vasilis Varsamis",
+    "Tiantian Feng",
+    "Sai Praneeth Karimireddy",
+    "Shrikanth Narayanan"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-11-27T19:53:10+00:00",
+   "url": "https://arxiv.org/abs/2611.38236",
+   "pdf": "https://arxiv.org/pdf/2611.38236",
+   "score": 0.5836,
+   "interest": "water",
+   "scores": {
+    "water": 0.5836,
+    "meters": 0.5379,
+    "methods": 0.5614
+   }
+  }
+ ]
+}
