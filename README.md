@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 1 December 2026** (12 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 1 December 2026** (34 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
+| 0.78 | [MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs](https://arxiv.org/abs/2611.41244) | Time-series anomaly detection |
+| 0.76 | [Temporal Relational Fingerprint-Guided Normality Learning for Time-Series Anomaly Detection](https://arxiv.org/abs/2611.40311) | Time-series anomaly detection |
 | 0.75 | [Multivariate Graphical Platform with Simulation-calibration (GPS) outlier detection procedure](https://arxiv.org/abs/2611.39196) | Time-series anomaly detection |
 | 0.74 | [Prior-Driven Multi-Scale Causal Discovery in Topological Event Sequences for Anomaly Tracing](https://arxiv.org/abs/2611.38677) | Time-series anomaly detection |
 | 0.74 | [GLED-Bench: A Unified Benchmark for Graph-Level Anomalous Event Detection on Dynamic Graphs](https://arxiv.org/abs/2611.38087) | Time-series anomaly detection |
-| 0.72 | [Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems](https://arxiv.org/abs/2611.38480) | Time-series anomaly detection |
-| 0.72 | [Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis](https://arxiv.org/abs/2611.39203) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why

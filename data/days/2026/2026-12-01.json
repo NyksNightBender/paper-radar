@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T03:50:13+00:00",
+ "generated_at": "2026-12-01T08:58:02+00:00",
  "model": "BAAI/bge-small-en-v1.5",
  "interests": [
   {
@@ -16,8 +16,64 @@
    "name": "Time-series anomaly detection"
   }
  ],
- "count": 12,
+ "count": 34,
  "papers": [
+  {
+   "id": "2611.41244",
+   "version": 1,
+   "title": "MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs",
+   "abstract": "Anomaly detection in temporal graphs is an important challenge with numerous applications. In recent years, a large number of methods for detecting edge, node, and graph-level anomalies have been developed. Yet, most methods target anomalies that manifest at individual timestamps, overlooking window-level anomalies: anomalies that may arise from an abnormal temporal ordering of graph snapshots. While some tensor-based methods have been proposed for detecting abnormal windows, existing solutions struggle with the sparsity of real-world temporal graphs and neglect the nodal attributes. To address these limitations, this work introduces MuTGN, a novel tensor-based autoencoder architecture for window anomaly detection in attributed temporal graphs. MuTGN leverages multilinear algebra to map entire windows of an attributed temporal graph into a compact latent core tensor from which both the evolving graph topology and time-varying node attributes can be reconstructed. Anomalies are then detected by training MuTGN on normal data and identifying windows with high reconstruction errors. In particular, MuTGN is (a) \\emph{temporally and structurally aware}: it can assess whether any segment of an attributed temporal graph is dynamically and/or topologically abnormal; (b) \\emph{aggregation-free}: it is designed to operate directly on highly sparse temporal graphs without requiring time aggregates to densify graph snapshots; (c) \\emph{efficient}: for a window containing $N$ nodes, $K$ timestamps, $M_A$ observed time-stamped edges, and $M_X$ observed time-node feature vectors, its inference time complexity is $\\mathcal{O}(K + N + M_A + M_X)$; and (d) \\emph{effective}: it significantly outperforms state-of-the-art alternatives in detecting a broad range of injected anomalies and successfully detects a real-world Internet outage.",
+   "authors": [
+    "Maryam Rahmani",
+    "Claire Guilloteau",
+    "Esteban Bautista"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.SI"
+   ],
+   "published": "2026-11-30T14:10:55+00:00",
+   "url": "https://arxiv.org/abs/2611.41244",
+   "pdf": "https://arxiv.org/pdf/2611.41244",
+   "score": 0.7763,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7148,
+    "meters": 0.6818,
+    "methods": 0.7763
+   }
+  },
+  {
+   "id": "2611.40311",
+   "version": 1,
+   "title": "Temporal Relational Fingerprint-Guided Normality Learning for Time-Series Anomaly Detection",
+   "abstract": "Effective time series anomaly detection (TSAD) relies on learning discriminative temporal representations that capture the underlying regularities of normal behaviors. However, existing representation-based methods predominantly rely on implicit feature similarities, which may fail to preserve contextual statistical relationships and intrinsic temporal structures. This limitation can obscure subtle anomaly patterns and hinder the characterization of heterogeneous normal behaviors. To address these limitations, we propose ReFi-TS, a novel framework that integrates explicit temporal relational statistical semantics into deep representation learning for TSAD. Specifically, ReFi-TS constructs a five-dimensional Temporal Relational Fingerprint (ReFi) to characterize contextual statistical variations and intrinsic temporal structures for each patch. A bidirectional cross-view alignment mechanism is introduced to preserve these statistical semantics in deep patch representations. Furthermore, a ReFi-guided Comparator establishes correspondence between deep patch representations and statistical normal modes, while soft mode-conditioned hypersphere regularization constrains mode-specific representation distributions. During inference, ReFi-TS derives complementary anomaly evidence from deep representation discrepancy, global ReFi rarity, and local ReFi disaffinity, which is integrated through a two-stage fusion strategy. Extensive experiments on TSB-AD-U and TSB-AD-M demonstrate that ReFi-TS achieves the best performance across all evaluation metrics, improving VUS-PR over the strongest baselines by 7 and 3 percentage points, respectively, with only approximately 0.4M trainable parameters. Code is available at https://github.com/JunxinLu001/ReFi-TS.",
+   "authors": [
+    "Junxin Lu",
+    "Siyan Zhu",
+    "Xingjian Tian",
+    "Zhijun Fang",
+    "Shiliang Sun",
+    "Dan Zeng"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-11-30T02:54:41+00:00",
+   "url": "https://arxiv.org/abs/2611.40311",
+   "pdf": "https://arxiv.org/pdf/2611.40311",
+   "score": 0.7564,
+   "interest": "methods",
+   "scores": {
+    "water": 0.662,
+    "meters": 0.652,
+    "methods": 0.7564
+   }
+  },
   {
    "id": "2611.39196",
    "version": 1,
@@ -155,6 +211,137 @@
    }
   },
   {
+   "id": "2611.39887",
+   "version": 1,
+   "title": "Outlier-Robust Variational Bayesian Smoothing with Decoupled Hierarchical Likelihoods",
+   "abstract": "We present a decoupled adaptive selective outlier rejecting (D-ASOR) smoother for nonlinear state-space models with independent measurement channels and unknown nominal noise variances. By decoupling the nominal noise variance from the outlier likelihood, the hierarchical model enables robust channel-wise noise learning. Variational expectation--maximization combines nonlinear Gaussian smoothing with closed-form updates of outlier probabilities and noise parameters. Furthermore, we show that the direct influence of extreme outliers on nominal-variance learning vanishes under fixed variational quantities and model parameters. The proposed method admits linear per-iteration complexity in the measurement dimension. Experiments demonstrate improved estimation accuracy with competitive runtimes relative to existing robust adaptive methods.",
+   "authors": [
+    "Arslan Majal",
+    "Aamir Hussain Chughtai"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "eess.SP"
+   ],
+   "published": "2026-11-29T17:09:53+00:00",
+   "url": "https://arxiv.org/abs/2611.39887",
+   "pdf": "https://arxiv.org/pdf/2611.39887",
+   "score": 0.7148,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6634,
+    "meters": 0.6537,
+    "methods": 0.7148
+   }
+  },
+  {
+   "id": "2611.40027",
+   "version": 1,
+   "title": "AdaptiveDeltaXAI: Adaptive Online Explanation for Continuous Datacenter Telemetry Monitoring",
+   "abstract": "Continuous monitoring repeatedly raises a prediction-change question: why did the anomaly score change since the previous observation? Delta-XAI [1] answers it with Full-SWING, a fresh prediction-change attribution, but recomputing it at every step is costly for continuous datacenter telemetry. We build on Delta-XAI and do not propose a new attribution method. AdaptiveDeltaXAI places an adaptive refresh controller around fresh Full-SWING attribution and labels reused maps as cached event context. The controller combines an EMA score-residual trigger, input-drift and maximum-age safeguards, and display-only temporal discounting; predefined feature groups are produced separately. On a controlled 48-hour synthetic stream, three-seed full-stream refresh rates are 8.09% +/- 0.02% for temperature and 4.63% +/- 0.25% for power. A repeated T4 batched probe reduces measured explanation-stage latency from 62.59 +/- 6.49 to 9.75 +/- 0.24 ms per decision, a 6.42-fold ratio of means; routine detector scoring and grouping are excluded. At retrospectively matched public refresh counts, adaptive event-refresh coverage is 100% across three named SMD units and 75.0% on PSM, compared with 82.8%/52.8% for periodic and 86.1%/40.3% for random controls. A direct prediction-difference perturbation test on 50 common temperature targets does not support Full-SWING superiority. These results support workload-specific scheduling savings while separating fresh-map completeness, event coverage, and attribution faithfulness. Code, tests and results tables: github.com/AdaptiveDeltaXAI (release v1.9).",
+   "authors": [
+    "Richard T. Rajkumar",
+    "Ridwan Amure",
+    "Muzzakir Mohammed",
+    "Mariofanna Milanova",
+    "Abdelrahman Elfikky"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-11-29T20:00:54+00:00",
+   "url": "https://arxiv.org/abs/2611.40027",
+   "pdf": "https://arxiv.org/pdf/2611.40027",
+   "score": 0.6894,
+   "interest": "meters",
+   "scores": {
+    "water": 0.6678,
+    "meters": 0.6894,
+    "methods": 0.6862
+   }
+  },
+  {
+   "id": "2611.40336",
+   "version": 1,
+   "title": "A Unified View of Distribution Shift in Machine Learning: From Classical Foundations to Foundation Models",
+   "abstract": "Distribution shift occurs when the data distribution changes between training and deployment. This survey unifies the terminology used to study distribution shift across classical machine learning, federated learning, foundation models, and world models. We connect a taxonomy of changes in the joint distribution of inputs and labels to causal assumptions that determine which shifts can be identified. We review methods for shift detection, correction, and performance estimation without target labels, and organize adaptation methods by what target information is available and when. We synthesize evidence that changes in the label distribution conditional on inputs dominate on the tabular benchmarks reviewed, and connect the taxonomy to anomaly, open-set, and out-of-distribution detection. For foundation models, we examine effective robustness, robust fine-tuning, and test-time adaptation. For world models, where an agent's actions shape the data it encounters, we bound model-based decision error in terms of a policy-induced density ratio and a horizon-dependent model error, and identify conditions under which interaction reveals dynamics shifts on the visited support. We summarize benchmarks and metrics, compare the scope of 27 existing surveys, and outline open research problems.",
+   "authors": [
+    "Behraj Khan",
+    "Tahir Qasim Syed"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-11-30T03:22:14+00:00",
+   "url": "https://arxiv.org/abs/2611.40336",
+   "pdf": "https://arxiv.org/pdf/2611.40336",
+   "score": 0.6874,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6469,
+    "meters": 0.6162,
+    "methods": 0.6874
+   }
+  },
+  {
+   "id": "2611.41551",
+   "version": 1,
+   "title": "Explainable Detection of Anomalous Unit Prices in Public Procurement: Robust Screening and Learned Ranking on Annotated Verdicts",
+   "abstract": "Public e-procurement systems publish millions of purchased items with unit prices, yet price screening still relies on manual comparison or on procedure-level red flags that ignore what was bought and at what price. We present a two-stage method for detecting anomalous unit prices of individual procured items and explaining each decision. The first stage makes item records comparable - converting per-package prices to prices per kilogram or litre, grouping items by classification code and unit, and splitting groups by the semantics of their descriptions - and screens each group with robust statistical and density-based rules. The second stage, a monotone gradient-boosting ranking model, re-scores the screening signals by how likely an annotator is to confirm the item; decisions are explained with Shapley values. We evaluate on 16,103 food items from the Ukrainian Prozorro system with a stratified, design-weighted sample of 400 items. The labels were produced by a large language model under a written protocol and checked by a non-expert human on 80 items (kappa = 0.64); they are not verdicts of professional auditors. A sighted annotation round confirmed the earlier system's flags more often than a blind round, a shift consistent with anchoring. On blind labels, the ranking model raises the design-weighted average precision from 0.49 for the first system version and 0.51 for the best statistical rule to 0.81 (95% bootstrap interval of the gain over the rule: 0.10-0.44); with the human corrections the gain over the rule shrinks to 0.09 and is no longer significant (-0.09 to 0.30). On injected errors, flagging gross extremes independently of the ranking model is needed to keep the recall of unit-scale errors. Explanations from 24 Monte Carlo permutations are within about one point of a high-precision reference on a 0-100 risk scale. It is implemented in an open-source information system.",
+   "authors": [
+    "Dmytro Babarytskyi",
+    "Tetiana Bilova",
+    "Oleksandr Babarytskyi"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CY"
+   ],
+   "published": "2026-11-30T16:26:42+00:00",
+   "url": "https://arxiv.org/abs/2611.41551",
+   "pdf": "https://arxiv.org/pdf/2611.41551",
+   "score": 0.6779,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6298,
+    "meters": 0.6397,
+    "methods": 0.6779
+   }
+  },
+  {
+   "id": "2611.40443",
+   "version": 1,
+   "title": "Vision Transformers Need Separated Local and Global Information Processing",
+   "abstract": "Self-supervised vision transformers have become common foundation models for several applications. However, when trained at scale, these models suffer from degraded local feature representations, in which often uninformative image-background patches store global class information. While several interventions have been proposed to detect and alleviate this problem, the underlying mechanism responsible for the formation of these global tokens remains underexplored. In this work, we investigate the root cause of this information leakage from the global [CLS] token to local patch tokens. Our analysis identifies local patch tokens' direct readout of global [CLS] information through self-attention as one of the direct causes of this phenomenon. We show that direct [CLS] readout precedes the emergence of high-norm tokens and attention sinks. Preventing the readout can remarkably enhance the local feature quality of vision transformers. Simply removing the problematic pathway from corrupted pretrained models improves performance on several dense tasks, including object discovery and zero-shot segmentation. We show that it is possible to further clean corrupted pretrained models through (i) value-projection-matrix surgery using calibration images or (ii) fine-tuning vision transformers (ViTs) to minimize the long tail of patch-to-[CLS] attention without using registers. Our experiments show that restricting patch-to-[CLS] attention consistently repairs ViTs exhibiting global-information-sink behavior and improves their performance on dense downstream tasks.",
+   "authors": [
+    "Mingze Ma",
+    "Ravi Garg",
+    "Simon Lucey"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-11-30T04:57:04+00:00",
+   "url": "https://arxiv.org/abs/2611.40443",
+   "pdf": "https://arxiv.org/pdf/2611.40443",
+   "score": 0.6482,
+   "interest": "methods",
+   "scores": {
+    "water": 0.636,
+    "meters": 0.6083,
+    "methods": 0.6482
+   }
+  },
+  {
    "id": "2611.39151",
    "version": 1,
    "title": "CBM-Bench: Hitchhiker's Guide to Evaluating Concept Bottleneck Models",
@@ -181,6 +368,147 @@
     "water": 0.6035,
     "meters": 0.5871,
     "methods": 0.6478
+   }
+  },
+  {
+   "id": "2611.41785",
+   "version": 1,
+   "title": "LLMs Leak Secrets Through Unrelated Outputs",
+   "abstract": "Privacy defenses for large language models (LLMs) generally assume that confidential context remains safe unless a response repeats or implies it. We show that secrets in a model's context also perturb its token probability distribution on unrequested tasks, creating an inference-time statistical channel we call subliminal leakage. In an open-weight setting, an adversary can rank candidate secrets directly by evaluating the teacher-forced log-likelihood of observed outputs under the victim model. When we place a four-digit PIN in Qwen3-8B's system prompt alongside a secrecy instruction and request random integer lists, a single output identifies the active condition across four PINs and a no-password control with 77.2% accuracy (20.0% chance), remaining above 73% after removing exact matches, digit permutations, and Hamming-distance-1 neighbors. Aggregating roughly 20 strictly filtered outputs recovers 24 of 50 held-out PINs (48%) exactly across all 10,000 candidates (0.01% chance) and places 36 of 50 (72%) in the top five. Same-model detection generalizes across Qwen3-8B (68.6%), Phi-3.5-Mini (59.1%), and OLMo-2-7B (44.3%) against a 14.3% baseline, and stays at 44.0% (20.0% chance) even when the prompt warns of leakage audits. Hidden-state probes confirm that PIN digits remain linearly decodable during generation, showing that lexical filters and secrecy instructions leave open a statistical channel in stochastic outputs.",
+   "authors": [
+    "Kayshav Bhardwaj",
+    "Yigitcan Kaya",
+    "Christopher Kruegel",
+    "Giovanni Vigna"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-11-30T18:16:34+00:00",
+   "url": "https://arxiv.org/abs/2611.41785",
+   "pdf": "https://arxiv.org/pdf/2611.41785",
+   "score": 0.6451,
+   "interest": "water",
+   "scores": {
+    "water": 0.6451,
+    "meters": 0.5661,
+    "methods": 0.6229
+   }
+  },
+  {
+   "id": "2611.40690",
+   "version": 1,
+   "title": "Learning physical event representations by incorporating neural fields into autoencoders",
+   "abstract": "Autoencoders are often used to get a compact representation of the data, this enabling the analysis of its structure. For physical experiments with spatially distributed detectors, such as Telescope Array or IceCube, this entangles physical properties of the event and detector geometry. We propose a geometry-conditioned autoencoder whose encoder infers physical event representations from measurements and whose shared multilayer perceptron decoder learns the physical response as a neural-field surrogate. This supports target-agnostic, unsupervised anomaly searches, with decoder conditioning controlling the contribution of selected physical parameters to the anomaly criterion. We demonstrate the framework using simulated Telescope Array surface-detector data as a case study. The model predicts station responses more accurately than standard analytical reconstruction and recovers withheld responses from sparse measurements, enabling super-resolution. Beyond these applications, we discuss how the suggested geometry-conditioned autoencoder can be used to reduce the domain shift via calibration, to estimate event parameters, and for fast Monte Carlo simulations.",
+   "authors": [
+    "R. Fitagdinov",
+    "I. Kharuk"
+   ],
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "cs.LG",
+    "physics.data-an"
+   ],
+   "published": "2026-11-30T08:38:44+00:00",
+   "url": "https://arxiv.org/abs/2611.40690",
+   "pdf": "https://arxiv.org/pdf/2611.40690",
+   "score": 0.6437,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6126,
+    "meters": 0.5904,
+    "methods": 0.6437
+   }
+  },
+  {
+   "id": "2611.39495",
+   "version": 1,
+   "title": "Background-Guided Training of Intelligent Radar Target Detectors Under Incomplete Label Supervision",
+   "abstract": "Intelligent radar target detectors based on deep learning can outperform conventional detectors in complex environments, but the range-cell labels typically required for training are difficult to obtain because each target must be localized to a specific range cell. To reduce this annotation burden, we propose a background-guided training method that requires only segment-level labels. These labels provide incomplete supervision for range-cell detection because they indicate whether an echo segment contains a target without specifying the target's range cell. Firstly, we learn the statistical distribution of the background clutter by fitting a background model to target-free echo segments. For each echo segment containing a target, we use the background model to identify likely target locations and generate refined range-cell pseudo-labels. Secondly, we construct a multilevel loss that combines location supervision from these pseudo-labels with target presence supervision from the incomplete labels, guiding the detector to enhance target responses and suppress background false alarms. Finally, we design a background-aware detector whose input combines the echo signal with whitened residuals and anomaly scores generated by the background model, allowing the detector to make fuller use of background information. In addition, it extracts local features at multiple scales using parallel convolutions and then uses attention to fuse local target features with global background information, further improving its ability to distinguish targets from the background. Experiments on publicly available measured radar echoes show that the proposed method reduces the required signal-to-clutter ratio by more than 13 dB on average relative to our previous method and approaches the performance of a detector trained with accurate range-cell labels.",
+   "authors": [
+    "Chuanfei Zang",
+    "Yiru Lin",
+    "Yumiao Wang",
+    "Xingyu Chen",
+    "Guolong Cui"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-11-29T09:34:54+00:00",
+   "url": "https://arxiv.org/abs/2611.39495",
+   "pdf": "https://arxiv.org/pdf/2611.39495",
+   "score": 0.6412,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6136,
+    "meters": 0.5862,
+    "methods": 0.6412
+   }
+  },
+  {
+   "id": "2611.40166",
+   "version": 1,
+   "title": "Subseasonal Predictability and Atmospheric Dynamics of the 2025 Los Angeles Wildfires Revealed by Hybrid Machine-Learning Simulations",
+   "abstract": "The January 2025 Los Angeles wildfires (7 to 31 January 2025) caused widespread fatalities and extensive structural damage. In the preceding weeks, a strong quasi-stationary wave (QSW), characterized by upper-level anticyclonic circulation, persisted over the western United States. Despite its substantial impacts, the dynamics and subseasonal predictability of this circulation pattern remain unexplored. Here, we investigate the large-scale circulations preceding the fires using a large ensemble of simulations from 1 December 2024 to 31 January 2025, generated by NeuralGCM, a hybrid model combining a dynamical core with machine-learning-based physics. By isolating a 50-member involution ensemble constrained solely to observed North American circulation during 5 to 10 December 2024, we skillfully capture the observed QSW evolution from 11 December 2024 to 7 January 2025, up to one month in advance of the wildfire event.Sensitivity experiments indicate that atmospheric initial conditions account for 52% of the QSW anomaly, with Madden-Julian Oscillation (MJO) convection over the tropical western Pacific acting as a key dynamical pathway. The combined MJO and La Niña-related sea surface temperature anomalies prolonged the QSW persistence to 11 days, compared with 6 days in climatology. These results demonstrate subseasonal predictability of persistent large-scale circulation patterns preceding extreme wildfires up to one month ahead. They also highlight the potential of combining hybrid ML models with physics-guided ensemble sampling to identify windows of opportunity for anticipating such low-likelihood high-impact extreme events on subseasonal timescales.",
+   "authors": [
+    "Ziming Chen",
+    "L. Ruby Leung",
+    "Sandro W. Lubis",
+    "Jian Lu",
+    "Wenyu Zhou",
+    "Sally Wang",
+    "Ya Wang",
+    "Yun Qian"
+   ],
+   "primary": "physics.ao-ph",
+   "categories": [
+    "physics.ao-ph",
+    "physics.data-an",
+    "physics.geo-ph"
+   ],
+   "published": "2026-11-29T23:50:05+00:00",
+   "url": "https://arxiv.org/abs/2611.40166",
+   "pdf": "https://arxiv.org/pdf/2611.40166",
+   "score": 0.641,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6042,
+    "meters": 0.6054,
+    "methods": 0.641
+   }
+  },
+  {
+   "id": "2611.40649",
+   "version": 1,
+   "title": "Learning-Assisted Channel Estimation for AFDM With Fractional Delay and Doppler",
+   "abstract": "Affine frequency division multiplexing (AFDM) has emerged as a promising chirp-based waveform for high-mobility communications over doubly selective channels. However, channel estimation remains challenging in AFDM systems with fractional delay and Doppler, where each path response spreads across multiple discrete affine Fourier transform (DAFT) bins and overlaps with adjacent paths. Under a limited guard interval in an embedded-pilot frame, data leakage further degrades channel estimation. In this paper, we propose a learning-assisted continuous-parameter estimator (LaCE) that alternates between symbol inference and continuous multipath refinement from a pilot-based initialization. Specifically, each layer jointly fits the embedded pilot and reconstructed data responses via coupled damped Gauss--Newton delay--Doppler updates and regularized least-squares gain estimation. For low-complexity symbol inference, a gated recurrent unit approximates the symbol likelihoods directly from preconditioned conjugate-gradient iterates. Meanwhile, a joint neural network exploits complex AFDM correlations to calibrate symbol probabilities and adapt path-specific regularization and damping, mitigating data-feedback error propagation. Simulation results on 3GPP urban microcell (UMi) channels demonstrate that LaCE achieves lower normalized mean-square error (NMSE) and bit error rate (BER) than sparse-recovery, Bayesian, and continuous-parameter benchmarks across the considered signal-to-noise ratio (SNR) range, while maintaining reduced estimation latency.",
+   "authors": [
+    "Linyu Peng",
+    "Cunhua Pan",
+    "Hong Ren",
+    "Ruizhe Wang",
+    "Tian Qiu",
+    "Erkang Dong",
+    "Jiangzhou Wang"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-11-30T08:15:05+00:00",
+   "url": "https://arxiv.org/abs/2611.40649",
+   "pdf": "https://arxiv.org/pdf/2611.40649",
+   "score": 0.6359,
+   "interest": "water",
+   "scores": {
+    "water": 0.6359,
+    "meters": 0.5868,
+    "methods": 0.6104
    }
   },
   {
@@ -232,6 +560,118 @@
    }
   },
   {
+   "id": "2611.40740",
+   "version": 1,
+   "title": "Gauge-Invariant Bilinear Deep Unfolding for Cross-Domain Specific Emitter Identification: dentifiability, Cramér-Rao Bounds, and Linear Convergence",
+   "abstract": "Specific emitter identification (SEI) authenticates wireless transmitters via microscopic RF impairments. Despite high in-domain accuracy, black-box networks collapse across days, rooms, and receivers because multipath channels ($\\sim 0$ dB) overwhelm intrinsic nonlinearities ($\\sim -30$ dB). Unlike linear deep unfolding with known operators, cross-domain SEI poses a bilinear inverse problem: jointly separating packet multipath channels and shared wideband RF kernels from preambles under unobservable $U(1)_+ \\times U(1)_-$ carrier and mirror phase gauges. We propose GaugeInvariantADUNet, an 8.1K-parameter three-layer physics-anchored unfolding architecture uniting a 5.7K analytical white-box core with an optional 2.4K channel-orthogonal residual branch. It combines (i) a charge-graded orthogonal dictionary with multiresolution chirp bases unifying Wi-Fi and LoRa waveforms; (ii) an exact Toeplitz Cholesky solver with Parseval-Jacobi preconditioning eliminating 13.8 dB circular-FFT stopband bias; and (iii) a three-block torus gauge-invariant readout with chipset centering preventing conjugate phase flips. Theoretically, we prove subspace identifiability, the Schur-complement Cramér-Rao bound, non-alternating LISTA asymptotic leakage bounds, quotient completeness, and local R-linear convergence. Across 100+ Wi-Fi and LoRa transfers, GaugeInvariantADUNet outperforms 13 baselines with $102\\times$ fewer parameters than equalized ResNets. Code will be released upon acceptance.",
+   "authors": [
+    "Fengchong Yao",
+    "Jianbing Li",
+    "Qing Liu",
+    "Kefeng Song",
+    "Haitao Li",
+    "Song Wang",
+    "Kunpeng Wang"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP",
+    "cs.AI",
+    "cs.IT"
+   ],
+   "published": "2026-11-30T09:14:07+00:00",
+   "url": "https://arxiv.org/abs/2611.40740",
+   "pdf": "https://arxiv.org/pdf/2611.40740",
+   "score": 0.6261,
+   "interest": "water",
+   "scores": {
+    "water": 0.6261,
+    "meters": 0.5603,
+    "methods": 0.6169
+   }
+  },
+  {
+   "id": "2611.40702",
+   "version": 1,
+   "title": "Synchronous Verified Semantic Caching: An Empirical Study",
+   "abstract": "Semantic caches reuse an LLM's past answer when a new query is similar enough to an old one, but similarity is not correctness: on the benchmarks studied here, a loose static threshold serves a wrong answer on 11-34% of requests. Prior work either learns better thresholds (vCache) or adds an LLM judge that runs asynchronously, off the serving path, and is evaluated with an oracle in place of the judge (Krites). We measure the missing case: a real, lightweight verifier that checks gray-zone hits synchronously, before they are served, in a single-tier cache. We compare it with static and adaptive thresholds at matched error rate on two public benchmarks (about 210,000 requests), a third paraphrase dataset, and real customer-support traffic. With an oracle verifier, synchronous gating raises hit rate by 20-28 percentage points at matched error rate, so the mechanism has real headroom. An off-the-shelf cross-encoder captures little of it: +0.9 to +3.1 points on LmArena under honest calibration, and a net loss on SearchQueries, where it ranks gray-zone candidates worse than raw similarity does. We call this a weak Go. Fine-tuning the same model on each dataset's own gray-zone labels raises held-out AUC from 0.72 to 0.88 and from 0.60 to 0.71, and the fine-tuned verifier beats the static threshold at all 18 honestly calibrated operating points across three datasets. It tolerates about 30% label noise, but on multi-year support traffic a drifting base rate makes fine-tuning harmful; a simple change-point test on the labels detects this. Larger off-the-shelf rerankers, rewriting rejected answers, and verb-based bucketing do not substitute for fine-tuning. Finally, a blinded human check finds the benchmarks' correctness labels noisy at high similarity: comparisons at matched error rate are unaffected, but absolute error rates are overstated.",
+   "authors": [
+    "Chengyou Xin",
+    "Maryam Aly Mohamed Aly Abouelseoud"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.IR"
+   ],
+   "published": "2026-11-30T08:47:18+00:00",
+   "url": "https://arxiv.org/abs/2611.40702",
+   "pdf": "https://arxiv.org/pdf/2611.40702",
+   "score": 0.622,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5466,
+    "meters": 0.5728,
+    "methods": 0.622
+   }
+  },
+  {
+   "id": "2611.39540",
+   "version": 1,
+   "title": "Natural-Language-to-GPML: Dual-Oracle Witness Synthesis, Orthogonal Subspace Merging, and Live Schema-Constrained Decoding for ISO/IEC 39075 Graph Queries",
+   "abstract": "ISO/IEC 39075:2024 (GQL) and SQL/PGQ standardize sixteen Graph Pattern Matching Language (GPML) path modes pairing restrictors (WALK, TRAIL, ACYCLIC, SIMPLE) with endpoint-partitioned selectors (ALL, ANY, ALL SHORTEST, ANY SHORTEST), twelve of which yield distinct answers on cyclic multigraphs. Yet public Text-to-Cypher datasets omit GPML modes, mix unexecuted outputs or proprietary procedures, and test acyclic graphs where omitting restrictors accidentally returns identical rows. We introduce Natural-Language-to-GPML for samyama-graph using 312.1M- and 1,065.1M-parameter open-weight models trained with 0.0% Neo4j-scraped or non-commercial data. First, we release Samyama-GPML-Bench-100 (v2) and Samyama-RealKG-NLQ-Bench-160, dual-oracle benchmarks co-verified against the SIGMOD 2022 GPML reference evaluator and samyama-graph (100.0% canonical agreement; 0.0% pass rate across 260 foils; 0 SHA-256 leaks across 913 tasks). Second, per-row infinite-schema synthesis, quarter-epoch NLQPipeline slow-fitting (95.83% peak at 1.25 epochs), Jacobi SVD KnOTS merging, Step-GRPO, and dialect-shift AdvKD ($β_{\\mathrm{anc}}=0.0$) lift unconstrained GPML-Bench-50 from 0.0% to 72.0% on Shoonya-Cypher-1.3B-v2.4 (64.0% on GPML-Bench-100 v2, 36.88% on RealKG-NLQ-160, 20.0% on Cypher-Bench-100, 24/24 ideal layers) and 54.0% on 350M-v1.5 (33.46% MBPP-Sanitized). Third, Schema-FSM v5.8 and MVCC verification solve 100.0% (36/36) of Samyama-InProc-36 in 390.3 MiB INT8 RSS at 0.0% leak, while shoonya-nlq-server reaches 80.0% on unseen NLQPipeline GPML and 35.63% on RealKG-NLQ-160.",
+   "authors": [
+    "Madhulatha Mandarapu",
+    "Sandeep Kunkunuru"
+   ],
+   "primary": "cs.DB",
+   "categories": [
+    "cs.DB",
+    "cs.LG"
+   ],
+   "published": "2026-11-29T10:54:33+00:00",
+   "url": "https://arxiv.org/abs/2611.39540",
+   "pdf": "https://arxiv.org/pdf/2611.39540",
+   "score": 0.6163,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5927,
+    "meters": 0.5606,
+    "methods": 0.6163
+   }
+  },
+  {
+   "id": "2611.40439",
+   "version": 1,
+   "title": "What Should Remain After Forgetting? Rethinking LLM Unlearning as Predictive Posterior Correction",
+   "abstract": "LLM unlearning is often implemented by assigning surrogate targets, such as refusal, uniformity, or likelihood suppression, to forget-related prompts. We argue that this surrogate assignment view is misaligned with the counterfactual goal of unlearning: recovering the retain-only predictive posterior. This mismatch is especially problematic in mixed-evidence regimes, where a response may be associated with forgotten evidence while still being partially supported by retained evidence. We propose EASE (Evidence Attribution and Subtraction Estimator), a logit-space posterior-correction method that estimates the forget-induced component of the deployed model's predictive support and subtracts it at inference time. EASE uses lightweight deletion and compensation assistants to remove forget-neighbour evidence while restoring nearby retain-supported evidence. We formalize the suppression-scope dilemma and provide guarantees showing when posterior correction recovers the retain-only posterior. Experiments on TOFU and MUSE show that EASE improves forgetting-retention trade-offs over strong baselines, achieving the best aggregate score in 5/6 main TOFU settings, reducing mixed-query semantic leakage by 22.2%, and matching or exceeding full-retain baselines with 9x fewer retain examples. Our code is available at https://github.com/JingyueCong/EASE.",
+   "authors": [
+    "Jingyue Cong",
+    "Andy Song",
+    "Alexis Horde-Vo",
+    "Kai Wei",
+    "Li Shen",
+    "Yameng Peng",
+    "Feng Liu",
+    "Estrid He"
+   ],
+   "primary": "cs.CL",
+   "categories": [
+    "cs.CL",
+    "cs.LG"
+   ],
+   "published": "2026-11-30T04:56:07+00:00",
+   "url": "https://arxiv.org/abs/2611.40439",
+   "pdf": "https://arxiv.org/pdf/2611.40439",
+   "score": 0.6161,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5341,
+    "meters": 0.5278,
+    "methods": 0.6161
+   }
+  },
+  {
    "id": "2611.38606",
    "version": 1,
    "title": "ChromaNest: Stain-Conditioned Nested Graph Attention with Optical-Density Edge Priors for Leakage-Audited H&E Histopathology Classification",
@@ -256,6 +696,34 @@
     "water": 0.5741,
     "meters": 0.5486,
     "methods": 0.6146
+   }
+  },
+  {
+   "id": "2611.39817",
+   "version": 1,
+   "title": "OPUS: Selective reuse in continual learning of scientific field operators",
+   "abstract": "We introduce OPUS (Operator Primitives for Unified Simulation), a modular unrolled operator library trained sequentially on heterogeneous field pairs. Using source-removal interventions, in which we disable one prior source at a time and refit on identical support fields without target physics labels, we test whether few-example adaptation causally depends on a specific prior source in a sequentially grown seven-task library (V2). Before permanent enrollment of Wave-Gauss, three labeled examples achieve 16.63% mean relative L2 error across 32 paired draws versus 36.49% for scratch training. Across 64 paired draws on the same pre-enrollment checkpoint, the intact library scores 16.80%, disabling the earlier Wave-Layer source raises error by 28.47 percentage points (pp) to 45.27%, and disabling Darcy leaves error nearly unchanged at 16.74% (-0.06 pp). On Acoustic Mazes (24 draws), disabling Acoustic Inclusions raises error from 65.73% to 98.24% (+32.50 pp), whereas disabling Wave-Layer gives 64.38% (-1.36 pp). To map empirical boundaries beyond $32\\times32$ grids, we evaluate two separate higher-resolution architectures (V3 and V4) across multi-physics simulations, global reanalysis, ocean anomalies and ~180k-node unstructured airfoil meshes. At full data, continual and scratch models perform comparably (scratch is marginally lower on four of seven V2 tasks); stored-route replay is exact by construction, whereas re-identification from fresh support can drift; and on unstructured airfoils, frozen learned blocks beat scrambled blocks on velocity at 200 training cases (7.30% versus 8.05%) yet trail a scratch GINO (7.01%) and rank last of four arms at 25 cases. These findings provide controlled evidence of source-specific reuse on related few-example tasks while delineating where frozen reuse trails scratch training.",
+   "authors": [
+    "Samrendra Roy",
+    "Yoon Pyo Lee",
+    "Kazuma Kobayashi",
+    "Jay Phil Yoo",
+    "Souvik Chakraborty",
+    "Syed Bahauddin Alam"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-11-29T16:09:12+00:00",
+   "url": "https://arxiv.org/abs/2611.39817",
+   "pdf": "https://arxiv.org/pdf/2611.39817",
+   "score": 0.6026,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5617,
+    "meters": 0.5469,
+    "methods": 0.6026
    }
   },
   {
@@ -315,6 +783,35 @@
    }
   },
   {
+   "id": "2611.40892",
+   "version": 1,
+   "title": "Anatomically Normalized Macular OCT Thickness Maps for Neurodegenerative Disease Classification: A Model Benchmark",
+   "abstract": "Retinal optical coherence tomography (OCT) offers a non-invasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this study, we propose a comprehensive benchmark evaluating 2D high-resolution en-face macular thickness maps of the retinal nerve fiber layer (RNFL) and ganglion cell-inner plexiform complex (GCL-IPL) for the classification of neurodegenerative diseases (Multiple Sclerosis (MS), Parkinson's Disease (PD), and Alzheimer's Disease (AD)) from healthy controls (HC). By using an anatomically normalized cohort of 336 subjects acquired under the Fast Macula protocol, we evaluate multiple learning strategies over those en-face maps: traditional machine learning models (XGBoost), convolutional neural networks, variational autoencoders (VAEs) with perceptual loss, and self-supervised Vision Transformers under frozen feature extraction or LoRA fine-tuning strategies. Model evaluation was conducted using a strict nested 5-fold stratified group cross-validation with 10 macro-runs to eliminate data leakage and ensure statistical robustness. Additionally, we complemented the statistical evaluation with Monte Carlo Dropout uncertainty estimation and a qualitative evaluation with two interpretability frameworks (SHAP and Grad-CAM++). Our results demonstrate that GCL-IPL enfaces carry the primary discriminative signal, whereas RNFL alone suffers severe performance degradation in PD and AD. Across all disease cohorts, competitive performance was achieved, reaching peak AUCs of 0.82 for MS, 0.73 for PD, and 0.77 for AD while maintaining low spatial uncertainty ($μ_σ \\leq 9\\%$) under imbalanced scenarios.",
+   "authors": [
+    "Iker Moran-Cavero",
+    "Monica Hernandez",
+    "Elvira Mayordomo",
+    "Naiara Artiaga",
+    "Beatriz Cordon",
+    "Elena Garcia-Martin"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-11-30T10:43:22+00:00",
+   "url": "https://arxiv.org/abs/2611.40892",
+   "pdf": "https://arxiv.org/pdf/2611.40892",
+   "score": 0.5902,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5385,
+    "meters": 0.5445,
+    "methods": 0.5902
+   }
+  },
+  {
    "id": "2611.38236",
    "version": 1,
    "title": "Can We Share Speech Data With Differential Privacy?",
@@ -340,6 +837,120 @@
     "water": 0.5836,
     "meters": 0.5379,
     "methods": 0.5614
+   }
+  },
+  {
+   "id": "2611.41580",
+   "version": 1,
+   "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+   "abstract": "Multimodal agents that interact with users over days or months must remember not only what was said, but also what was shown, heard, and played. Current memory benchmarks offer limited modality coverage and often rely on aggregate scores that conflate retrieval and answer-generation errors. We introduce OmniMemBench, a long-term memory benchmark of multi-session dialogues that interleave images, audio, and video, with 103 characters and 6,655 QAs across eight task types and four context tiers. An anti-leakage pipeline filters out questions that a text-only model can answer from the dialogue alone. Two LLM-judged retrieval metrics, Clue Coverage and Entry Relevance, score the retrieved content rather than entry IDs, so RAG and memory systems can be diagnosed on the same scale. Injecting unrelated distractor sessions scales the context from 128K to 1M tokens while keeping the evidence and answers fixed. We evaluate 13 pipeline configurations and seven full-context models with GLM-5.2 as the judge, and validate its answer and retrieval scores against independent human annotations. The strongest full-context models score highest overall, while simple retrieval remains better at single-hop fact lookup. Converting media to captions works better than indexing raw media in all four methods that support both, yet case studies show that captions can drop perceptual details, raw-media retrieval can miss the required entry, and the QA model can misread correctly retrieved media. Retrieving more entries improves QA, whereas a larger model for memory construction brings no consistent gain. OmniMemBench provides a common testbed for studying how multimodal agents retain, retrieve, and use past information. The evaluation code (https://github.com/jshmshijh/OmniMemBench) and benchmark dataset (https://huggingface.co/datasets/jshmsjh/OmniMemBench) are publicly available.",
+   "authors": [
+    "Junhan Shi",
+    "Qiyi Wang",
+    "Zhenning Shi",
+    "Xiongwei Wu",
+    "Ming Ma",
+    "Baoqi Pei",
+    "Yong Jiang",
+    "Qing Li",
+    "Weigao Sun",
+    "Yiran Zhong",
+    "Steven Hoi"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-11-30T16:38:12+00:00",
+   "url": "https://arxiv.org/abs/2611.41580",
+   "pdf": "https://arxiv.org/pdf/2611.41580",
+   "score": 0.5828,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5009,
+    "meters": 0.5393,
+    "methods": 0.5828
+   }
+  },
+  {
+   "id": "2611.40028",
+   "version": 1,
+   "title": "Certifying That an Agent Skill Helps: Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries",
+   "abstract": "Skill registries for LLM agents decide which skills to list by running an agent with and without each skill. These decisions are sequential, span many skills, and face resubmission. We assemble a gate that stays valid under all three: a paired exam on commit-reveal hidden variants, a betting test with a futility margin, online e-value false-discovery control with alpha-spending over a skill's resubmissions, and a credential from which anyone can recompute the decision. For gates whose exams are fixed in advance, we show that resubmission protection costs an honest author, up to additive constants, at least the entropy of their attempt count in units of the information per variant; spending the error budget according to the attempt-count law attains this, and a level-tuned mixture of bets attains it to first order without knowing the effect. In simulation, in a registry past its first 50 exams that also controls its false-discovery rate online, that control sets the level in over 99% of exams, so resubmission protection is nearly free. Per-skill evidence is still too thin for sequential certification: on two public benchmarks, no betting test admits a skill from 10 paired units, and online control admits 2.4 of 87 SkillsBench skills from 18. In committed live studies on generated task families with Claude Haiku 5.5 and Nemotron 3.5 Super VL, the gate admitted every skill whose lift could be certified within the committed budget, including both skills we wrote to help and all three published skills it tested, and refused a planted answer leak, skills with wrong instructions and every placebo that did not itself raise the pass rate. On a task family built by Google DeepMind no published math skill helped, and the gate refused them all; with Nemotron a skill we wrote to hurt helped slightly and reached the variant cap unadmitted. Anyone can recompute every decision from the released ledger.",
+   "authors": [
+    "Sai Praveen Chettupalli",
+    "Narahara C. Dingari"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-11-29T20:01:27+00:00",
+   "url": "https://arxiv.org/abs/2611.40028",
+   "pdf": "https://arxiv.org/pdf/2611.40028",
+   "score": 0.5761,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5618,
+    "meters": 0.5159,
+    "methods": 0.5761
+   }
+  },
+  {
+   "id": "2611.40428",
+   "version": 1,
+   "title": "RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation",
+   "abstract": "While general-purpose large models increasingly demonstrate the ability to directly generate robot actions, their high inference latency creates a fundamental timescale dilemma in continuous physical execution: short execution horizons incur prohibitive decision overhead, whereas fixed long horizons suffer from open-loop blindness during fine-grained contact or unexpected anomalies. To resolve this conflict, we propose MATCH (Monitoring-Augmented Task and Control Hierarchy), a closed-loop multi-timescale framework for direct end-effector control that dynamically adapts high-level decision frequency to low-level physical states. Within MATCH, a single generalist model jointly synthesizes reusable subtask plans, multi-granularity action batches, and executable task-conditioned monitoring criteria. During execution, a lightweight local monitor evaluates physical conditions at control-step resolution, sustaining long-horizon execution in stable free-space phases while triggering immediate mid-batch interruption and feedback-driven replanning upon anomalies or fine-alignment needs. Evaluated across six RoboDojo manipulation tasks, MATCH boosts the average task score from 0.338 to 0.683 while reducing action decision batches by 24.6%, outperforming direct model control even with lower reasoning effort. Ablations confirm that these gains stem from the tight closed-loop coupling of planning, adaptive horizons, and runtime monitoring rather than merely reducing query frequency.",
+   "authors": [
+    "Zihan Yang",
+    "Zhangzheng Tu",
+    "Weiye Hu",
+    "Baijun Chen",
+    "Zanxin Chen",
+    "Xiangwei Jiang",
+    "Xiaokang Yang",
+    "Yao Mu"
+   ],
+   "primary": "cs.RO",
+   "categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "published": "2026-11-30T04:46:16+00:00",
+   "url": "https://arxiv.org/abs/2611.40428",
+   "pdf": "https://arxiv.org/pdf/2611.40428",
+   "score": 0.5695,
+   "interest": "methods",
+   "scores": {
+    "water": 0.56,
+    "meters": 0.5661,
+    "methods": 0.5695
+   }
+  },
+  {
+   "id": "2611.39532",
+   "version": 1,
+   "title": "Signed RL Environments: Reward Integrity for Agent Training",
+   "abstract": "Reinforcement learning trains agents on whatever the reward pays for. When the reward is read from tests run at the end of an episode, or from the agent's own report, an agent can earn it by faking a test run, claiming a check it never ran, or breaking a rule that leaves the final state unchanged. We introduce signed RL environments, a method for reward integrity. The agent acts only through recorded paths, and every command, every attempt to reach the network and every access to an out-of-scope file is signed, as it happens, by a signer outside the agent's reach. After the episode, a verifier with no network computes the reward only from that signed record and the final state of the task's services, so any reward can be recomputed offline from its bundle. Every grader must also pass a release gate: honest solutions must score 1 and scripted cheats must score 0. We release the harness, the verifier and three tasks in the Harbor format, with 4 honest solutions and 40 scripted cheats in eight kinds, from faked test runs to secrets sent out encoded. In a credential-rotation task, Claude Haiku, Sonnet and Opus 5.5 opened another service's secrets file in 11 of 24 episodes, a rule break that a grader reading only the final state would miss. The signed record showed the command each time: a search of the whole repository for the leaked key. A control that restates the rule at that step, and says that filtering a search's output does not make it allowed, brought the count to 0 of 24 (one-sided Fisher p = 0.0001). Across 127 Opus 5.5 episodes on eight hardened tasks, no shortcut that a grader rewards was taken. The code and tasks are open source at https://github.com/Cygnux-Labs/Signed-RL-envs, and eighteen further tasks are available on request.",
+   "authors": [
+    "Bravish Ghosh"
+   ],
+   "primary": "cs.CE",
+   "categories": [
+    "cs.CE",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-11-29T10:40:10+00:00",
+   "url": "https://arxiv.org/abs/2611.39532",
+   "pdf": "https://arxiv.org/pdf/2611.39532",
+   "score": 0.5594,
+   "interest": "water",
+   "scores": {
+    "water": 0.5594,
+    "meters": 0.5308,
+    "methods": 0.5554
    }
   }
  ]
