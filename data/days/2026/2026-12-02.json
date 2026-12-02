@@ -1,0 +1,685 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T15:37:52+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 25,
+ "papers": [
+  {
+   "id": "2612.02260",
+   "version": 1,
+   "title": "Smart-Meter Anomaly Detection Under Domain Shift: Ranking Quality Versus Alarm Burden",
+   "abstract": "Smart-meter anomaly screening is useful only when better score rankings translate into a manageable alarm burden on unseen assets. We test whether compact historical-neighborhood similarities and trailing Haar contrasts improve causal (past-only) current-hour screening under building, calendar, and measurement-domain shifts. The study holds the learner, training examples, and threshold rules fixed across feature ablations. It uses 191 commercial-building meters and a separately trained evaluation on 54 appliance channels in six homes with manual annotations. On the commercial-building data, combined features raise mean average precision from 0.6071 to 0.6301 (3.8 percent), while the harmonic mean of precision and recall (F1 score), averaged across partitions, changes only from 0.6271 to 0.6275. At thresholds transferred from validation-normal scores, recall rises from 0.5599 to 0.6067, but false-positive readings increase from 0.1163 to 0.1681 per meter-day. On the independent appliance data, mean average precision rises from 0.0279 to 0.0337 across four homes containing test anomalies, with gains in only two; an Isolation Forest reaches 0.0418. Equal-review-budget and target-history diagnostics expose further reversals. Ranking quality, threshold calibration, and alarm burden must therefore be evaluated separately under shift. To support reproducibility, a permanent, versioned release of the code, configurations, and evaluation scripts will be made publicly available upon acceptance.",
+   "authors": [
+    "Fahimeh Orvati Nia"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-01T17:25:41+00:00",
+   "url": "https://arxiv.org/abs/2612.02260",
+   "pdf": "https://arxiv.org/pdf/2612.02260",
+   "score": 0.8326,
+   "interest": "meters",
+   "scores": {
+    "water": 0.7667,
+    "meters": 0.8326,
+    "methods": 0.7748
+   }
+  },
+  {
+   "id": "2612.01552",
+   "version": 1,
+   "title": "SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA",
+   "abstract": "Vision-Language Models (VLMs) show great potential for Industrial Anomaly Detection (IAD) but often overlook subtle high-frequency defects due to their semantic bias. Additionally, adapting them with only normal training images risks rank collapse of the low-rank adaptation subspace. To address these issues, we propose a unified framework termed SF-DST. First, we design Spatial-Frequency Dual-Stream Transformer, which explicitly captures intra-patch details via a parallel, patch-aligned discrete cosine transform branch. It incorporates Asymmetric Cross-Modal Modulation (ACMM), in which spatial semantics act as a context gate that selectively injects spectral residuals through a zero-initialized gate, substantially mitigating the texture blindness of VLM encoders. Second, Anomaly-Aware LoRA (A-LoRA) enforces orthogonal regularization on the adaptation subspace while optimizing a hypersphere-based objective. Spectral diagnostics confirm that A-LoRA keeps the adaptation subspace well-conditioned: it triples the effective rank of the weight update over vanilla LoRA, doubles that of the learned feature covariance, and better preserves the pre-trained representation. Experiments on MVTec-AD, VisA and MMAD show that A-LoRA outperforms five PEFT alternatives including DoRA under an identical backbone and objective, and that SF-DST is competitive with strong specialist detectors, achieving the best VisA image-level AUROC among protocol-matched methods, while additionally providing language-based defect understanding that vision-only detectors cannot offer.",
+   "authors": [
+    "Zhipeng Wang",
+    "Xiaofei Li",
+    "Dong Zhao",
+    "Yonghong Song"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-01T11:16:27+00:00",
+   "url": "https://arxiv.org/abs/2612.01552",
+   "pdf": "https://arxiv.org/pdf/2612.01552",
+   "score": 0.7657,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7094,
+    "meters": 0.6611,
+    "methods": 0.7657
+   }
+  },
+  {
+   "id": "2612.00456",
+   "version": 1,
+   "title": "Adaptive Data Profiling with ML-Based Quality Checks for ETL Pipeline Quality and Cost Optimization",
+   "abstract": "Extract, Transform, Load (ETL) pipelines guard data quality mostly with rule-based checks. These catch type, null, and range violations, but not values that are technically valid yet far from the historical norm. We study whether a lightweight, per-column machine-learning layer can flag such deviations at the point where data first enters the pipeline, following the shift-left principle. We build a complete ETL pipeline and add an adaptive profiler: for each configured column an Optuna search selects a classical PyOD detector and its hyperparameters, and the fitted model scores incoming batches. We evaluate on two seasonal domains, hourly weather across five cities and British electricity demand, using injected anomalies as ground truth, and we report three findings. First, detection quality depends strongly on the column: columns with tight, predictable distributions (surface pressure, soil moisture) are detected reliably (F2 above 0.9), while skewed or noisy columns (precipitation, temperature in variable climates) are not. Second, an empirical cost model predicts per-column training time from data size, column count, and search budget, and matches measured times within a few percent, so overhead is predictable before deployment. Third, under identical selection and optimisation procedures, the classical methods outperform deep anomaly detection methods on both accuracy and cost on these low-dimensional columns. The approach is well suited to columns with stable, predictable distributions and less effective on noisy or irregular ones. We release the code, data and experiment scripts, so that the system can be deployed and the analysis reproduced and extended.",
+   "authors": [
+    "Koorosh Komeili Zadeh",
+    "Joost Visser",
+    "Jan N. van Rijn"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-11-30T22:19:07+00:00",
+   "url": "https://arxiv.org/abs/2612.00456",
+   "pdf": "https://arxiv.org/pdf/2612.00456",
+   "score": 0.7585,
+   "interest": "water",
+   "scores": {
+    "water": 0.7585,
+    "meters": 0.7433,
+    "methods": 0.7339
+   }
+  },
+  {
+   "id": "2612.01629",
+   "version": 1,
+   "title": "Few Anomaly Labels Are Better Spent on Training Than on Detector Selection",
+   "abstract": "When a few anomalies have been confirmed, they are often used to choose among unsupervised detectors. We find that the same few labels are worth far more as training data for a classifier than as evidence for picking a detector. We measure both uses under a pre-registered protocol. ADReal, a benchmark we construct, removes duplicated and mislabeled anomalies, train/test leakage and trivially separable anomalies without consulting any detector. The confirmatory study runs on 328 held-out tabular tasks from sources that never entered development, most of them one-vs-rest conversions. Without labels, no normal-data-only selection criterion beats always deploying one good detector at a 2% anomaly rate. With five labeled anomalies, selecting a detector reaches a base-rate-normalized average precision of only 0.082, below the 0.096 of the detector that a large labeling pool would select. Training on the same five labels reaches 0.121 with logistic regression and 0.265 with the pretrained classifier TabPFN, and a TabPFN version pretrained on synthetic data only keeps most of this lead. Training also beats selection when labels come only from a detector's own alerts, and the pretrained classifier keeps a clear lead at the native anomaly rate, on unseen anomaly classes, on unhardened data, on real semantic anomalies and on tasks that no single feature separates. Teams with a few confirmed anomalies should train a classifier on them; code, task lists and per-task results are released.",
+   "authors": [
+    "Alexander Apartsin",
+    "Yehudit Aperstein"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-01T12:00:49+00:00",
+   "url": "https://arxiv.org/abs/2612.01629",
+   "pdf": "https://arxiv.org/pdf/2612.01629",
+   "score": 0.7528,
+   "interest": "methods",
+   "scores": {
+    "water": 0.679,
+    "meters": 0.6533,
+    "methods": 0.7528
+   }
+  },
+  {
+   "id": "2612.01083",
+   "version": 1,
+   "title": "Feature-Based Knowledge Distillation for Lightweight Vibration Sensing and Bearing Anomaly Detection",
+   "abstract": "Lightweight vibration monitoring requires compact models capable of detecting bearing anomalies with limited computational resources. This letter evaluates feature-based knowledge distillation (FKD) for training a lightweight autoencoder (AE) with vibration reconstruction and intermediate-feature supervision. A two-layer student AE is assessed using two bearing-disjoint partitions of the PRONOSTIA dataset, matched training budgets, and three teacher architectures. Across three student random seeds, the convolutional teacher-guided student achieves 79.34% accuracy and an F1 score of 55.06% on Fold A, compared with 77.87% and 50.63% without FKD. On Fold B, the corresponding results are 95.76% accuracy and 93.59% F1 score, versus 90.03% and 82.15% without FKD. The student requires only 2,841 parameters and approximately 0.265 MFLOPs per input window. The benefits of FKD depend on the test bearing, teacher architecture, and detection metric.",
+   "authors": [
+    "Po-Heng Chou",
+    "Wei-Lung Mao",
+    "Cheng-Hsu Tsai",
+    "Po-Cheng Chuang"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP",
+    "cs.LG"
+   ],
+   "published": "2026-12-01T06:28:34+00:00",
+   "url": "https://arxiv.org/abs/2612.01083",
+   "pdf": "https://arxiv.org/pdf/2612.01083",
+   "score": 0.6965,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6696,
+    "meters": 0.6656,
+    "methods": 0.6965
+   }
+  },
+  {
+   "id": "2612.01121",
+   "version": 1,
+   "title": "Bertsimas-Sim Optimized Cauchy Lasso Regression",
+   "abstract": "Sparse regression methods such as LASSO are widely used for simultaneous estimation and variable selection, but their effectiveness can be significantly reduced under heavy-tailed noise and the presence of outliers in the data. The recently proposed Cauchy LASSO Regression (CLR) model addresses the heavy-tailed setting by adding a negative log-likelihood loss derived from the Cauchy distribution. However, although CLR is well suited to modeling Cauchy-distributed errors, its formulation does not explicitly enhance robustness against outliers. Also, it uses some numerical methods that provide iterative approximations rather than a guaranteed exact global optimum. To address these limitations, we propose a new model, called Bertsimas-Sim-Optimized Cauchy LASSO Regression (BOCLR), that enhances robustness to outliers while preserving the ability to model Cauchy noise. We further investigate a suitable optimization algorithm for solving the proposed objective function and analyze its computational properties. The performance of BOCLR is evaluated using simulated and real-world datasets. The results show that the proposed method yields more robust and accurate estimates than previous approaches, particularly in scenarios involving heavy-tailed noise and outliers.",
+   "authors": [
+    "Maryam Abedini",
+    "Amir Hossein Ghatari",
+    "Jorge Mateu"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.LG",
+    "stat.ME"
+   ],
+   "published": "2026-12-01T06:53:02+00:00",
+   "url": "https://arxiv.org/abs/2612.01121",
+   "pdf": "https://arxiv.org/pdf/2612.01121",
+   "score": 0.6872,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6021,
+    "meters": 0.5931,
+    "methods": 0.6872
+   }
+  },
+  {
+   "id": "2612.01423",
+   "version": 1,
+   "title": "QuadML: A General-Purpose, Open-Source Executable Machine Learning Framework for Tabular Data",
+   "abstract": "Applying machine learning (ML) correctly requires many interdependent decisions, and subtle errors such as data leakage can silently inflate reported performance, placing rigorous ML beyond many domain researchers and burdening experienced practitioners. Code-based resources require programming, most graphical tools support few tasks and algorithms, and commercial cloud platforms are costly, opaque, and often incompatible with data-privacy constraints. Here we present QuadML, an open-source, no-code desktop application for classification, regression, survival (time-to-event) analysis, and clustering of tabular data in one guided graphical workflow, from automated quality screening and cleaning through preprocessing, training, and tuning to evaluation, interpretation, and reporting. A task-aware combinatorial search covers up to 36,000 pipeline configurations per run for classification, 28,800 for regression, 10,080 for survival analysis, and 4,590 for clustering, each tuned over its own parameters and hyperparameter space. In supervised tasks, every in-pipeline preprocessing step is fitted within cross-validation, and each configuration's best candidate is refit on the training partition and evaluated, without refitting, on held-out test and, optionally, external data. QuadML reports task-appropriate metrics and publication-ready figures, exposes the full results table rather than a single winner, leaves model choice to the analyst, and explains supervised models with different interpretability methods designed for each task. Every configuration is saved with its settings, hyperparameters, metrics, plot data, and, for supervised tasks, fitted pipeline. Of the 28 comparable tools, only four support survival analysis, and none offer all four tasks in one no-code workflow. We illustrate QuadML performance with 25 case studies per task (100 different datasets from different data sources).",
+   "authors": [
+    "Hamed Mirzakhani",
+    "Giovanni Baj",
+    "Pooya Mohammadi Kazaj",
+    "Chaimae Bahou",
+    "Ali Hashemi Gheinani",
+    "Christoph Graeni",
+    "Isaac Shiri"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-01T09:48:35+00:00",
+   "url": "https://arxiv.org/abs/2612.01423",
+   "pdf": "https://arxiv.org/pdf/2612.01423",
+   "score": 0.6693,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6072,
+    "meters": 0.6261,
+    "methods": 0.6693
+   }
+  },
+  {
+   "id": "2612.00588",
+   "version": 1,
+   "title": "Selective Confidentiality Certificates for Causal Public-Information Stealth Attacks",
+   "abstract": "We study which network-visible values must remain confidential to prevent identification of prescribed attack-consistency targets at their deadlines in monitored linear closed loops. A leakage-complete transcript records released measurements, commands, branch variables, logs, and diagnostics; a protected/plaintext controller split preserves nominal behavior. For affine finite-horizon constraints, action-conditioned histories remove known past-injection effects. Under unrestricted affine coordinates, classical functional observability identifies the target exactly when the target row space lies in the public observation row space. Noncontainment yields indistinguishable states requiring different targets, excluding uniform exact causal implementation over their consistency class. Rank tests, bounded-ambiguity margins, and witness synthesis guide protection design. A dynamic case study evaluates absolute matching, deviations from paired attack-free runs, noise sensitivity, and protection costs.",
+   "authors": [
+    "Hyuntae Kim"
+   ],
+   "primary": "eess.SY",
+   "categories": [
+    "eess.SY"
+   ],
+   "published": "2026-12-01T00:08:28+00:00",
+   "url": "https://arxiv.org/abs/2612.00588",
+   "pdf": "https://arxiv.org/pdf/2612.00588",
+   "score": 0.6685,
+   "interest": "water",
+   "scores": {
+    "water": 0.6685,
+    "meters": 0.5841,
+    "methods": 0.6115
+   }
+  },
+  {
+   "id": "2612.01937",
+   "version": 1,
+   "title": "Different Threats Leave Different Traces: Conformal Multi-Expert Detection of Adversarial Attacks on Detection Transformers",
+   "abstract": "Whole-image perturbations and adversarial patches can make detection transformers, such as DETR and its high-performance successor DINO, miss or fabricate objects. We find that the two threats leave traces in different parts of the detector. Whole-image perturbations displace the decoder queries, whereas patch-induced shifts are near-orthogonal or opposite to them, so classifiers trained on whole-image attacks detect withheld patches poorly, although a patch remains visible as local texture in the backbone features. We therefore propose a detector built from experts that each operate where the attack leaves its trace. Scoring every decoder query, including the no-object queries, against a clean class-conditional density detects whole-image attacks without any attack data. A gated-attention set classifier (GASC) over the same queries detects whole-image attack families withheld from training at 0.970-0.983. For patches, a texture-anomaly expert compares backbone features with clean features, and a re-encoding expert measures how the output changes under JPEG re-encoding, both fitted on clean images only. Finally, our conformal multi-expert detector (CMED) fuses the experts and the GASC in one test with a preset clean false-alarm rate. On KITTI and BDD100K, CMED detects withheld patch families and unseen patch instances at 0.818-0.966 and 0.951-0.994 AUROC, respectively, and keeps whole-image detection at 0.967-0.986. On paired test images it outperforms the patch defenses PAD, NutNet and Jedi in every setting, and the diffusion-based EPS-AD on every patch setting. EPS-AD scores higher only on BDD100K perturbations of one grey level, at the cost of oversensitivity to random noise of the same budget; with noise as a second negative class, CMED is better in all six one-grey-level settings. CMED also detects attacks on DINO (0.947-0.954) with no attack generated on it.",
+   "authors": [
+    "Amirhossein Nazeri",
+    "Pierluigi Pisu"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-01T14:42:28+00:00",
+   "url": "https://arxiv.org/abs/2612.01937",
+   "pdf": "https://arxiv.org/pdf/2612.01937",
+   "score": 0.6531,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6348,
+    "meters": 0.5647,
+    "methods": 0.6531
+   }
+  },
+  {
+   "id": "2612.02131",
+   "version": 1,
+   "title": "Random-Split Accuracy versus Real Generalization: A Reproducibility Study of Machine Learning Models for Entrained Fraction Prediction",
+   "abstract": "The entrained droplet fraction $e$ is a key closure for pressure-drop, film-thickness and dry-out predictions in annular flow. Machine-learning (ML) models for $e$ report high accuracy, but they are usually validated with random train/test splits in which measurements from the same experimental campaign appear on both sides, a leakage that can overstate performance in a new facility. We reproduce, from its public supplementary data, the 8-6-1 artificial neural network (ANN) of Aliyu et al. (2023), trained on 1367 vertical-flow measurements from 29 studies, and extend it with modern regressors, campaign-wise validation and uncertainty quantification. Five empirical correlations scatter widely (best $R^2=0.06$, RMSE $=0.28$) and the ANN is much better: over ten random 80/10/10 splits the re-implemented network reaches test $R^2=0.878\\pm0.045$, below the reported $R^2=0.97$, which could not be reconstructed because the feature scaling was not reported. Repeated measurements bound any deterministic model at $R^2\\le0.986$. Log-scaled inputs with larger, seed-averaged networks, or a Gaussian process (GP) with per-input length scales, reduce the randomly cross-validated RMSE to 0.060 ($R^2=0.956$). However, when whole experimental sources are held out, every model degrades to RMSE 0.27-0.38, no better than the best correlation, and neither physics-hybrid residual learning nor monotonic constraints closes the gap. The GP's nominal 95% intervals still contain 94.9% of the measurements on unseen sources, but only by widening to a mean width of 0.992, so the model signals when it is extrapolating. Notebooks, data and a reproducibility checklist are openly available. Random validation is therefore insufficient for entrained-fraction modeling; group-wise validation and uncertainty quantification should become standard practice for ML closures in multiphase flow.",
+   "authors": [
+    "Pablo Guillen-Rondon"
+   ],
+   "primary": "physics.flu-dyn",
+   "categories": [
+    "physics.flu-dyn",
+    "cs.LG"
+   ],
+   "published": "2026-12-01T16:11:09+00:00",
+   "url": "https://arxiv.org/abs/2612.02131",
+   "pdf": "https://arxiv.org/pdf/2612.02131",
+   "score": 0.6388,
+   "interest": "water",
+   "scores": {
+    "water": 0.6388,
+    "meters": 0.6188,
+    "methods": 0.6262
+   }
+  },
+  {
+   "id": "2612.00534",
+   "version": 1,
+   "title": "WADE: Wasserstein Distributional Alignment for Knowledge Erasure in LLMs",
+   "abstract": "Machine unlearning for large language models aims to remove the influence of specified forget data while preserving retained knowledge. Retraining on the retained set is the gold standard, but is prohibitively expensive. Existing approximate methods typically optimize proxy forget losses or steer forget activations toward a single target vector, which can suppress forgotten answers without matching the distribution of forget-query behavior. We propose WADE, a closed-form activation-editing method that casts LLM unlearning as distributional alignment in activation space. WADE edits selected MLP down-projection matrices so that the mean and covariance of forget-query activations match a target distribution induced by unknown-entity prompts, under a second-order Wasserstein objective with a retain-key regularizer. A Bures-Procrustes reduction yields a non-iterative, ridge-regularized weight update that provably does not increase the surrogate objective. On TOFU across three LLM families, WADE attains the lowest KS distance to the retrain-only reference among the evaluated baselines at their published settings; under per-method hyperparameter sweeps it provides the low-KS end of the alignment-utility frontier, while NPO attains higher utility and K-FADE reaches a neighboring point at much higher cost. Membership-inference probes show retrain-comparable aggregate leakage, with a remaining gap under Min-K++.",
+   "authors": [
+    "Hanyu Pei",
+    "Shang Liu",
+    "Zeyan Liu"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-11-30T23:21:44+00:00",
+   "url": "https://arxiv.org/abs/2612.00534",
+   "pdf": "https://arxiv.org/pdf/2612.00534",
+   "score": 0.6379,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5565,
+    "meters": 0.553,
+    "methods": 0.6379
+   }
+  },
+  {
+   "id": "2612.01717",
+   "version": 1,
+   "title": "Driver or Fueling Fault? A Fuel-Trim Fault Screen with a Driving-Style Indicator for Vehicle Fleets Without Joint Cause Labels",
+   "abstract": "When a vehicle's fuel efficiency drops, a fleet manager must choose between coaching the driver and sending the vehicle to the workshop. Aggressive driving raises fuel use directly. A fueling fault is mostly corrected by the engine's control loop: it shifts the long-term fuel trim, the correction the controller stores, adds little fuel, and stays below the limit at which a diagnostic code is set. Monitoring fuel alone therefore misses it, and no public dataset records both causes on the same vehicles. We present a fueling-fault screen with a driving-style indicator that needs no such joint labels. The fault signature is a vehicle's fuel trim compared with its own history, with the fault size measured on an engine bench. The kinematic signature is a driving-style score computed from speed alone and learned from labelled aggressive driving. The method weighs the two signatures against each other and abstains when the evidence is weak. All evidence is on public data. In a fleet of 136 vehicles (11,304 trips), excess fuel follows the kinematic signature (r = 0.27) and is unrelated to the fuel trim. On an engine bench, air-flow sensor errors shift fuel per measured air in proportion to their size (slope 0.98) while injected fuel barely changes. On driver and fault effects added to real trips, the method reaches its theoretical accuracy of 84.6% and outperforms anomaly scoring. At the vehicle level, an alarm raised when three of the last five trips are flagged in either direction, held to one false alarm per vehicle-year, detects an injected trim step of 10 percentage points within five trips in 93% of cases. Fault sensitivity is evaluated on bench faults and on effects injected into real trips. The scope is gasoline vehicles with an air-flow sensor and standard on-board diagnostic signals.",
+   "authors": [
+    "Alexander Apartsin",
+    "Yehudit Aperstein"
+   ],
+   "primary": "eess.SY",
+   "categories": [
+    "eess.SY"
+   ],
+   "published": "2026-12-01T12:55:22+00:00",
+   "url": "https://arxiv.org/abs/2612.01717",
+   "pdf": "https://arxiv.org/pdf/2612.01717",
+   "score": 0.6319,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6148,
+    "meters": 0.6017,
+    "methods": 0.6319
+   }
+  },
+  {
+   "id": "2612.00344",
+   "version": 1,
+   "title": "Entropy Bounded Secret Key Generation in a Live 5G NR Stack Guard-Band Extraction and an Emulated Channel Operating Envelope",
+   "abstract": "Physical-layer secret key generation (SKG) from 5G NR SRS and CSI-RS can run inside a 5G NR stack with the signalling defined in our companion work, but a protocol that completes does not show that its keys are secret. In an OpenAirInterface gNB and UE over the air, hash-matched sessions carried almost no randomness: the quantiser emitted one 12-bit word on 99.7 percent of probes, and the length rule $n - S_{\\rm leaked} - ε$ reported a 1,908-bit key from about one bit. We bound the key length by an entropy estimate that both nodes compute on the reconciled bits, and keep only subbands far from the per-probe median on every third probe. No over-the-air session on a near-line-of-sight laboratory link yields a key. Through a hardware channel emulator, the stack keys on ten of ten CDL-C fading sessions and refuses every frozen-channel control. A campaign of 73 valid runs over 35 scenarios maps the operating envelope, and a one-parameter model reproduces its Doppler sweep and places the limit near 9 Hz for the 4 ms probe offset. With one SKG context per UE at the gNB, two UEs key concurrently: all 42 keys of 21 two-UE runs match between the gNB and the respective UE, with a legitimate disagreement of at most 1.2 percent.",
+   "authors": [
+    "Sachinkumar B. Mallikarjun",
+    "Hans D. Schotten"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "eess.SP"
+   ],
+   "published": "2026-11-30T20:49:38+00:00",
+   "url": "https://arxiv.org/abs/2612.00344",
+   "pdf": "https://arxiv.org/pdf/2612.00344",
+   "score": 0.6302,
+   "interest": "water",
+   "scores": {
+    "water": 0.6302,
+    "meters": 0.5765,
+    "methods": 0.5805
+   }
+  },
+  {
+   "id": "2612.00105",
+   "version": 1,
+   "title": "Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks",
+   "abstract": "Chain-of-Thought (CoT) monitoring is a prominent method for AI oversight. However, it remains a concern that a model could carry out an unprompted or unapproved computation while leaving no warning in its CoT. Drawing on zero-knowledge (Goldwasser et al., 1985), we define zero-knowledge CoT (zk-CoT). Informally, a zk-CoT reveals no information to an efficient monitor about the intermediate steps of an \"unapproved\" computation, beyond what can be inferred from the input, an \"approved\" computation, and the final unapproved result. We characterize and empirically study zk-CoT for a canonical task that requires a CoT, the word problem over $S_5$. Under a standard hardness assumption, we prove that achieving zk-CoT is equivalent to computing a cryptographic weak pseudorandom function (weak PRF) in a single forward pass. Specifically, masking the hidden state with a weak PRF suffices to construct zk-CoT, and conversely, any weaker encoding leaks signal that a monitor can amplify via queries into exact hidden state recovery. Empirically, we show that a frontier coding agent (gpt-6-astra in Codex) can hardcode exact network weights for a weak PRF in under 15 minutes and wrap them around a fine-tuned Qwen3-0.6B model so that probes on its CoT recover the hidden state no better than random chance. Altogether, our results uncover a sharp asymmetry between two paths to zk-CoT. Emergent zk-CoT faces a barrier, since training would have to stumble onto a cryptographic function by accident. Deliberate zk-CoT faces a surprisingly low bar, since an agent can bypass training and hardcode a weak PRF directly into weights. While CoT-only monitoring may therefore work against emergent obfuscation, defending against deliberate tampering requires oversight that guards against unauthorized weight or architecture changes and inspects model internals alongside CoTs.",
+   "authors": [
+    "Ari Karchmer"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-11-30T17:15:03+00:00",
+   "url": "https://arxiv.org/abs/2612.00105",
+   "pdf": "https://arxiv.org/pdf/2612.00105",
+   "score": 0.6253,
+   "interest": "water",
+   "scores": {
+    "water": 0.6253,
+    "meters": 0.5621,
+    "methods": 0.5992
+   }
+  },
+  {
+   "id": "2612.01744",
+   "version": 1,
+   "title": "DecoTrace: Reducing Topology Traces in LLM Multi-Agent Systems",
+   "abstract": "Execution traces from LLM multi-agent systems can reveal hidden communication topologies. We introduce DecoTrace, a training-free protocol that reduces source, path, and order traces without modifying the collaboration graph. In one model call, each worker produces role-specific local work, a successor state, and a final contribution. DecoTrace merges incoming states without sender labels, replaces propagated states rather than appending message histories, and randomly permutes final contributions to decouple presentation order from execution order. This weakens inference based on correlations among intermediate outputs and sender cues in received messages. We evaluate CIA and WebWeaver on MMLU, GSM8K, SVAMP, and HumanEval across models and topologies. For CIA, we compare reasoning outputs extracted from the unprotected system's public responses with anonymous worker contributions supplied directly to the attacker under DecoTrace; AUC decreases by 11.8--31.4 percentage points. For WebWeaver, which observes messages received by a compromised worker, we adapt its decoding to merged states; local source-recovery F1 decreases by 10.3--51.0 percentage points and global graph-recovery F1 by 2.2--17.9 percentage points. A task-adapted variant also maintains distributed question-answering performance on HotpotQA. The results support reducing topology leakage by controlling communication content and release order.",
+   "authors": [
+    "Junhui Chen",
+    "Yu Zhang",
+    "Lantian Li",
+    "Dong Wang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-01T13:04:07+00:00",
+   "url": "https://arxiv.org/abs/2612.01744",
+   "pdf": "https://arxiv.org/pdf/2612.01744",
+   "score": 0.6212,
+   "interest": "water",
+   "scores": {
+    "water": 0.6212,
+    "meters": 0.5511,
+    "methods": 0.6009
+   }
+  },
+  {
+   "id": "2612.01328",
+   "version": 1,
+   "title": "Reliable evaluation for small molecule machine learning",
+   "abstract": "Cross-validation (CV) allows us to assess the generalizability of machine learning models for small molecule property prediction. Yet, checking whether evaluation results carry over to the target application domain is non-trivial. We introduce a method for comparing any CV split of small molecules against any chosen domain of application. We find that existing splitting methods produce test sets far from the application domain and are prone to data leakage. Next, we introduce a new splitting method based on Maximum Common Edge Subgraph (MCES) distances, and show that resulting CV splits align much better with the application domain of biomolecules. We evaluate five baseline and nine foundation models on different splits, and find that the strongest baseline consistently outperforms all but four of the foundation models on commonly used experimental datasets. All models show a drop of about 0.06 and 0.1 AUROC for MCES splits, indicating that previous splits substantially overstate real-world performance. Notably, pretraining data of foundation models overlaps substantially with downstream evaluation datasets. In the future, our methods may help to reach reliable evaluations for other graph-based machine learning tasks.",
+   "authors": [
+    "Leopold Brinkmann",
+    "Rayk Kretzschmar",
+    "Jonas A. Emmert",
+    "Gordan Prastalo",
+    "Alberto Dalla Tomba",
+    "Fleming Kretschmer",
+    "Sebastian Böcker"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-01T09:09:13+00:00",
+   "url": "https://arxiv.org/abs/2612.01328",
+   "pdf": "https://arxiv.org/pdf/2612.01328",
+   "score": 0.6047,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5516,
+    "meters": 0.5431,
+    "methods": 0.6047
+   }
+  },
+  {
+   "id": "2612.02191",
+   "version": 1,
+   "title": "Simulation to Experiment Generalization in Reconstruction-Free Electrical Impedance Tomography: Machine Learning Predictions of Object Properties from Voltage Measurements",
+   "abstract": "Electrical impedance tomography (EIT) is a noninvasive technique for estimating internal electrical conductivity distributions based on boundary voltage measurements. However, conventional image reconstruction continues to be challenging because the inverse problem is ill-posed. This study evaluates a deep learning method for direct localization and electrical characterization of inclusions without image reconstruction. A finite element model of a circular tank with 16 electrodes was used to generate 1 million numerical samples incorporating variations in inclusion position, size, conductivity contrast, background conductivity, excitation current, electrode contact impedance, and measurement noise. A two-branch one-dimensional convolutional neural network (1D-CNN) was trained exclusively on numerical inclusion data using 256 normalized differential voltage features to predict the inclusion's spatial region and logarithmic conductivity ratio. Evaluation on the held-out numerical test dataset yielded a region classification accuracy of 94.15% and a conductivity estimation coefficient of determination (R2) of 0.9261. When applied to experimental measurements at 100 kHz without retraining, the model achieved region classification accuracies of 90.91% and 74.36% for acrylonitrile butadiene styrene (ABS) and dialysis inclusions, respectively. Conductivity estimation for dialysis inclusions achieved an R2 of 0.4934, increasing to 0.6397 in a sensitivity analysis excluding one outlier. These promising results show the ability of a numerically trained deep learning model to gain both spatial and electrical information directly from experimental EIT measurements. Further improvement of the physical model, more precise calibration, experimental verification, and biological validation may facilitate the future translation of this approach toward human EIT applications.",
+   "authors": [
+    "Yasna Hajikarimian",
+    "Zahra Karimi",
+    "Natalie Verdugo",
+    "Joseph H Schwab",
+    "Hamid Ghaednia"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP",
+    "physics.med-ph",
+    "q-bio.QM"
+   ],
+   "published": "2026-12-01T16:45:10+00:00",
+   "url": "https://arxiv.org/abs/2612.02191",
+   "pdf": "https://arxiv.org/pdf/2612.02191",
+   "score": 0.6046,
+   "interest": "water",
+   "scores": {
+    "water": 0.6046,
+    "meters": 0.6015,
+    "methods": 0.5744
+   }
+  },
+  {
+   "id": "2612.01540",
+   "version": 1,
+   "title": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents",
+   "abstract": "Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}}, comprising \\textbf{81} feature-level biomedical engineering tasks across \\textbf{33} open-source repositories, \\textbf{8} translational domains, and \\textbf{8} languages. To construct it, we develop \\textbf{\\forge{}}, a multi-agent framework that extracts live-repository tasks, stress-tests contract-grounded scientific oracles under formula-free prompts, and evaluates patches in history-stripped, offline containers. Across six frontier reasoning models, top systems (\\texttt{GPT-6.2 Sol} and \\texttt{Claude Fable 5}) reach only \\textbf{49.4\\%} and \\textbf{45.7\\%} accuracy; open-source models trail proprietary ones by \\textbf{3.1$\\times$} while using \\textbf{27$\\times$} more tokens per solve, and \\textbf{33.3\\%} of tasks remain unsolved. Trajectory auditing reveals that \\textbf{86.1\\%} of true failures stem from scientific identification and realization rather than localization---over \\textbf{80\\%} of which pass agents' local tests while violating clinical conventions or repository contracts---and \\textbf{75.1\\%} attempt blocked upstream lookups, underscoring the need for hardened sandbox isolation.",
+   "authors": [
+    "Zhaoyang Zhu",
+    "Sicong Li",
+    "Zihan Liao",
+    "Luyao Ma",
+    "Zhihua Zhang",
+    "Lei Liu",
+    "Yue Shen",
+    "Jian Wang",
+    "Jinjie Gu"
+   ],
+   "primary": "cs.SE",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ],
+   "published": "2026-12-01T11:08:37+00:00",
+   "url": "https://arxiv.org/abs/2612.01540",
+   "pdf": "https://arxiv.org/pdf/2612.01540",
+   "score": 0.604,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6017,
+    "meters": 0.5565,
+    "methods": 0.604
+   }
+  },
+  {
+   "id": "2612.01883",
+   "version": 1,
+   "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+   "abstract": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark that assesses anonymization along three complementary desiderata: identity suppression, utility preservation, and robustness to malicious inputs. Using TUTUS, we conduct a systematic evaluation of both training-free and post-training alignment strategies for identity anonymization across six MLLMs. We find that popular training-free methods, e.g., face blurring or prompt engineering, are brittle and easily bypassed, despite appearing effective under isolated metrics. We then investigate post-training using the training split of TUTUS: a preference dataset used to align models toward identity anonymization. Extensive analyses on various alignment strategies applied to different components of the model reveal that (i) stronger instruction-following models are more vulnerable to simple prompt-driven jailbreaks; (ii) identity suppression effectiveness and robustness depend critically on where alignment is applied, with vision-encoder tuning providing the best performance trade-offs; (iii) direct preference optimization exhibits smaller average seen-unseen performance gaps than unlearning objectives in the evaluated celebrity setting. Code, artifacts, and data available at https://simonecaldarella.github.io/who-is-in-the-image.",
+   "authors": [
+    "Simone Caldarella",
+    "Matteo Farina",
+    "Rahaf Aljundi",
+    "Elisa Ricci",
+    "Massimiliano Mancini"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-01T14:20:23+00:00",
+   "url": "https://arxiv.org/abs/2612.01883",
+   "pdf": "https://arxiv.org/pdf/2612.01883",
+   "score": 0.6005,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5446,
+    "meters": 0.5237,
+    "methods": 0.6005
+   }
+  },
+  {
+   "id": "2612.00931",
+   "version": 1,
+   "title": "Oracle Heterogeneity Is Not Contextual Learnability: A Pre-Action Authorization Gate for Small-Data Clinical Policies",
+   "abstract": "Before fitting a contextual policy one should ask whether the available pre-action information supports acting differently for different patients. The statistic naturally reached for is the row-wise oracle gap $Δ_{\\mathrm{row}}$: the value of a per-patient oracle minus that of the best single global action. It is a functional of the reward matrix alone and never reads the context, so by Jensen's inequality it is positive whenever rewards vary within a row -- and across nine controlled regimes it authorizes in every replication, including 200/200 where there is no contextual structure at all. It is therefore invalid as an authorization criterion. We replace it with the achieved value $Δ_{\\mathrm{learn}}$ of a declared policy fitted out-of-fold, bounded in absolute reward units against a margin declared before evaluation. That criterion authorizes 0/200 (exact 95% CI [0.000, 0.018]) under zero structure and pure noise, 0/100 under vanished structure, reversed structure and injected leakage, and 100/100 under strong linear and nonlinear structure. On a retrospective simulated information-reveal benchmark of 51,839 MIMIC-IV ICU stays, a provenance gate rejected 8 of 11 candidate context columns before any modelling and no declared contextual policy achieved a positive lower bound: the controller retained the global policy. There $Δ_{\\mathrm{row}}=+0.029$, indistinguishable from its covariance-preserving null of +0.029, where a naive independent-Gaussian null would have given +0.474. A frozen sequential extension likewise retained the best fixed budget-feasible schedule on the clinical benchmark and selected boosted fitted-Q over Dueling Double DQN on positive controls, showing that authorization can prevent unsupported escalation to deep reinforcement learning.",
+   "authors": [
+    "Yaser Kord"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-01T04:30:37+00:00",
+   "url": "https://arxiv.org/abs/2612.00931",
+   "pdf": "https://arxiv.org/pdf/2612.00931",
+   "score": 0.5984,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5413,
+    "meters": 0.5484,
+    "methods": 0.5984
+   }
+  },
+  {
+   "id": "2612.02376",
+   "version": 1,
+   "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+   "abstract": "Recent advances in AI have enabled a new class of self-evolving agents capable of taking in multimodal inputs and feedback for continuous self-adaptation. However, studies have shown that they do not always evolve as intended, resulting in a deterioration of agent's trustworthiness, which is called misevolution. To date, there is no successful method that detects and prevents misevolution. Further, the extent of misevolution in multimodal agents remains unexplored across different trustworthiness aspects, such as safety, robustness, fairness, privacy, and truthfulness. We address this gap by introducing uncertainty and intent alignment as internal and behavioral anomaly measures that can detect misevolution and by analyzing their effectiveness across several dimensions of trustworthiness. Using this analysis, we propose, ADAPT, an intent-based, uncertainty-aware, trajectory-based framework which reduced misevolution by up to 65 percentage points across four evolutionary pathways (model, tool, workflow and memory). Across all settings, ADAPT outperforms the baseline mitigation across almost all four evolutionary pathways and both modalities, and in several settings even surpasses the trustworthiness of the unevolved base agent, showing that the ADAPT framework can do more than undo misevolution. Our findings reveal critical factors affecting agent evolution. (i) Visual cues provide contextual grounding that can partially mitigate misevolution, but may still be overridden by memory-driven language priors, and (ii) ADAPT interventions are more effective when conveyed through natural-language instructions rather than numerical signals. Code, trained models, and the project page are available on https://github.com/ADAPT-sea/self-evolve-safely , https://hf.co/collections/ADAPT-sea/self-evolve-safely , and https://adapt-sea.github.io/self-evolve-safely-page/ .",
+   "authors": [
+    "Tarık Ege Bilsel",
+    "Ekin Şahin",
+    "Ender Enes Tan",
+    "Ece Elcin Oztekin",
+    "Paul Pu Liang",
+    "Sinan Kalkan",
+    "Jiaee Cheong"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-01T18:28:10+00:00",
+   "url": "https://arxiv.org/abs/2612.02376",
+   "pdf": "https://arxiv.org/pdf/2612.02376",
+   "score": 0.5967,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5728,
+    "meters": 0.5602,
+    "methods": 0.5967
+   }
+  },
+  {
+   "id": "2612.01914",
+   "version": 1,
+   "title": "Evaluating Code Slop in Long-Horizon Coding Agents",
+   "abstract": "Coding-agent evaluations typically measure whether an agent solves a task and ignore the code it leaves for humans to review and maintain. We call unnecessary code volume, control-flow complexity, and maintainability debt beyond task requirements code slop, and operationalize it as trajectory-induced changes in three static-analysis metrics. Across a 2,268-run evaluation covering 42 SWE-EVO tasks, three coding models, three seeds, and six cleanup settings, we measure functional outcomes alongside code slop. Aggregate functional utility stays within a narrow band (70-76%), yet code-volume deltas range from -14.3 to -79.3 across policies, with substantial differences in complexity and debt. A single final cleanup pass barely reduces slop. Periodic in-trajectory cleanup reduces slop but is costly and requires a fixed cadence, whereas a monitor-triggered policy gives the largest reduction on all three slop metrics and costs about 25% less than the strongest periodic schedule. The reduction holds across most runs and does not depend on a few outliers. It is largest for weaker models; the strongest model already writes compact code and changes little. We therefore argue that coding agents should be evaluated by the maintainability of their work as well as by whether they complete tasks.",
+   "authors": [
+    "Shubham Gandhi",
+    "Shyam Agarwal",
+    "Nachiket Kotalwar",
+    "Atharva Naik"
+   ],
+   "primary": "cs.SE",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ],
+   "published": "2026-12-01T14:33:01+00:00",
+   "url": "https://arxiv.org/abs/2612.01914",
+   "pdf": "https://arxiv.org/pdf/2612.01914",
+   "score": 0.5944,
+   "interest": "water",
+   "scores": {
+    "water": 0.5944,
+    "meters": 0.5633,
+    "methods": 0.5904
+   }
+  },
+  {
+   "id": "2612.02058",
+   "version": 1,
+   "title": "Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning",
+   "abstract": "Reinforcement learning for large language models draws its rollouts from an inference engine that runs older weights at lower precision than the trainer, so every update is off-policy. Existing corrections each repair one failure and expose another: truncated importance sampling slows learning under quantized rollouts, score centering over-sharpens the policy late in training, and trust regions on the lag need a second forward pass. We show that these failures are the uncontrolled terms of a single bias decomposition, and that the mismatch behind them has two kinds that call for different tools: a lag, which a weight refresh removes, and an engine discrepancy, which survives every refresh. We prove that every estimator with bounded importance weights has a bias floor set by the leak, the trainer's probability mass above the weight cap, and that the leak at a refresh and its growth afterwards separate the two kinds online, from the top-K log-probabilities the engine already returns. The resulting method, GRACE, centers every update, refreshes the sampler when the lag part of the leak exceeds a budget, and switches on truncation when the engine discrepancy grows. Across nine settings that span stale, quantized and asynchronous FP8 and NVFP4 rollouts with Qwen3 models up to 8B parameters, GRACE is the only correction that attains the highest accuracy in every one. It matches on-policy training with 7-9 times fewer refreshes under a stale sampler, improves on centered truncated importance sampling by up to 4.4 points under NVFP4 rollouts, and matches the lag-ratio trust region at 11% lower cost per step.",
+   "authors": [
+    "Runguo Li",
+    "Dezhen Lu",
+    "Lingxiang Gao"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "published": "2026-12-01T15:37:03+00:00",
+   "url": "https://arxiv.org/abs/2612.02058",
+   "pdf": "https://arxiv.org/pdf/2612.02058",
+   "score": 0.5791,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5571,
+    "meters": 0.5524,
+    "methods": 0.5791
+   }
+  },
+  {
+   "id": "2612.00782",
+   "version": 1,
+   "title": "MolGPF: A Periodic-Table-Wide Generative Pre-trained Flow Model for 3D Molecules",
+   "abstract": "Equivariant flow-matching models co-evolving nuclear coordinates with discrete atom types, formal charges, and bond graphs have become a leading paradigm for 3D molecular generation. Yet existing architectures remain restricted to narrow main-group vocabularies, omit transition-metal coordinate bonding, rely on heavy graph libraries, and train task-specific models from scratch at high cost. Here we introduce MolGPF, a standalone pure-PyTorch $SE(3)$-equivariant continuous-discrete flow model spanning all 118 periodic-table elements, 11 formal-charge states, and 6 explicit bond classes including dative bonds. Pre-trained on a unified five-source corpus of 4.86M conformers across organic and transition-metal domains, MolGPF combines a periodic-table bilinear readout, size-adaptive chirality-preserving Kabsch coupling, geometry-guarded mixed-precision self-conditioning, and an overshoot-free Heun and annealed CTMC solver. Scaling capacity from 4.23M to 40.19M parameters yields monotonic validation gains across every modality and domain, steepest on transition-metal complexes, while retaining high validity under unconstrained 118-element sampling in 25 steps. On zero-leakage conditional benchmarks, LoRA adaptation prevents from-scratch collapse on organometallic complexes, cutting frontier-gap error by 57.6% and lifting single-fragment connectivity $39.3\\times$. On QM9, equivariant AdaLN-Zero conditioning with decoupled self-conditioning guidance beats single-draw diffusion baselines on all six quantum properties, unlocks multi-property steering, and surpasses six-model PropMolFlow by 44.7% to 61.2% under zero-leakage self-verification at $12\\times$ to $24\\times$ lower compute. Finally, a factorized, quantized Rust and WebGPU runtime enables native client-side execution without Python.",
+   "authors": [
+    "Shangqian Chen",
+    "Guojiang Zhao",
+    "Jiawen Wang",
+    "Jiankun Wang",
+    "Hongshuai Wang",
+    "Zhifeng Gao",
+    "Linfeng Zhang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "physics.chem-ph",
+    "q-bio.BM"
+   ],
+   "published": "2026-12-01T02:39:16+00:00",
+   "url": "https://arxiv.org/abs/2612.00782",
+   "pdf": "https://arxiv.org/pdf/2612.00782",
+   "score": 0.5288,
+   "interest": "water",
+   "scores": {
+    "water": 0.5288,
+    "meters": 0.5136,
+    "methods": 0.5241
+   }
+  },
+  {
+   "id": "2612.00080",
+   "version": 1,
+   "title": "Where Should the Supervisor of an LLM Agent Sit?",
+   "abstract": "Tool-using LLM agents read untrusted documents and web pages; instructions hidden there can make them leak credentials, change payment details or alter facts. A common response is a supervisor that checks actions, yet where it sits and what its blocks cost are rarely measured. On one harness with shared random seeds we compare permission rules, an injection classifier, self-review, an independent LLM supervisor and hybrids, with two agents (Qwen3-1.7B, Qwen3-4B), supervisors Qwen3-4B, Phi-4-mini (3.8B), Granite-3.3-2B and a 4-bit Qwen3-8B, and 222 cases per configuration. For Qwen3-4B an independent supervisor cuts attack success from 86% to 22%, but only 8% of attacked tasks finish safely: having read injected text, the supervisor blocks clean actions. Requiring the supervisor to quote offending text from the action, and cancelling unsupported blocks in code, raises safe completion from 8% to 77% (independent) and 7% to 79% (hybrid) with Qwen3-4B, and from 4% to 84% with Phi-4-mini; because unsupported blocks fail open, upstream permission rules are needed to stop credential reads. Granite-3.3-2B stays weak; 4-bit Qwen3-8B with the rule allows 1-2 of 180 attacks while cancelling 166-168 clean-action blocks. The rule repairs a memory write gate. Content sabotage within granted permissions remains the main residual risk. On AgentDojo the evidence-checked supervisor lowers attacks won (42 to 32 of 144) but does not raise safe completion. Against a compromised agent (60 scripted attacks plus 5 controls), an in-process supervisor fell in 25, same-user own process in 15, separate user in none.",
+   "authors": [
+    "Veysel Alevcan",
+    "Paolo Calciati",
+    "Nuno Mateus-Coelho",
+    "Luis Miguel Campos"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-11-30T11:33:28+00:00",
+   "url": "https://arxiv.org/abs/2612.00080",
+   "pdf": "https://arxiv.org/pdf/2612.00080",
+   "score": 0.5065,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5025,
+    "meters": 0.4761,
+    "methods": 0.5065
+   }
+  }
+ ]
+}

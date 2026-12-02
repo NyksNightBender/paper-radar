@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 1 December 2026** (34 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 2 December 2026** (25 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.78 | [MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs](https://arxiv.org/abs/2611.41244) | Time-series anomaly detection |
-| 0.76 | [Temporal Relational Fingerprint-Guided Normality Learning for Time-Series Anomaly Detection](https://arxiv.org/abs/2611.40311) | Time-series anomaly detection |
-| 0.75 | [Multivariate Graphical Platform with Simulation-calibration (GPS) outlier detection procedure](https://arxiv.org/abs/2611.39196) | Time-series anomaly detection |
-| 0.74 | [Prior-Driven Multi-Scale Causal Discovery in Topological Event Sequences for Anomaly Tracing](https://arxiv.org/abs/2611.38677) | Time-series anomaly detection |
-| 0.74 | [GLED-Bench: A Unified Benchmark for Graph-Level Anomalous Event Detection on Dynamic Graphs](https://arxiv.org/abs/2611.38087) | Time-series anomaly detection |
+| 0.83 | [Smart-Meter Anomaly Detection Under Domain Shift: Ranking Quality Versus Alarm Burden](https://arxiv.org/abs/2612.02260) | Meters and consumption |
+| 0.77 | [SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA](https://arxiv.org/abs/2612.01552) | Time-series anomaly detection |
+| 0.76 | [Adaptive Data Profiling with ML-Based Quality Checks for ETL Pipeline Quality and Cost Optimization](https://arxiv.org/abs/2612.00456) | Water networks |
+| 0.75 | [Few Anomaly Labels Are Better Spent on Training Than on Detector Selection](https://arxiv.org/abs/2612.01629) | Time-series anomaly detection |
+| 0.70 | [Feature-Based Knowledge Distillation for Lightweight Vibration Sensing and Bearing Anomaly Detection](https://arxiv.org/abs/2612.01083) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
