@@ -1,0 +1,379 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T09:08:38+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 13,
+ "papers": [
+  {
+   "id": "2612.03532",
+   "version": 1,
+   "title": "CoMambaAD: Expanded Convolutional State Space Duality for Multiscale Time Series Anomaly Detection",
+   "abstract": "Unsupervised time series anomaly detection (TSAD) requires jointly modeling long-range temporal dependencies and fine-grained temporal-feature interactions. Existing state-space and convolutional hybrids typically extract global and local patterns independently or in parallel, leaving local features insufficiently informed by global context. We propose CoMambaAD, a reconstruction-based encoder-decoder that performs progressive global-to-local refinement. Its Multiscale Temporal-Feature Fusion module first contextualizes the sequence using State Space Duality (SSD) and then applies Expanded Convolution (ExConv) to refine multiscale temporal-feature neighborhoods through lightweight multi-branch convolutions. An Anomaly-Enhanced Compression-Reconstruction module further enforces reconstruction through a compact latent bottleneck without an encoder-decoder skip bypass, encouraging the model to retain recurring normal structure so that poorly represented deviations tend to produce larger residuals. We characterize the sequential dependency, derive the parameter and multiply-accumulate costs of Ex-Conv, and analyze the local rank constraint induced by the bottleneck. Against 27 baselines on six univariate and multivariate datasets, CoMambaAD obtains macro-averages of 72.0%, 91.0%, and 72.0% in Best RPA-F1, VUS-ROC, and VUS-PR, respectively, ranking first in Best RPA-F1 and VUS-PR and second in VUS-ROC among methods with complete results.",
+   "authors": [
+    "Rui Wang",
+    "Zexin Wu",
+    "Xudong Mou",
+    "Tiejun Wang",
+    "Yilong Yang",
+    "Shiru Chen",
+    "Tianyu Wo",
+    "Hao Peng",
+    "Xudong Liu",
+    "Renyu Yang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-02T09:53:39+00:00",
+   "url": "https://arxiv.org/abs/2612.03532",
+   "pdf": "https://arxiv.org/pdf/2612.03532",
+   "score": 0.8279,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7064,
+    "meters": 0.7047,
+    "methods": 0.8279
+   }
+  },
+  {
+   "id": "2612.02739",
+   "version": 1,
+   "title": "Automated Machine Learning for Time-Series Early Warning Systems: Separating Signal from Mirage Alarms",
+   "abstract": "Operational early-warning systems must forecast rare, high-consequence regime transitions across multi-site longitudinal panels under strict false-alarm budgets. Although chronological train-test splits are widely treated as sufficient protection against look-ahead bias, multi-table operational pipelines routinely violate decision-time filtration measurability ($\\mathcal{F}_{s,t-h}$) during iterative or automated model search. We conduct a forensic audit and causal re-benchmarking across 14 development rounds and six ML paradigms (spatiotemporal GBDTs, simplex ensembles, automated feature-search boosters, slope-specialist stacks, hybrid state-space stacks, and graph/sequence neural networks) on a 6.8-year, 72-site, 23,589-site-week marine production panel (131,799 log records), paired with an open-source synthetic benchmark (SynthFleet-72). First, we formalize seven operational pathologies that survive chronological splitting and unit tests, revealing a two-sided audit bias: subtle measurability leaks (target-period denominator shrinkage, reactive-as-scheduled logs, legacy-feature concatenation, ex-post threshold calibration, and ongoing-episode persistence) inflate tree and ensemble scores, while silent bugs (single-step neural ODEs, unmasked inactive units, holdout scale breaks, and curriculum mismatches) starve neural baselines. Second, we introduce TEP-Audit, a four-stage verification protocol flagging 2.5% to 34.4% leaking features pre-audit and 0.0% post-fix. Third, under zero-leak rescoring on uncensored opening-stock outbreak onsets ($N=46$), spatiotemporal lag-climatology GBDT (ST-Panel-GBDT) achieves 54.3% recall at matched 5.0% false alarms vs. 32.6% for persistence (McNemar $p=0.021$, $\\mathrm{pAUC}_{[0.01,0.10]} = 0.525$ vs. $0.327$), driven by 16-week lag-climatology context, native missingness routing, and 5-20 km spatial contagion.",
+   "authors": [
+    "Frederick von Rönge"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-01T20:43:06+00:00",
+   "url": "https://arxiv.org/abs/2612.02739",
+   "pdf": "https://arxiv.org/pdf/2612.02739",
+   "score": 0.7548,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6966,
+    "meters": 0.7145,
+    "methods": 0.7548
+   }
+  },
+  {
+   "id": "2612.03160",
+   "version": 1,
+   "title": "PRESS-AD: PCA Residuals for Encoder Supervision and Scoring in Few-Shot Industrial Anomaly Detection",
+   "abstract": "Anomaly supervised few shot industrial anomaly detection aims to detect and localize defects from scarce normal images and pixel-annotated anomalies. With limited supervision, neural detection heads risk overfitting to observed defects, whereas frozen-feature statistical detectors cannot adapt their representations to defect annotations. We propose PCA Residuals for Encoder Supervision and Scoring (PRESS-AD), which uses a principal component analysis (PCA) residual score fitted to normal features as a shared criterion for supervised feature adaptation and anomaly detection, without a separate learned detection head. Regularized residual whitening provides variance-aware scores and feature gradients for mask-supervised low-rank adaptation with fixed PCA statistics, while normal-only PCA refitting updates the reference as features evolve. Extensive experiments on MVTec-AD and VisA demonstrate that PRESS-AD achieves state-of-the-art detection and localization under matched few-shot supervision budgets, attaining image-level/pixel-level AUROCs of 99.18\\%/99.33\\% and 98.53\\%/99.75\\%, respectively.",
+   "authors": [
+    "Bang An",
+    "Yuhang Liu",
+    "Bingyang Guo",
+    "Jianing Duan",
+    "Haoyuan Li",
+    "Ruiyun Yu"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-02T05:01:05+00:00",
+   "url": "https://arxiv.org/abs/2612.03160",
+   "pdf": "https://arxiv.org/pdf/2612.03160",
+   "score": 0.7391,
+   "interest": "methods",
+   "scores": {
+    "water": 0.707,
+    "meters": 0.6544,
+    "methods": 0.7391
+   }
+  },
+  {
+   "id": "2612.03600",
+   "version": 1,
+   "title": "Detectability Analysis in Linear Gaussian Systems using Finite Memory Detectors",
+   "abstract": "Industrial control applications require detecting system anomalies as accurately and quickly as possible to enable prompt maintenance. Binary hypothesis detectors are effective at detecting predefined model deviations, but their performance is often evaluated experimentally or through simulations, time-consuming in both cases. In this paper, we consider a particular variety of these detectors with finite memory, and develop tools to analyze their effectiveness and robustness analytically. This provides an efficient method for determining which deviations in a system's behavior are more challenging to detect and for tuning the detector's parameters to reduce the risk of false alarms. We test the approach on a stabilized double pendulum, where we show how using a memory of 2 measurements we can reduce the number of measurements required to detect a change in friction by a factor of 1000.",
+   "authors": [
+    "Alejandro Penacho Riveiros",
+    "Matthieu Barreau",
+    "Nicola Bastianello"
+   ],
+   "primary": "eess.SY",
+   "categories": [
+    "eess.SY"
+   ],
+   "published": "2026-12-02T10:55:14+00:00",
+   "url": "https://arxiv.org/abs/2612.03600",
+   "pdf": "https://arxiv.org/pdf/2612.03600",
+   "score": 0.7348,
+   "interest": "water",
+   "scores": {
+    "water": 0.7348,
+    "meters": 0.6894,
+    "methods": 0.72
+   }
+  },
+  {
+   "id": "2612.04258",
+   "version": 1,
+   "title": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+   "abstract": "As AI-assisted development accelerates code churn, log templates and failure modes evolve too quickly for supervised anomaly detectors, which break down on unseen systems. 7B-8B LLM-based detectors transfer better but are too slow and expensive to run on GPUs over high-volume log streams, and existing cross-system methods rely on offline warm-up splits rather than adapting live. Meanwhile, LLM agents can now act as automated alert investigators that return triage feedback online, letting a fast CPU first-stage model catch novel faults from day one while keeping investigator calls low. We present Superlog Photon 1.0 (Photon), a CPU-first log anomaly detection model built for this two-stage triage loop on unseen systems with no offline warm-up. Photon pairs a compact 33.4M-parameter text encoder for zero-shot scoring with lightweight online adaptation from investigator feedback and simple window-level signals. Evaluated online from the first log line across 29.7 million log lines from four unseen systems (BGL, Liberty, Spirit, Thunderbird), with each model trained only on the other three, Photon achieves 0.9894 Mean F1 (0.9871 +/- 0.0018 across 3 seeds), 0.9813 Mean Recall, and 0.23% mean window false discovery rate, at 0.068-0.103 ms per 100-line window on a single CPU core (10x-85x faster than LSTM/MoE baselines). Versus escalating every unseen template to an investigator, Photon cuts calls 39.5x (6,011 to 152, filtering 98.3% of benign templates); versus Claude Opus with verdict caching, it matches F1 (0.9894 vs. 0.9893) with 3.65x fewer investigator calls and 65,700x lower steady-state per-window latency. On identical chronological 50/50 splits, Photon reaches 0.9809 Mean F1 (0.63% FDR) at a 1% query budget and 0.9824 at 2%, outperforming reproduced LogMoE (0.4747 at 1%) and LogAction (0.8568 at 2%), and achieves 0.9800 F1 (0.20% FDR) on the LogAction 20-line BGL split.",
+   "authors": [
+    "Arseniy Shishaev",
+    "Nicolò Magnante"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-02T18:02:05+00:00",
+   "url": "https://arxiv.org/abs/2612.04258",
+   "pdf": "https://arxiv.org/pdf/2612.04258",
+   "score": 0.7239,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6764,
+    "meters": 0.6506,
+    "methods": 0.7239
+   }
+  },
+  {
+   "id": "2612.03530",
+   "version": 1,
+   "title": "ZeroSphere: Multi-Evidence Open-Set Recognition for Wi-Fi Intrusion Detection",
+   "abstract": "Machine-learning-based wireless intrusion detection systems (WIDS) achieve near-perfect accuracy on IEEE 802.11 benchmarks under closed-set evaluation, yet unseen attack families remain hard to detect in deployment. We formulate zero-day attack detection in Wi-Fi networks as an open-set recognition problem and introduce a leave-one-attack-family-out protocol on AWID3, withholding each of 13 families in turn, excluding identifiers and received-signal-strength features, and evaluating unseen-family detection under a false-alarm budget. We propose ZeroSphere, which combines (i) a hyperspherical frame encoder trained with synthetic outliers from cross-family mixup; (ii) global prototype-based and local nearest-neighbour novelty scores; and (iii) fusion of these scores with class-balanced random-forest uncertainty, calibrated on known traffic only. Averaged over all families and three seeds, ZeroSphere achieves an AUROC of 0.859 and detects 73.5% of unseen-attack frames at a 3.8% false-alarm rate. It reduces FPR95 from 0.658 to 0.300 relative to the random forest and outperforms softmax, energy, Mahalanobis, and deep nearest-neighbour baselines. At a 5% false-alarm budget, its detection rate matches the random forest's, indicating that its advantage lies in novelty recognition. Including received signal strength raises closed-set macro-F1 from 0.916 to 0.992, while stealthy attacks such as KRACK remain challenging.",
+   "authors": [
+    "Yassine Himeur",
+    "Adel Oulefki",
+    "Shadi Atalla",
+    "Mohammad Sami Zitouni",
+    "Salem Titouni",
+    "Idris Messaoudene",
+    "Wathiq Mansoor"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG",
+    "cs.NI"
+   ],
+   "published": "2026-12-02T09:52:26+00:00",
+   "url": "https://arxiv.org/abs/2612.03530",
+   "pdf": "https://arxiv.org/pdf/2612.03530",
+   "score": 0.7234,
+   "interest": "water",
+   "scores": {
+    "water": 0.7234,
+    "meters": 0.6476,
+    "methods": 0.6972
+   }
+  },
+  {
+   "id": "2612.03863",
+   "version": 1,
+   "title": "Family-Conditioned Hidden Markov Models for Cross-Architecture Out-of-Distribution Monitoring",
+   "abstract": "Deep Neural Networks (DNNs) are transforming perception tasks across a wide range of applications, yet their reliability can degrade when inputs at deployment differ from the training distribution. This work presents a family-conditioned runtime monitor for detecting such out-of-distribution (OOD) inputs. The monitor extracts per-layer activation representations, converts them into normalized anomaly scores, and discretizes these scores into ordered severity levels. The resulting sequence of levels across the network is used to train a Hidden Markov Model (HMM) for each structural family, capturing characteristic activation patterns shared across its constituent networks. The central hypothesis is that networks within the same structural family exhibit stronger alignment in their activation behavior than networks from different families. Empirical evaluation across 13 networks from three structural families supports this hypothesis, with within-family alignment 5.25x better than cross-family alignment. The family-conditioned HMM also generalizes to unseen network architectures: under a leave-one-network-out protocol, the AUROC gap between networks used to train the monitor and held-out networks is at most 0.009. Furthermore, the proposed monitor achieves OOD detection performance comparable to per-network baseline methods while eliminating the need to construct and calibrate a separate monitor for every network. These results demonstrate the potential of family-level monitoring as a scalable approach to runtime OOD detection across diverse neural network architectures.",
+   "authors": [
+    "Hrishikesh Karmarkar",
+    "Mohammad Afzal",
+    "Sayantan Saha"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CV",
+    "cs.LO"
+   ],
+   "published": "2026-12-02T13:57:39+00:00",
+   "url": "https://arxiv.org/abs/2612.03863",
+   "pdf": "https://arxiv.org/pdf/2612.03863",
+   "score": 0.6915,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6638,
+    "meters": 0.6463,
+    "methods": 0.6915
+   }
+  },
+  {
+   "id": "2612.02996",
+   "version": 1,
+   "title": "Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization",
+   "abstract": "Language models turn corporate filings, earnings-call transcripts and news into covariates for firm-level regressions, but predictive accuracy does not justify inference. We study when estimators that correct an AI-generated covariate with human labels remain valid in short firm panels where whole firms are validated with probabilities that depend on firm characteristics, machine error is non-classical, and historical measurements may encode later information. A prospectively frozen simulation study compares sixteen implementations across 149 configurations (567,000 panel replications). Under informative validation, a uniformly weighted rectifier targets the labeled firms' mixture of strata: an unweighted cross-fitted rectifier's bias (+0.0970) matches the +0.0965 predicted by a selection-bias identity and persists as the panel grows. Inverse-probability weighting of the rectifier removes it; weighting only the calibration fit does not. The resulting design-aware cross-fitted rectifiers are asymptotically linear with a consistent cluster sandwich and have 0.82-0.87 times the RMSE of design-weighted labeled-only analysis. In post-hoc analyses, predict-then-debias and a design-weighted, tuned PPI++ matched that efficiency, selection bias persisted with strata observable before annotation, and t critical values improved coverage under sparse validation, although at the sparsest design cross-fitted intervals were often unavailable. Temporal contamination is a separate failure: unit demeaning makes it endogenous even without serial dependence, and regression calibration loses coverage (0.943 to 0.001 with serial dependence) while label-anchored rectifiers with design-unbiased weights remain centered. A proposed 1/T decay law is refuted, including for the leakage-specific displacement. Five requirements for applied work follow.",
+   "authors": [
+    "Yousef Nejatbakhsh",
+    "Malihe Aliasgari",
+    "Sina Shokoohyar",
+    "Reza Kia",
+    "Mahshid Fahanzadesaadi"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "q-fin.ST"
+   ],
+   "published": "2026-12-02T02:09:18+00:00",
+   "url": "https://arxiv.org/abs/2612.02996",
+   "pdf": "https://arxiv.org/pdf/2612.02996",
+   "score": 0.6492,
+   "interest": "methods",
+   "scores": {
+    "water": 0.559,
+    "meters": 0.5763,
+    "methods": 0.6492
+   }
+  },
+  {
+   "id": "2612.04093",
+   "version": 1,
+   "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
+   "abstract": "Domain-specific models often make repeated prediction errors on certain inputs -- mistakes that are hard to fix when data and technical support are limited. Can large language models (LLMs) repair these models by editing their weights directly? To test this, we introduce Bench-DoReMi, a benchmark of 65 faulty models across seven domains and three modalities. By varying tool access and information disclosure, we check whether LLM edits can fix targeted errors without hurting performance on other inputs. Across seven leading open and closed LLMs, only the strongest closed models succeed in most trials, especially when they can use code to analyze weights and run the target model. When the fault is known and the model can be run, LLMs succeed in 62% of trials. However, when given only the weights, they often miss errors that lack obvious outliers, and success drops sharply to 4%. Overall, while LLMs can repair some models with enough context and tools, reliable repair under tight resource limits remains a major challenge. Code and data: https://github.com/HeartyHaven/Bench-DoReMi",
+   "authors": [
+    "Lang Gao",
+    "Shangxuan Chen",
+    "Jinghui Zhang",
+    "Chenxi Wang",
+    "Xiuying Chen"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.SE"
+   ],
+   "published": "2026-12-02T16:15:54+00:00",
+   "url": "https://arxiv.org/abs/2612.04093",
+   "pdf": "https://arxiv.org/pdf/2612.04093",
+   "score": 0.6395,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5895,
+    "meters": 0.5659,
+    "methods": 0.6395
+   }
+  },
+  {
+   "id": "2612.02536",
+   "version": 1,
+   "title": "Assessing Data Leakage Risk in Fine-Tuned LLMs via Membership Inference Attacks",
+   "abstract": "Fine-tuning large language models (LLMs) on private data enables domain adaptation, but exposes models to data leakage through memorization. Membership inference attacks (MIAs) are the standard tool for measuring this leakage, yet each attack reveals only how much a single adversary can extract from such an opaque model. In this work, we ask a more precise question: how much can the best possible attack reveal? To answer this, we propose two theorems establishing formal upper bounds, at both the sequence and token level, on the data leakage that MIAs can capture against fine-tuned autoregressive LLMs. Our experiments validate these bounds across fine-tuning regimes and reveal how the choice of fine-tuning method structurally shapes data leakage risk. These findings highlight the importance of targeting privacy risks during training rather than focusing solely on inference-time attacks, thereby moving beyond MIAs toward a more rigorous quantitative tool for AI privacy compliance.",
+   "authors": [
+    "Mohamed-Jalal Baim",
+    "Léa Deleris",
+    "Myriam Tami",
+    "Mariam Barry",
+    "El-Mahdi El-Mhamdi"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-01T09:32:40+00:00",
+   "url": "https://arxiv.org/abs/2612.02536",
+   "pdf": "https://arxiv.org/pdf/2612.02536",
+   "score": 0.6365,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6156,
+    "meters": 0.5721,
+    "methods": 0.6365
+   }
+  },
+  {
+   "id": "2612.02551",
+   "version": 1,
+   "title": "Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training",
+   "abstract": "Modern language models are commonly adapted after pretraining to follow instructions, align with user preferences, and improve deployment behavior. Such post-training often relies on preference data from users, annotators, or model interactions, which may contain sensitive prompts, private responses, proprietary tasks, or confidential judgments. Understanding the privacy implications of this data is therefore essential. Membership inference attacks (MIAs), which test whether a record was used for training, are the de facto standard for empirical privacy auditing in machine learning. However, preference-based post-training changes the unit of membership: a training record contains a prompt, a preferred response, and a dispreferred response, rather than a single input-output sequence. Audits that ignore this structure can under-report leakage. We therefore introduce a benchmark protocol that adapts strong reference-model MIAs to complete preference records. Our protocol asks whether membership is exposed by either response alone, by the model's preference between them, or by the two responses jointly. We find that auditing the response pair can reveal membership evidence missed when the record is reduced to a single score. Across three preference datasets, two model families, and seven post-training objectives spanning three post-training families, measured leakage depends strongly on both the audited record statistic and the training objective, with imbalanced risk between preferred and dispreferred responses. We further evaluate the impact of parameter-efficient fine-tuning (PEFT) and differential privacy (DP), finding widely varying privacy-utility trade-offs. Overall, preference-based post-training leaks in ways that standard single-response audits can miss, motivating formal privacy methods that protect complete preference records while preserving post-training utility.",
+   "authors": [
+    "Lorenzo Rossi",
+    "Kaif Shaikh",
+    "Franziska Boenisch",
+    "Adam Dziedzic"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-01T14:42:02+00:00",
+   "url": "https://arxiv.org/abs/2612.02551",
+   "pdf": "https://arxiv.org/pdf/2612.02551",
+   "score": 0.6102,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5715,
+    "meters": 0.5751,
+    "methods": 0.6102
+   }
+  },
+  {
+   "id": "2612.03493",
+   "version": 1,
+   "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+   "abstract": "Autonomous AI systems often scatter operational rules across reasoning harnesses, authorization gateways, coordination services, and execution targets. This normative fragmentation breaks cross-plane alignment, causing authority drift (admitting unauthorized actions) or discretion loss (blocking delegated ones). We introduce Agent Control as Code (ACaC), an implementation-independent contract over four primitives $N = (H, M, T, O)$: hard policies, mandates, defeasible tenets, and post-action obligations. ACaC unifies partial-observability correctness, compositional coverage, and scoped reasoning reuse with AST-derived contrastive refusals; under stated assumptions, we prove commitment-boundary coverage, draining safety, unified mode-indexed global safety, and conditional behavioral autonomy-loss reduction under preflight envelopes. Against independent oracles, native Cedar evaluation matches across 6,144 bounded states (5/5 defects caught; corroborated per policy via Z3 SMT), Python and TLA+/TLC model checking verify revocation, split-store recovery, draining, and global composition with zero violations (11,114 distinct TLC states; 9/9 Python and 5/5 TLC mutants caught), and four-process loopback execution records zero safety violations. In a live LLM study replayed from retained logs, prose-only rules triggered unnecessary escalations (19/25 on GPT-5.6, 6/25 on claude-fable-5), structured preflight eliminated them (0/25), and cumulative feedback reached 60/60 authorized resolutions versus 11/60 for the baseline (10/59 excluding one outlier).",
+   "authors": [
+    "Jun He",
+    "Deying Yu"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.MA",
+    "cs.SE"
+   ],
+   "published": "2026-12-02T09:38:34+00:00",
+   "url": "https://arxiv.org/abs/2612.03493",
+   "pdf": "https://arxiv.org/pdf/2612.03493",
+   "score": 0.5624,
+   "interest": "water",
+   "scores": {
+    "water": 0.5624,
+    "meters": 0.5097,
+    "methods": 0.5089
+   }
+  },
+  {
+   "id": "2612.02697",
+   "version": 1,
+   "title": "System-Level Time-Domain Modeling of Coupled Power Amplifier--Antenna Arrays Under Modulated Excitation",
+   "abstract": "This paper presents a system-level time-domain model and full-link framework for design-stage analysis of coupled power amplifier (PA)--antenna arrays under modulated excitation. The model includes PA nonlinearity and memory, bias-dependent DC power, and antenna mutual coupling. The directional effective isotropic radiated power (EIRP), error vector magnitude (EVM), and adjacent-channel leakage ratio (ACLR) are evaluated by using embedded-element patterns and recovered symbols. To accelerate full-link calculations, modulated load-pull data are used to train a parallel polynomial--temporal convolutional network for PA behavior and a compact network for DC power. The proposed model is benchmarked against an independently solved transistor-level transient reference under identical excitation, bias, and antenna-network conditions to quantify its predictive accuracy for design-stage analysis of coupled active arrays. {As a design example, beamforming weights and PA biases are jointly optimized to minimize electrical power under received-power, EVM, and ACLR constraints. Circuit simulations show that, relative to the conventional progressive element phasing for beam steering at the nominal PA bias, the frequency-flat design reduces total electrical power consumption and the frequency-selective design achieves an even greater reduction.",
+   "authors": [
+    "Bing Xue",
+    "Juha Ala-Laurinaho",
+    "Lauri Anttila",
+    "Anu Lehtovuori",
+    "Mikko Valkama",
+    "Ville Viikari"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-01T20:06:47+00:00",
+   "url": "https://arxiv.org/abs/2612.02697",
+   "pdf": "https://arxiv.org/pdf/2612.02697",
+   "score": 0.5544,
+   "interest": "water",
+   "scores": {
+    "water": 0.5544,
+    "meters": 0.5385,
+    "methods": 0.5384
+   }
+  }
+ ]
+}

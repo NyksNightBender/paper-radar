@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 2 December 2026** (25 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 3 December 2026** (13 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.83 | [Smart-Meter Anomaly Detection Under Domain Shift: Ranking Quality Versus Alarm Burden](https://arxiv.org/abs/2612.02260) | Meters and consumption |
-| 0.77 | [SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA](https://arxiv.org/abs/2612.01552) | Time-series anomaly detection |
-| 0.76 | [Adaptive Data Profiling with ML-Based Quality Checks for ETL Pipeline Quality and Cost Optimization](https://arxiv.org/abs/2612.00456) | Water networks |
-| 0.75 | [Few Anomaly Labels Are Better Spent on Training Than on Detector Selection](https://arxiv.org/abs/2612.01629) | Time-series anomaly detection |
-| 0.70 | [Feature-Based Knowledge Distillation for Lightweight Vibration Sensing and Bearing Anomaly Detection](https://arxiv.org/abs/2612.01083) | Time-series anomaly detection |
+| 0.83 | [CoMambaAD: Expanded Convolutional State Space Duality for Multiscale Time Series Anomaly Detection](https://arxiv.org/abs/2612.03532) | Time-series anomaly detection |
+| 0.75 | [Automated Machine Learning for Time-Series Early Warning Systems: Separating Signal from Mirage Alarms](https://arxiv.org/abs/2612.02739) | Time-series anomaly detection |
+| 0.74 | [PRESS-AD: PCA Residuals for Encoder Supervision and Scoring in Few-Shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.03160) | Time-series anomaly detection |
+| 0.73 | [Detectability Analysis in Linear Gaussian Systems using Finite Memory Detectors](https://arxiv.org/abs/2612.03600) | Water networks |
+| 0.72 | [Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU](https://arxiv.org/abs/2612.04258) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
