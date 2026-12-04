@@ -1,0 +1,531 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T16:02:08+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 19,
+ "papers": [
+  {
+   "id": "2612.04721",
+   "version": 1,
+   "title": "PVBoost: Posterior-Calibrated Variance Boosting for Time-Series Anomaly Detection",
+   "abstract": "Time-series anomaly detection (TSAD) is typically performed without supervision in two steps: scoring, which assigns each time step an anomaly score, and thresholding, which converts the scores into binary decisions. Prior work largely focuses on scoring and leaves thresholding to ad hoc heuristics, yet no threshold can recover an anomaly that the scores rank below normal fluctuations. This raises a key question: given anomaly scores from a black-box detector, how can we jointly refine the scores and select a decision threshold without labels? To address this question, we propose PVBoost, an unsupervised, model-agnostic framework that couples score refinement, i.e., correcting the scores of a fixed detector, with threshold selection. PVBoost formulates refinement as iterative boosting and uses the variance of weak-learner predictions across iterations as a label-free indicator of abnormality, since anomalies are intrinsically harder to model. Because noise also produces such variance, PVBoost weights it by each time step's anomaly posterior, the probability of belonging to the anomalous component of a Gaussian mixture fitted to the current scores. Refined scores in turn sharpen the posteriors, forming a posterior-variance feedback loop, and the final posteriors, checked by a test of whether flagged time steps form contiguous segments, determine the threshold. We perform an extensive evaluation using 16 statistical and neural detectors on an established TSAD benchmark comprising 530 time series across nine domains. Score refinement improves average threshold-independent VUS-PR by 6.9% and 15.6% over the original scores in the univariate and multivariate settings, respectively. Coupling refinement with threshold selection yields larger relative gains in average threshold-dependent F-score of 71.9% and 132.1%, respectively, over three-sigma thresholding of the original scores.",
+   "authors": [
+    "Qinghua Liu",
+    "John Paparrizos"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-02T22:58:41+00:00",
+   "url": "https://arxiv.org/abs/2612.04721",
+   "pdf": "https://arxiv.org/pdf/2612.04721",
+   "score": 0.8238,
+   "interest": "methods",
+   "scores": {
+    "water": 0.679,
+    "meters": 0.6972,
+    "methods": 0.8238
+   }
+  },
+  {
+   "id": "2612.05681",
+   "version": 1,
+   "title": "DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection",
+   "abstract": "Multivariate time series anomaly detection (MTSAD) is essential for the reliable monitoring of complex systems. Although diffusion models have shown strong potential in modeling complex temporal patterns, existing diffusion-based methods still derive anomaly scores mainly from final or aggregated reconstruction and imputation errors. Such endpoint-oriented criteria compress the diffusion process into output discrepancies and may overlook discriminative response evolution across intermediate states. To address this limitation, we propose DREP, a Diffusion Response and Evolution Profiling framework for MTSAD. DREP uses DDIM inversion to construct deterministic trajectories from data to noise and retains predicted noise responses from multiple diffusion states. It further introduces timestamp-preserving Trajectory Response Profiles and Trajectory Evolution Profiles to characterize response patterns across diffusion states and changes between adjacent states, thereby preserving temporally localized trajectory evidence. The resulting representations are modeled against normal diffusion behavior to produce anomaly scores. Extensive experiments on five real-world datasets show that DREP achieves the best average F1 performance among the compared methods, demonstrating the effectiveness of diffusion-state evolution as anomaly evidence for MTSAD.",
+   "authors": [
+    "Xu Su",
+    "Tao Jin",
+    "Guohao Wang",
+    "Zhengwei Gu",
+    "Shanqing Yu",
+    "Qi Xuan",
+    "Songtao Peng"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-03T13:33:53+00:00",
+   "url": "https://arxiv.org/abs/2612.05681",
+   "pdf": "https://arxiv.org/pdf/2612.05681",
+   "score": 0.7913,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6924,
+    "meters": 0.6794,
+    "methods": 0.7913
+   }
+  },
+  {
+   "id": "2612.05082",
+   "version": 1,
+   "title": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors",
+   "abstract": "Large language models (LLMs) can adapt anomaly detection to heterogeneous time series, but recent LLM-based detectors keep the model in the scoring loop, coupling score production to repeated context construction and model inference. We introduce LLMDP-U, which uses an LLM as a detector compiler: from a statistical profile of a reference prefix and a numerical interface, it generates and validates a series-specific Python program that emits multiple continuous anomaly scores. The retained program then executes without further LLM calls, and a fixed label-free rank fusion produces the final score. Evaluated offline and transductively on TSB-AD-U Eval-350, Opus-compiled programs achieve 0.5498 Average VUS-PR, a +0.0500 gain over a no-LLM Canonical Program and the third-highest result on the leaderboard. Performance increases from Haiku to Sonnet to Opus under a shared protocol, while a matched-size exhaustive primitive bank does not reproduce the Opus gain. An audit of 1,194 programs reveals recurring profile-conditioned activity, persistence, and value-support mechanisms. Together, these results establish detector programming as a third design point between fixed numerical detectors and recurring foundation-model inference: adaptation is compiled into a persistent, inspectable artifact, while score execution remains numerical.",
+   "authors": [
+    "Ziqi Zhu",
+    "Guanghui Wang",
+    "Zhihao Lin",
+    "Hao Huang",
+    "Bing Zhu",
+    "Ziyuan Li",
+    "Yingli Liu",
+    "Zhendong Bei",
+    "Peiyang He"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "stat.ML"
+   ],
+   "published": "2026-12-03T06:34:50+00:00",
+   "url": "https://arxiv.org/abs/2612.05082",
+   "pdf": "https://arxiv.org/pdf/2612.05082",
+   "score": 0.777,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6636,
+    "meters": 0.6729,
+    "methods": 0.777
+   }
+  },
+  {
+   "id": "2612.05739",
+   "version": 1,
+   "title": "Beyond the Decision Boundary: Explaining Anomaly Detectors through Counterfactuals",
+   "abstract": "Counterfactual explanations for anomaly detection aim to identify changes that make an anomalous instance acceptable to a detector. However, crossing the decision boundary does not necessarily produce a counterfactual consistent with normal data. To this end, we propose Normal-Anchored Chart Reconstruction for Explanations (NACRE), a model-agnostic framework that incorporates local normal-data geometry into counterfactual generation. NACRE constructs overlapping, bounded local charts from normal observations and reconstructs search proposals through these charts before evaluating their validity and quality. Experiments on 20 datasets with three anomaly detectors and eight baselines show that NACRE achieves full validity on all evaluated datasets and the best overall scores for Density, Distance, RMS, and Normality. The ablation results indicate that chart-based candidate generation and neighborhood locality account for the main gains. The held-out results suggest that NACRE generates counterfactuals that better reflect the local structure of unseen normal observations.",
+   "authors": [
+    "Long Tuan Vo",
+    "Minh Tri Doan",
+    "Xuan Khoa Hoang Thai",
+    "Thu Nguyen"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-03T14:02:56+00:00",
+   "url": "https://arxiv.org/abs/2612.05739",
+   "pdf": "https://arxiv.org/pdf/2612.05739",
+   "score": 0.7572,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6587,
+    "meters": 0.6452,
+    "methods": 0.7572
+   }
+  },
+  {
+   "id": "2612.05444",
+   "version": 1,
+   "title": "Robust Inference Under Generalized Linear Models with Missing Gaussian Mixture Covariates: Application to Logistic Regression",
+   "abstract": "This paper explores inference techniques within the framework of generalized linear models, where covariates are subject to missing data and outliers and are modeled as a Gaussian mixture. The study extends traditional methodologies for handling missing data by incorporating the structure of Gaussian mixture covariates. Specifically, we propose a robust stochastic Expectation-Maximization algorithm tailored for logistic regression (SEM-GMM), which enhances the model's resilience to both missing values and outliers. Through extensive simulations, we assess the performance of our approach in the logistic-regression setting across various missing data scenarios and model specifications. The derivations are presented for a generic canonical-link GLM, and the algorithm extends to other canonical links with a straightforward IRLS update of the regression coefficients. The results demonstrate the robustness and effectiveness of our approach in estimating model parameters and producing accurate statistical inferences. Throughout the paper, the missing-data mechanism is assumed ignorable, i.e., MCAR or MAR; the MNAR setting, which would require an explicit model of the missingness process, is left for future work.",
+   "authors": [
+    "Mohamed Cherifi",
+    "Mohammed Nabil El Korso",
+    "Ammar Mesloub",
+    "Laurent Ferro-Famil"
+   ],
+   "primary": "stat.ME",
+   "categories": [
+    "stat.ME",
+    "eess.SP"
+   ],
+   "published": "2026-12-03T10:43:52+00:00",
+   "url": "https://arxiv.org/abs/2612.05444",
+   "pdf": "https://arxiv.org/pdf/2612.05444",
+   "score": 0.7194,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6042,
+    "meters": 0.6113,
+    "methods": 0.7194
+   }
+  },
+  {
+   "id": "2611.35910",
+   "version": 3,
+   "title": "ClockRace: Temporal Graph Prediction from Addressed Time-Referenced Records",
+   "abstract": "Temporal graph benchmarks reward models that keep the right evidence about who interacted with whom, and when. We present ClockRace, a family of temporal graph predictors whose state is a set of sparse records addressed by the entities, pairs and relations that later queries name. Each record holds a few numerical history values and a time reference. An interaction updates only the records it addresses, and a query brings the records of its source and its candidates to the query time. Candidate-specific causes read these records, a small learned map turns each read into a hazard, and the prediction is the race among the candidates: the probability that a candidate's clock fires first, a softmax over log-hazards. On link, heterogeneous and knowledge-graph tasks, training draws each race's competitors from the training data by the rule the benchmark uses to sample its negatives. On 14 datasets of TGB and TGB 2.0, covering node affinity, link prediction, and heterogeneous and knowledge-graph forecasting, the mean test score over five seeds exceeds the best posted test score on each of these leaderboards, as read on 24 November 2026, and every seed exceeds it. Compared with the strongest published results outside the leaderboards that use the same information, ClockRace leads on 7 of the 14 datasets with every seed, by +0.0017 MRR on tgbl-flight-v2 to +0.086 MRR on thgl-forum, and on tgbn-reddit and tgbn-token under a leakage-free protocol; it trails on thgl-myket, tkgl-polecat and, under TGB's official loop, on reddit and token, and is level on tgbl-review-v2; on tgbl-wiki-v2 and tgbl-coin-v2, where higher published scores come from test paths that read events of the batch being predicted, the comparisons are not resolved. The models use no per-node embeddings, train 2,039 to 81,178 parameters, and run on one CPU thread per seed, or one GPU for the 1.2-million-entity tkgl-wikidata.",
+   "authors": [
+    "Tero Keski-Valkama"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.SI"
+   ],
+   "published": "2026-11-26T11:01:17+00:00",
+   "url": "https://arxiv.org/abs/2611.35910",
+   "pdf": "https://arxiv.org/pdf/2611.35910",
+   "score": 0.7036,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6082,
+    "meters": 0.6457,
+    "methods": 0.7036
+   }
+  },
+  {
+   "id": "2612.04903",
+   "version": 1,
+   "title": "Gaussian process forecasting of fiscal revenue: probabilistic forecasts from short annual series",
+   "abstract": "Budget offices forecast fiscal revenue from short annual series and many collinear candidate predictors. Gaussian process (GP) regression suits this setting: it learns a flexible relation between revenue growth and economic indicators from few observations and returns a full predictive distribution. We give, to our knowledge, the first out-of-sample evaluation of GP regression for fiscal revenue. A GP that learns the level of growth from a short window carries past growth forward, so we anchor it on a robust univariate forecast: the theta forecast is the prior mean, and a GP on lagged indicators selected inside each training window models the deviation from it. Fully Bayesian inference with Student-t noise guards against overconfidence and outliers, and a conformal layer pooled across revenue series calibrates the intervals. With its specification fixed on a development period, the anchored GP is the most accurate covariate-based forecaster and statistically indistinguishable from the strongest benchmark, the theta method. Its predictive distributions are far better calibrated than those of a conventional GP. In simulation it is the most accurate forecaster when the indicators carry signal and stays close to the best benchmark when they do not.",
+   "authors": [
+    "Jia Cai"
+   ],
+   "primary": "stat.AP",
+   "categories": [
+    "stat.AP",
+    "cs.LG"
+   ],
+   "published": "2026-12-03T03:25:23+00:00",
+   "url": "https://arxiv.org/abs/2612.04903",
+   "pdf": "https://arxiv.org/pdf/2612.04903",
+   "score": 0.7,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5964,
+    "meters": 0.6295,
+    "methods": 0.7
+   }
+  },
+  {
+   "id": "2612.05032",
+   "version": 1,
+   "title": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
+   "abstract": "Foundation models are typically trained as generalists, optimised for average predictive performance across broad and heterogeneous tasks. Motivated by the classical James-Stein phenomenon, we develop a theory that explains why such models can remain suboptimal on specific domains despite strong aggregate performance. We interpret pretraining as empirical Bayes-risk minimisation under a corpus-induced task prior, and define the \\emph{price of generality} as the excess risk incurred on a target domain when using a rule optimised for a broader population. While the argument applies broadly to foundation models, it has practical relevance mostly for cases with a limited amount of information in the prompt. Consequently, we study yearly forecasting as a concrete application of this theory. Yearly series are practically important but systematically underrepresented in existing pretraining corpora, and their short histories make predictions more sensitive to prior misspecification. Following our developed theory, we introduce GRAIN, a specialist prior-data fitted network trained on simulations from a posterior-informed prior estimated from real yearly series. On the yearly subset of the GIFT-Eval, GRAIN outperforms generalist foundation models and statistical baselines without data leakage, supporting the benefit of aligning the training prior with the target task population.",
+   "authors": [
+    "Xueying Long",
+    "Che-Yu Wu",
+    "Angus Dempster",
+    "Daniel F. Schmidt",
+    "Christoph Bergmeir"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-03T05:38:56+00:00",
+   "url": "https://arxiv.org/abs/2612.05032",
+   "pdf": "https://arxiv.org/pdf/2612.05032",
+   "score": 0.6998,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5729,
+    "meters": 0.6321,
+    "methods": 0.6998
+   }
+  },
+  {
+   "id": "2612.05767",
+   "version": 1,
+   "title": "Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S",
+   "abstract": "Subseasonal-to-seasonal (S2S) forecasts two to six weeks ahead support agriculture, energy and disaster management; however, both operational dynamical ensembles and compact data-driven models have struggled to provide skillful forecasts at week 3 and beyond. Here we develop Rescene-S2S, a multi-clock generative model that combines a slow clock, which generates week means in the latent space of a geophysical autoencoder, with two fast clocks that step the full 1.5 deg atmospheric state on the grid, to predict the week-3 to week-6 mean anomalies of the global atmosphere. Rescene-S2S is significantly better than the ensemble mean of the 50-member extended-range ensemble of the European Centre for Medium-Range Weather Forecasts (ECMWF) in all 48 global comparisons of root-mean-square error and anomaly correlation for six variables on the 91 issue dates of 2022, and it raises the week-3 anomaly correlation of 2-m temperature from 0.548 to 0.687. It also has a lower root-mean-square error than the machine-learning model FuXi-S2S for every variable and lead, and its 64-member ensemble has higher decile-event Brier skill than both ensembles for every variable verified at every lead. We further perform oracle, ablation and initial-information denial experiments, which show that week-3 skill is inherited from the synoptic evolution of week 2 and that the spatial pattern of weeks 5-6 comes from the tropical atmosphere and sea surface temperature. This study highlights Rescene-S2S as an accurate and efficient tool for subseasonal prediction, trained on 40 years of reanalysis with two to three graphics processing units.",
+   "authors": [
+    "Minjong Cheon"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "physics.ao-ph"
+   ],
+   "published": "2026-12-03T14:12:56+00:00",
+   "url": "https://arxiv.org/abs/2612.05767",
+   "pdf": "https://arxiv.org/pdf/2612.05767",
+   "score": 0.6958,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6278,
+    "meters": 0.6682,
+    "methods": 0.6958
+   }
+  },
+  {
+   "id": "2612.05331",
+   "version": 1,
+   "title": "STAR: Sensing Transport Across Regions for Robotic Gas Source Localization",
+   "abstract": "Locating gas leaks is important for industrial safety and emergency response. Recirculating airflow around obstacles can carry gas away from a leak, so robots may repeatedly encounter high concentrations as they move farther from the source. We present Sensing Transport Across Regions (STAR), a hierarchical multi-robot method that uses paired gas concentration and wind measurements to evaluate gas transport rather than concentration alone. STAR proposes candidate regions from an initial survey, compares gas inflow and outflow across their boundaries to identify a source-containing region, and localizes the source within it. We evaluate STAR in simulations with different obstacle layouts and gas dispersion models. In the baseline comparison, STAR achieves a lower mean localization error than PMFS. In real-world experiments, a team of physical robots consistently selects a region containing the carbon dioxide source and estimates its position using onboard measurements. These experiments demonstrate the practical effectiveness of STAR for gas source localization.",
+   "authors": [
+    "Mengsheng Wang",
+    "Quanqi Zheng",
+    "Lei Chen"
+   ],
+   "primary": "cs.RO",
+   "categories": [
+    "cs.RO",
+    "eess.SY"
+   ],
+   "published": "2026-12-03T09:26:03+00:00",
+   "url": "https://arxiv.org/abs/2612.05331",
+   "pdf": "https://arxiv.org/pdf/2612.05331",
+   "score": 0.6914,
+   "interest": "water",
+   "scores": {
+    "water": 0.6914,
+    "meters": 0.638,
+    "methods": 0.5942
+   }
+  },
+  {
+   "id": "2612.05593",
+   "version": 1,
+   "title": "PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI",
+   "abstract": "Agentic Artificial Intelligence (AI) has shifted from text generators to autonomous systems that can run unsupervised; calling external tools to retrieve information and executing tasks to achieve user-defined goals. While bringing unprecedented automation, they also introduce new security risks. Current defence approaches are insufficient against tool poisoning in the agent's planning phase, which derives a tool/task execution plan: Simple filters (e.g., regular expressions) miss context, agent isolation patterns trust metadata during plan creation, and attack detection methods need access to model weights. To improve the detection of tool poisoning attacks, this work introduces the first contextual anomaly detection approach for agentic AI planning by building on the Plan-then-Execute (Plan-and-Act) pattern, which separates task planning from its step-by-step execution. We first operationalise user intent using sentence embeddings and k-NN clustering, allowing the contextualisation of user prompts and execution plans. We then evaluate multiple features to quantify tool-name semantics, tool relevance, coherence, and tool frequency in agentic planning. We create a dataset of tool plans with anomalies by building on existing benchmarks and grafting attacks based on the MITRE ATLAS framework. After testing multiple candidate detectors, our selected approach achieves 91.7% True Positive Rate (TPR) at 5.1% False Positive Rate (FPR) with robust generalisation even to new prompts. This shows its viability for detecting tool poisoning in an Agentic AI environment and introduces an architecture that can serve as a foundation for more secure agentic systems.",
+   "authors": [
+    "Max de Leeuw",
+    "Cristoffer Leite",
+    "Indika Kumara"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-03T12:39:43+00:00",
+   "url": "https://arxiv.org/abs/2612.05593",
+   "pdf": "https://arxiv.org/pdf/2612.05593",
+   "score": 0.6608,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6483,
+    "meters": 0.5928,
+    "methods": 0.6608
+   }
+  },
+  {
+   "id": "2612.05281",
+   "version": 1,
+   "title": "Gaia Data Release 4: MACCHININOS: MAchine-learning Cascade Classification via HIerarchical Nested INference On variable Stars",
+   "abstract": "Machine learning is increasingly used to handle the large volumes of variable sources observed by Gaia. The forthcoming Gaia Data Release 4 (DR4), spanning 66 months of observations, will allow the Specific Object Study (SOS) Cep&RRL pipeline to confirm the classification and derive precise pulsation parameters for hundreds of thousands of RR Lyrae (RRL) stars. To optimise the validation of Gaia DR4 RRL candidates, we developed MACCHININOS, an automated classification framework supporting the pipeline. It is a hierarchical Funnel Architecture chaining an unsupervised Autoencoder gate, a permissive Balanced Random Forest Gatekeeper, an in-context-learning Specialist (TabPFN) and an XGBoost Generalist, with an explicit rejection-fallback path for ambiguous candidates. We tested it on a sub-sample of Gaia DR4 sources with two variants using 17 and 13 tabular descriptors, the latter excluding third-order Fourier parameters, undetermined for poorly sampled sources; both were trained on ~188,000 verified RRLs and 11,939 catalogued contaminants. The cascade reaches a precision and a recall of 0.94 on the rare sub-types in both variants, halving the rare-class losses of four flat classifiers trained on the same data, each at its optimal threshold. The anomaly gate rejects ~91% of the contaminants while retaining ~95% of the genuine RRLs, and overall contaminant rejection exceeds 99.8%. Of the resulting candidates, 29,828 survive the Period-Wesenheit validation: 21,987 have a literature counterpart and 7,841 are potential new discoveries, while 16,215 were present in the DR3 general classifier tables but absent from the DR3 vari_rrlyrae catalogue. MACCHININOS thus provides a homogeneous, reproducible validation layer for the SOS Cep&RRL analysis, focusing human effort on genuinely ambiguous objects, and is transferable to future releases and wide-field surveys such as LSST.",
+   "authors": [
+    "Lorenzo Monti",
+    "Alessia Garofalo",
+    "Gisella Clementini",
+    "Tatiana Murvaveva",
+    "Roberto Molinaro"
+   ],
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.IM",
+    "cs.AI"
+   ],
+   "published": "2026-12-03T09:01:29+00:00",
+   "url": "https://arxiv.org/abs/2612.05281",
+   "pdf": "https://arxiv.org/pdf/2612.05281",
+   "score": 0.6455,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6033,
+    "meters": 0.5905,
+    "methods": 0.6455
+   }
+  },
+  {
+   "id": "2612.05334",
+   "version": 1,
+   "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
+   "abstract": "Electroencephalography (EEG) brain-age models fit chronological age regressions on reference cohorts and evaluate the residual brain-age gap (BAG) as a clinical marker. Whether lower chronological age error improves clinical discrimination remains unresolved, and patient cohorts frequently exhibit negative BAGs. We examined how separating aperiodic 1/f background activity (including spectral knee frequency) from periodic oscillatory peaks affects age prediction and case-control discrimination across 3,812 participants from TUAB (N=2,314), TDBRAIN V3.1 (N=1,299), and LEMON (N=199). On TUAB, four converged raw-waveform deep networks achieved the lowest normal-test mean absolute error (MAE, 7.92 to 8.83 yr) alongside near-chance clinical discrimination (negative-BAG ROC AUC, 0.461 to 0.563). Conversely, parameterized spectral models preserved within-cohort discrimination (combined random forest AUC 0.727; aperiodic knee Ridge five-fold cross-validation AUC 0.747; knee frequency alone without explicit missingness indicators, 0.715), with comparable discrimination from direct age-residualized aperiodic parameters. Trajectory analysis and controlled 1/f whitening supported training-dependent attenuation of early-epoch aperiodic alignment in raw deep models. Locally fitted TDBRAIN models replicated transdiagnostic aperiodic discrimination (sex- and age-matched within 5 yr, AUC 0.712 to 0.780), whereas evaluated zero-shot TUAB-to-TDBRAIN spectral models showed near-chance clinical discrimination (0.473 to 0.535) despite LEMON healthy young-versus-older discrimination (0.907). Normal-only anomaly detection (0.798) achieved a higher AUC than scalar BAG. These findings support evaluating chronological age accuracy and clinical discrimination as distinct objectives in EEG normative modeling.",
+   "authors": [
+    "Jasmeet Singh Bindra",
+    "Siddharth Panwar"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP",
+    "cs.LG",
+    "q-bio.NC"
+   ],
+   "published": "2026-12-03T09:30:36+00:00",
+   "url": "https://arxiv.org/abs/2612.05334",
+   "pdf": "https://arxiv.org/pdf/2612.05334",
+   "score": 0.6445,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5305,
+    "meters": 0.5872,
+    "methods": 0.6445
+   }
+  },
+  {
+   "id": "2612.05070",
+   "version": 1,
+   "title": "System Prompt Extraction against Vision-Language Models",
+   "abstract": "System prompts are a foundational component of deployed vision-language large models (VLLMs), enabling service providers to shape model behavior, enforce usage policies, and embed proprietary business logic through confidential instructions prepended to user inputs at inference time. As these instructions frequently encode competitive advantages and sensitive operational details, they are treated as protected assets by deploying organizations. Prior work has demonstrated that system prompts are susceptible to extraction attacks, wherein adversaries construct malicious queries to coerce a model into disclosing its hidden context. However, existing attacks operate exclusively in the textual modality, leaving the visual channel entirely unexplored as an attack vector. This is a significant oversight: visual tokens are projected into the text embedding space, making the image a co-equal input to the decoder that processes the system prompt, and an attack surface that text-only defenses miss. In this paper, we present the first system prompt extraction attack against VLLMs that operates entirely through the image modality. We introduce DISPEL, a DIffusion-guided System Prompt Extraction via reinforcement Learning that formulates adversarial image generation as a learned policy problem and fine-tunes a pretrained diffusion model with LoRA, encoding the adversarial signal in image semantics rather than an additive perturbation, so that generated images reliably elicit system prompt leakage while resisting purification-based defenses. Extensive evaluation across multiple VLLMs and datasets demonstrates that DISPEL successfully extracts hidden system prompts and significantly outperforms state-of-the-art text-based baselines on exact-match metrics, exposing a critical and previously uncharacterized attack surface in deployed multi-modal systems.",
+   "authors": [
+    "Khanh Nguyen",
+    "Raouf Kerkouche",
+    "Mario Fritz",
+    "Dimosthenis Karatzas"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CR"
+   ],
+   "published": "2026-12-03T06:18:07+00:00",
+   "url": "https://arxiv.org/abs/2612.05070",
+   "pdf": "https://arxiv.org/pdf/2612.05070",
+   "score": 0.6329,
+   "interest": "water",
+   "scores": {
+    "water": 0.6329,
+    "meters": 0.5879,
+    "methods": 0.6047
+   }
+  },
+  {
+   "id": "2612.05144",
+   "version": 1,
+   "title": "Rank as a memory dial: structure and limits of low-rank echo state networks",
+   "abstract": "We study echo state networks whose recurrent matrix is a fixed random matrix of rank $r$ much smaller than the number of neurons $N$, $W=UV^\\top$, with only the linear readout trained. The $r$-dimensional latent state $z=V^\\top x$ obeys a closed recursion, as is known for low-rank recurrent networks; we work out what this implies for reservoir computing. The echo state property of the reservoir is equivalent to that of the latent recursion. For every trajectory, $N-r$ conditional Lyapunov exponents equal $\\log(1-a)$, where $a$ is the leak rate, and the remaining ones are those of the latent recursion. In closed loop the network is an autonomous map of dimension at most $r+d$, with $d$ the output dimension, so the signals it generates have delay-reconstruction dimension at most $r+d$ for any $N$. The linear memory capacity is at most $r+d_{\\mathrm{in}}$. In a benchmark on eight tasks, with hyperparameters selected on validation data and performance measured on thirty fresh seeds, low rank has lower one-step error than full-rank reservoirs on two tasks, higher on three, and is indistinguishable on the rest. The wins occur where the task needs no memory: a network without recurrence performs as well or better there, and fails on the tasks where low rank loses. With scalar observation of the Lorenz and Rössler flows, free-running networks below the rank required by the dimension bound collapse to fixed points or periodic orbits. On memory tasks, delay-line models without recurrence outperform every reservoir we tested. The rank therefore acts as a control of memory, not as a general improvement.",
+   "authors": [
+    "Jongha Jeon",
+    "Jinhyung Kim"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.NE"
+   ],
+   "published": "2026-12-03T07:23:20+00:00",
+   "url": "https://arxiv.org/abs/2612.05144",
+   "pdf": "https://arxiv.org/pdf/2612.05144",
+   "score": 0.6294,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6274,
+    "meters": 0.5868,
+    "methods": 0.6294
+   }
+  },
+  {
+   "id": "2612.06134",
+   "version": 1,
+   "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+   "abstract": "Autonomous vulnerability discovery agents powered by large language models (LLMs) hold promise for auditing production codebases, yet enabling them to recursively self-improve (RSI) from their own execution trajectories faces three obstacles: (i) historical benchmark contamination that leaks ground-truth labels or inverts pre/post-fix polarity; (ii) a post-fix specificity collapse, where end-to-end agents achieve high pre-fix recall (74.84%-76.96%) but near-random post-fix specificity (39.22%-43.12%); and (iii) high-variance stochastic optimization, where a 14%-15% per-sample trajectory flip rate causes naive reflective evolution to overfit validation noise or trade recall for specificity. We introduce StageGate-RSI, a framework for evaluating and recursively self-improving such agents. First, we construct two zero-leakage paired benchmarks (PairVuln-Multi, 203 commit pairs; PairVuln-Single, 1,241 commit pairs) via a five-stage automated curation pipeline. Second, we decouple Stage-1 hypothesis generation from Stage-2 agentic verification using Teacher-Forced Hypothesis Cards. Third, we design a seven-slot RSI outer loop featuring four-quadrant contrastive pair reflection and a pre-registered multi-gate statistical defense protocol. Stage-decoupled attribution reveals that 56.9% of end-to-end post-fix false positives on PairVuln-Single stem from Stage-1 post-fix topic shift; pre-fix hypothesis forcing lifts post-fix specificity by 32.36 percentage points to 75.48% and paired accuracy by 14.25 points to 73.23%. Under location-only cards, about 70% of Stage-2 post-fix false alarms pivot to unrelated secondary code smells. Finally, our gated RSI outer loop neutralizes the Winner's Curse and threshold shifts, achieving a confirmed 2.26 percentage point search gain and a 1.83 point held-out validation gain (6.67 points specificity) via section-bounded base rubric evolution.",
+   "authors": [
+    "Jingyang Lu",
+    "Jingwei Zhang",
+    "Jialin Yu",
+    "Ting Liu",
+    "Huang Xia",
+    "Ke Huang",
+    "Paul Zhou",
+    "Shawn Yang",
+    "Yang Chen",
+    "Huayi Li",
+    "Yulong Zhang",
+    "Zhixian Yan"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-03T17:36:07+00:00",
+   "url": "https://arxiv.org/abs/2612.06134",
+   "pdf": "https://arxiv.org/pdf/2612.06134",
+   "score": 0.6189,
+   "interest": "water",
+   "scores": {
+    "water": 0.6189,
+    "meters": 0.5586,
+    "methods": 0.6185
+   }
+  },
+  {
+   "id": "2612.05275",
+   "version": 1,
+   "title": "Continual Concept Erasure and Restoration of Diffusion Models",
+   "abstract": "As text-to-image generative models are deployed at scale, ensuring they cannot produce restricted, harmful, or legally protected content has become a critical safety requirement. Most concept-erasing techniques implicitly assume a static set of forbidden concepts. In real-world deployments, however, restrictions evolve due to changing policies, licensing agreements, and safety requirements, making continual erasing a practical necessity. While a few recent works have explored sequential concept removal, no standardized protocol exists for comparing continual erasure methods under consistent concept sequences, prompt sets, and evaluation metrics, leaving it unclear which methods degrade gracefully over repeated erasures and which do not. Moreover, restoration, the selective re-enabling of a previously erased concept without undoing other erasures, has never been formally defined or evaluated, despite being essential for long-term model governance. To close both gaps, we (i) introduce CORE-Bench, a standardized benchmark for jointly evaluating continual concept erasure and restoration across multiple domains; (ii) formally define the restoration task and propose a general constrained counter-edit formulation that instantiates selective restoration for both training-based and closed-form erasers; and (iii) demonstrate, through systematic benchmarking, the clear advantage of attention-based closed-form editors for selective restoration with minimal leakage over training-based alternatives on open-source diffusion models.",
+   "authors": [
+    "Shrikrishna Lolla",
+    "Vemuluri Karthikeya",
+    "Korada Sri Vardhana",
+    "Soma Biswas"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CV",
+    "cs.LG"
+   ],
+   "published": "2026-12-03T08:57:13+00:00",
+   "url": "https://arxiv.org/abs/2612.05275",
+   "pdf": "https://arxiv.org/pdf/2612.05275",
+   "score": 0.6049,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5369,
+    "meters": 0.557,
+    "methods": 0.6049
+   }
+  },
+  {
+   "id": "2612.05609",
+   "version": 1,
+   "title": "SPHENE: Rethinking Oblivious ANN Indexes with Differential Privacy",
+   "abstract": "Outsourcing large, sensitive vector datasets to the cloud is a common deployment model for approximate nearest-neighbor (ANN) search. Encryption protects data contents, yet access patterns exposed during index operations can still leak information about the underlying records. To mitigate this leakage, oblivious ANN indexes have been developed. While full obliviousness (FO) enforces input-independent access traces, such protection often comes with substantial overhead. This motivates a relaxation that selectively releases index metadata to guide search toward promising candidates, which improves index efficiency under formal privacy guarantees. We present SPHENE, an ANN index for server-side trusted execution environments (TEEs) that combines differentially private (DP) metadata releases with oblivious record processing, provably achieving differential obliviousness (DO) over TEE-internal and external access patterns. The static inverted-file index uses DPLloyd-based hierarchical partitioning, with DP centroids guiding search over padded posting lists and DP capacities setting scan lengths. Under a fixed lifetime privacy budget, dynamic SPHENE controls noise inflation and expected padding by buffering incoming vectors, reusing geometry between sparse reconstructions, and continually releasing capacities via an adapted Binary Mechanism. On Intel SGX, SPHENE achieves average search speedups of 94.9$\\times$ (static) and 89.9$\\times$ (dynamic) over the FO baseline, with amortized write costs reduced by at least three orders of magnitude.",
+   "authors": [
+    "Xiaoyu Han",
+    "Ke Yi"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.DB"
+   ],
+   "published": "2026-12-03T12:51:14+00:00",
+   "url": "https://arxiv.org/abs/2612.05609",
+   "pdf": "https://arxiv.org/pdf/2612.05609",
+   "score": 0.6009,
+   "interest": "water",
+   "scores": {
+    "water": 0.6009,
+    "meters": 0.5774,
+    "methods": 0.589
+   }
+  },
+  {
+   "id": "2612.06157",
+   "version": 1,
+   "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+   "abstract": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their interactive safety world model. Focusing on oncology, we introduce MedLean, a two-stage Lean 4 framework comprising an offline compiler and Z3 full-space auditor (MedLean-Compiler) over four NCCN and CSCO guidelines (1,861 executable rules) and an online verification kernel proved across 23 machine-checked theorems (MedLean-Verifier). Static auditing uncovers 362 binary negative-default leaks alongside genuine published-guideline contradictions. Across 428 multi-cancer cases with DeepSeek-V4.1-Flash and GPT-6.2-Astra, MedLean drives high-risk releases to 0% and lifts whole-plan certification to 98.4% and 100%. Binary rule engines actively degrade mandatory-duty completion below unverified LLMs, and safety-first models achieve full base certification partly through conservative omission unless paired with consultation-target accountability.",
+   "authors": [
+    "Zhihao Tang",
+    "Chao Li",
+    "Jun Zhao"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-03T17:44:48+00:00",
+   "url": "https://arxiv.org/abs/2612.06157",
+   "pdf": "https://arxiv.org/pdf/2612.06157",
+   "score": 0.5921,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5809,
+    "meters": 0.557,
+    "methods": 0.5921
+   }
+  }
+ ]
+}

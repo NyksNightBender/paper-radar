@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 3 December 2026** (13 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 4 December 2026** (19 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.83 | [CoMambaAD: Expanded Convolutional State Space Duality for Multiscale Time Series Anomaly Detection](https://arxiv.org/abs/2612.03532) | Time-series anomaly detection |
-| 0.75 | [Automated Machine Learning for Time-Series Early Warning Systems: Separating Signal from Mirage Alarms](https://arxiv.org/abs/2612.02739) | Time-series anomaly detection |
-| 0.74 | [PRESS-AD: PCA Residuals for Encoder Supervision and Scoring in Few-Shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.03160) | Time-series anomaly detection |
-| 0.73 | [Detectability Analysis in Linear Gaussian Systems using Finite Memory Detectors](https://arxiv.org/abs/2612.03600) | Water networks |
-| 0.72 | [Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU](https://arxiv.org/abs/2612.04258) | Time-series anomaly detection |
+| 0.82 | [PVBoost: Posterior-Calibrated Variance Boosting for Time-Series Anomaly Detection](https://arxiv.org/abs/2612.04721) | Time-series anomaly detection |
+| 0.79 | [DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2612.05681) | Time-series anomaly detection |
+| 0.78 | [LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors](https://arxiv.org/abs/2612.05082) | Time-series anomaly detection |
+| 0.76 | [Beyond the Decision Boundary: Explaining Anomaly Detectors through Counterfactuals](https://arxiv.org/abs/2612.05739) | Time-series anomaly detection |
+| 0.72 | [Robust Inference Under Generalized Linear Models with Missing Gaussian Mixture Covariates: Application to Logistic Regression](https://arxiv.org/abs/2612.05444) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
