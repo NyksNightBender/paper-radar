@@ -1,0 +1,314 @@
+{
+ "week": "2026-W49",
+ "start": "2026-11-30",
+ "end": "2026-12-04",
+ "days": [
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04"
+ ],
+ "generated_at": "2026-12-05T01:47:45+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 116,
+ "papers": [
+  {
+   "id": "2612.02260",
+   "version": 1,
+   "title": "Smart-Meter Anomaly Detection Under Domain Shift: Ranking Quality Versus Alarm Burden",
+   "abstract": "Smart-meter anomaly screening is useful only when better score rankings translate into a manageable alarm burden on unseen assets. We test whether compact historical-neighborhood similarities and trailing Haar contrasts improve causal (past-only) current-hour screening under building, calendar, and measurement-domain shifts. The study holds the learner, training examples, and threshold rules fixed across feature ablations. It uses 191 commercial-building meters and a separately trained evaluation on 54 appliance channels in six homes with manual annotations. On the commercial-building data, combined features raise mean average precision from 0.6071 to 0.6301 (3.8 percent), while the harmonic mean of precision and recall (F1 score), averaged across partitions, changes only from 0.6271 to 0.6275. At thresholds transferred from validation-normal scores, recall rises from 0.5599 to 0.6067, but false-positive readings increase from 0.1163 to 0.1681 per meter-day. On the independent appliance data, mean average precision rises from 0.0279 to 0.0337 across four homes containing test anomalies, with gains in only two; an Isolation Forest reaches 0.0418. Equal-review-budget and target-history diagnostics expose further reversals. Ranking quality, threshold calibration, and alarm burden must therefore be evaluated separately under shift. To support reproducibility, a permanent, versioned release of the code, configurations, and evaluation scripts will be made publicly available upon acceptance.",
+   "authors": [
+    "Fahimeh Orvati Nia"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-01T17:25:41+00:00",
+   "url": "https://arxiv.org/abs/2612.02260",
+   "pdf": "https://arxiv.org/pdf/2612.02260",
+   "score": 0.8326,
+   "interest": "meters",
+   "scores": {
+    "water": 0.7667,
+    "meters": 0.8326,
+    "methods": 0.7748
+   },
+   "date": "2026-12-02"
+  },
+  {
+   "id": "2612.03532",
+   "version": 1,
+   "title": "CoMambaAD: Expanded Convolutional State Space Duality for Multiscale Time Series Anomaly Detection",
+   "abstract": "Unsupervised time series anomaly detection (TSAD) requires jointly modeling long-range temporal dependencies and fine-grained temporal-feature interactions. Existing state-space and convolutional hybrids typically extract global and local patterns independently or in parallel, leaving local features insufficiently informed by global context. We propose CoMambaAD, a reconstruction-based encoder-decoder that performs progressive global-to-local refinement. Its Multiscale Temporal-Feature Fusion module first contextualizes the sequence using State Space Duality (SSD) and then applies Expanded Convolution (ExConv) to refine multiscale temporal-feature neighborhoods through lightweight multi-branch convolutions. An Anomaly-Enhanced Compression-Reconstruction module further enforces reconstruction through a compact latent bottleneck without an encoder-decoder skip bypass, encouraging the model to retain recurring normal structure so that poorly represented deviations tend to produce larger residuals. We characterize the sequential dependency, derive the parameter and multiply-accumulate costs of Ex-Conv, and analyze the local rank constraint induced by the bottleneck. Against 27 baselines on six univariate and multivariate datasets, CoMambaAD obtains macro-averages of 72.0%, 91.0%, and 72.0% in Best RPA-F1, VUS-ROC, and VUS-PR, respectively, ranking first in Best RPA-F1 and VUS-PR and second in VUS-ROC among methods with complete results.",
+   "authors": [
+    "Rui Wang",
+    "Zexin Wu",
+    "Xudong Mou",
+    "Tiejun Wang",
+    "Yilong Yang",
+    "Shiru Chen",
+    "Tianyu Wo",
+    "Hao Peng",
+    "Xudong Liu",
+    "Renyu Yang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-02T09:53:39+00:00",
+   "url": "https://arxiv.org/abs/2612.03532",
+   "pdf": "https://arxiv.org/pdf/2612.03532",
+   "score": 0.8279,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7064,
+    "meters": 0.7047,
+    "methods": 0.8279
+   },
+   "date": "2026-12-03"
+  },
+  {
+   "id": "2611.35009",
+   "version": 1,
+   "title": "Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection",
+   "abstract": "Time-series anomaly detection is increasingly evaluated under event- and range-aware protocols, yet most detectors---from classical statistical methods to deep models and recent time-series foundation models (TSFMs)---still share a common failure mode: their anomaly scores are often miscalibrated, sensitive to shifts (e.g., missingness, regime changes), and provide little actionable explanation. As a result, detected peaks may not align with true onsets, long events fragment into spikes, and operators lack root-cause cues. We introduce \\textbf{Reasoning-Augmented Anomaly Scoring} (\\textsc{RAAS}), a lightweight plug-in layer that \\emph{calibrates} the output of any base detector via structured reasoning. \\textsc{RAAS} extracts compact evidence signals (change-points, derivative spikes, variance/slope jumps, spectral drift), generates a small set of mechanistic hypotheses (shift, spike, variance burst, trend change, seasonal drift, missingness burst), and uses a compact LLM-based reranker to score hypothesis--evidence consistency. The top hypotheses induce an interpretable reasoning score curve which is fused with the base score, yielding event-consistent alarms and explicit explanations (type, onset, root variables, evidence IDs). On \\textsc{TSB-AD} in both multivariate and univariate settings, \\textsc{RAAS} improves VUS-PR across diverse detector families, including zero-shot TSFMs, with an average gain of \\textbf{+31.9\\%} in multivariate VUS-PR (0.177$\\rightarrow$0.234) while adding minimal overhead. These results indicate that \\textbf{structured reasoning is a missing layer between raw anomaly scores and robust, explainable anomaly decisions.",
+   "authors": [
+    "Ashish Mishra",
+    "Tarun Kumar",
+    "Satish Kumar Mopur",
+    "Suparna Bhattacharya",
+    "Martin Foltin"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-11-20T08:59:27+00:00",
+   "url": "https://arxiv.org/abs/2611.35009",
+   "pdf": "https://arxiv.org/pdf/2611.35009",
+   "score": 0.8241,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6966,
+    "meters": 0.6936,
+    "methods": 0.8241
+   },
+   "date": "2026-11-30"
+  },
+  {
+   "id": "2612.04721",
+   "version": 1,
+   "title": "PVBoost: Posterior-Calibrated Variance Boosting for Time-Series Anomaly Detection",
+   "abstract": "Time-series anomaly detection (TSAD) is typically performed without supervision in two steps: scoring, which assigns each time step an anomaly score, and thresholding, which converts the scores into binary decisions. Prior work largely focuses on scoring and leaves thresholding to ad hoc heuristics, yet no threshold can recover an anomaly that the scores rank below normal fluctuations. This raises a key question: given anomaly scores from a black-box detector, how can we jointly refine the scores and select a decision threshold without labels? To address this question, we propose PVBoost, an unsupervised, model-agnostic framework that couples score refinement, i.e., correcting the scores of a fixed detector, with threshold selection. PVBoost formulates refinement as iterative boosting and uses the variance of weak-learner predictions across iterations as a label-free indicator of abnormality, since anomalies are intrinsically harder to model. Because noise also produces such variance, PVBoost weights it by each time step's anomaly posterior, the probability of belonging to the anomalous component of a Gaussian mixture fitted to the current scores. Refined scores in turn sharpen the posteriors, forming a posterior-variance feedback loop, and the final posteriors, checked by a test of whether flagged time steps form contiguous segments, determine the threshold. We perform an extensive evaluation using 16 statistical and neural detectors on an established TSAD benchmark comprising 530 time series across nine domains. Score refinement improves average threshold-independent VUS-PR by 6.9% and 15.6% over the original scores in the univariate and multivariate settings, respectively. Coupling refinement with threshold selection yields larger relative gains in average threshold-dependent F-score of 71.9% and 132.1%, respectively, over three-sigma thresholding of the original scores.",
+   "authors": [
+    "Qinghua Liu",
+    "John Paparrizos"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-02T22:58:41+00:00",
+   "url": "https://arxiv.org/abs/2612.04721",
+   "pdf": "https://arxiv.org/pdf/2612.04721",
+   "score": 0.8238,
+   "interest": "methods",
+   "scores": {
+    "water": 0.679,
+    "meters": 0.6972,
+    "methods": 0.8238
+   },
+   "date": "2026-12-04"
+  },
+  {
+   "id": "2612.05681",
+   "version": 1,
+   "title": "DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection",
+   "abstract": "Multivariate time series anomaly detection (MTSAD) is essential for the reliable monitoring of complex systems. Although diffusion models have shown strong potential in modeling complex temporal patterns, existing diffusion-based methods still derive anomaly scores mainly from final or aggregated reconstruction and imputation errors. Such endpoint-oriented criteria compress the diffusion process into output discrepancies and may overlook discriminative response evolution across intermediate states. To address this limitation, we propose DREP, a Diffusion Response and Evolution Profiling framework for MTSAD. DREP uses DDIM inversion to construct deterministic trajectories from data to noise and retains predicted noise responses from multiple diffusion states. It further introduces timestamp-preserving Trajectory Response Profiles and Trajectory Evolution Profiles to characterize response patterns across diffusion states and changes between adjacent states, thereby preserving temporally localized trajectory evidence. The resulting representations are modeled against normal diffusion behavior to produce anomaly scores. Extensive experiments on five real-world datasets show that DREP achieves the best average F1 performance among the compared methods, demonstrating the effectiveness of diffusion-state evolution as anomaly evidence for MTSAD.",
+   "authors": [
+    "Xu Su",
+    "Tao Jin",
+    "Guohao Wang",
+    "Zhengwei Gu",
+    "Shanqing Yu",
+    "Qi Xuan",
+    "Songtao Peng"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-03T13:33:53+00:00",
+   "url": "https://arxiv.org/abs/2612.05681",
+   "pdf": "https://arxiv.org/pdf/2612.05681",
+   "score": 0.7913,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6924,
+    "meters": 0.6794,
+    "methods": 0.7913
+   },
+   "date": "2026-12-04"
+  },
+  {
+   "id": "2612.05082",
+   "version": 1,
+   "title": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors",
+   "abstract": "Large language models (LLMs) can adapt anomaly detection to heterogeneous time series, but recent LLM-based detectors keep the model in the scoring loop, coupling score production to repeated context construction and model inference. We introduce LLMDP-U, which uses an LLM as a detector compiler: from a statistical profile of a reference prefix and a numerical interface, it generates and validates a series-specific Python program that emits multiple continuous anomaly scores. The retained program then executes without further LLM calls, and a fixed label-free rank fusion produces the final score. Evaluated offline and transductively on TSB-AD-U Eval-350, Opus-compiled programs achieve 0.5498 Average VUS-PR, a +0.0500 gain over a no-LLM Canonical Program and the third-highest result on the leaderboard. Performance increases from Haiku to Sonnet to Opus under a shared protocol, while a matched-size exhaustive primitive bank does not reproduce the Opus gain. An audit of 1,194 programs reveals recurring profile-conditioned activity, persistence, and value-support mechanisms. Together, these results establish detector programming as a third design point between fixed numerical detectors and recurring foundation-model inference: adaptation is compiled into a persistent, inspectable artifact, while score execution remains numerical.",
+   "authors": [
+    "Ziqi Zhu",
+    "Guanghui Wang",
+    "Zhihao Lin",
+    "Hao Huang",
+    "Bing Zhu",
+    "Ziyuan Li",
+    "Yingli Liu",
+    "Zhendong Bei",
+    "Peiyang He"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "stat.ML"
+   ],
+   "published": "2026-12-03T06:34:50+00:00",
+   "url": "https://arxiv.org/abs/2612.05082",
+   "pdf": "https://arxiv.org/pdf/2612.05082",
+   "score": 0.777,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6636,
+    "meters": 0.6729,
+    "methods": 0.777
+   },
+   "date": "2026-12-04"
+  },
+  {
+   "id": "2611.41244",
+   "version": 1,
+   "title": "MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs",
+   "abstract": "Anomaly detection in temporal graphs is an important challenge with numerous applications. In recent years, a large number of methods for detecting edge, node, and graph-level anomalies have been developed. Yet, most methods target anomalies that manifest at individual timestamps, overlooking window-level anomalies: anomalies that may arise from an abnormal temporal ordering of graph snapshots. While some tensor-based methods have been proposed for detecting abnormal windows, existing solutions struggle with the sparsity of real-world temporal graphs and neglect the nodal attributes. To address these limitations, this work introduces MuTGN, a novel tensor-based autoencoder architecture for window anomaly detection in attributed temporal graphs. MuTGN leverages multilinear algebra to map entire windows of an attributed temporal graph into a compact latent core tensor from which both the evolving graph topology and time-varying node attributes can be reconstructed. Anomalies are then detected by training MuTGN on normal data and identifying windows with high reconstruction errors. In particular, MuTGN is (a) \\emph{temporally and structurally aware}: it can assess whether any segment of an attributed temporal graph is dynamically and/or topologically abnormal; (b) \\emph{aggregation-free}: it is designed to operate directly on highly sparse temporal graphs without requiring time aggregates to densify graph snapshots; (c) \\emph{efficient}: for a window containing $N$ nodes, $K$ timestamps, $M_A$ observed time-stamped edges, and $M_X$ observed time-node feature vectors, its inference time complexity is $\\mathcal{O}(K + N + M_A + M_X)$; and (d) \\emph{effective}: it significantly outperforms state-of-the-art alternatives in detecting a broad range of injected anomalies and successfully detects a real-world Internet outage.",
+   "authors": [
+    "Maryam Rahmani",
+    "Claire Guilloteau",
+    "Esteban Bautista"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.SI"
+   ],
+   "published": "2026-11-30T14:10:55+00:00",
+   "url": "https://arxiv.org/abs/2611.41244",
+   "pdf": "https://arxiv.org/pdf/2611.41244",
+   "score": 0.7763,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7148,
+    "meters": 0.6818,
+    "methods": 0.7763
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "id": "2612.01552",
+   "version": 1,
+   "title": "SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA",
+   "abstract": "Vision-Language Models (VLMs) show great potential for Industrial Anomaly Detection (IAD) but often overlook subtle high-frequency defects due to their semantic bias. Additionally, adapting them with only normal training images risks rank collapse of the low-rank adaptation subspace. To address these issues, we propose a unified framework termed SF-DST. First, we design Spatial-Frequency Dual-Stream Transformer, which explicitly captures intra-patch details via a parallel, patch-aligned discrete cosine transform branch. It incorporates Asymmetric Cross-Modal Modulation (ACMM), in which spatial semantics act as a context gate that selectively injects spectral residuals through a zero-initialized gate, substantially mitigating the texture blindness of VLM encoders. Second, Anomaly-Aware LoRA (A-LoRA) enforces orthogonal regularization on the adaptation subspace while optimizing a hypersphere-based objective. Spectral diagnostics confirm that A-LoRA keeps the adaptation subspace well-conditioned: it triples the effective rank of the weight update over vanilla LoRA, doubles that of the learned feature covariance, and better preserves the pre-trained representation. Experiments on MVTec-AD, VisA and MMAD show that A-LoRA outperforms five PEFT alternatives including DoRA under an identical backbone and objective, and that SF-DST is competitive with strong specialist detectors, achieving the best VisA image-level AUROC among protocol-matched methods, while additionally providing language-based defect understanding that vision-only detectors cannot offer.",
+   "authors": [
+    "Zhipeng Wang",
+    "Xiaofei Li",
+    "Dong Zhao",
+    "Yonghong Song"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-01T11:16:27+00:00",
+   "url": "https://arxiv.org/abs/2612.01552",
+   "pdf": "https://arxiv.org/pdf/2612.01552",
+   "score": 0.7657,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7094,
+    "meters": 0.6611,
+    "methods": 0.7657
+   },
+   "date": "2026-12-02"
+  },
+  {
+   "id": "2612.00456",
+   "version": 1,
+   "title": "Adaptive Data Profiling with ML-Based Quality Checks for ETL Pipeline Quality and Cost Optimization",
+   "abstract": "Extract, Transform, Load (ETL) pipelines guard data quality mostly with rule-based checks. These catch type, null, and range violations, but not values that are technically valid yet far from the historical norm. We study whether a lightweight, per-column machine-learning layer can flag such deviations at the point where data first enters the pipeline, following the shift-left principle. We build a complete ETL pipeline and add an adaptive profiler: for each configured column an Optuna search selects a classical PyOD detector and its hyperparameters, and the fitted model scores incoming batches. We evaluate on two seasonal domains, hourly weather across five cities and British electricity demand, using injected anomalies as ground truth, and we report three findings. First, detection quality depends strongly on the column: columns with tight, predictable distributions (surface pressure, soil moisture) are detected reliably (F2 above 0.9), while skewed or noisy columns (precipitation, temperature in variable climates) are not. Second, an empirical cost model predicts per-column training time from data size, column count, and search budget, and matches measured times within a few percent, so overhead is predictable before deployment. Third, under identical selection and optimisation procedures, the classical methods outperform deep anomaly detection methods on both accuracy and cost on these low-dimensional columns. The approach is well suited to columns with stable, predictable distributions and less effective on noisy or irregular ones. We release the code, data and experiment scripts, so that the system can be deployed and the analysis reproduced and extended.",
+   "authors": [
+    "Koorosh Komeili Zadeh",
+    "Joost Visser",
+    "Jan N. van Rijn"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-11-30T22:19:07+00:00",
+   "url": "https://arxiv.org/abs/2612.00456",
+   "pdf": "https://arxiv.org/pdf/2612.00456",
+   "score": 0.7585,
+   "interest": "water",
+   "scores": {
+    "water": 0.7585,
+    "meters": 0.7433,
+    "methods": 0.7339
+   },
+   "date": "2026-12-02"
+  },
+  {
+   "id": "2612.05739",
+   "version": 1,
+   "title": "Beyond the Decision Boundary: Explaining Anomaly Detectors through Counterfactuals",
+   "abstract": "Counterfactual explanations for anomaly detection aim to identify changes that make an anomalous instance acceptable to a detector. However, crossing the decision boundary does not necessarily produce a counterfactual consistent with normal data. To this end, we propose Normal-Anchored Chart Reconstruction for Explanations (NACRE), a model-agnostic framework that incorporates local normal-data geometry into counterfactual generation. NACRE constructs overlapping, bounded local charts from normal observations and reconstructs search proposals through these charts before evaluating their validity and quality. Experiments on 20 datasets with three anomaly detectors and eight baselines show that NACRE achieves full validity on all evaluated datasets and the best overall scores for Density, Distance, RMS, and Normality. The ablation results indicate that chart-based candidate generation and neighborhood locality account for the main gains. The held-out results suggest that NACRE generates counterfactuals that better reflect the local structure of unseen normal observations.",
+   "authors": [
+    "Long Tuan Vo",
+    "Minh Tri Doan",
+    "Xuan Khoa Hoang Thai",
+    "Thu Nguyen"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-03T14:02:56+00:00",
+   "url": "https://arxiv.org/abs/2612.05739",
+   "pdf": "https://arxiv.org/pdf/2612.05739",
+   "score": 0.7572,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6587,
+    "meters": 0.6452,
+    "methods": 0.7572
+   },
+   "date": "2026-12-04"
+  }
+ ]
+}
