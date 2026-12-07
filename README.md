@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 4 December 2026** (19 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 7 December 2026** (24 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.82 | [PVBoost: Posterior-Calibrated Variance Boosting for Time-Series Anomaly Detection](https://arxiv.org/abs/2612.04721) | Time-series anomaly detection |
-| 0.79 | [DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2612.05681) | Time-series anomaly detection |
-| 0.78 | [LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors](https://arxiv.org/abs/2612.05082) | Time-series anomaly detection |
-| 0.76 | [Beyond the Decision Boundary: Explaining Anomaly Detectors through Counterfactuals](https://arxiv.org/abs/2612.05739) | Time-series anomaly detection |
-| 0.72 | [Robust Inference Under Generalized Linear Models with Missing Gaussian Mixture Covariates: Application to Logistic Regression](https://arxiv.org/abs/2612.05444) | Time-series anomaly detection |
+| 0.81 | [Robust LSTM Forecasting through Iterative Outlier Cleaning](https://arxiv.org/abs/2612.07475) | Time-series anomaly detection |
+| 0.76 | [CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving](https://arxiv.org/abs/2612.06583) | Time-series anomaly detection |
+| 0.75 | [A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series](https://arxiv.org/abs/2612.07826) | Time-series anomaly detection |
+| 0.72 | [Harness-AD: A Plug-and-Play Evidence Verification Framework for Frozen Anomaly Detectors under Continual Appearance Drift](https://arxiv.org/abs/2612.07216) | Time-series anomaly detection |
+| 0.71 | [Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery](https://arxiv.org/abs/2612.07372) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why

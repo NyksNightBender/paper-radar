@@ -1,0 +1,682 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T09:49:23+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 24,
+ "papers": [
+  {
+   "id": "2612.07475",
+   "version": 1,
+   "title": "Robust LSTM Forecasting through Iterative Outlier Cleaning",
+   "abstract": "Long short-term memory (LSTM) networks are widely used for time series forecasting, but outliers can severely degrade their performance by distorting data standardization, influencing parameter estimation, and propagating through the input windows used for prediction. We propose a robust LSTM (robLSTM) that combines median-based standardization, the Huber loss, and iterative cleaning of the observed series using one-step-ahead predictions. The cleaning relies on a redescending Hampel function and is alternated with model training. Extensive simulations with stationary and nonstationary series show that robLSTM substantially improves forecast accuracy under additive contamination, especially when outliers occur close to the forecast origin, while matching a standard LSTM on uncontaminated data. An application to electricity load data confirms these findings and shows that the same robustification applies to gated recurrent units and temporal convolutional networks. We also study robLSTM for outlier detection, obtaining strong results for point outliers but less favorable results for persistent pattern outliers. Both the simulations and the real-data application reveal limitations under heavy-tailed innovations and sudden level shifts, where cleaning may remove genuine information. Overall, the approach offers a simple, computationally feasible way to make neural time series forecasts resistant to additive outliers.",
+   "authors": [
+    "Mika Sipilä",
+    "Christophe Croux",
+    "Klaus Nordhausen",
+    "Sara Taskinen"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "stat.ML"
+   ],
+   "published": "2026-12-04T13:41:22+00:00",
+   "url": "https://arxiv.org/abs/2612.07475",
+   "pdf": "https://arxiv.org/pdf/2612.07475",
+   "score": 0.8096,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7021,
+    "meters": 0.7406,
+    "methods": 0.8096
+   }
+  },
+  {
+   "id": "2612.06583",
+   "version": 1,
+   "title": "CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving",
+   "abstract": "Anomaly detection is essential for safe autonomous driving, yet existing benchmarks provide limited support for evaluating rare, diverse, and temporally evolving edge cases. We introduce CarlAnomaly, a large-scale synthetic benchmark for multimodal anomaly detection in autonomous driving. Generated in CARLA, CarlAnomaly provides synchronized RGB, depth, segmentation, LiDAR, GNSS, IMU, weather, collision, and driver-control data for human-verified normal and anomalous scenarios. It enables controlled and reproducible evaluation of unknown objects, contextual anomalies, temporal anomalies, and covariate shifts at sample, sensor, timestep, and scenario levels. Experiments with representative baselines show that the evaluated methods struggle to generalize across anomaly types and evaluation tiers, motivating methods that integrate visual appearance, 3D geometry, temporal dynamics, and semantic scene understanding. The dataset and other resources are available at https://www.carlanomaly.de.",
+   "authors": [
+    "Konstantin Kirchheim",
+    "Theo Langer",
+    "Max Peter Ronecker",
+    "Benjamin Noack",
+    "Daniel Watzenig",
+    "Frank Ortmeier"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-03T22:11:13+00:00",
+   "url": "https://arxiv.org/abs/2612.06583",
+   "pdf": "https://arxiv.org/pdf/2612.06583",
+   "score": 0.763,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6818,
+    "meters": 0.6503,
+    "methods": 0.763
+   }
+  },
+  {
+   "id": "2612.07826",
+   "version": 1,
+   "title": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series",
+   "abstract": "This study presents a comprehensive comparison of econometric, machine learning and deep learning models for multivariate time series forecasting. A unified evaluation framework is developed, combining five controlled simulation scenarios, including stationary dynamics, seasonal components, outlier contamination, higher-order dependence and heteroskedastic volatility, with an empirical application to seven monthly Italian macroeconomic indicators. The benchmark Vector Autoregression (VAR) is compared with ensemble tree methods (Bagging, Random Forest, XGBoost, LightGBM, CatBoost), Support Vector Regression with linear, polynomial and radial kernels, and Long Short-Term Memory (LSTM) networks. Forecast accuracy is assessed using the Mean Squared Error (MSE) and the Symmetric Mean Absolute Percentage Error (SMAPE). The results reveal a consistent hierarchy across environments. VAR performs strongly in linear and stationary settings, while boosting methods and Support Vector Regression show competitive performance in series dominated by sharp fluctuations or irregular behaviour. LSTM networks achieve the highest accuracy in scenarios characterised by nonlinear patterns, persistent cycles and time-varying volatility. In the empirical application, the LSTM provides the most accurate forecasts for the Business Production Balance, Composite Leading Indicator and Order Books series, successfully capturing both the COVID-19 contraction and the subsequent rebound. Overall, the study offers a structured framework for contrasting classical and modern forecasting tools and highlights the contexts in which deep recurrent architectures offer substantial advantages over econometric and machine learning benchmarks.",
+   "authors": [
+    "Matteo Vezzoli",
+    "Matteo Farnè"
+   ],
+   "primary": "stat.ME",
+   "categories": [
+    "stat.ME",
+    "econ.EM",
+    "stat.ML"
+   ],
+   "published": "2026-12-04T17:11:49+00:00",
+   "url": "https://arxiv.org/abs/2612.07826",
+   "pdf": "https://arxiv.org/pdf/2612.07826",
+   "score": 0.7499,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6179,
+    "meters": 0.6675,
+    "methods": 0.7499
+   }
+  },
+  {
+   "id": "2612.07216",
+   "version": 1,
+   "title": "Harness-AD: A Plug-and-Play Evidence Verification Framework for Frozen Anomaly Detectors under Continual Appearance Drift",
+   "abstract": "Industrial anomaly detection on production lines faces continual appearance drift: illumination, imaging conditions, and material batches change, while genuine defects remain rare and often subtle. A frozen detector may mistake benign changes for defects or miss local faults, and additional observations do not necessarily resolve the ambiguity. We introduce Harness-AD, a plug-and-play framework that verifies and selectively corrects predictions from frozen industrial anomaly detectors. It calibrates heterogeneous detector outputs and screens their reliability under mild appearance perturbations. Claims requiring further examination are supported by local visual cues that undergo review before being admitted as evidence. For unresolved defect and benign explanations, Harness-AD prespecifies a repair intervention and a matched control, validates both edits, and compares their responses from the same detector. A bounded verification policy then accepts a supported label, requests targeted evidence, or abstains. Across 30 tasks in the MTD continuous-drift benchmark, Harness-AD improves image-level accuracy by 12.13--27.46 percentage points and recall by 20.27--58.07 points over four corresponding frozen detectors, while maintaining 97.99--99.70% decision coverage. The code will be made public once the work has been accepted.",
+   "authors": [
+    "Chengcheng Xing",
+    "Zhenwen Ji",
+    "Yibowen Zhao",
+    "Yonghui Xu",
+    "Lizhen Cui",
+    "Yanyu Xu"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-04T10:16:49+00:00",
+   "url": "https://arxiv.org/abs/2612.07216",
+   "pdf": "https://arxiv.org/pdf/2612.07216",
+   "score": 0.7248,
+   "interest": "methods",
+   "scores": {
+    "water": 0.698,
+    "meters": 0.651,
+    "methods": 0.7248
+   }
+  },
+  {
+   "id": "2612.07372",
+   "version": 1,
+   "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery",
+   "abstract": "Large language models can support machine-learning research by proposing code changes, running experiments, interpreting results, and selecting subsequent experiments. Recent systems such as autoresearch, FunSearch, and AlphaEvolve illustrate the potential of this iterative approach. Forecasting presents a distinct challenge: its evaluation depends on empirical error over a held-out future window, rather than an exact verifier, and can therefore be affected by leakage or overfitting. We study whether an LLM-driven propose execute and evaluate loop can be adapted to this setting. The agent modifies a single dataset-agnostic predict function and retains a change only when it improves a frozen, held-out evaluation harness. On the M5 competition benchmark, the resulting sequence of experiments reduces the seasonal-naive WRMSSE from 0.807 to 0.542 under the official 12-level dollar-weighted metric. During the run, the agent selects a global gradient-boosted model, short autoregressive lags, Tweedie loss, and zero-masking for inactive items. Its largest individual improvement comes from reconstructing the deterministic SNAP calendar signal from information available at the forecast origin, without reading the prohibited calendar table. The experiment journal also records ideas that were tested and rejected, including item-level categorical features, yearly-seasonality lags, and Poisson loss. We describe the system, its experimental trajectory, and the limits of interpreting improvements against a single empirical holdout. The results suggest that autonomous, measurement-gated iteration can be useful for forecasting model discovery, while also highlighting the need for stronger validation across windows and datasets. We release the system as an open-source package",
+   "authors": [
+    "Kumar Saurabh",
+    "Debapriya Das",
+    "Rahul Kumar Singh",
+    "Shanti Swarup Nayak",
+    "Kumarjit Pathak"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-04T12:14:07+00:00",
+   "url": "https://arxiv.org/abs/2612.07372",
+   "pdf": "https://arxiv.org/pdf/2612.07372",
+   "score": 0.7102,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6088,
+    "meters": 0.6714,
+    "methods": 0.7102
+   }
+  },
+  {
+   "id": "2612.06476",
+   "version": 1,
+   "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+   "abstract": "Every card payment processed by a payment service provider must be screened for fraud before it is authorized. Many fraud patterns, such as card-testing bursts and identities reused across unrelated cardholders, only emerge from the stream of payments received by a merchant, and are difficult to capture with per-payment engineered features. In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection. Chopper alternates attention within and across payments through a small set of summary tokens per payment, and it introduces two components tailored to payment data: 1) a within-sequence rank tokenization that exposes the repetition of high-cardinality identity attributes, such as card numbers, exactly and with a vocabulary independent of their cardinality; and 2) a leakage-free sequence construction that pairs the merchant's recent payments with a fraud-enriched historical context. On an out-of-time month of approximately 5M payments, Chopper improves over a gradient-boosted tree baseline, whose engineered features include more than 300 context features computed over the same sequences, by 105% in PR-AUC, and by 27% in recall and 12% in partial ROC-AUC at 1% false positive rate.",
+   "authors": [
+    "Claudio Salvatore Arcidiacono",
+    "Ryan C. G. Chaves",
+    "Roman Y. Enzmann",
+    "Georgios Kolovos"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CE",
+    "cs.CL",
+    "cs.IR",
+    "q-fin.CP"
+   ],
+   "published": "2026-12-03T19:51:29+00:00",
+   "url": "https://arxiv.org/abs/2612.06476",
+   "pdf": "https://arxiv.org/pdf/2612.06476",
+   "score": 0.7073,
+   "interest": "methods",
+   "scores": {
+    "water": 0.649,
+    "meters": 0.5968,
+    "methods": 0.7073
+   }
+  },
+  {
+   "id": "2612.07368",
+   "version": 1,
+   "title": "ONE-MS-1: A Micro-Services Based Network Traffic Dataset",
+   "abstract": "The shift towards cloud-native applications has been accelerating in recent years, constituting a paradigm shift that is heavily distributed by nature, taking advantage of features such as scalability, flexibility, and high availability. However, this evolution also introduces various security challenges. From a networking perspective, the large number of interconnected components and their intricate communication patterns make detecting and mitigating traffic anomalies a complex task. Beyond identifying network traffic anomalies, it is also important to identify their source, as well as to be able to trust the outputs of the selected AI/ML techniques and models, which should also be resilient to attacks coming from other AI/ML models (which is common in adversarial scenarios). Nevertheless, to be able to develop such models, suitable cloud-native datasets are required, ideally accompanied by a known and comparable feature vector, which is often insufficient or nonexistent at all. To tackle this issue, this paper presents the ONE-MS-1 dataset.",
+   "authors": [
+    "Pedro R. Tomas",
+    "Jorge Proença",
+    "Tomás Dias",
+    "Luis Rosa",
+    "Luis Cordeiro",
+    "Tarik Taleb",
+    "Tiago Cruz"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-04T12:07:32+00:00",
+   "url": "https://arxiv.org/abs/2612.07368",
+   "pdf": "https://arxiv.org/pdf/2612.07368",
+   "score": 0.7,
+   "interest": "water",
+   "scores": {
+    "water": 0.7,
+    "meters": 0.6452,
+    "methods": 0.6705
+   }
+  },
+  {
+   "id": "2612.06701",
+   "version": 1,
+   "title": "When Does Model Space Strip Nuisance Information? A Feasibility Theory and Closed-Form Mechanisms for Fault Diagnosis",
+   "abstract": "The parameters of a dynamical model fitted to each segment of a machine's vibration signal form a representation of that segment, but one that encodes the operating condition and the individual unit far more than an incipient fault. When can this model space strip the nuisance without task labels? We answer with a feasibility theory whose two quantities need only healthy data and candidate fault displacements: the component \\emph{transverse} to the orbit that healthy data traces across operating conditions, setting the detection law, and the angular separation between fault classes, diagnosing directional typing. A fault landing on the orbit, the theory shows, is indistinguishable from an unseen operating condition unless that condition is measured. It also proves a floor: no procedure calibrates a new unit's expected false-alarm rate more tightly than the units seen allow, no matter the window count. Each feasible regime gets a closed-form mechanism, no fault labels required. Across four bearing and motor benchmarks under leakage-free protocols, the model-space representation improves on the same geometry applied to signal features, ties the strongest classical and learned baselines in our comparison at a fraction of the learned methods' cost, and warns early where naive thresholds break down. Where the theory marks a regime infeasible, the method fails as predicted.",
+   "authors": [
+    "Ao Chen",
+    "Zi Zhang",
+    "Pengpeng Chen"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-04T01:52:30+00:00",
+   "url": "https://arxiv.org/abs/2612.06701",
+   "pdf": "https://arxiv.org/pdf/2612.06701",
+   "score": 0.6955,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6666,
+    "meters": 0.6416,
+    "methods": 0.6955
+   }
+  },
+  {
+   "id": "2612.07247",
+   "version": 1,
+   "title": "Neuro-Symbolic Out-of-Distribution Detection via Scene Graph Reasoning",
+   "abstract": "Out-of-distribution (OOD) detection is essential for deploying neural networks in open-world settings, yet many existing detectors operate on neural statistics and provide limited insight into why an input is considered anomalous. We propose Scene Graph Reasoning (SGR), a neuro-symbolic OOD detection framework that maps images to object-centric predicate structures, where unary predicates encode object properties, while binary predicates encode relations between objects. SGR uses a Markov Logic Network to score each image according to how well its extracted structure satisfies weighted first-order constraints. The resulting detector is interpretable and does not require task-specific training of additional concept detectors on the evaluation datasets. To construct effective knowledge bases automatically, we introduce an LLM-guided multi-objective evolutionary search that jointly optimizes detection performance and constraint complexity. Experiments on RIVAL10, CUB-200, and Celeb-A show that SGR is highly effective on structurally regular domains. Our code is publicly available.",
+   "authors": [
+    "Konstantin Kirchheim",
+    "Krzysztof Czarnecki",
+    "Frank Ortmeier"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.NE"
+   ],
+   "published": "2026-12-04T10:35:02+00:00",
+   "url": "https://arxiv.org/abs/2612.07247",
+   "pdf": "https://arxiv.org/pdf/2612.07247",
+   "score": 0.6782,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6587,
+    "meters": 0.6089,
+    "methods": 0.6782
+   }
+  },
+  {
+   "id": "2612.06608",
+   "version": 1,
+   "title": "GOPHERS: UWB-Enabled Soil Compaction Estimation via Classical Machine Learning",
+   "abstract": "Soil compaction, often quantified as soil bulk density (SBD), is a significant challenge in modern agriculture, leading to notable costs for farmers and society. SBD can be quantified wirelessly using radar measurements, but current approaches are bulky and often require near-contact operation, making farm-scale sensing applications difficult and motivating the development of a more practical sensing framework. This work presents GOPHERS, a SBD-sensing system that combines a commodity ultrawideband (UWB) radar with a regression-based machine-learning model to map radar backscatter changes to subsurface compaction while investigating the role of volumetric water content (VWC) in predictive performance. By evaluating models on three field soil conditions against two principled baselines, we perform preliminary tests of in-situ model consistency, an underexplored topic in radar-based soil compaction sensing research. Our model generally outperforms the principled baselines, achieving a 17-28% lower RMSE on fields with the same soil type as the training data and 27% lower RMSE on a field with a different soil type. While our model may pick up on SBD-indicative signals from VWC when it lies within ranges seen in active agricultural settings in our study, the effect of VWC in a fallow plot displays anomalous behavior that must be studied further. All zero-shot transfer results indicate a promising approach to UWB-based SBD sensing, but evaluation with a larger, diverse dataset is required before conclusions about model generalization can be made. GOPHERS establishes a practical foundation for a field-deployable soil health monitoring system using low-cost radar and data-driven inference.",
+   "authors": [
+    "Maansa Krovvidi",
+    "Jake Lee",
+    "David Glover",
+    "Eric Vetha",
+    "Colleen Josephson"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-03T22:46:51+00:00",
+   "url": "https://arxiv.org/abs/2612.06608",
+   "pdf": "https://arxiv.org/pdf/2612.06608",
+   "score": 0.6681,
+   "interest": "water",
+   "scores": {
+    "water": 0.6681,
+    "meters": 0.6435,
+    "methods": 0.6388
+   }
+  },
+  {
+   "id": "2612.06438",
+   "version": 1,
+   "title": "The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems",
+   "abstract": "It is an established practice in cyber-physical systems such as satellites to couple AI-based classifiers with error codes on communication links. The naive conjecture is that the code's integrity check, which can identify modifications that push a message outside the codespace, helps protect the ML models from adversarial attacks. We show that this is not only false, but that the algebraic structure of the codes can in fact guide an adversary. We introduce the NullSpace attack, a class of adversarial perturbations generated from a modified Projected Gradient Descent (PGD) algorithm that preserves mathematical properties, such as lying in the null space of a parity-check matrix. This allows attackers to perform adversarial attacks while passing syndrome verification. We prove that any combination of static linear integrity functions, public or hidden, is vulnerable. To address this, we propose a defense which we call Adversarial-ML-Resistant Channel Coding (AMRCC), a keyed cryptographic interleaver leveraging a Fisher-Yates shuffle that sits between quantization and encoding. Security of the detector's decision reduces to its robustness to random bit flips and to pseudorandom function (PRF) indistinguishability. We empirically demonstrate the attack, defense, and key-randomized certified robustness on simulated satellite downlinks and low-Earth-orbit (LEO) federated learning constellations with experiments using NASA's SMAP/MSL models and datasets and ETSI standardized DVB-S2 LDPC codes. Against attackers who do not see the frame, results show that AMRCC reduces success at equal information weight from 100% to less than 5% on 46 of 50 evaluated anomaly-configuration cells with zero link-budget overhead.",
+   "authors": [
+    "Jude Ramanan"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.IT",
+    "cs.LG"
+   ],
+   "published": "2026-12-03T19:10:52+00:00",
+   "url": "https://arxiv.org/abs/2612.06438",
+   "pdf": "https://arxiv.org/pdf/2612.06438",
+   "score": 0.6517,
+   "interest": "water",
+   "scores": {
+    "water": 0.6517,
+    "meters": 0.5719,
+    "methods": 0.6374
+   }
+  },
+  {
+   "id": "2612.07373",
+   "version": 1,
+   "title": "Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs",
+   "abstract": "This demo presents an end-to-end root cause analysis (RCA) framework combining multimodal analysis with an intent-driven conversational interface for Kubernetes environments. The system integrates real-time log ingestion, root cause ranking based on graph correlations and anomaly signals, and LLM-assisted reasoning to support human-in-the-loop diagnosis and operational control. Through a unified dashboard, users can inspect logs, visualise environment topology, and perform pod-level RCA without requiring Kubernetes expertise or command-line knowledge. The demonstration showcases the framework on a containerised testbed featuring OWASP Juice Shop and PostgreSQL, highlighting practical RCA workflows enabled by conversational interaction and graph-based exploration.",
+   "authors": [
+    "Pedro R. Tomas",
+    "Tomás Dias",
+    "Marco Neto",
+    "Luis Rosa",
+    "Jorge Proença",
+    "Tiago Cruz"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-04T12:18:24+00:00",
+   "url": "https://arxiv.org/abs/2612.07373",
+   "pdf": "https://arxiv.org/pdf/2612.07373",
+   "score": 0.6459,
+   "interest": "methods",
+   "scores": {
+    "water": 0.635,
+    "meters": 0.6061,
+    "methods": 0.6459
+   }
+  },
+  {
+   "id": "2612.07170",
+   "version": 1,
+   "title": "Memorization Justifies Spatial Cross-Validation: A Minimax Theory of Fold Geometry Under Dependence",
+   "abstract": "Spatial data are usually cross-validated with spatially blocked folds, because random splits leak information between correlated neighbors. We show that whether blocking is right depends on the learning algorithm, not on the dependence alone. Our analysis uses a solvable model of $n$ sites in correlated blocks of size $r$. For a learner that cannot memorize, such as the majority algorithm, random folds estimate risk more accurately than blocked folds in the worst case. For a learner that interpolates its training data, the ranking reverses. Random-fold cross-validation then stays optimistic by a constant that does not vanish with $n$, which makes blocked folds the safer default. More generally, no validation scheme can reliably estimate the risk of every interpolating learner, but for every algorithm the error of blocked cross-validation is governed by the stability of its predictions on unseen data, with no assumption on the complexity of its hypothesis class.",
+   "authors": [
+    "Robin Young"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.LG"
+   ],
+   "published": "2026-12-04T09:45:52+00:00",
+   "url": "https://arxiv.org/abs/2612.07170",
+   "pdf": "https://arxiv.org/pdf/2612.07170",
+   "score": 0.6408,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5678,
+    "meters": 0.537,
+    "methods": 0.6408
+   }
+  },
+  {
+   "id": "2612.06755",
+   "version": 1,
+   "title": "AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables",
+   "abstract": "Internet-of-Things (IoT) wearable human activity recognition (HAR) can suffer from identity swaps and coordinated manipulation of sensor streams even when individual inertial waveforms remain plausible. We study the narrower, testable question of whether authenticated torso-worn sensors can anchor the integrity of wrist streams from multiple users. We introduce AT-Match, a lightweight approach combining clean-trained cross-body reconstruction, a user-to-sensor assignment cost graph, validation-calibrated anomaly scoring, and selective wrist reconstruction. We characterize an observability boundary: coherently replacing all available sensors without an independent trusted reference cannot, in general, be distinguished from legitimate observations. Experiments use an archived synthetic multi-user inertial dataset comprising 200 sessions, two to four users per session, and three body locations. With 30 held-out sessions, AT-Match detects digitally simulated two-user wrist shifts, replay, identity swap, and 50% cross-user blending at 97.8%, 100%, 100%, and 84.4% recall, respectively, at 4.4% clean false-positive rate. A recovered TransformerHAR baseline falls from 81.7% clean accuracy to 55.8% under coordinated shifts; conditional repair raises its accuracy to 80.9%. Full-body replay remains essentially undetectable. These findings support conditional sensor-stream integrity, not hardware-level or population-level security: the source data are synthetic, the interventions are software attacks, and the complete previously proposed graph-neuro-symbolic HAR architecture was not recovered as executable software.",
+   "authors": [
+    "Halil Dursunoglu"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG",
+    "cs.NI"
+   ],
+   "published": "2026-12-04T03:03:50+00:00",
+   "url": "https://arxiv.org/abs/2612.06755",
+   "pdf": "https://arxiv.org/pdf/2612.06755",
+   "score": 0.635,
+   "interest": "meters",
+   "scores": {
+    "water": 0.6325,
+    "meters": 0.635,
+    "methods": 0.6109
+   }
+  },
+  {
+   "id": "2612.07061",
+   "version": 1,
+   "title": "Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases",
+   "abstract": "Database engines and enterprise knowledge graphs frequently evaluate decisions over dynamic candidate sets---selecting physical query plans under stale statistics, routing multi-dialect tools, or triaging subgraphs when valid options vary per request. Classical fixed-head classifiers require retraining whenever candidate options change, whereas naive multiple-choice language-model prompting suffers position bias, miscalibration, and prohibitive latency on sub-millisecond OLTP paths. We study compact open-weight dynamic decision models (Shoonya-Decision, $312.1\\mathrm{M}$ and $1,065.1\\mathrm{M}$ parameters) co-designed with samyama-graph across four pre-registered hypotheses (H1--H4) and four negative controls (NC1--NC4). On Samyama-KG-Decision-Bench-120, we falsify letter-token binding ([A]--[F]), which stalls at $40.83\\%$ accuracy with $60.00\\%$ order-flip rate due to the small-model symbol-binding bottleneck. Batched Choice-Verify Margin Scoring ($\\mathrm{logit}(\\mathrm{'Yes'})-\\mathrm{logit}(\\mathrm{'No'})$), probability-distribution distillation (AdvKD), and temperature scaling yield $0.00\\%$ flip rate, $67.50\\%$ accuracy ($3.33\\,μ\\mathrm{s}$ hot-swap LoRA), and $66.67\\%$ standalone accuracy ($\\mathrm{ECE}=0.0823$, $100.0\\%$ [ABSTAIN] recall), beating a $13$-class neural baseline by $+22.92$ points on unseen options ($41.67\\%$ vs. $18.75\\%$). On Samyama-DBPlan-Bench-100 live executions, ungated inference slows $0.077\\,\\mathrm{ms}$ OLTP reads by $338\\times$ (NC3), whereas cost gating ($τ_{\\mathrm{gate}}=5.0\\,\\mathrm{ms}$) achieves $87.0\\%$--$89.0\\%$ plan accuracy, $0$ wrong-result leaks (NC4), a $9.65\\times$ online speedup, and a $97.18\\times$ template-pinned speedup ($24.05\\,\\mathrm{s}\\to 0.25\\,\\mathrm{s}$).",
+   "authors": [
+    "Madhulatha Mandarapu",
+    "Sandeep Kunkunuru"
+   ],
+   "primary": "cs.DB",
+   "categories": [
+    "cs.DB"
+   ],
+   "published": "2026-12-04T08:23:56+00:00",
+   "url": "https://arxiv.org/abs/2612.07061",
+   "pdf": "https://arxiv.org/pdf/2612.07061",
+   "score": 0.6298,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5845,
+    "meters": 0.5965,
+    "methods": 0.6298
+   }
+  },
+  {
+   "id": "2612.07632",
+   "version": 1,
+   "title": "StaDy: Factorizing the World into Static and Dynamic via Likelihood Matching",
+   "abstract": "Latent action models (LAMs) aim to learn compact representations of state transitions directly from visual observations, but they suffer from a fundamental ambiguity: the latent code can encode target-state information rather than true dynamics. Existing approaches address this issue through restrictive bottlenecks, which reduce leakage at the cost of limiting expressivity. We propose StaDy, a regularization framework that encourages latent codes to retain useful dynamics while reducing target information beyond that inherent in the dynamics. Concretely, we introduce a likelihood-matching objective that aligns the decoder's predictions conditioned solely on the latent variable with its unconditional predictions. This discourages target memorization without a restrictive latent bottleneck. A controlled synthetic environment with known motion-transfer targets demonstrates that StaDy separates dynamics from static content. We further show that these benefits translate to diverse open-world videos, where StaDy supports substantially larger latent bottlenecks that improve motion understanding and transfer while limiting leakage more effectively than an unregularized baseline.",
+   "authors": [
+    "Frank Fundel",
+    "Thomas Ressler-Antal",
+    "Malek Ben Alaya",
+    "Stefan Andreas Baumann",
+    "Björn Ommer"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-04T15:18:30+00:00",
+   "url": "https://arxiv.org/abs/2612.07632",
+   "pdf": "https://arxiv.org/pdf/2612.07632",
+   "score": 0.6259,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5574,
+    "meters": 0.5691,
+    "methods": 0.6259
+   }
+  },
+  {
+   "id": "2612.06478",
+   "version": 1,
+   "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+   "abstract": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis is critical for strongest capability, and reasoning-action-observation joint agentic training leads to unprecedentedly good performance in complex domains. We introduce O-JAT, an agentic system of a light-weight orchestration model and an object-centric operation space of visual grounding tools for fine-grained and fast system coordination, with a subsequent three-stage agentic training strategy that enhances orchestrator's reasoning-action and tracking tool observation for domain expertise. Our method achieves frontier performance on two complex video understanding tasks with much more efficient Qwen3-VL-8B centralized model, including physics-based anomaly detection Phys-AD and human-object interaction HandyVQA, surpassing expensive frontier models including GPT-4o and latest agentic systems.",
+   "authors": [
+    "Qi Long",
+    "Ziyi Rong",
+    "Mei Yuan",
+    "Yizhou Zhao",
+    "Lei Wang",
+    "Yang Liu",
+    "Min Xu"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG",
+    "cs.MA"
+   ],
+   "published": "2026-12-03T19:52:35+00:00",
+   "url": "https://arxiv.org/abs/2612.06478",
+   "pdf": "https://arxiv.org/pdf/2612.06478",
+   "score": 0.6163,
+   "interest": "methods",
+   "scores": {
+    "water": 0.588,
+    "meters": 0.567,
+    "methods": 0.6163
+   }
+  },
+  {
+   "id": "2612.07709",
+   "version": 1,
+   "title": "Spiking neural network initialization for scale-invariant stabilization at any spike rate",
+   "abstract": "Parameter initialization shapes training dynamics, convergence, and performance in neural networks. In spiking neural networks (SNNs), analytical initialization is complicated by three additional mechanisms -- binary spike outputs, temporal recurrence (leak), and reset-induced drops in membrane potential -- which together suppress activity propagation known as spike-rate collapse: (1) over time, where recurrence and reset reduce individual neurons' firing rate, and (2) across depth, where deficits in upstream activity compromise downstream layers. Prior initialization methods address only subsets of these challenges. We derive closed-form weight and bias distributions that jointly account for temporal recurrence, refractory reset, and signal propagation across depth. Our Closed-Form Stable (CFS) method is data-agnostic: it requires only the architecture and neuron hyperparameters. Our derivation centers around a bias correction that holds each neuron at any target spike rate, jointly stationary across time and depth and scale-invariant in width. In controlled 30-layer simulations, it attains the target rate at neuron-specific level, unlike the alternatives tested. Beyond simulation, we evaluate empirical settings where the ideal task-specific spike rate is assumed unknown. To provide a principled default, we adopt the maximum-entropy rate of a Bernoulli neuron ($ p = 0.5 $), which counteracts dead ($ p \\approx 0 $) and saturated ($ p \\approx 1 $) neurons. Without per-paradigm tuning, this default ranks first across time-series classification, neuromorphic classification, and continuous-control reinforcement learning.",
+   "authors": [
+    "Reinier Willem Vos",
+    "Aurora Micheli",
+    "Nergis Tomen",
+    "Christophe De Wagter",
+    "Jan van Gemert",
+    "Sander M. Bohté",
+    "Guido C. H. E. de Croon"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-04T15:55:24+00:00",
+   "url": "https://arxiv.org/abs/2612.07709",
+   "pdf": "https://arxiv.org/pdf/2612.07709",
+   "score": 0.6134,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5832,
+    "meters": 0.577,
+    "methods": 0.6134
+   }
+  },
+  {
+   "id": "2612.07265",
+   "version": 1,
+   "title": "Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers",
+   "abstract": "GUI grounding models map instructions to on-screen coordinates, letting agents operate software directly from pixels. Because an incorrect click can be irreversible, a learned verifier that screens a predicted location before the agent acts has become a common safeguard. We audit this safeguard and find it rests on a flawed assumption: existing grounding verifiers judge plausibility, not correctness. On ScreenSpot-Pro an off-the-shelf verifier accepts 64.7% of plausible-but-incorrect predictions, and for four of five grounders it rejects fewer than half of all wrong clicks. A probe that holds correctness fixed while varying visual plausibility localizes the failure: the verifier separates a correct target from the grounder's own second choice by 15.2 points on text elements but by only 0.9 points on icons. The safeguard fails wherever the right and wrong elements look alike, which is the defining condition of professional software. The defect is installed by supervision, and we remove it: training the same 2B model against plausible-yet-wrong negatives raises held-out AUROC from 0.770 to 0.801 on GUI-AIMA and from 0.870 to 0.904 pooled over five grounders under a leakage-free protocol, recovers the confident errors self-referential signals miss (0.765 against 0.567), and yields +1.83 points through a correctness-gated correction layer. We release code, per-fold splits, and probing protocols at https://github.com/Rashid0002/confidently-wrong.",
+   "authors": [
+    "Muhammad Rashid",
+    "Ilkin Masimov",
+    "Bin Kang"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+   ],
+   "published": "2026-12-04T10:46:11+00:00",
+   "url": "https://arxiv.org/abs/2612.07265",
+   "pdf": "https://arxiv.org/pdf/2612.07265",
+   "score": 0.6119,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5855,
+    "meters": 0.5578,
+    "methods": 0.6119
+   }
+  },
+  {
+   "id": "2612.07818",
+   "version": 1,
+   "title": "Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking",
+   "abstract": "Forecasting how bacteria remodel gene expression across unseen environments and newly se- quenced genomes remains difficult because prokaryotic regulation couples local promoter se- quence with polycistronic operon organization. Existing perturbation benchmarks often overstate progress by rewarding models that memorize species-invariant basal shifts or exploit transcription- factor names hidden inside condition prompts. Here we introduce a zero-leakage multi-species benchmark spanning 29 bacterial strains and four harmonized external species, and compare parameter-matched supervised operon graph attention networks (OperonGAT) against self- supervised joint-embedding predictive world models (Op-JEPA). Under strict phylogenetic, project, and stress holdouts, supervised OperonGAT eliminates pervasive basal-expression short- cuts, leads direct gene-level forecasting, retains nearly three-quarters of its predictive correlation when unstressed baseline RNA-seq is withheld, and yields consistent cross-species gains when stacked on top of a frozen bacterial promoter language model. Conversely, self-supervised Op-JEPA excels wherever structured latent geometry is required: it prevents silent representation collapse, separates epistatic genetic-by-environment interactions from additive shifts, localizes disrupted transcription-factor regulons across Gram-negative and Gram-positive clades without knockout training data, and improves cross-species adaptation under severe data scarcity. Finally, controlled transfer audits reveal three persistent boundaries: cross-compendium negative transfer, additive dominance on unseen media-treatment combinations, and failure to transfer across RNA-seq and microarray platforms.",
+   "authors": [
+    "Asmidisha Ghosh",
+    "Aditya Sharma"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-04T17:03:50+00:00",
+   "url": "https://arxiv.org/abs/2612.07818",
+   "pdf": "https://arxiv.org/pdf/2612.07818",
+   "score": 0.5965,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5528,
+    "meters": 0.5452,
+    "methods": 0.5965
+   }
+  },
+  {
+   "id": "2612.06559",
+   "version": 1,
+   "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+   "abstract": "Open-source infrastructure for model serving (vLLM, SGLang) and distributed reinforcement learning (verl, OpenRLHF, AReaL, slime) has matured rapidly, yet the layer that executes interactive agent environments at scale - scheduling trials across heterogeneous compute and sandboxes, separating infrastructure faults from model failures, versioning tasks, preventing credential leaks, and converting raw trajectories into queryable training data - remains ad hoc. We present Nacra, a lightweight, open-source (Apache 2.0) control plane that decouples large-scale agent evaluation and RL rollout generation from GPU inference and training. A single deterministic control-plane service backed by an append-only, hash-chained event log owns all run state, serving human operators (CLI/HTTP) and AI coding agents (MCP) under uniform server-enforced permissions and human-only approval gates. Nacra delegates placement, qualification, and reward-hacking audit rules to user-written CEL policies and MCP-connected LLM judges, guarantees that infrastructure faults, voided exploits, and stale runs never carry numeric rewards, tracks task edits at the subtree level to invalidate only affected evidence, and packs secret-scrubbed rollouts into seekable compressed archives with content-addressed deduplication and a rebuildable Parquet/DuckDB catalog. In sustained stress tests and security audits, Nacra sustains 344 trials/min on a single control-plane process, passes a 2,144-call authorization audit with zero mismatches, cuts rollout storage by 5.6x (and per-token logprobs by 16.4x), reaches a first passing trial in 15.4 s for new users, and ships native built-in adapters for Harbor, OpenEnv, and NeMo Gym.",
+   "authors": [
+    "Yuan Gao",
+    "Junnan Li",
+    "Yongzhe Kindred Yi",
+    "TianMing Sha",
+    "Yanchuan Tang",
+    "Anhao Li",
+    "Ziqi Liu",
+    "Zhaoting Sun",
+    "Zeren Yang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-03T21:39:02+00:00",
+   "url": "https://arxiv.org/abs/2612.06559",
+   "pdf": "https://arxiv.org/pdf/2612.06559",
+   "score": 0.5911,
+   "interest": "water",
+   "scores": {
+    "water": 0.5911,
+    "meters": 0.563,
+    "methods": 0.5864
+   }
+  },
+  {
+   "id": "2612.07555",
+   "version": 1,
+   "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+   "abstract": "People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together often reveal a fixed secret. Existing defenses, from sensitive-word removal to formal single-turn privacy mechanisms, treat each prompt in isolation and do not bound this sequence-level leakage. We ask how much a mechanism can limit what a whole session reveals, and whether a mechanism that runs one turn at a time can get close to that limit. We formalize this setting as fixed-secret sequential obfuscation. At each turn a mechanism releases a prompt drawn from a public candidate set. An adversary who knows the mechanism watches the whole sequence and updates its guess about the secret. The goal is to bound the privacy leakage of the whole session, not of any single prompt. We propose two mechanisms: a globally optimal mechanism whose complexity grows exponentially with the number of turns, and a sequential mechanism that optimizes one turn at a time. It stays practically deployable but is only locally optimal. We prove that its per-turn constraints still imply a lower bound on the adversary's final error over the whole session. We test our methods on biomedical and legal question-answering tasks. The guarantee covers the mechanism's selection among public candidate prompts. The sequential mechanism keeps the Bayes-optimal adversary close to the prior floor, improves the privacy-utility tradeoff over simple rewrites and single-constraint mechanisms, and stays within a few percent of the globally optimal mechanism's utility cost.",
+   "authors": [
+    "Ahmad Mohammadi",
+    "Ivan Habernal"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "published": "2026-12-04T14:31:28+00:00",
+   "url": "https://arxiv.org/abs/2612.07555",
+   "pdf": "https://arxiv.org/pdf/2612.07555",
+   "score": 0.5832,
+   "interest": "water",
+   "scores": {
+    "water": 0.5832,
+    "meters": 0.5486,
+    "methods": 0.571
+   }
+  },
+  {
+   "id": "2612.07253",
+   "version": 1,
+   "title": "Whose CLIP Is It Anyway? Watermarking Contrastive Vision-Language Models via Prompt Preferences",
+   "abstract": "The need for model-level ownership verification grows as checkpoints are fine-tuned, distilled, and republished beyond their provider's control. For vision-language models such as Contrastive Language-Image Pretraining (CLIP), existing watermarks do not directly match their prompt-conditioned similarity interface, since many assume closed-set outputs or deliberately induce misbehavior. We propose a behavioral watermark that encodes a secret 64-bit signature as prompt preferences while preserving broad model utility. Our method constructs two prompts with a shared class stem and disjoint secret trigger suffixes, then trains the image encoder to enforce a pre-assigned preference for each of the 64 key images. A Hamming test verifies the signature from similarity-score gaps, using either scores returned by the suspect model or scores computed locally from its image embeddings and the released model's committed text embeddings. Across 96 watermarked models on six OpenAI CLIP backbones, SigLIP, and SigLIP 2, we achieve a watermark success rate of 100 percent with zero observed false positives on unwatermarked models. The signature survives three-tier robustness testing against general, adaptive, and leakage attacks. Successful watermark removal is achieved only at substantial utility cost or with leaked private material. Prompt-preference signatures thus provide strong black-box lineage evidence to determine model ownership.",
+   "authors": [
+    "Akshit Jindal",
+    "Saket Anand",
+    "Chetan Arora",
+    "Vikram Goyal"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CV",
+    "cs.LG"
+   ],
+   "published": "2026-12-04T10:38:54+00:00",
+   "url": "https://arxiv.org/abs/2612.07253",
+   "pdf": "https://arxiv.org/pdf/2612.07253",
+   "score": 0.5763,
+   "interest": "water",
+   "scores": {
+    "water": 0.5763,
+    "meters": 0.5536,
+    "methods": 0.5502
+   }
+  },
+  {
+   "id": "2612.06883",
+   "version": 1,
+   "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+   "abstract": "A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it once, which is cheap but commits to a plan before the runtime is observed. We study this trade-off in a deployed assistant for programmatic advertising, whose specialist agents retrieve campaign data, answer from documentation, and propose changes to live campaigns. Over identical agents, we compare continuous reasoning, upfront planning, and Reasoning on Demand (RoD), which executes an upfront plan and invokes an LLM only when rules flag a runtime anomaly or before a consequential hand-off. On 400 queries executed live and scored by domain experts, RoD matches the cost of upfront planning and the quality of continuous reasoning, at about 40% lower cost and half the median latency of ReAct. Our analysis reveals that static plans rarely suffer from execution failures; instead, they suffer from overcompletion, executing actions no longer justified by retrieved context. RoD excels at preventing these unwarranted actions, though it remains vulnerable to semantically flawed plans that execute without runtime anomalies.",
+   "authors": [
+    "Rohit Kumar",
+    "Eeshan Dhawan",
+    "Prateek Kulkarni"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.MA"
+   ],
+   "published": "2026-12-04T05:11:25+00:00",
+   "url": "https://arxiv.org/abs/2612.06883",
+   "pdf": "https://arxiv.org/pdf/2612.06883",
+   "score": 0.5706,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5586,
+    "meters": 0.5469,
+    "methods": 0.5706
+   }
+  }
+ ]
+}
