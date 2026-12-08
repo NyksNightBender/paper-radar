@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T02:58:33+00:00",
+ "generated_at": "2026-12-08T06:27:07+00:00",
  "model": "BAAI/bge-small-en-v1.5",
  "interests": [
   {
@@ -16,8 +16,35 @@
    "name": "Time-series anomaly detection"
   }
  ],
- "count": 9,
+ "count": 32,
  "papers": [
+  {
+   "id": "2612.10399",
+   "version": 1,
+   "title": "CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection",
+   "abstract": "Recent representation-based methods have advanced multivariate time series anomaly detection (MTSAD) by measuring deviations between test samples and normal references in latent space. However, prevailing approaches typically pool references across all operating contexts and perform global matching. Consequently, a context-incompatible response may still match normal references from another context, making context-dependent anomalies difficult to detect. To overcome this limitation, we propose CoRE, a novel Context-Compatibility-guided Reference Retrieval framework that evaluates each response only against normal references compatible with its preceding context. To ensure reliable retrieval in dynamically evolving systems, CoRE employs evolution-refined compatibility learning, which first establishes stable state-level regions and then refines them with evolution cues to distinguish similar states following different trends. CoRE further combines reference deviation with context-response incompatibility for anomaly scoring, thereby mitigating misleading cross-context matches and making context-dependent anomalies more distinguishable. Extensive experiments on five real-world datasets demonstrate that CoRE achieves state-of-the-art (SOTA) performance.",
+   "authors": [
+    "Weixu Wang",
+    "Xiaobo Zhou",
+    "Xin Qiao",
+    "Tie Qiu",
+    "Yuto Lim"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-07T06:00:29+00:00",
+   "url": "https://arxiv.org/abs/2612.10399",
+   "pdf": "https://arxiv.org/pdf/2612.10399",
+   "score": 0.8147,
+   "interest": "methods",
+   "scores": {
+    "water": 0.676,
+    "meters": 0.6879,
+    "methods": 0.8147
+   }
+  },
   {
    "id": "2612.08172",
    "version": 1,
@@ -70,6 +97,35 @@
    }
   },
   {
+   "id": "2612.08801",
+   "version": 1,
+   "title": "RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs",
+   "abstract": "Multiplex graphs represent real-world systems in which nodes interact through multiple types of relations. Multiplex graph anomaly detection (MGAD) aims to identify nodes that exhibit anomalous behavior within individual relations or inconsistent behavior across relations, with important applications in financial fraud detection, cybersecurity, and other risk-sensitive domains. However, existing MGAD methods typically require retraining on each target graph, limiting their generalization to unseen domains. We argue that a generalizable MGAD model should learn a transferable criterion of relational consistency, both within individual relations and across relations. Based on this insight, we propose RAIL-GAD, a Relation-Aware Inconsistency Learning framework for cross-domain zero-shot node Anomaly Detection on multiplex Graphs. RAIL-GAD employs a complementary dual-expert architecture. The relation expert captures inconsistencies across relations for each node, while the neighborhood expert captures discrepancies between nodes and their neighborhoods within each relation. Moreover, a collaborative objective encourages the experts to specialize in different anomaly patterns, and their scores are combined for direct inference on unseen graphs without target-domain adaptation. Experiments on four multiplex graphs demonstrate that RAIL-GAD consistently outperforms existing baselines in zero-shot cross-domain settings. Further analyses validate the effectiveness of its inconsistency modeling and adaptive dual-expert integration.",
+   "authors": [
+    "Chundong Liang",
+    "Yongqi Huang",
+    "Dongxiao He",
+    "Peiyuan Li",
+    "Ming Weng",
+    "Zhiyong Feng"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.SI"
+   ],
+   "published": "2026-12-05T11:32:58+00:00",
+   "url": "https://arxiv.org/abs/2612.08801",
+   "pdf": "https://arxiv.org/pdf/2612.08801",
+   "score": 0.748,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6967,
+    "meters": 0.6193,
+    "methods": 0.748
+   }
+  },
+  {
    "id": "2612.08434",
    "version": 1,
    "title": "Deploying an Unsupervised Household-Energy Anomaly Detector on a Raspberry Pi~5: Measured Costs and an Audit of Claims Against Code",
@@ -90,6 +146,109 @@
     "water": 0.7131,
     "meters": 0.738,
     "methods": 0.7302
+   }
+  },
+  {
+   "id": "2612.10101",
+   "version": 1,
+   "title": "lightRF: Accelerating Random Forests with Continuous Optimization",
+   "abstract": "Random forests (RF) are among the most popular off-the-shelf machine learning algorithms for tabular data, with wide applications in fields such as neuroscience and finance. However, they can be computationally expensive for massive datasets. Existing works such as ranger have improved the speed of RF by compactly representing the data, but its advantage remains somewhat limited to cases where the features have low cardinality. For RF with high cardinality and continuous features, the computational bottleneck remains an open problem. Building on a premise that the split criterion for classification and regression trees (CART) can be approximated well by a smooth function for very large data sets, we propose lightRF, an algorithm that replaces the exhaustive search by a fast gradient descent optimization for large nodes. Our core premise of local smoothness of CART split criterion in massive data enables integrating ideas from optimization literature into building fast RF and may be applicable to other tree ensembles such as gradient boosting. We provide a statistical guarantee for an asymptotic version of our algorithm by observing that optimizing the CART split criterion is equivalent to estimating a single change point in mean using a cumulative sum (CUSUM) statistic. We show that the split fraction found by this search for a given node and feature is a consistent estimator of the true change fraction and that in large samples its normalized gain approaches that of exhaustive search used in CART. We compare lightRF against ranger and randomForest for classification and regression tasks on both synthetic and OpenML data sets, showing 45-82% and 64-98% reduction in runtime relative to ranger and randomForest, respectively, with broadly comparable aggregate predictive performance. Our implementation is open-sourced at https://github.com/skswaminathan/lightRF/.",
+   "authors": [
+    "Shreyas Swaminathan",
+    "Sumanta Basu"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.LG",
+    "stat.ME"
+   ],
+   "published": "2026-12-06T23:25:48+00:00",
+   "url": "https://arxiv.org/abs/2612.10101",
+   "pdf": "https://arxiv.org/pdf/2612.10101",
+   "score": 0.7225,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6204,
+    "meters": 0.6553,
+    "methods": 0.7225
+   }
+  },
+  {
+   "id": "2612.10393",
+   "version": 1,
+   "title": "Compact Second-Scale Vital-Sign Forecasting via Persistence-Anchored Residual Learning",
+   "abstract": "Short-horizon forecasting of physiological vital signs is essential for real-time signal quality assurance and early anomaly detection in intensive care units. This paper investigates persistence-anchored residual learning, a compact modeling framework that constrains neural forecasters to inherit the stability of persistence baselines while learning context-dependent corrections. We evaluate this approach on four 1 Hz physiological channels from the BIDMC dataset: heart rate (HR), pulse rate (PULSE), respiratory rate (RESP), and oxygen saturation (SpO$_2$). Given a 60 s observation window, the method centers each channel on its most recent valid observation and uses explicit observation masking to handle missing data. The Persistence-Anchored GRU (PA-GRU) uses a zero-initialized readout on a 32-unit gated recurrent unit and has 5,352 parameters. It reproduces persistence at initialization. Experiments demonstrate that direct forecasting formulations degrade 49.5-68.9% relative to persistence on validation data, whereas residual formulations consistently improve upon it. With an identical backbone, PA-GRU achieves 42.0% lower MSE than its direct counterpart. On 11 held-out records (899 windows), PA-GRU reduces MSE by 12.0% versus persistence and 49.4% versus a 15 s linear trend, outperforming both baselines on all test records. Channel-wise analysis reveals a metric-dependent trade-off: RMSE decreases uniformly by 2.5-10.5% across all channels, while MAE decreases for HR (7.3%) and PULSE (4.8%) but increases for RESP (12.8%) and SpO$_2$ (32.3%). These results demonstrate that persistence anchoring provides a robust and efficient framework for compact short-horizon forecasting in resource-constrained clinical monitoring.",
+   "authors": [
+    "Lijie Zhou",
+    "Luran Wang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-07T05:55:24+00:00",
+   "url": "https://arxiv.org/abs/2612.10393",
+   "pdf": "https://arxiv.org/pdf/2612.10393",
+   "score": 0.7058,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6416,
+    "meters": 0.6853,
+    "methods": 0.7058
+   }
+  },
+  {
+   "id": "2612.10912",
+   "version": 1,
+   "title": "Population Robustness and Uncertainty Quantification under Local Tilts",
+   "abstract": "We study robustness and stability in statistical estimation that deviates from conventional sampling error due to outliers, missing data or adversarial corruption of the samples. Previous works primarily study the consequences of removing portions of the samples, while we focus on robustness quantification in statistical inferential questions when there is a potential population tilt. We provide generic approaches to identify consequences of the tilts, estimate the most influential tilt direction, infer problem-specific parameters and build confidence sets for them. Our methodology amounts to studying local tilts through the influence functional, which---unlike usual influence functions that measure the variation in the parameter due to removal of a sample---maps arbitrary distributional tilts to parameter shifts. Existing approaches often provide conservative worst-case guarantees and fall short of providing inferential power to population-level stability. We address these two limitations in the local sense---that is, when the distribution shift is infinitesimal. Our way of quantifying robustness provides consistency and inferential guarantees, with applications to hypothesis testing and generating confidence sets. We apply this framework to both simulated data and real-world datasets to evaluate the impact of distribution shifts with uncertainty quantification.",
+   "authors": [
+    "Chen Cheng",
+    "Dmitriy Drusvyatskiy",
+    "John Duchi",
+    "Rohith Kuditipudi"
+   ],
+   "primary": "math.ST",
+   "categories": [
+    "math.ST",
+    "math.OC",
+    "stat.ML"
+   ],
+   "published": "2026-12-07T12:05:36+00:00",
+   "url": "https://arxiv.org/abs/2612.10912",
+   "pdf": "https://arxiv.org/pdf/2612.10912",
+   "score": 0.6984,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6414,
+    "meters": 0.6127,
+    "methods": 0.6984
+   }
+  },
+  {
+   "id": "2612.10318",
+   "version": 1,
+   "title": "Robust Aggregation in Arbitrary Spaces via Quantile Distance Minimization",
+   "abstract": "Aggregation is a fundamental concept in science. A universal framework for aggregation is provided by the generalized median. Given a set of objects $O = \\{o_1,...,o_n\\}$ in a domain $\\mathcal{D}$, along with a distance function $δ: \\mathcal{D} \\times \\mathcal{D} \\rightarrow \\mathbb{R}_0^+$, the generalized median is an object $\\bar{o} \\in \\mathcal{D}$ that minimizes the sum of distances between $\\bar{o}$ and all elements in $O$. This concept has numerous applications, ranging from computer vision (e.g. single rotation averaging), machine learning (e.g. ensemble classification, consensus clustering), bioinformatics to social sciences. However, a recent study reveals that this framework exhibits non-robust behavior in the presence of outliers. In particular, non-metric distance functions often lead to non-robust aggregation. Even when metric distance functions are used, while robustness from the breakdown point perspective can be achieved, estimation inaccuracies still persist. Thus, there is a need of robust aggregation. In this paper, we extend the generalized median framework to enable robust aggregation. Instead of minimizing the sum of distances, we propose using the quantile of distances. To enable gradient-based optimization in continuous domains, we introduce a differentiable formulation by employing a soft computation of rank operators. Experiments conducted on three continuous domains (vectors, 3D rotations and a test time augmentation task) and two discrete domains (rankings and clusterings) clearly demonstrate that the proposed framework achieves robust estimation in the presence of outliers, for both metric and non-metric distances with over 50% outliers. This work helps bridge a gap in the current literature for aggregation in arbitrary spaces.",
+   "authors": [
+    "Andreas Nienkötter",
+    "Ang Bian",
+    "Xiaoyi Jiang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-07T04:33:03+00:00",
+   "url": "https://arxiv.org/abs/2612.10318",
+   "pdf": "https://arxiv.org/pdf/2612.10318",
+   "score": 0.6923,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6164,
+    "meters": 0.6329,
+    "methods": 0.6923
    }
   },
   {
@@ -123,6 +282,113 @@
    }
   },
   {
+   "id": "2612.09977",
+   "version": 1,
+   "title": "Transfer Learning for Robust Functional Linear Regression",
+   "abstract": "This paper introduces a novel transfer learning framework for robust functional linear regression (FLR) to address challenges posed by outliers, heavy-tailed noise, and small sample sizes in functional data analysis (FDA). Traditional FLR methods, which rely on least-squares estimation, often yield biased or inefficient estimates when model assumptions are violated. To enhance robustness, we integrate adaptive Huber regression with transfer learning, leveraging related source datasets to improve target model estimation. Our approach circumvents the curse of dimensionality by focusing on one-dimensional density estimation for importance weighting. Theoretical and empirical analyses demonstrate the favorable performance of our method in prediction accuracy and robustness across symmetric, asymmetric, and heavy-tailed error distributions.",
+   "authors": [
+    "Jiaya Wu",
+    "Shan Luo",
+    "Jin-Ting Zhang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "stat.ME",
+    "stat.ML"
+   ],
+   "published": "2026-12-06T19:55:08+00:00",
+   "url": "https://arxiv.org/abs/2612.09977",
+   "pdf": "https://arxiv.org/pdf/2612.09977",
+   "score": 0.6804,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6126,
+    "meters": 0.6156,
+    "methods": 0.6804
+   }
+  },
+  {
+   "id": "2612.09763",
+   "version": 1,
+   "title": "Robust Heterogeneous Multi-Kernel Maximum Correntropy Unscented Kalman Filter for Nonlinear Control Systems under Non-Gaussian Noises",
+   "abstract": "While multi-kernel correntropy, as a powerful local similarity measure, has demonstrated superior robustness against non-Gaussian noise and outliers, existing approaches are limited by their reliance on homogeneous kernels and suboptimal treatment of free coefficients. To address this gap, this paper introduces the concept of heterogeneous multi-kernel correntropy (HMKC), which employs a mixture of two Gaussian-Versoria functions with flexible, non-zero mean values as its kernel. Building on this criterion, we propose a unified unscented Kalman filter (UKF) framework, the robust heterogeneous multi-kernel maximum correntropy UKF (R-HMKMC-UKF), designed to enhance both estimation performance and numerical stability, thereby providing reliable state estimates for state-feedback control. The framework incorporates an enhanced particle swarm optimization algorithm to calculate and select free coefficients automatically. Simultaneously, to enhance numerical stability, a critical requirement for reliable implementation, we incorporate Moore-Penrose pseudoinversion and hyperbolic QR decomposition, which effectively address ill-conditioned matrix inversions and prevent loss of positive definiteness in covariance matrices. Finally, we validate the excellent accuracy and numerical stability of the proposed R-HMKMC-UKF in two challenging applications: IEEE 30-bus power system state estimation and land vehicle navigation, under multimodal noise and severe measurement outliers.",
+   "authors": [
+    "Duc Viet Nguyen",
+    "Haiquan Zhao",
+    "Jinhui Hu"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-06T14:34:30+00:00",
+   "url": "https://arxiv.org/abs/2612.09763",
+   "pdf": "https://arxiv.org/pdf/2612.09763",
+   "score": 0.6776,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6566,
+    "meters": 0.6513,
+    "methods": 0.6776
+   }
+  },
+  {
+   "id": "2612.10634",
+   "version": 1,
+   "title": "NeuroSync-Bench: A Leakage-Aware Benchmark for Simultaneous EEG-fMRI Representation Learning",
+   "abstract": "EEG measures neural electrical activity at millisecond resolution but localizes it poorly, whereas fMRI localizes activity at millimeter scale across the whole brain but only through a hemodynamic response that unfolds over seconds. Simultaneous EEG-fMRI records both from the same brain at the same time, which makes it a natural testbed for multimodal brain representation learning. Public recordings exist, but they differ in file formats, artifact-correction state, timing conventions, and spatial products, and there is no shared protocol that tells whether a model has learned temporally specific cross-modal correspondence or is exploiting recording identity, slow shared state, or artifacts. We present NeuroSync-Bench. First, we curate 16 public OpenNeuro EEG-fMRI datasets and release, as code, one source-aware pipeline that goes from the public accessions to harmonized EEG and ROI time series in any chosen atlas; the eight simultaneous datasets (163 subjects, 1024 runs, 179 hours) form the benchmark, which we process in five atlases. Second, we design a leakage-aware retrieval benchmark: bidirectional segment retrieval among non-overlapping candidates from the same run, subject-wise five-fold cross-validation, subject-cluster bootstrap intervals, and controls that bound what shortcuts can contribute. Under this protocol, retrieval is clearly above chance but far from solved: a dual encoder trained from scratch reaches 0.62-0.63 AUROC (chance 0.50), linear baselines 0.60-0.61, and a baseline that sees only three nuisance summary signals already 0.585. Among five frozen foundation models, one EEG model improves on training from scratch (0.65); frozen fMRI and joint models fall below it, in part because their tokens summarize contexts longer than a retrieval window. Code, timing tables, and candidate definitions will be released.",
+   "authors": [
+    "Dongwook Kim",
+    "Gyutaek Oh",
+    "Hyungjin Chung",
+    "Byung-Hoon Kim"
+   ],
+   "primary": "q-bio.NC",
+   "categories": [
+    "q-bio.NC",
+    "cs.CV",
+    "cs.LG"
+   ],
+   "published": "2026-12-07T08:56:13+00:00",
+   "url": "https://arxiv.org/abs/2612.10634",
+   "pdf": "https://arxiv.org/pdf/2612.10634",
+   "score": 0.6494,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5879,
+    "meters": 0.6124,
+    "methods": 0.6494
+   }
+  },
+  {
+   "id": "2612.09842",
+   "version": 1,
+   "title": "Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization",
+   "abstract": "Large Vision Foundation Models (VFMs) such as the Segment Anything Model (SAM) offer remarkable zero-shot representations, yet deploying them directly for clinical magnetic resonance imaging (MRI) poses fundamental challenges: zero-shot predictions are prone to structural hallucinations, boundary leakage, and lack adaptation to task-specific annotation budgets. Existing adaptation frameworks rely on compute-intensive adapter fine-tuning or interactive multi-prompt distillation, undermining accessibility in resource-constrained clinical settings. We investigate the zero-adaptation overhead regime: leveraging an out-of-the-box, strictly frozen SAM as an offline auxiliary supervision prior to train a lightweight, task-adaptive student model. To prevent the student from inheriting off-target hallucinations and false-positive segmentations, we introduce TS-DiceCE (Target-Support Dice and Cross-Entropy), a differentiable objective that balances overlap across target connected components while penalizing predicted probability mass outside target support regions. Evaluated under strict patient-wise partitions on the LGG brain MRI benchmark to eliminate slice-level data leakage, our framework achieves a mean Dice of 0.898 and an HD95 of 12.4mm with only 20 labeled slices, outperforming supervised baselines and semi-supervised methods. A 2 x 2 factorial decomposition reveals that frozen foundation pseudo-supervision yields a major leap under extreme label scarcity (+0.221 Dice at 1 slice), while target-support regularization prevents error propagation and refines boundary accuracy across all budgets. Cross-dataset validation on MSD Task 01 confirms consistent relative gains (+4.1% Dice) without hyperparameter retuning, establishing a reproducible, compute-efficient paradigm for annotation-scarce biomedical imaging.",
+   "authors": [
+    "Manisha Saha",
+    "Soupik Chowdhury",
+    "Kalpita Dutta"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-06T16:07:10+00:00",
+   "url": "https://arxiv.org/abs/2612.09842",
+   "pdf": "https://arxiv.org/pdf/2612.09842",
+   "score": 0.6276,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5436,
+    "meters": 0.5534,
+    "methods": 0.6276
+   }
+  },
+  {
    "id": "2612.08586",
    "version": 1,
    "title": "matplotgym: A Benchmark for Reproducing Published Scientific Figures from Their Underlying Data",
@@ -148,6 +414,56 @@
    }
   },
   {
+   "id": "2612.08884",
+   "version": 1,
+   "title": "Identity Leakage in EEG-BCI Command Streams and Causal On-Device Equalization",
+   "abstract": "Wearable electroencephalography (EEG) brain-computer interfaces (BCIs) that stream raw signals or learned features expose the wearer's biometric identity. When an actuator requires only discrete commands, on-device decoding can restrict transmission to a finite command or abstention symbol. This paper quantifies the identity leakage remaining in such command streams and introduces causal on-device rules to reduce it. Across three held-out motor-imagery datasets, command-only release preserves decoding accuracy while sharply reducing single-trial user identification (from 38.27% to 5.21% on 103 unseen subjects), and composes monotonically with any feature-level privacy defense. Across repeated trials, however, command streams accumulate identity: on a 62-subject dataset, 64 commands still identify 56.12% of wearers (8.1% chance), whereas true-cue streams remain at chance, isolating subject-specific decoder error as the source. Adding confidence-based abstention improves actuator safety, but a global threshold leaks identity through user-specific abstention rates, which we isolate via an exact Kullback-Leibler decomposition. We introduce two causal on-device rules requiring no labels, retraining, or side information: Abstention-Rate Equalization (ARE), which adapts one threshold per device, and Message-Distribution Equalization (MDE), which adapts one threshold per command to reach the closest feasible release distribution to a public target. In a pre-specified evaluation on the unseen 62-subject dataset, MDE lowers 64-command identification relative to ARE from 55.48% to 43.60% within the same session and from 30.65% to 23.78% across sessions separated by a median of 71 days, while further reducing false activations at the cost of higher abstention.",
+   "authors": [
+    "Dinanath Padhya"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.HC",
+    "eess.SP"
+   ],
+   "published": "2026-12-05T13:29:32+00:00",
+   "url": "https://arxiv.org/abs/2612.08884",
+   "pdf": "https://arxiv.org/pdf/2612.08884",
+   "score": 0.6159,
+   "interest": "water",
+   "scores": {
+    "water": 0.6159,
+    "meters": 0.6052,
+    "methods": 0.6149
+   }
+  },
+  {
+   "id": "2612.08834",
+   "version": 1,
+   "title": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
+   "abstract": "Empirical claims in data-intensive science frequently weaken under replication, carrying asymmetric costs when false positives misdirect downstream decisions, yet large language model agents prioritize task completion over evidentiary reliability. On time-indexed data, underspecified methods, temporal leakage, omitted domain frictions, and mismatched dataset scopes let error-free scripts yield invalid verdicts. The challenge is particularly exemplified in quantitative finance. In this work, we build QuantCrew, a three-role agentic system with role-specific skills, inter-agent gates, and finance-specific safeguards for auditable paper-to-code replication of published quantitative-finance studies. On QPaperBench, our five-study benchmark spanning online portfolio selection, factor asset pricing, and stock-movement prediction with alternative data, QuantCrew reconstructs primary results, surfaces empirical failures, and withholds unsupported verdicts whenever sample dates, protocols, or data scopes diverge. On Cover's Universal Portfolios, workflow ablations and a single-agent baseline show that reliable replication depends on independent role separation, bidirectional protocol clarification, runtime-feedback repair, explicit safeguards, and sufficient compute and reasoning headroom. Together, these results show that role-separated verification makes AI-assisted empirical research more reliable and auditable, informing the design of multi-agent systems for data-science automation.",
+   "authors": [
+    "Deying Song",
+    "Xueying Ding"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-05T12:26:30+00:00",
+   "url": "https://arxiv.org/abs/2612.08834",
+   "pdf": "https://arxiv.org/pdf/2612.08834",
+   "score": 0.6154,
+   "interest": "methods",
+   "scores": {
+    "water": 0.582,
+    "meters": 0.5611,
+    "methods": 0.6154
+   }
+  },
+  {
    "id": "2612.08237",
    "version": 1,
    "title": "ForgetProbe: Selective Continual Unlearning through Subject-Relation Probing",
@@ -170,6 +486,94 @@
     "water": 0.5499,
     "meters": 0.5556,
     "methods": 0.6138
+   }
+  },
+  {
+   "id": "2612.08839",
+   "version": 1,
+   "title": "FACET: An Efficient Toolkit for Robotics Dataset Filtering and Multimodal Annotation",
+   "abstract": "Large, diverse datasets are central to developing general-purpose robot models. However, data aggregated from multiple sources often contain redundant, anomalous, or inconsistent segments, and different learning objectives require supervision that raw observations and actions do not provide. Workflows that couple cleaning with dataset rebuilding, or lack unified source alignment, make prior results hard to reuse and combine. We introduce FACET, a composable toolkit that decouples filtering and multimodal annotation into two independently configurable pipelines operating on unchanged source recordings. Anchoring outputs to original source coordinates lets filtering results and annotations be updated, reused, and composed into logical training views without recomputing unaffected artifacts. FACET provides ten filtering methods and ten annotation products, with layered declarative configurations and isolated model runtimes for easy extension. On 6,400 ABC-130K episodes, two-level parallel filtering achieves a $16.8\\times$ speedup over a single process, excluding preparation, queueing, and uploads. On an AgiBotWorld subset, the fastest CLIP configuration achieves a $3.43\\times$ speedup over its one-in-flight reference. In a single-seed RoboTwin study with identical evaluation scenes across variants, four dense geometry and motion recipes have higher observed success rates than the baseline in both settings.",
+   "authors": [
+    "Yu Liu",
+    "Feng Jiang",
+    "Zhengbang Zhu",
+    "Yufei Xue",
+    "Yiming Sun",
+    "Yue Xin",
+    "Yang Tang",
+    "Zhe Cao",
+    "Zizun Li",
+    "Yingxian Xu",
+    "Tao Lu",
+    "Haoyu Guo",
+    "Weinan Zhang",
+    "Ming Zhou"
+   ],
+   "primary": "cs.RO",
+   "categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "published": "2026-12-05T12:31:06+00:00",
+   "url": "https://arxiv.org/abs/2612.08839",
+   "pdf": "https://arxiv.org/pdf/2612.08839",
+   "score": 0.6094,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5664,
+    "meters": 0.5779,
+    "methods": 0.6094
+   }
+  },
+  {
+   "id": "2612.10208",
+   "version": 1,
+   "title": "Wander, Don't Drift: Controlling Radial Excess in Latent Reasoning",
+   "abstract": "Large Language Model (LLM) implicit reasoning, which performs multi-step computation in continuous latent space, has emerged as a promising alternative to traditional language-based reasoning for its superior efficiency and potential for advanced planning. However, existing implicit reasoning paradigms often suffer from latent instability: as the latent-token budget increases, intermediate states may drift. We propose Wander, a lightweight geometric regularizer that treats latent tokens as a sample-specific trajectory and constrains excessive deviations from its centroid through a hinge-style trust region. This bounded constraint suppresses runaway drift while maintaining sufficient representational diversity. By applying no penalty within the trust region, Wander preserves useful latent exploration while selectively correcting outlier states that may destabilize recursive reasoning. Extensive experiments on several reasoning benchmarks (e.g., GSM8K and SVAMP) show that Wander improves the stability and performance of implicit reasoning, especially under larger latent-token budgets. Wander requires no auxiliary decoder, modifies no inference procedure, and introduces zero decoding overhead. These results validate the effectiveness of geometric constraints in latent space, providing a robust foundation for scaling ``thinking'' steps in LLMs.",
+   "authors": [
+    "Yuwen Hao",
+    "Jindong Li",
+    "Peiyang Shi",
+    "Jinchang Zhu",
+    "Menglin Yang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-07T02:22:35+00:00",
+   "url": "https://arxiv.org/abs/2612.10208",
+   "pdf": "https://arxiv.org/pdf/2612.10208",
+   "score": 0.6091,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5466,
+    "meters": 0.5529,
+    "methods": 0.6091
+   }
+  },
+  {
+   "id": "2612.10724",
+   "version": 1,
+   "title": "Uniformity Masks Inconsistency: Stated vs. Logprob-Revealed Dissociation in Multi-Turn Elimination",
+   "abstract": "In uninformative multi-turn elimination dialogues, consistency metrics reward models for preserving surviving option probability ratios. Across 15 base checkpoints (81 runs; 40,091 parsed contexts), we show that verbalized probabilities trigger a diagnostic ceiling: a per-run mean of 52.78% across 77 verbalized runs exhibit exact-or-rounded uniformity (25.02% exact 1/3 plus 27.76% rounded 33/33/34), pushing conditional consistency toward 1.0 (r=0.9172), while restricting to non-uniform priors renders 14/24 OpenAI paired contrasts inestimable. Using noise-free first-token top_logprobs=20 readouts across four OpenAI non-reasoning models (480/480 quality pass on non-colliding triplets), we find that logit-level choice propensities are only partially conserved (linear slope beta in [0.34,0.67]) and correlate strongly with K=25 direct sampling (r=0.859-0.969; 3/4 inside disattenuated CIs). Crucially, even when verbalized priors express clear preferences (spread >= 0.10), testable OpenAI arms exhibit weak observed linear alignment with revealed logit propensities (descriptive r in [-0.222,+0.217]). Direct logprobs expose bidirectional cross-model separation: GPT-4.1 zeros eliminated options (p_invalid=0.0011) with weak ratio conservation (beta=0.3389), whereas GPT-4o retains stronger slope (beta=0.5454) while leaking invalid mass (p_invalid=0.3331). Finally, cyclic A/B/C readouts are dominated by letter bias (requiring metric-then-average evaluation), exploratory Chain-of-Thought subsets exhibit dissociation, and cross-task diagnostics (N_eff,cross-call=2.2525) bound multi-candidate generalization. Code and data are available at https://github.com/asj252/llm-judgment-studies.",
+   "authors": [
+    "An-Sheng Jhang"
+   ],
+   "primary": "cs.CL",
+   "categories": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "published": "2026-11-24T13:11:19+00:00",
+   "url": "https://arxiv.org/abs/2612.10724",
+   "pdf": "https://arxiv.org/pdf/2612.10724",
+   "score": 0.6022,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5227,
+    "meters": 0.5275,
+    "methods": 0.6022
    }
   },
   {
@@ -224,6 +628,122 @@
    }
   },
   {
+   "id": "2612.09122",
+   "version": 1,
+   "title": "Tacit Data Work: Eliciting Expertise in Human-Agent Collaborative Data Work",
+   "abstract": "Data work depends on domain knowledge that experts often struggle to articulate: practitioners and community members recognize when a record is anomalous, an annotation is wrong, or a depiction is inappropriate, yet the basis for these judgments often remains tacit or embodied. As LLMs and agents take on more data work, this knowledge becomes necessary to guide their behavior, and eliciting it poses a metacognitive challenge. Experts must articulate the contextual knowledge behind their judgments and assess which parts of it the agent's decisions reflect; however, agents produce plausible outputs without revealing which distinctions they failed to capture. This workshop examines how tacit knowledge can be surfaced during data collection and curation, annotation, and synthetic data generation, how gaps in an agent's understanding become visible, and how elicited guidance is revised as practices evolve. The workshop will produce a taxonomy of elicitation breakdowns and a set of design sketches, to be synthesized into design principles for human-AI data work after the event.",
+   "authors": [
+    "Kashif Imteyaz",
+    "Aditya Ponnada",
+    "Eric Umuhoza",
+    "Amedeo Pachera",
+    "Andrea Mauri",
+    "Audrey Serna",
+    "Senjuti Basu Roy",
+    "Cecily Morrison",
+    "David A. Shamma"
+   ],
+   "primary": "cs.HC",
+   "categories": [
+    "cs.HC",
+    "cs.AI",
+    "cs.DB"
+   ],
+   "published": "2026-12-05T19:04:54+00:00",
+   "url": "https://arxiv.org/abs/2612.09122",
+   "pdf": "https://arxiv.org/pdf/2612.09122",
+   "score": 0.5899,
+   "interest": "methods",
+   "scores": {
+    "water": 0.553,
+    "meters": 0.5794,
+    "methods": 0.5899
+   }
+  },
+  {
+   "id": "2612.09518",
+   "version": 1,
+   "title": "On Approximating Universal Representations with Local Orthogonal Atlases",
+   "abstract": "Independently trained vision, 3D, event, and handcrafted encoders often capture compatible semantics of the same physical world, yet aligning their frozen descriptors via one global metric-preserving map routinely fails. We show that across curved manifolds, post-hoc metric alignment is generally local under two obstructions. First, scalar mismatch ($ΔS \\neq 0$) forbids smooth global state-preserving isometry, while 2-slice curvature mismatch ($Δκ\\neq 0$) scales relative-holonomy radius as $|Δκ|^{-1/2}$. We separate this curvature mismatch from linear stretch via tangent-subspace Relative Polar Holonomy. Second, physical observation null-spaces collapse distinct states onto indistinguishable measurements, imposing an encoder-invariant information ceiling. Within these bounds, we construct coordinate-free spherical atlases pairing local rotations (Latent-SO) with a parameter-free polar midpoint (Latent-PG) that preserves non-collapsing null-space conditioning and single-dot-product retrieval. Curvature-guided layer selection, split-conformal sizing, and Sinkhorn-EM bootstrapping further address curved layers, chart budgets, and unpaired scenes. Experiments across analytic manifolds, 11 foundation models, indoor 6-DoF ScanNet++, and multi-sensor outdoor and 2D city-grid benchmarks verify the curvature scaling laws and demonstrate accurate cross-modal retrieval, stable hub inversion, and effective off-route outlier suppression without target coordinates.",
+   "authors": [
+    "Alex Junho Lee"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.LG",
+    "cs.RO"
+   ],
+   "published": "2026-12-06T08:39:08+00:00",
+   "url": "https://arxiv.org/abs/2612.09518",
+   "pdf": "https://arxiv.org/pdf/2612.09518",
+   "score": 0.5877,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5503,
+    "meters": 0.5431,
+    "methods": 0.5877
+   }
+  },
+  {
+   "id": "2612.10835",
+   "version": 1,
+   "title": "VORTEX: VLSI Architectures for Efficient FPGA Realization of Optimized DPD Recurrent Units",
+   "abstract": "Power amplifiers (PAs) must run near saturationto be power-efficient, but this causes nonlinear distortion that degrades signal quality and leaks energy into adjacent chan?nels. Digital predistortion (DPD) compensates for it, yet neural network-based DPD on resource-constrained hardware must balance linearization performance against computational cost. To meet this requirement, this paper presents the VORTEX framework, which maps two optimized recurrent units for DPD, the modulated recurrent unit (MRU) and the circulant recurrent unit (CRU), onto fixed-point VLSI architectures for efficient implementation. Both units operate on phase-normalized inputs and hidden states augmented with real-valued envelope states. The MRU uses a dynamic sigmoid gate for input-adaptive update modulation together with a lightweight static memory component. The CRU replaces the dense input projection with a block-circulant parametrization followed by a dense output stage, substantially reducing the parameter count while preserv?ing structured linear mixing. The CRU-R refactors the block?circulant stage of the CRU to reduce its multiplications; it starts from the trained CRU and is fine-tuned separately in fixed point. In fixed point, the MRU outperforms existing DPD units at longer word lengths, while the CRU trades some accuracy for a quarter of the parameters. The FPGA implementation on the AMD RFSoC 4x2 board sustains 611.9 MSa/s at 320 MHz.",
+   "authors": [
+    "Xiaodong Liu",
+    "Anees Rehman",
+    "Mohd Tasleem Khan",
+    "Yuan Ding",
+    "George Goussetis",
+    "Haijun Fan",
+    "Souheil Ben Smida",
+    "João F. C. Mota"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-07T11:02:33+00:00",
+   "url": "https://arxiv.org/abs/2612.10835",
+   "pdf": "https://arxiv.org/pdf/2612.10835",
+   "score": 0.5874,
+   "interest": "water",
+   "scores": {
+    "water": 0.5874,
+    "meters": 0.5665,
+    "methods": 0.5452
+   }
+  },
+  {
+   "id": "2612.10689",
+   "version": 1,
+   "title": "LibEnc: A Liberty-Native Inductive Encoder for AI-EDA Pipelines",
+   "abstract": "Standard-cell information is increasingly used by AI-EDA frameworks, yet existing cell representations are tied to the task or the flow that produces them. As libraries evolve through Design-Technology Co-Optimization, updating a flow-supervised or transductive representation requires repeated design-flow execution or another round of training. We present LibEnc, a self-supervised inductive encoder for combinational cells that follows Liberty's structure: the lookup tables of each pin are aggregated into a pin-level vector, and pin vectors are fused with the cell's function and static scalars into a fixed-size embedding. Once pretrained, the encoder remains frozen and embeds unseen cells and libraries through inference alone. On a 28nm library, lightweight probes recover area, leakage, and delay more accurately from its frozen embeddings than from those of LLM baselines and the prior Liberty encoder, and the same encoder transfers without retraining to unseen 14nm and 7nm libraries while embedding a full library over 40$\\times$ faster than the LLM baselines. In netlist-level PPA prediction, LibEnc gives the lowest error on area, arrival time, and total power both before and after a new $V_{th}$ variant enters the library, with neither the encoder nor the predictor retrained. LibEnc therefore supplies cell embeddings that downstream models reuse as libraries evolve.",
+   "authors": [
+    "Jeongyeol Lee",
+    "Tae-Min Park",
+    "Sung-Hyuk Cho",
+    "Je-Woo Jang",
+    "Junyong Oh",
+    "Joon-Sung Yang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-07T09:33:17+00:00",
+   "url": "https://arxiv.org/abs/2612.10689",
+   "pdf": "https://arxiv.org/pdf/2612.10689",
+   "score": 0.5775,
+   "interest": "water",
+   "scores": {
+    "water": 0.5775,
+    "meters": 0.5621,
+    "methods": 0.5721
+   }
+  },
+  {
    "id": "2612.08567",
    "version": 1,
    "title": "KQE-FM: a training-free quantum foundation model for reproducible single-cell discovery",
@@ -246,6 +766,129 @@
     "water": 0.5369,
     "meters": 0.5269,
     "methods": 0.577
+   }
+  },
+  {
+   "id": "2612.09436",
+   "version": 1,
+   "title": "NanoFold: Designing Reproducible Protein Structure Benchmarks through Principled Sampling",
+   "abstract": "Protein structure prediction has advanced rapidly, supported by a flourishing ecosystem of open-source AlphaFold (AF)-style systems. Isolating which architectural and training choices drive these gains, however, remains difficult. Production-scale training is computationally prohibitive and not reproducible outside well-resourced labs, and the public training corpora carry structural biases that compound in parameter- and compute-constrained regimes. To address these gaps, we introduce NanoFold, a compact, fixed-data benchmark for AF-style training studies, paired with a training codebase designed for controlled head-to-head comparison. NanoFold defines three tracks with held-out test labels, each targeting a distinct question: a limited track for sample efficiency, a research large track for whether early gains persist under additional optimization, and an unlimited track for best achievable performance under the fixed data budget. The train, validation, and test partition keeps MMseqs2 sequence clusters and PDB entries disjoint across splits to prevent leakage, and stratifies on structural metadata to keep distributions comparable, yielding 10,000 training, 1,000 public-validation, and 1,000 sealed-hidden chains. We verify the construction along multiple axes, including structural feature distributions, sequence-family coverage, and protein foundation model embeddings, alongside a randomization study over 1,000 alternative valid splits. Using NanoFold, we run experiments across training regimes and model scales up to 94M-parameter AF2-style and 368M-parameter AF3-style architectures, and find that the benchmark is learnable but unsaturated, scales predictably with budget, and separates training primitives. NanoFold makes architectural and training research in protein structure prediction more transparent, comparable, and reproducible at a compute-accessible scale.",
+   "authors": [
+    "Chris Hayduk",
+    "Krithik Ramesh"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-06T06:15:49+00:00",
+   "url": "https://arxiv.org/abs/2612.09436",
+   "pdf": "https://arxiv.org/pdf/2612.09436",
+   "score": 0.553,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5072,
+    "meters": 0.5184,
+    "methods": 0.553
+   }
+  },
+  {
+   "id": "2612.10226",
+   "version": 1,
+   "title": "OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data",
+   "abstract": "Enterprise data agents increasingly rely on an ontology (a structured semantic layer specifying physical schemas, column mappings, and domain concepts) to reason over heterogeneous enterprise data. Although recent work automates ontology construction with large language models (LLMs), no benchmark evaluates built ontologies against data-verified ground truth or measures their downstream impact. We introduce OntologyBench, a benchmark of 109 enterprise data units from four public sources (Power BI projects, SQLite databases, relational databases, and multi-domain data lakes), each paired with a human-verified, executable gold ontology in the three-layer Apache Ossie format. OntologyBench evaluates a closed loop of three tasks: constructing an ontology from raw data (T1), utilizing it to answer 311 audited analytical questions (T2), and refining it from downstream execution failures (T3). Across 1,308 construction runs, 9,641 downstream attempts, and nine repair configurations spanning four harnesses and four LLMs, we establish four main findings. First, human-verified gold ontologies consistently improve every solver by 8.2 to 13.2 points over raw data at negligible compute overhead. Second, automatically built ontologies reach an objective score of at most 0.59 (0.64 subjectively), yield no significant downstream gain, and cause negative transfer when physical quality or join precision is low, accounting for over one-third of the gap to gold. Third, general-purpose coding agents outperform dedicated builders across all configurations by flexibly writing code to parse raw files, verify data invariants, and self-check outputs. Fourth, in T3, even with unlimited repair time and leakage-free feedback, structural improvements remain localized to seen units: agents recover failed training questions yet fail to generalize significantly on held-out questions.",
+   "authors": [
+    "Yisen Gao",
+    "Boyi Zhang",
+    "Hong Ting Tsang",
+    "Runyu Zhou",
+    "Qiqi Wu",
+    "Lijinfen Wan",
+    "Qidi Kong",
+    "Minho Joh",
+    "Jinyu Wu",
+    "Jiawei Zhou",
+    "Haoyu Huang",
+    "Zhongwei Xie",
+    "Yufei Li",
+    "Qiao Xiao",
+    "Jiaxin Bai",
+    "Yangqiu Song"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-07T02:42:59+00:00",
+   "url": "https://arxiv.org/abs/2612.10226",
+   "pdf": "https://arxiv.org/pdf/2612.10226",
+   "score": 0.5508,
+   "interest": "meters",
+   "scores": {
+    "water": 0.5418,
+    "meters": 0.5508,
+    "methods": 0.5444
+   }
+  },
+  {
+   "id": "2612.10516",
+   "version": 1,
+   "title": "Lack of CMB Correlations in a Statistically Isotropic Universe",
+   "abstract": "The unexpectedly low value of the two-point angular correlation function at large angular separations in the Cosmic Microwave Background (CMB) is one of the most persistent large-scale anomalies of the standard cosmological model. Quantified by the $S_{1/2}$ statistic, this anomaly has also been invoked as evidence for a violation of Statistical Isotropy (SI) in the CMB. We investigate this lack of correlations using Planck PR3 temperature maps and challenge claims that the low-$S_{1/2}$ anomaly indicates an SI violation. Working in harmonic space, we show that the observed lack of large-angle correlations directly results from, and is equivalent to, low power in the quadrupole and octopole. We also assess how far an SI violation can minimise the expected $S_{1/2}$ and see a weak increase in the probability of the observed anomaly for such non-SI models, which is significantly less than what SI models with low $C_2$ and $C_3$ can produce. Therefore, the $S_{1/2}$ statistic remains a poor quantifier of any SI violation in the CMB. We also demonstrate that for the lower multipoles, the cut-sky pseudo-$C_\\ell$ estimator exhibits a pronounced alignment-dependent bias. This effect is particularly relevant for the observed CMB sky, where the quadrupole plane and the unusually planar octopole are closely inclined, by $\\approx 30^\\circ$, to the Galactic cut. We demonstrate that this geometric coupling suppresses the recovered $C_2$ and $C_3$ in cut-sky simulated maps, thereby producing a correspondingly low $S_{1/2}$. This bias can substantially explain the increased significance of the lack-of-correlations anomaly on cut-sky compared to full-sky CMB, without requiring new physics or a statistically anisotropic CMB.",
+   "authors": [
+    "Akshank Tyagi",
+    "Vaishali R",
+    "Javier Carrón Duque",
+    "Dipayan Mukherjee",
+    "Tarun Souradeep"
+   ],
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "physics.data-an"
+   ],
+   "published": "2026-12-07T07:34:19+00:00",
+   "url": "https://arxiv.org/abs/2612.10516",
+   "pdf": "https://arxiv.org/pdf/2612.10516",
+   "score": 0.5393,
+   "interest": "methods",
+   "scores": {
+    "water": 0.4923,
+    "meters": 0.4807,
+    "methods": 0.5393
+   }
+  },
+  {
+   "id": "2612.10350",
+   "version": 1,
+   "title": "Depicting Proteins in Cells: Sequence-Conditioned Generation of Subcellular Localization Images",
+   "abstract": "Subcellular localization is fundamental to understanding protein function and identifying drug targets. Because localization is jointly determined by the protein sequence and the cellular context, predicting how an uncharacterized protein is distributed within a given cell requires modeling both. Yet most computational methods predict compartment labels from the sequence alone, ignoring the cell. Recent generative models instead synthesize the protein image within a given cell, but lack a unified evaluation and suffer from train--test homology leakage. To address these issues, we formulate the problem as sequence-conditioned image generation and introduce PICLoc, a Protein-In-Cell Localization benchmark. Built from 87,523 immunofluorescence fields of view of 13,603 proteins across 42 cell lines in the Human Protein Atlas, PICLoc provides a homology-aware split that separately evaluates generalization to unseen proteins, unseen cell lines, and both. It also defines a unified protocol that assesses localization accuracy, image realism, and pixel fidelity. Under this protocol, representative methods retrained on PICLoc generalize poorly in all three settings despite relying on complex training pipelines. Motivated by these findings, we further propose PICFlow, a flow-matching model that generates the protein image conditioned on the cell's reference stains, a regression prior, and a learned protein representation fused with cell features via slot-based compartment routing. PICFlow achieves superior performance over all retrained methods across the three settings. Ablation studies validate its design, and the slot routing offers an interpretable view of how each protein is distributed across compartments.",
+   "authors": [
+    "Yuhang Zhang",
+    "Bo Li",
+    "Lawrence Minghao Sun",
+    "Keyan Ding",
+    "Peilin Chen",
+    "Yufan Wang",
+    "Can Lin",
+    "Shiqi Wang",
+    "Qi Song",
+    "Yang Zhang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CV"
+   ],
+   "published": "2026-12-07T05:04:13+00:00",
+   "url": "https://arxiv.org/abs/2612.10350",
+   "pdf": "https://arxiv.org/pdf/2612.10350",
+   "score": 0.5179,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5122,
+    "meters": 0.5054,
+    "methods": 0.5179
    }
   }
  ]

@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 8 December 2026** (9 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 8 December 2026** (32 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
+| 0.81 | [CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2612.10399) | Time-series anomaly detection |
 | 0.78 | [Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation](https://arxiv.org/abs/2612.08172) | Water networks |
 | 0.77 | [A Neuro-Symbolic Temporal Reasoning Framework for Multivariate Healthcare Time-Series Data](https://arxiv.org/abs/2612.08526) | Time-series anomaly detection |
+| 0.75 | [RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs](https://arxiv.org/abs/2612.08801) | Time-series anomaly detection |
 | 0.74 | [Deploying an Unsupervised Household-Energy Anomaly Detector on a Raspberry Pi~5: Measured Costs and an Audit of Claims Against Code](https://arxiv.org/abs/2612.08434) | Meters and consumption |
-| 0.69 | [LSLoRA: Leakage Suppression SVD-Based Low-Rank Adaptation for Reduced Forgetting](https://arxiv.org/abs/2612.08130) | Time-series anomaly detection |
-| 0.62 | [matplotgym: A Benchmark for Reproducing Published Scientific Figures from Their Underlying Data](https://arxiv.org/abs/2612.08586) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
