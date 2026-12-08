@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 7 December 2026** (24 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 8 December 2026** (9 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.81 | [Robust LSTM Forecasting through Iterative Outlier Cleaning](https://arxiv.org/abs/2612.07475) | Time-series anomaly detection |
-| 0.76 | [CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving](https://arxiv.org/abs/2612.06583) | Time-series anomaly detection |
-| 0.75 | [A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series](https://arxiv.org/abs/2612.07826) | Time-series anomaly detection |
-| 0.72 | [Harness-AD: A Plug-and-Play Evidence Verification Framework for Frozen Anomaly Detectors under Continual Appearance Drift](https://arxiv.org/abs/2612.07216) | Time-series anomaly detection |
-| 0.71 | [Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery](https://arxiv.org/abs/2612.07372) | Time-series anomaly detection |
+| 0.78 | [Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation](https://arxiv.org/abs/2612.08172) | Water networks |
+| 0.77 | [A Neuro-Symbolic Temporal Reasoning Framework for Multivariate Healthcare Time-Series Data](https://arxiv.org/abs/2612.08526) | Time-series anomaly detection |
+| 0.74 | [Deploying an Unsupervised Household-Energy Anomaly Detector on a Raspberry Pi~5: Measured Costs and an Audit of Claims Against Code](https://arxiv.org/abs/2612.08434) | Meters and consumption |
+| 0.69 | [LSLoRA: Leakage Suppression SVD-Based Low-Rank Adaptation for Reduced Forgetting](https://arxiv.org/abs/2612.08130) | Time-series anomaly detection |
+| 0.62 | [matplotgym: A Benchmark for Reproducing Published Scientific Figures from Their Underlying Data](https://arxiv.org/abs/2612.08586) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why

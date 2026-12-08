@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T02:58:33+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 9,
+ "papers": [
+  {
+   "id": "2612.08172",
+   "version": 1,
+   "title": "Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation",
+   "abstract": "Modern digital substations increasingly integrate information and communication technologies (ICT) and cyber-physical systems (CPS) to enhance monitoring and control capabilities. However, this integration also exposes substations to a growing risk of cyber attacks, making cybersecurity a critical concern. Intrusion Detection Systems (IDS) offer a promising solution for identifying abnormal behaviors and detecting potential threats. Due to the limited availability of labeled attack data, this paper proposes an unsupervised learning approach using a long short-term memory autoencoder (LSTM-Autoencoder) to detect anomalies in Generic Object-Oriented Substation Event (GOOSE) messages transmitted over process and station bus networks. The method relies on analyzing reconstruction errors to identify deviations from normal communication patterns. Both normal and attack network traffic data are captured to train and evaluate the model. Experimental results demonstrate that the proposed approach achieves an intrusion detection of high accuracy, highlighting its effectivenesgs in enhancing substation cybersecurity.",
+   "authors": [
+    "Hong Nhung Nguyen",
+    "Lilia Tightiz",
+    "Sunwoo Kim"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-04T05:45:11+00:00",
+   "url": "https://arxiv.org/abs/2612.08172",
+   "pdf": "https://arxiv.org/pdf/2612.08172",
+   "score": 0.7782,
+   "interest": "water",
+   "scores": {
+    "water": 0.7782,
+    "meters": 0.7014,
+    "methods": 0.7728
+   }
+  },
+  {
+   "id": "2612.08526",
+   "version": 1,
+   "title": "A Neuro-Symbolic Temporal Reasoning Framework for Multivariate Healthcare Time-Series Data",
+   "abstract": "Anomaly detection identifies abnormal patterns in healthcare time series data but often lacks patient-specific context, explainability, and explicit temporal reasoning. To address these challenges, we propose an integrated framework combining a neural network model based on a Bidirectional Long Short-Term Memory (BiLSTM) autoencoder to detect anomalies, patient-specific thresholds that adapt anomaly decisions to individual patients, Integrated Gradients (IG) to identify features that influence neural model predictions the most, and symbolic physiological and temporal reasoning that applies physiological rules to characterize anomalies, evaluates their persistence over time, and supports the identification of potential medical events. We evaluate the framework using MIMIC-IV v3.1 ICU data. Results show that patient-specific thresholds reduce neurally detected anomalies by 14.1%, and neural feature attributions agree with rule-based physiological evidence in at least 96.27% of cases. The framework ultimately qualifies 83.58% of identified patient-specific neural anomaly candidates as potential medical events.",
+   "authors": [
+    "Hugues Leger",
+    "Giovani R. Abuaitah"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-05T03:47:23+00:00",
+   "url": "https://arxiv.org/abs/2612.08526",
+   "pdf": "https://arxiv.org/pdf/2612.08526",
+   "score": 0.7707,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6587,
+    "meters": 0.6971,
+    "methods": 0.7707
+   }
+  },
+  {
+   "id": "2612.08434",
+   "version": 1,
+   "title": "Deploying an Unsupervised Household-Energy Anomaly Detector on a Raspberry Pi~5: Measured Costs and an Audit of Claims Against Code",
+   "abstract": "Smart-Lite Insight is an open-source system that trains an Isolation Forest on 42 features engineered from minute-level household electricity readings, serves it through an authenticated REST API on a Raspberry Pi~5, and exports a 48-slot half-hourly base-load profile for downstream schedulers. We report three kinds of evidence. First, on-device cost: scoring a 24-hour batch of 1{,}440 one-minute readings, of which 721 receive scores after feature warm-up, took 60~ms at the median and 65~ms at the 95th percentile over 50 runs, with peak resident memory of 238~MB. Second, a labelled check on synthetic data from the project's replayer: out of sample, at default settings and over five seeds, Isolation Forest reached a mean average precision of 0.54 against a base rate of 0.9\\%, and Local Outlier Factor in novelty mode reached 0.05 while flagging 6.6\\% of test readings against a nominal 1\\%. A one-line rolling z-score of active power reached 0.91, so these synthetic anomalies do not justify a learned detector. Third, an audit of the project's own claims against its code, which found eight security issues and eight discrepancies between documentation and code or evidence. Among them, the API served a different model from the documented one, a reported LOF flag rate came from in-sample scoring, and lag and rolling features are computed across gaps in the data; the last of these was found while preparing this paper and is not yet fixed. We state what the evidence does not support: the device measurements used synthetic data, the training data come from one French household recorded in 2006--2010, and there is no detection result on labelled anomalies in real data.",
+   "authors": [
+    "Abiola Tolulope Babatunde"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-04T23:55:36+00:00",
+   "url": "https://arxiv.org/abs/2612.08434",
+   "pdf": "https://arxiv.org/pdf/2612.08434",
+   "score": 0.738,
+   "interest": "meters",
+   "scores": {
+    "water": 0.7131,
+    "meters": 0.738,
+    "methods": 0.7302
+   }
+  },
+  {
+   "id": "2612.08130",
+   "version": 1,
+   "title": "LSLoRA: Leakage Suppression SVD-Based Low-Rank Adaptation for Reduced Forgetting",
+   "abstract": "Pre-training on general data and adapting to specific tasks is central to machine learning, but fine-tuning all parameters becomes increasingly costly as models grow. This motivates low-rank adaptation methods such as LoRA, which fine-tune a low-dimensional subspace of each weight matrix. Although SVD-based initialization of these subspaces has been widely studied, existing strategies are inconsistent, and forgetting can follow a U-shaped pattern when adapting from leading to minor singular vectors due to noise spilling into frozen components. In this work, we formally characterize this forgetting behavior as spectral leakage: unintended updates to components outside the selected adaptation subspace. We propose LSLoRA, a plug-and-play method for SVD-based LoRA that suppresses spectral leakage by constraining updates to a subspace constructed from orthonormal bases of the weight matrix. LSLoRA includes two suppression strategies: Zero Suppression (ZS) and Expected Forgetting Suppression (EFS). In a comprehensive empirical evaluation on a variety of Computer Vision tasks, LSLoRA maintains competitive target-task performance while substantially reducing forgetting on the original task, often by more than 60%, with only minor computational and memory overhead. Compared to competitors, it achieves superior performance-forgetting trade-offs.",
+   "authors": [
+    "Alessio Quercia",
+    "Luca Scharr",
+    "Qin Wang",
+    "Arya Bangun",
+    "Ira Assent",
+    "Hanno Scharr"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-11-30T16:16:18+00:00",
+   "url": "https://arxiv.org/abs/2612.08130",
+   "pdf": "https://arxiv.org/pdf/2612.08130",
+   "score": 0.6908,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6503,
+    "meters": 0.6339,
+    "methods": 0.6908
+   }
+  },
+  {
+   "id": "2612.08586",
+   "version": 1,
+   "title": "matplotgym: A Benchmark for Reproducing Published Scientific Figures from Their Underlying Data",
+   "abstract": "Language models show increasing capability for scientific reasoning yet struggle to turn results into publication-quality figures. Doing so requires deciding which data to show, how to aggregate them, and how to structure comparisons to clearly communicate a scientific claim. We introduce matplotgym, a benchmark of 668 figure-reproduction tasks drawn from 265 published papers across 11 scientific fields, each built from a paper whose authors released both data and the plotting code for the paper's published figures. Given raw data and a claim from the paper, a model must decide how best to visualize the data to support that claim, then write and run the plotting code in a sandboxed environment. We score each figure from 0 to 100 on how well it reproduces the published figure's analytical and visual decisions, using six weighted, deterministic checks with no model in the scoring path. We describe the full curation pipeline, which filters over 70,000 candidate papers through license, execution and quality gates that confirm every task is solvable, free of answer leakage and able to separate strong attempts from weak ones. We also detail how each figure's rubric is derived from the decisions its authors made, and how a subset of tasks and the rubric weights were reviewed with the papers' original authors. Across nine frontier and open-weight models, the strongest, GPT-6 Astra, achieves a mean score of 58.0 out of 100, and no model reliably reproduces more than 5.1% of tasks. Choosing the wrong data accounts for 43% of lost score, more than any other cause. These results suggest that even when given a conclusion, frontier models struggle to understand scientific data well enough to represent it.",
+   "authors": [
+    "Anu Vellore",
+    "Samsara Durvasula",
+    "Vamsi Varanasi"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-05T05:24:18+00:00",
+   "url": "https://arxiv.org/abs/2612.08586",
+   "pdf": "https://arxiv.org/pdf/2612.08586",
+   "score": 0.6205,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5547,
+    "meters": 0.5752,
+    "methods": 0.6205
+   }
+  },
+  {
+   "id": "2612.08237",
+   "version": 1,
+   "title": "ForgetProbe: Selective Continual Unlearning through Subject-Relation Probing",
+   "abstract": "Continual unlearning handles forgetting requests as they arrive, but a request may cover only a narrow part of a model's knowledge. A patient may want a model to withhold their medical information while still answering questions about their occupation and other patients' records. In our experiments, existing methods often fail to combine low leakage with preserved knowledge, and those that write requests into shared weights cannot undo one request at a time. We introduce ForgetProbe, a behavioral method built on the observation that a forgetting request specifies a subject (whose information) and a relation (which kind). For each request, ForgetProbe trains a linear probe on the frozen model's hidden states, with one head for its subjects and one for its relations. A question is refused only when both heads fire, so questions sharing only the subject or only the relation are still answered. Probes are frozen once trained and deleted on withdrawal, so requests are added and removed independently. On TOFU and FIUBench with two 3B models and on PopQA with a 70B model, ForgetProbe achieves the highest Score, balancing forgetting and preservation, in all five settings, while its probes add only 0.14 ms of computation per question.",
+   "authors": [
+    "Eduardo Tenorio",
+    "Xintao Wu"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "published": "2026-12-04T19:35:51+00:00",
+   "url": "https://arxiv.org/abs/2612.08237",
+   "pdf": "https://arxiv.org/pdf/2612.08237",
+   "score": 0.6138,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5499,
+    "meters": 0.5556,
+    "methods": 0.6138
+   }
+  },
+  {
+   "id": "2612.08583",
+   "version": 1,
+   "title": "Who Moved the Robot? Humanoid Datasets Remember Their Operators",
+   "abstract": "Human-to-humanoid motion retargeting is the central operation in teleoperation data collection: it projects operator demonstrations onto a shared robot skeleton, discarding body-shape parameters, to produce training data for whole-body controllers and foundation models. We report a surprising property of this transform: operator movement dynamics survive retargeting. On BONES-SEED (522 operators, 142K sequences), retargeted Unitree G1 trajectories support gender classification at 96.0% and operator re-identification at 97.2% Top-1; on operators never seen during training, gender holds at 83.4% and age, height, and weight regress with median absolute error of 2.1 yr, 3.9 cm, and 5.3 kg. We introduce UNVEIL, a spatiotemporal graph convolutional network to measure and interpret this leakage. The leakage is rooted in operator-specific motion dynamics, including joint velocities and ranges of motion, and persists across activities and retargeting implementations. We take initial steps toward mitigating this leakage through anonymization and examine its implications for data sharing and operator-invariant policy learning. Project website: https://unveil-humanoid-operators.github.io/.",
+   "authors": [
+    "Sihat Afnan",
+    "Unnat Jain",
+    "Habiba Farrukh"
+   ],
+   "primary": "cs.RO",
+   "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CR"
+   ],
+   "published": "2026-12-05T05:18:41+00:00",
+   "url": "https://arxiv.org/abs/2612.08583",
+   "pdf": "https://arxiv.org/pdf/2612.08583",
+   "score": 0.6006,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5546,
+    "meters": 0.5636,
+    "methods": 0.6006
+   }
+  },
+  {
+   "id": "2612.08341",
+   "version": 1,
+   "title": "The Price of Max--Min Fairness in Massive MIMO: An Exact Penalty Identity and a Universal Large-Array Constant",
+   "abstract": "In massive multiple-input multiple-output (MIMO), guaranteeing every user a common rate floor has a limited cost: max--min fairness (MMF) forgoes about one percent of the rate at the operating point, so the fairness point is a safe default. We make this precise for zero-forcing (ZF). For every channel realization, with no distributional assumption, the per-user fairness penalty equals the base-two logarithm of the arithmetic-to-geometric-mean ratio of the inverse channel gains whenever water-filling serves every user, and is an upper bound otherwise. In that regime the penalty does not depend on the signal-to-noise ratio (SNR), and its expectation shrinks with the array at a rate set by an exact large-array constant. The relative price shrinks with both the array and the SNR, so the antennas meeting a fairness target follow in closed form, not from a numerical study. We prove that, under perfect CSI, the same large-array constant governs the standard linear precoders---ZF, regularized ZF (RZF) and minimum mean-square error (MMSE)---regardless of precoder and SNR, up to a vanishing finite-array correction. Under partial channel state information a leakage-aware analysis gives a certified worst-case per-user floor, specific to ZF; regularized precoders can drop below it when their residual interference amplifies the channel error.",
+   "authors": [
+    "Hernan X. Cordova"
+   ],
+   "primary": "cs.IT",
+   "categories": [
+    "cs.IT",
+    "eess.SP"
+   ],
+   "published": "2026-12-04T21:45:49+00:00",
+   "url": "https://arxiv.org/abs/2612.08341",
+   "pdf": "https://arxiv.org/pdf/2612.08341",
+   "score": 0.5981,
+   "interest": "water",
+   "scores": {
+    "water": 0.5981,
+    "meters": 0.5463,
+    "methods": 0.5657
+   }
+  },
+  {
+   "id": "2612.08567",
+   "version": 1,
+   "title": "KQE-FM: a training-free quantum foundation model for reproducible single-cell discovery",
+   "abstract": "Single-cell foundation models are pretrained on millions of cells, yet their reproducibility remains largely untested. Here we show that a foundation model for cells need not be trained at scale and should not be judged by accuracy alone. We introduce KQE-FM, a training-free quantum foundation model built from a single exact decomposition of 2,990,000 cells across 13 atlases and paired with an entanglement-free quantum encoding. When run twice on three new atlases, trained models gave inconsistent results: with Universal Cell Embeddings (UCE), 87.5% of brain nuclei lost all 15 of their nearest neighbors. In contrast, KQE-FM produced identical neighbors, clusters and markers, while achieving the highest zero-shot accuracy across all three atlases (adjusted mutual information 0.81 to 0.95). It also outperformed a trained classifier in cell-label transfer, retained its accuracy on a brain atlas using just 5% of sequencing reads, and kept cell types well separated despite outliers.",
+   "authors": [
+    "Henry Han"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "q-bio.GN",
+    "q-bio.QM"
+   ],
+   "published": "2026-12-05T04:43:08+00:00",
+   "url": "https://arxiv.org/abs/2612.08567",
+   "pdf": "https://arxiv.org/pdf/2612.08567",
+   "score": 0.577,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5369,
+    "meters": 0.5269,
+    "methods": 0.577
+   }
+  }
+ ]
+}
