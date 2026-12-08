@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T06:27:07+00:00",
+ "generated_at": "2026-12-08T11:51:57+00:00",
  "model": "BAAI/bge-small-en-v1.5",
  "interests": [
   {
@@ -16,8 +16,37 @@
    "name": "Time-series anomaly detection"
   }
  ],
- "count": 32,
+ "count": 42,
  "papers": [
+  {
+   "id": "2612.10987",
+   "version": 1,
+   "title": "TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series",
+   "abstract": "Multivariate time-series anomaly detection requires identifying not just unusual temporal patterns but deviations in the relationships among variables. Existing visual foundation-model approaches process variables independently or rely on fixed channel-wise renderings that obscure this joint structure; moreover, they focus predominantly on detection and offer limited support for explaining which variables are responsible for an alarm. We present TRACE, a training-free framework for multivariate time-series anomaly detection and root-cause explanation. TRACE introduces a dependency-aware trajectory rendering, a window-level adaptation of parallel coordinates: each timestep becomes one trace across variables ordered by their dependencies, so a window's joint states and cross-variable structure become a single image. A frozen vision encoder compares these renderings with normal reference patterns, enabling anomaly detection from normal reference data at inference, without task-specific training or encoder adaptation. Because the joint rendering that exposes cross-variable anomalies reduces per-variable spatial separability, TRACE decouples detection from explanation: it contrasts an anomalous window with its nearest normal reference and supplies visual and variable-wise deviation evidence to a frozen vision-language model for ranking likely responsible variables. On TSB-AD-M, TRACE achieves 0.436 VUS-PR, the best reported performance among multimodal methods, and delivers root-cause identification on SWaT and MSDS competitive with methods trained on those systems. These results indicate that, given the right rendering, frozen vision and vision-language models already suffice for accurate anomaly detection and actionable root-cause explanation.",
+   "authors": [
+    "Shashank Mishra",
+    "Anasuya Chattopadhyay",
+    "Hans Schotten",
+    "Didier Stricker",
+    "Jason Rambach"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-07T12:47:31+00:00",
+   "url": "https://arxiv.org/abs/2612.10987",
+   "pdf": "https://arxiv.org/pdf/2612.10987",
+   "score": 0.8322,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7007,
+    "meters": 0.6988,
+    "methods": 0.8322
+   }
+  },
   {
    "id": "2612.10399",
    "version": 1,
@@ -146,6 +175,59 @@
     "water": 0.7131,
     "meters": 0.738,
     "methods": 0.7302
+   }
+  },
+  {
+   "id": "2612.11099",
+   "version": 1,
+   "title": "Dynamic Feedback-Guided Anomaly Detection under Adaptive Threats",
+   "abstract": "Rare attacks hide among large volumes of benign activity, and analysts can inspect only a short queue of alerts. Adaptive attacker--defender loops are a natural way to stress-test anomaly rankers in this setting, but a rising detection curve may reflect a stronger defender, a weaker generator, or feedback that was never inspected. We formulate an oracle-mediated Red Queen loop: an oracle mixes generated anomalies into benign batches and reveals labels only for the defender's top-$k$ records. The generator never sees labels; it receives a compressed summary of missed positives and a surrogate of the defender's post-feedback scores, which reflect confirmed labels only indirectly. The defender learns ensemble weights over fixed detectors and reranks by similarity to confirmed threats. Across eleven provenance, network and tabular datasets, three generators and five seeds, we run 2{,}805 matched runs in three studies: frozen-component controls, single-detector and ablation conditions, and a held-out evaluation on real anomalies the loop never sees. Generator adaptation evades fixed defenders, lowering inspection recall in 19 of 33 settings. Ensemble-weight learning never reduces recall: it improves it in 11 settings on identical payloads and in 21 against adaptive generators. Similarity reranking helps modestly, and the ensemble is outperformed by its own autoencoder in 20 settings. On held-out real anomalies the full loop improves ranking on three datasets (AUC 0.65 to 0.86 on aPascal, 0.73 to 0.87 on CICIoMT2024), has no clear effect on six, is mixed on CelebA-bald, and hurts on Covertype, whose real attacks duplicate benign records. Transfer from simulated to real attacks is therefore dataset-dependent.",
+   "authors": [
+    "Ahamed Foisal",
+    "Mohamad Altrabulsi",
+    "Asif Tauhid",
+    "Sidahmed Benabderrahmane",
+    "Petko Valtchev",
+    "Talal Rahwan"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-07T13:49:20+00:00",
+   "url": "https://arxiv.org/abs/2612.11099",
+   "pdf": "https://arxiv.org/pdf/2612.11099",
+   "score": 0.7373,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6849,
+    "meters": 0.6425,
+    "methods": 0.7373
+   }
+  },
+  {
+   "id": "2612.11664",
+   "version": 1,
+   "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+   "abstract": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly detection that combines a variational autoencoder with a state-space structural causal model (SCM) that encodes the functional relationship of the system's physics. Physical priors constrain latent-state dependencies, while learned nonlinear mechanisms capture unknown causal interactions and temporal evolution. A structure-aware gated propagation mechanism enables context-only reconstruction for anomaly scoring and missing-measurement recovery. \\model also supports counterfactual ``what-if'' analyses for human-in-the-loop diagnosis. We evaluate PIC-VAE on real-world heavy-lift drone telemetry and the DAMADICS industrial actuator benchmark. On the drone data, we obtain lower nominal prediction errors than a fine-tuned Moirai transformer baseline. Ablations show that gated state propagation helps sustain anomaly detection under persistent corruption. On DAMADICS, we adapt the graph and retrain \\model to detect annotated real-world actuator faults. These results demonstrate that the PIC-VAE framework's potential to integrate physical causal knowledge with deep generative learning for robust anomaly detection across complex cyber-physical systems.",
+   "authors": [
+    "Jayanth Shreekumar",
+    "Sabine Brunswicker"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-07T18:46:18+00:00",
+   "url": "https://arxiv.org/abs/2612.11664",
+   "pdf": "https://arxiv.org/pdf/2612.11664",
+   "score": 0.7279,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6967,
+    "meters": 0.6586,
+    "methods": 0.7279
    }
   },
   {
@@ -362,6 +444,36 @@
    }
   },
   {
+   "id": "2612.11072",
+   "version": 1,
+   "title": "LDP-GB-MST: A Granular Ball MST Clustering Algorithm for Large-Scale Datasets",
+   "abstract": "Graph-based clustering can incur high costs in nearest-neighbor construction and graph partitioning, while noisy samples may introduce spurious connections that distort cluster boundaries. We propose LDP-GB-MST, a clustering method based on a granular ball graph and a minimum spanning forest (MSF). The method first extracts local density representatives and the mapping from samples to representatives. It then generates granular balls from these representatives using neighborhood structure and local density, limiting the interference of noisy samples and anomalous boundary relations during ball formation. A sparse graph is constructed on the granular balls, with edge weights jointly determined by center distance, ball radius, and shared-neighborhood density. An MSF is partitioned under a minimum-cluster-size constraint, and the resulting labels are propagated to all original samples. Performing graph construction and partitioning on granular balls reduces the number of objects involved in these stages. We evaluated LDP-GB-MST against 12 representative clustering methods in 25 datasets. The method achieves competitive quality and efficiency by comparing state-of-the-art algorithms. Especially on two datasets with a scale of 100 million and complex distribution structures, our algorithm can achieve good clustering results in just ten minutes on a computer with a 16-core Intel Core i7-13700 CPU and 64 GB of RAM, maintaining high clustering accuracy while running 2-3 times faster by compared to algorithms that can obtain results on 100 million-scale datasets. The source code is available at https://github.com/RAirMan/LDPGBMST.",
+   "authors": [
+    "Dongdong Cheng",
+    "Taotao Ran",
+    "Baoyu Yang",
+    "Jinlong Huang",
+    "Sulan Zhang",
+    "Shuyin Xia",
+    "Guoyin Wang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-07T13:40:02+00:00",
+   "url": "https://arxiv.org/abs/2612.11072",
+   "pdf": "https://arxiv.org/pdf/2612.11072",
+   "score": 0.6474,
+   "interest": "methods",
+   "scores": {
+    "water": 0.613,
+    "meters": 0.5912,
+    "methods": 0.6474
+   }
+  },
+  {
    "id": "2612.09842",
    "version": 1,
    "title": "Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization",
@@ -411,6 +523,35 @@
     "water": 0.5547,
     "meters": 0.5752,
     "methods": 0.6205
+   }
+  },
+  {
+   "id": "2612.11669",
+   "version": 1,
+   "title": "Scenario-Adaptive Power Allocation for Channel-Charting-Based Secure Cell-Free MIMO",
+   "abstract": "Channel charting (CC) enables secure transmission without explicit eavesdropper channel state information (CSI) by constructing an exclusion region from CSI-derived neighborhood relations. However, existing CC-based secure precoding frameworks rely on fixed or conservative power allocation strategies when enforcing multi-point leakage constraints. In this paper, we consider a cell-free multi-antenna downlink system employing projected zero-forcing (pcZF) precoding to suppress leakage toward a CC-inferred exclusion region, while allocating a scalar protection power $p_n$. To overcome the conservatism of closed-form allocation, we propose a scenario-adaptive policy based on Soft Actor--Critic (SAC), which learns to select $p_n$ from a compact observation capturing channel conditions and leakage statistics. Simulation results demonstrate that the proposed method consistently improves the secrecy-rate proxy (Bob sum-rate under leakage constraints) compared to CC-only baselines, with the largest gains observed in medium-to-high SNR regimes. The results highlight the importance of adaptive power allocation in leakage-limited scenarios while preserving the model-driven structure of CC-based secure precoding.",
+   "authors": [
+    "Muhammad Iqbal",
+    "Tabinda Ashraf",
+    "Ali Hassan Sodhro",
+    "Mohaned Adel Alamer",
+    "Ayaz Ahmad",
+    "Adel Aldalbahi",
+    "Jen-Yi Pan"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-07T18:48:20+00:00",
+   "url": "https://arxiv.org/abs/2612.11669",
+   "pdf": "https://arxiv.org/pdf/2612.11669",
+   "score": 0.6184,
+   "interest": "water",
+   "scores": {
+    "water": 0.6184,
+    "meters": 0.5441,
+    "methods": 0.5319
    }
   },
   {
@@ -553,6 +694,59 @@
    }
   },
   {
+   "id": "2612.11370",
+   "version": 1,
+   "title": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
+   "abstract": "Model providers expose large language models (LLMs) as black boxes, through APIs that return little more than the model's output. This makes attacks such as jailbreaking, prompt injection, and model distillation more difficult and expensive. We show that decision models (DMs) that share a backbone with a provider's LLM are effective surrogates for these attacks. A DM responds to natural language questions by deciding between a user-defined set of options and providing a confidence score alongside its decision at a lower cost per query than LLMs. We present a newly emerging attack vector in which a black-box attacker is able to use a DM that shares a backbone with a target LLM as a surrogate model for attacking the target. Our results show that by integrating a decision model into existing attack methods, an attacker is able to significantly reduce the number of queries to the target LLM and the overall cost of finding successful attacks across jailbreaking, prompt injection, and model distillation. We further show that exposing shared-backbone DMs leaks a signal similar to that of an LLM's token probabilities. We demonstrate the risks associated with deploying shared-backbone decision models using the OpenAI and Gemini Decisions APIs and show it is feasible to conduct jailbreaking, prompt injection, and model distillation attacks on proprietary production LLMs.",
+   "authors": [
+    "Yusuf Hussein",
+    "Kobe Sauwens",
+    "Tim Van hamme",
+    "Lieven Desmet"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-07T16:07:52+00:00",
+   "url": "https://arxiv.org/abs/2612.11370",
+   "pdf": "https://arxiv.org/pdf/2612.11370",
+   "score": 0.6075,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5761,
+    "meters": 0.557,
+    "methods": 0.6075
+   }
+  },
+  {
+   "id": "2612.11376",
+   "version": 1,
+   "title": "Predictive-Covariance Artificial Noise for Near-Field Physical-Layer Security under Tracking Uncertainty",
+   "abstract": "Near-field beam focusing can separate co-angular terminals by range, but the resulting security null can be much narrower transversely than radially. An eavesdropper whose predicted position carries tracking uncertainty may therefore leave a point null under modest transverse error, even when the predicted range remains accurate. This paper maps the tracker-reported position and covariance into an uncentered predictive channel second-moment matrix and places artificial noise (AN) on its dominant spatial modes inside the legitimate receiver's nullspace. A second-order spherical-wave expansion yields a closed-form local approximation. For larger uncertainty, a Gauss-Hermite quadrature rule provides a positive-semidefinite fallback. Numerical results show that tracking-error orientation strongly affects leakage. At equal AN power, isotropic nullspace AN remains weak, whereas predictive shaping substantially lowers the eavesdropper mean signal-to-interference-plus-noise ratio (SINR). A tracker-in-the-loop example shows that the placement advantage persists under periodic redesign.",
+   "authors": [
+    "Marcos Collares Bina",
+    "Prabhat Gupta",
+    "Rui Dinis",
+    "Marco Gomes"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-07T16:10:08+00:00",
+   "url": "https://arxiv.org/abs/2612.11376",
+   "pdf": "https://arxiv.org/pdf/2612.11376",
+   "score": 0.6039,
+   "interest": "water",
+   "scores": {
+    "water": 0.6039,
+    "meters": 0.5385,
+    "methods": 0.5685
+   }
+  },
+  {
    "id": "2612.10724",
    "version": 1,
    "title": "Uniformity Masks Inconsistency: Stated vs. Logprob-Revealed Dissociation in Multi-Turn Elimination",
@@ -601,6 +795,33 @@
     "water": 0.5546,
     "meters": 0.5636,
     "methods": 0.6006
+   }
+  },
+  {
+   "id": "2612.11473",
+   "version": 1,
+   "title": "Sensing-Assisted Adaptive Null Steering for Near-Field Physical Layer Security with Distributed ELAAs",
+   "abstract": "Extremely large antenna arrays (ELAAs) operating in the near-field regime enable beamfocusing, where radiated energy concentrates at specific spatial locations rather than along angular directions alone. This capability is attractive for physical layer security (PLS), as signals can be spatially confined around legitimate users. However, focusing alone offers no guarantee against nearby eavesdroppers, which motivates the use of adaptive null steering (ANS) to actively suppress transmission at threatening locations. By providing position estimates of potential eavesdroppers, integrated sensing and communications (ISAC) enables the ANS precoder to place spatial nulls at these locations while preserving near-field focusing toward intended receivers. This paper investigates sensing-assisted ANS for near-field PLS with coordinated distributed ELAAs. In contrast to deployments where adding panels also increases the total number of antenna elements, we compare four deployments under a fixed element budget N_tot: single-panel 1x128, dual-panel 2x64 with opposite placement, dual-panel 2x64 with adjacent placement, and quad-panel 4x32. Under a spherical-wave line-of-sight model, a closed-form ANS precoder is derived through orthogonal projection onto the complement of the eavesdropper channel subspace, preserving unit effective gain toward legitimate users while enforcing nulls at sensed eavesdropper positions. Results indicate that distributed ELAAs improve near-field secrecy by reducing the required pre-normalization power and increasing the secrecy sum rate under the same total antenna and transmit-power budgets. We further examine the same architectures under bounded eavesdropper localization errors, using the same secrecy sum rate, eavesdropper leakage, and pre-normalization power metrics to quantify their sensitivity to sensing uncertainty.",
+   "authors": [
+    "Marcos Collares Bina",
+    "João Martins",
+    "João Guerreiro",
+    "Rui Dinis",
+    "Marco Gomes"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-07T16:55:22+00:00",
+   "url": "https://arxiv.org/abs/2612.11473",
+   "pdf": "https://arxiv.org/pdf/2612.11473",
+   "score": 0.6005,
+   "interest": "water",
+   "scores": {
+    "water": 0.6005,
+    "meters": 0.52,
+    "methods": 0.5378
    }
   },
   {
@@ -769,6 +990,34 @@
    }
   },
   {
+   "id": "2612.11144",
+   "version": 1,
+   "title": "Equal ε, Unequal Exposure: Re-identification Disparities in LDP for Music",
+   "abstract": "Local differential privacy (LDP) provides a formal $(\\varepsilon,δ)$-guarantee. Under pure LDP ($δ=0$), mechanisms with the same $\\varepsilon$ satisfy the same worst-case indistinguishability bound, yet this does not imply the same empirical re-identification risk. We design two $\\varepsilon$-LDP randomised-response mechanisms for melodies that act independently on each note (per-note $\\varepsilon$-LDP over pitch classes): with probability $p(\\varepsilon)$ the note is kept, otherwise it is replaced by a note drawn from a replacement set. The mechanisms differ only in this set: a structure-agnostic one uses a random set of seven pitch classes drawn per melody, while a structure-aware one uses the C-major scale. Using a 1-nearest-neighbour retrieval attack with a length-normalised melodic distance on 200 Essen folksongs, we show that the structure-aware mechanism leaks up to 2.9x more melodic identity at $\\varepsilon=\\ln 4$ (572 vs. 195 correct retrievals of 6,000 queries; non-monotonic in $\\varepsilon$). A naive mechanism-agnostic evaluator would overstate this gap (up to 4.8x). On Meertens 500 (Dutch folk, $χ=8.8\\%$, where $χ$ is the fraction of notes outside C major) and SymbTr 200 (Turkish makam, $χ=21.5\\%$), the gap varies with chromaticity, reaching 3.4x and 2.1x respectively, with the SymbTr gap shrinking to parity or a slight reversal at high $\\varepsilon$. On the highly chromatic Weimar Jazz Database ($χ=37.9\\%$), the effect reverses under our retrieval-based attackers (ratio $<1$ for all $\\varepsilon$), although a likelihood-based attacker restores a modest ratio $>1$, so the direction depends on the attacker as well as the corpus. Equal $\\varepsilon$ therefore does not ensure equal privacy exposure: risk also depends on the structural relationship between the corpus and the replacement set, which practitioners must audit independently of $\\varepsilon$.",
+   "authors": [
+    "Najla Sadek",
+    "Razane Tajeddine"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.IR",
+    "cs.LG",
+    "cs.SC",
+    "cs.SD"
+   ],
+   "published": "2026-12-07T14:01:35+00:00",
+   "url": "https://arxiv.org/abs/2612.11144",
+   "pdf": "https://arxiv.org/pdf/2612.11144",
+   "score": 0.5747,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5573,
+    "meters": 0.5327,
+    "methods": 0.5747
+   }
+  },
+  {
    "id": "2612.09436",
    "version": 1,
    "title": "NanoFold: Designing Reproducible Protein Structure Benchmarks through Principled Sampling",
@@ -889,6 +1138,30 @@
     "water": 0.5122,
     "meters": 0.5054,
     "methods": 0.5179
+   }
+  },
+  {
+   "id": "2612.11272",
+   "version": 1,
+   "title": "AI Inner Experience: Mind All Out?",
+   "abstract": "Artificial intelligence presents a paradox for anyone interested in inner experience: its processes are all out. This article probes the conceptual benefits of questioning, nonetheless, AI accessibility in terms of \"gradients of exteriority\". It combines cognitive science and narrative theory -- disciplines long concerned with other minds -- to place AI beside human and fictional minds between opacity and transparency, through what I call AI \"translucency\": the partial, designed or forced leakage of inner into outer. Both a system affordance and an effect a beholder must achieve, translucency makes accessibility a matter of mediacy and convention -- what I call \"interface poetics\". Behaviourally, I focus on one \"interface process\", private speech, whereby inner experience seems to leak outward. In critical allegiance to distributed views of the mind, I ask how AI looks like the radical dream of 4E cognition, yet proves that all out is not a mind: its interior is lent by users in an outer-to-outer coupling (i.e., \"lent interiority\") that puts pressure on cognitive extension and structural coupling. I close on the enactive \"precariousness\" of human-AI coupling, and what it might teach us about the reality of inner experience.",
+   "authors": [
+    "Marco Bernini"
+   ],
+   "primary": "cs.CY",
+   "categories": [
+    "cs.CY",
+    "cs.AI"
+   ],
+   "published": "2026-12-07T15:13:53+00:00",
+   "url": "https://arxiv.org/abs/2612.11272",
+   "pdf": "https://arxiv.org/pdf/2612.11272",
+   "score": 0.5167,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5091,
+    "meters": 0.5061,
+    "methods": 0.5167
    }
   }
  ]
