@@ -1,0 +1,436 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T04:06:45+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 15,
+ "papers": [
+  {
+   "id": "2612.12423",
+   "version": 1,
+   "title": "Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection",
+   "abstract": "Multivariate time series are central to cloud monitoring and industrial telemetry, where anomalies signal service degradation or equipment faults while target-domain labels remain scarce at deployment. Label-free statistical detectors scan long streams quickly, yet their raw anomaly scores cannot be calibrated reliably across unknown fault types and leave event boundaries and affected channels unresolved. Recent LLM detectors offer a zero-shot alternative, yet prompting over long, mostly normal streams forces global search for rare events; scanning channels independently also misses correlation breaks and causes LLM calls to scale with channel count. We present Vista (Verifiable Inspection of Statistical TimeSeries Anomalies), a training-free detect-then-verify framework that separates high-recall statistical screening from LLM verification grounded in local and cross-channel evidence. Stage 1 runs a fixed statistical detector bank to propose structured anomaly claims and merges related triggers by type and channel set. Stage 2 verifies compatible claim batches using bounded local context and cross-channel summaries compared against the rest of the stream, rejecting false alarms while refining accepted event boundaries and supporting channels. We introduce a diagnostic SNR analysis that separates Stage 1 background filtering from Stage 2 verification gain. Across synthetic and real monitoring streams, Vista consistently outperforms zero-shot LLM and VLM detectors in event localization and cross-channel fault detection, ranks first in both mean and median accuracy across all evaluated streams against individual and fused label-free statistical baselines, cuts billed API cost on real monitoring streams by 80.2%, and reduces end-to-end wall-clock latency on long streams.",
+   "authors": [
+    "Yichun Wang",
+    "Minghua Ma",
+    "Hang Dong",
+    "Qingwei Lin",
+    "Yingnong Dang",
+    "Dongmei Zhang",
+    "Saravan Rajmohan",
+    "Kaibo Wang",
+    "Qi Zhang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-08T03:50:32+00:00",
+   "url": "https://arxiv.org/abs/2612.12423",
+   "pdf": "https://arxiv.org/pdf/2612.12423",
+   "score": 0.8373,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7738,
+    "meters": 0.7466,
+    "methods": 0.8373
+   }
+  },
+  {
+   "id": "2612.11929",
+   "version": 1,
+   "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
+   "abstract": "Modern Water Distribution Networks(WDNs) are critical infrastructures with dynamic conditions, and state estimation of these complex distributed network systems is inherently challenging, especially with dynamic conditions such as leakages, bursts, and demand uncertainties. Sparse sensors are usually imposed due to sensor budgets of WDNs, the state estimation becomes even more challenging on complex topology networks. In this paper, we use Tikhonov Regularization, a Graph Signal Processing framework to reconstruct and estimate the pressure signals of WDNs. The inherent sparsity of these networks is addressed by formulating a reconstruction operator. This operator estimates the pressure of a full WDN from sparse sensors without the need for historical data or model training. The full state estimation is further used to formulate spectral clustering with K-means to achieve District Metered Areas. Furthermore, in order to overcome the black-box nature of ML and graph clustering methods for DMA, we propose a sensor attribution framework which explains the dominant sensor influence for each DMA zone. This explainable layer bypasses computational cost and training as it relies solely on the reconstruction operator , thus providing a lightweight explainable framework. We validated this framework on two real world benchmark WDNs - Modena and L-Town and achieved reconstruction accuracies of 96% and 93%, respectively, thus proving the robustness on complex topological distribution networks",
+   "authors": [
+    "Jaisimha Manipatruni",
+    "Akhil Arava",
+    "Venkata Reddy Palleti"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.LG",
+    "eess.SY"
+   ],
+   "published": "2026-12-07T19:01:39+00:00",
+   "url": "https://arxiv.org/abs/2612.11929",
+   "pdf": "https://arxiv.org/pdf/2612.11929",
+   "score": 0.7915,
+   "interest": "water",
+   "scores": {
+    "water": 0.7915,
+    "meters": 0.7151,
+    "methods": 0.701
+   }
+  },
+  {
+   "id": "2612.12256",
+   "version": 1,
+   "title": "Inferring GNSS Spoofing Parameters from Estimator Residual Sequences",
+   "abstract": "Estimator residuals are widely used for Global Navigation Satellite Systems spoofing detection and integrity monitoring in autonomous and connected vehicle localization, yet their capacity to support estimation of the parameters governing the underlying spoofing process remains unexplored. This paper formulates parameter recovery as an estimator-induced inverse problem using finite residual trajectories from nonlinear recursive estimators. Recoverability is examined through global trajectory distinguishability and Jacobian-based local identifiability and conditioning. Spoofing parameters are estimated through direct model-based inversion using covariance-weighted nonlinear least squares and supervised learning using conventional regression and temporal neural networks. Experiments on KITTI-derived spoofed trajectories using Unscented Kalman Filter residuals demonstrate recovery of step-bias and ramp-rate parameters. Temporal neural networks generally improve recovery over conventional regression, while incorporating residual statistics and estimator covariance information further improves most learning-based methods. Sensitivity experiments show that increasing measurement uncertainty degrades recovery, while shifts in the observation window relative to spoofing onset affect recovery depending on the spoofing profile and the portion of the residual trajectory retained. These findings establish estimator residuals as informative signals for spoofing-parameter inference beyond conventional anomaly detection.",
+   "authors": [
+    "Frederick Owusu-Ambrose",
+    "Parham Kebria",
+    "Abdul-Rauf Nuhu",
+    "Ahmad Mohammadi",
+    "Yonas Ayalew",
+    "Benjamin Lartey",
+    "Abdollah Homaifar"
+   ],
+   "primary": "eess.SY",
+   "categories": [
+    "eess.SY",
+    "cs.IR",
+    "cs.RO"
+   ],
+   "published": "2026-12-08T00:43:03+00:00",
+   "url": "https://arxiv.org/abs/2612.12256",
+   "pdf": "https://arxiv.org/pdf/2612.12256",
+   "score": 0.7173,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6734,
+    "meters": 0.6443,
+    "methods": 0.7173
+   }
+  },
+  {
+   "id": "2612.12277",
+   "version": 1,
+   "title": "In-Context Learning with Tabular Foundation Models for Methane Emission Classification",
+   "abstract": "Methane emissions from natural gas production infrastructure can be classified as vented, meaning expected during normal operation, or fugitive, meaning emissions caused by leaks. This distinction is important because regulations are being developed to impose fines for excessive fugitive emissions. Current classification methods rely on labor-intensive manual Optical Gas Imaging (OGI) surveys or on-site sensor measurements. Although less expensive than OGI, on-site sensors can have difficulty distinguishing vented from fugitive emissions. Because fugitive emissions must be addressed promptly, automated classification using machine learning could improve efficiency. We evaluate whether in-context learning (ICL) with a pretrained tabular foundation model can deliver competitive results without task-specific neural parameter updates. Using equipment, methane emission rate, event duration, and source height, we compare TabFM with Logistic Regression, Decision Tree, Random Forest, and XGBoost under a rolling 30-day history to 7-day future-test protocol. With the full 30-day history, Random Forest achieves the strongest default-threshold Macro-F1 (0.921 +/- 0.135), while TabFM provides the strongest ranking performance (AUROC 0.997 +/- 0.007; AUPRC 0.996 +/- 0.012). In a controlled few-shot experiment with only 10 labeled examples per class, TabFM nearly matches Random Forest in Balanced Accuracy (0.840 vs. 0.841) and Macro-F1 (0.804 vs. 0.805), while achieving higher AUROC (0.958 vs. 0.915). With 25 examples per class, TabFM reaches AUROC 0.989 +/- 0.015 and AUPRC 0.983 +/- 0.031. These findings suggest that ICL is attractive when methane-specific labels are scarce and robust probabilistic discrimination is more important than optimizing a single fixed decision threshold.",
+   "authors": [
+    "Anju Gopinath",
+    "Prajay Vora",
+    "Stuart N. Riddick",
+    "Nikhil Krishnaswamy",
+    "Pandarasamy Arjunan",
+    "Gerald P. Duggan"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-08T01:10:12+00:00",
+   "url": "https://arxiv.org/abs/2612.12277",
+   "pdf": "https://arxiv.org/pdf/2612.12277",
+   "score": 0.6891,
+   "interest": "water",
+   "scores": {
+    "water": 0.6891,
+    "meters": 0.6744,
+    "methods": 0.6756
+   }
+  },
+  {
+   "id": "2612.12986",
+   "version": 1,
+   "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+   "abstract": "Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Automatic Identification System (AIS), the position stream that large vessels broadcast. However, benign reporting artifacts in this stream, such as a gap while a vessel sits idle, routinely resemble genuine anomalies. Mistaking one for the other raises false alarms until real anomalies go unnoticed. Existing maritime language models answer questions over cleaned or prepared data, and general agent benchmarks score task completion. Whether an agent can tell the two apart over raw AIS has not been tested. We introduce MariBench, the first interactive agent benchmark for maritime operational judgment over raw AIS. Its 380 cases are drawn from one year of real vessel traffic, with each case spanning up to several days. The records stay hidden behind callable tools, scoring covers the tool-use process as well as the answer, and three levels separate perception, judgment, and action on the same evidence. Evaluating 17 models from nine providers, we find the failure lies in judgment, not grounding: grounding accuracy reaches 79% to 100% for most models, yet judgment accuracy stays at 45% to 62%. The dominant failure is over-escalation. Of the 17 models, the 16 that use the tools all label benign cases as anomalies, on a median of 87% of the benign controls, including the two most accurate. Given no evidence, all 17 abstain, yet given benign evidence the tool-using models escalate, treating the presence of a gap as the presence of an anomaly. Finally, two domain experts on the same cases make this mistake far less often. Our findings provide an empirical baseline for understanding and mitigating over-escalation, and we release MariBench for the development of agents with calibrated judgment.",
+   "authors": [
+    "He Lu",
+    "Zhiren Gong",
+    "Fuyao Zhang",
+    "Tianbing Xia",
+    "Yufan Huang",
+    "Wei Yang Bryan Lim",
+    "Ran Yan"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CL"
+   ],
+   "published": "2026-12-08T11:39:00+00:00",
+   "url": "https://arxiv.org/abs/2612.12986",
+   "pdf": "https://arxiv.org/pdf/2612.12986",
+   "score": 0.6794,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6616,
+    "meters": 0.6289,
+    "methods": 0.6794
+   }
+  },
+  {
+   "id": "2612.12156",
+   "version": 1,
+   "title": "Efficient Online Anomaly Recovery from Memory for Robotic Systems",
+   "abstract": "Model predictive controllers (MPCs) on deployed robots rely on design-time assumptions: the state estimate is current, the reference is feasible, and the response model predicts the robot. Anomalies such as a localization lag, sensor dropout, or a weak motor break these assumptions, and many cannot be anticipated. An MPC has a finite number of tunable parts, so recovery can be written in advance as a library of behaviors, each a predefined edit to a few parameters whose values are fitted online. Recovery then reduces to detecting which assumption broke and inferring which behavior repairs it. We monitor the assumptions of localization, reference, and control with detectors calibrated on nominal operation alone. After detection, we fit the MPC's response model to a short window of data and encode the anomaly as a query: how the model changed. The query retrieves a behavior through keys, the stored queries of past anomalies, and the behavior is fitted, certified in closed-loop rollouts, and tried on the robot. When no key matches, the loop searches the library and remembers what worked as a new key. In simulation, the monitor detects 95% of the runs the baseline MPC fails, with no false alarms. On every failure window where a useful behavior certifies, retrieval ranks one first, so recovery needs a single certificate check. The method recovers 45% of the failed runs, against 13% for refitting the full model, and cuts unsafe runs by 57%. It stops on a quarter of the runs the baseline survives, slow degradations, unless set to continue slowly. Starting with no keys, learning alone recovers up to 43%, nearly matching seed keys. Hardware experiments will follow in the final submission.",
+   "authors": [
+    "Marla Eisman",
+    "Shengfan Cao",
+    "Francesco Borrelli"
+   ],
+   "primary": "cs.RO",
+   "categories": [
+    "cs.RO",
+    "eess.SY"
+   ],
+   "published": "2026-12-07T22:18:35+00:00",
+   "url": "https://arxiv.org/abs/2612.12156",
+   "pdf": "https://arxiv.org/pdf/2612.12156",
+   "score": 0.6762,
+   "interest": "water",
+   "scores": {
+    "water": 0.6762,
+    "meters": 0.6272,
+    "methods": 0.671
+   }
+  },
+  {
+   "id": "2612.12546",
+   "version": 1,
+   "title": "Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data",
+   "abstract": "Machine Learning as a Service (MLaaS) is increasingly used in sensitive domains such as medical diagnosis and financial decisions. In such settings, a client needs two guarantees from an untrusted provider: confidentiality of its inputs and integrity of the outputs, i.e., assurance that each prediction is the correct output of the agreed-upon model. Fully homomorphic encryption (FHE) provides the former by letting the provider evaluate the model on encrypted inputs, as first demonstrated on the MNIST and CIFAR-10 benchmarks by CryptoNets (ICML 2016) and LoLa (ICML 2019). FHE alone does not provide integrity, and the consequences go beyond a wrong answer: a client who decrypts maliciously crafted ciphertexts and acts on the result becomes a reaction oracle, which leaks information on its data or even its secret key. This issue is addressed by publicly verifiable FHE (vFHE), where the provider sends a succinct proof that the encrypted prediction was computed correctly, so that the client decrypts only ciphertexts that passed verification. Yet this class of vFHE solutions is still in its infancy: no existing system scales to the neural-network benchmarks that FHE could already evaluate a decade ago. We present Verifiable CryptoNets, a system for verifiable encrypted inference built on the CKKS scheme, where the provider evaluates the network on the client's encrypted inputs and proves that the encrypted predictions are the correct output of a committed model. Verifiable CryptoNets is the first end-to-end implemented system to scale to the MNIST and CIFAR-10 benchmarks: at 128-bit security, a batch of 2048 MNIST images is classified with 99% accuracy, proven in 6.4 seconds and verified in 0.4 seconds; a batch of 2048 CIFAR-10 images is classified with 73% accuracy, proven in 38 seconds and verified in 1.1 seconds.",
+   "authors": [
+    "Ignacio Cascudo",
+    "Anamaria Costache",
+    "Daniele Cozzo",
+    "Adrien Dubois",
+    "Dario Fiore",
+    "Antonio Guimarães",
+    "Eduardo Soria-Vazquez"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-08T06:25:59+00:00",
+   "url": "https://arxiv.org/abs/2612.12546",
+   "pdf": "https://arxiv.org/pdf/2612.12546",
+   "score": 0.6294,
+   "interest": "water",
+   "scores": {
+    "water": 0.6294,
+    "meters": 0.5689,
+    "methods": 0.6126
+   }
+  },
+  {
+   "id": "2612.13095",
+   "version": 1,
+   "title": "End-to-End Secure Aggregation for Lightweight signSGD Federated Learning",
+   "abstract": "Sign-based federated learning (FL) reduces uplink communication to one bit per parameter, but raw sign transmission still leaks sensitive information. We study secure aggregation for signSGD, where the target evaluation function is a nonlinear majority-vote (MV) polynomial rather than a linear sum. We propose an end-to-end framework that directly evaluates the MV polynomial, revealing only the final aggregated sign while hiding all intermediate values. Under an honest-majority assumption, the framework guarantees information-theoretic privacy against semi-honest adversaries. Moreover, by leveraging MDS-code-based decoding, it ensures exact recovery of the MV result under simultaneous user dropouts and corrupted share submissions within the designed decoding threshold. We also propose a hierarchical secure multiplication architecture, such that the proposed design enables single-round online execution with a tunable trade-off between offline storage and robustness. Compared with prior methods specialized for sign-based FL, it reduces per-user online communication by 87.2--97.4% depending on the privacy threshold and the online interaction depth from six rounds to one, while preserving the target MV output.",
+   "authors": [
+    "Hyeong-Gun Joo",
+    "Songnam Hong",
+    "Seunghwan Lee",
+    "Jaesang Noh",
+    "Dong-Joon Shin"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-08T12:44:08+00:00",
+   "url": "https://arxiv.org/abs/2612.13095",
+   "pdf": "https://arxiv.org/pdf/2612.13095",
+   "score": 0.6236,
+   "interest": "water",
+   "scores": {
+    "water": 0.6236,
+    "meters": 0.5791,
+    "methods": 0.6071
+   }
+  },
+  {
+   "id": "2612.13092",
+   "version": 1,
+   "title": "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
+   "abstract": "Existing black-box parameter-extraction attacks on multilayer Transformers require 64-to-128-bit target arithmetic, and published multilayer residual-decoupling attacks evaluate only simplified, randomly initialized models. Lowering target inference to standard 32-bit (FP32) precision on a real pretrained language model introduces severe rounding noise, deep-stack ill-conditioning, and trained weight pathologies that break prior probing methods. Focusing on low-precision inference, real pretrained weights, and complete Transformer backbone recovery, we present the first complete black-box parameter recovery of a real pretrained Transformer backbone in native 32-bit precision. Targeting the parallel-residual GPT-NeoX / Pythia family with zero ground-truth leakage, our low-order algebraic and multi-scale refinement framework recovers the complete 6-layer backbone of unmodified EleutherAI/pythia-14m and scales 32-bit synthetic extraction up to 24 layers. Beyond end-to-end recovery, we establish three general results for finite-precision Transformer extraction: (i) we map module-level recoverability limits below 32-bit precision, proving that sub-32-bit failures stem strictly from online target rounding and overflow rather than offline solver precision; (ii) we prove that ultra-slow rotary position embeddings induce a finite-context near-symmetry whose elementary parameter deviations cancel during normal inference; and (iii) comparing real Pythia-14M against matched random models, we show that larger trained weight norms aid extraction above rounding noise, whereas learned weight structure imposes a substantial extraction tax.",
+   "authors": [
+    "Yantian Shen",
+    "Yi Chen",
+    "Anyu Wang",
+    "Xiaoyun Wang"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-08T12:41:37+00:00",
+   "url": "https://arxiv.org/abs/2612.13092",
+   "pdf": "https://arxiv.org/pdf/2612.13092",
+   "score": 0.6226,
+   "interest": "water",
+   "scores": {
+    "water": 0.6226,
+    "meters": 0.5551,
+    "methods": 0.5996
+   }
+  },
+  {
+   "id": "2612.13350",
+   "version": 1,
+   "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
+   "abstract": "Science neither discards refuted theories to keep only the latest winner nor replays raw laboratory logs before every calculation. When an anomaly breaks a law, scientists narrow its domain of validity, keep the older equation where it still holds, and lift shared structure into a broader concept. Continual LLM agents instead sit at two brittle extremes: appending raw history inflates compute and degrades under drift, while flat memory archives lose the causal lineage needed to tell parameter drift from structural failure, upgrade shared abstractions safely, or keep old laws active as fast limiting cases.",
+   "authors": [
+    "Yifan Zhang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-08T15:15:31+00:00",
+   "url": "https://arxiv.org/abs/2612.13350",
+   "pdf": "https://arxiv.org/pdf/2612.13350",
+   "score": 0.6215,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5956,
+    "meters": 0.5775,
+    "methods": 0.6215
+   }
+  },
+  {
+   "id": "2612.12461",
+   "version": 1,
+   "title": "Variance-Restored Associative Right-Whitening for Continual Low-Rank Adaptation of Large Language Models",
+   "abstract": "Rehearsal-free continual low-rank adaptation (LoRA) of large language models (LLMs) with static backbone merging must curb forgetting without eroding foundational skills such as mathematical reasoning. Parameter-space heuristics ignore historical input geometry, whereas dense input-covariance whitening demands $30.5$ GiB of persistent state on $8\\text{B}$ models and freezes $\\mathbf{A}_t$, limiting plasticity. We first show that compressing historical second moments via rank-$k$ Frequent-Directions (FD) triggers a truncated outlier-variance trap: repeated shrinkage leaves $64.0\\%$ to $74.8\\%$ of coordinate variance uncaptured in wide SwiGLU down_proj layers across 15-task streams ($>73\\%$ even unclipped), exposing high-variance residual coordinates under binary nullspace or isotropic sketches. We propose VR-WhitenLoRA, which maintains four shared-stream $(k+1)d_{\\mathrm{in}}$ sketches per block ($211.2$ MiB on Llama-3.1-8B, $147.8\\times$ smaller), restores uncaptured diagonal residuals via exact post-clipping moments into a surrogate-isometric right-whitener, and folds whitening into trainable weights via associativity in $\\mathcal{O}(r k d_{\\mathrm{in}})$ FLOPs ($<16$ GiB peak VRAM, $\\le 0.6\\%$ step overhead, zero inference cost). On $8\\text{B}$, VR-WhitenLoRA wins $3/3$ Standard CL orders over published baselines ($77.82\\%$) and anchors the $<24$ GiB Pareto frontier between TRACE OP ($66.08\\%$, matching MTL at $65.74\\%$) and post-merge GSM8K ($66.40\\%$, $+39.8$ pp over IncLoRA and $+6.2\\text{--}7.8$ pp over un-restored sketches, closing half the gap to $30.5$ GiB dense whitening), while improving $1\\text{B}$/$3\\text{B}$ GSM8K retention, lifting Muon to $70.80\\%$ GSM8K ($+14.4$ pp), and trading $\\sim 1$ pp $r=8$ classification plasticity for $r=32$ stability.",
+   "authors": [
+    "YongShun Wang",
+    "Yong Ma"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-08T04:41:33+00:00",
+   "url": "https://arxiv.org/abs/2612.12461",
+   "pdf": "https://arxiv.org/pdf/2612.12461",
+   "score": 0.6175,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5266,
+    "meters": 0.557,
+    "methods": 0.6175
+   }
+  },
+  {
+   "id": "2612.12108",
+   "version": 1,
+   "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+   "abstract": "Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that this write path is an access-control boundary that read-side isolation does not cover. We configure Mem0 2.2.1 as one shared pool with per-user read gating (our construction: we omit Mem0's native per-user id, as its documented shared-namespace mode does). A co-tenant who only writes and reads its own records can then recover other users' private values: a wrong guess about a victim makes the extractor retrieve the victim's record without a read-permission check and reflect its true value into a record the attacker owns. On the real library this happens in $252/270$ wrong-guess writes ($30/30$ targets), provided the victim's stored memory names them. Whether the extractor narrates the retrieved value depends on the model, not its vendor: on the real library Claude Haiku and a current DeepSeek model each leak $252/270$ while gpt-4o-mini leaks $0/270$, and in our re-implementation seven of ten extractors stay at or below $0.06$; yet an explicit reconcile cue written into the attacker's own message makes six of the nine we tested leak at $0.87$--$1.00$. Ablating Mem0's prompt rules isolates no single cause, and the attacker can supply the cue itself; the flaw is architectural. Owner-scoping the extractor's context closes the value leak by construction (the victim's record never reaches the extractor) while preserving legitimate change-tracking.",
+   "authors": [
+    "Fei Wang",
+    "Nizar Kadri"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CR"
+   ],
+   "published": "2026-12-07T21:27:37+00:00",
+   "url": "https://arxiv.org/abs/2612.12108",
+   "pdf": "https://arxiv.org/pdf/2612.12108",
+   "score": 0.5998,
+   "interest": "water",
+   "scores": {
+    "water": 0.5998,
+    "meters": 0.5348,
+    "methods": 0.5487
+   }
+  },
+  {
+   "id": "2612.13048",
+   "version": 1,
+   "title": "Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models",
+   "abstract": "Fine-tuning multimodal large language models (MLLMs) on externally supplied data exposes them to backdoor attacks. Existing defenses based on spatial attention concentration struggle with distributed visual and textual triggers, while post-hoc purification requires an additional fine-tuning run. We observe that backdoor activation alters how deep attention heads allocate attention across system instructions, visual tokens, and user queries. This observation motivates Tri-Component Attention Profiling (TCAP), an unsupervised post-hoc defense, and its training-time extension, TCAP++. TCAP++ combines Task-Anchored Attention Referencing, which builds a reference from samples whose targets agree with the base model's predictions and updates it each epoch, with Online Gradient Gating, which reuses training forward passes to flag anomalous samples and mask their supervision before loss computation. TCAP++ requires neither trusted clean data nor poison annotations and produces a defended model in a single fine-tuning run. Experiments across three MLLM backbones and five datasets demonstrate effective visual backdoor defense, with reliable poisoned-sample detection for both localized and distributed triggers. TCAP++ also suppresses backdoors induced by textual triggers and attacks designed specifically for MLLMs. Compared with TCAP, TCAP++ achieves stronger overall backdoor suppression while maintaining comparable clean-task performance and substantially reducing the computational cost of defense. Code is available at https://github.com/fanghaook/TCAP++.",
+   "authors": [
+    "Hao Fang",
+    "Mingzu Liu",
+    "Xiankai Lu",
+    "Xiaochun Cao",
+    "Runmin Cong"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-08T12:16:16+00:00",
+   "url": "https://arxiv.org/abs/2612.13048",
+   "pdf": "https://arxiv.org/pdf/2612.13048",
+   "score": 0.5974,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5464,
+    "meters": 0.5436,
+    "methods": 0.5974
+   }
+  },
+  {
+   "id": "2612.12230",
+   "version": 1,
+   "title": "From Reconfigurable Intelligent Surfaces to Reconfigurable Holographic Surfaces: A Comprehensive Survey for Future Wireless Networks",
+   "abstract": "Programmable metasurfaces have changed the way in which wireless engineers view the radio channel. Within a few years, reconfigurable intelligent surfaces (RISs) turned the propagation environment from an uncontrollable impairment into a resource that can be optimized. The same metasurface hardware is now moving from the walls of the environment into the transceiver itself. The reconfigurable holographic surface (RHS) is the clearest example of this shift: a thin, low-cost antenna{, typically} with embedded feeds, elements that control how much of a guided reference wave leaks into free space, and beamforming achieved by recording an interference pattern in the same manner as an optical hologram. This paper is a survey and tutorial on the path from RIS to RHS. We first review the physical and historical roots of the field, from Gabor's holography and reflectarrays to coding metasurfaces. We then summarize what the RIS literature has established about signal and path-loss modeling, deployment and mounting, beamforming, channel estimation, prototypes and applications, and outline {how these results led to generalizations of the early concepts}. Next, we organize the many surface forms that emerged from RIS into a unified taxonomy: simultaneously transmitting and reflecting surfaces and intelligent omni-surfaces, active RIS, beyond-diagonal RIS, stacked intelligent metasurfaces, dynamic metasurface antennas, conformal and shape-adaptive surfaces, as well as fluid, movable and pinching antennas.",
+   "authors": [
+    "Jalal Jalali",
+    "Mostafa Darabi",
+    "Rodrigo C. de Lamare",
+    "Marco Di Renzo"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-08T00:09:38+00:00",
+   "url": "https://arxiv.org/abs/2612.12230",
+   "pdf": "https://arxiv.org/pdf/2612.12230",
+   "score": 0.5693,
+   "interest": "water",
+   "scores": {
+    "water": 0.5693,
+    "meters": 0.568,
+    "methods": 0.516
+   }
+  },
+  {
+   "id": "2612.11813",
+   "version": 1,
+   "title": "Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning",
+   "abstract": "The latest advances of diffusion models in biomolecular structure prediction are still based on distance-based supervised training without adequately accounting for physically plausible interactions needed for real-world drug discovery. We introduce $\\mathit{\\boldsymbolπ\\text{-Fold}}$, a novel physics-informed policy-based folding approach that augments reinforcement learning with physics-aware scoring functions for training biomolecular diffusion models. Specifically, we fine-tune co-folding models using Group Relative Policy Optimization and explicit physics-based rewards such as Rosetta all-atom energy, AutoDock Vina binding affinity, and ligand strain energy. Crucially, we demonstrate that these physics-based priors translate to enhanced performance on critical downstream prediction tasks. $\\mathit{\\boldsymbolπ\\text{-Fold}}$ achieves state-of-the-art results on SKEMPI for protein--protein mutation effects, CASP16 and OpenFE for protein--ligand binding affinities, Run-N-Poses for ligand geometric validity and interface quality across diverse structural fidelity metrics. On FoldBench, $\\mathit{\\boldsymbolπ\\text{-Fold}}$ achieves the best overall MolProbity score of 1.34, halving steric clashes and nearly eliminating rotamer outliers. Human evaluation further confirms that $\\mathit{\\boldsymbolπ\\text{-Fold}}$ generates structures that are meaningful for downstream drug discovery applications.",
+   "authors": [
+    "Tai Dang",
+    "Hieu Tran",
+    "Long-Hung Pham",
+    "Sang T. Truong",
+    "Edward A Pham",
+    "Jeffrey S. Glenn",
+    "Thang Luong"
+   ],
+   "primary": "q-bio.BM",
+   "categories": [
+    "q-bio.BM",
+    "cs.LG"
+   ],
+   "published": "2026-12-01T20:12:40+00:00",
+   "url": "https://arxiv.org/abs/2612.11813",
+   "pdf": "https://arxiv.org/pdf/2612.11813",
+   "score": 0.5203,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5049,
+    "meters": 0.5124,
+    "methods": 0.5203
+   }
+  }
+ ]
+}

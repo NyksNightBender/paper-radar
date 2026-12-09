@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 8 December 2026** (42 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 9 December 2026** (15 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.83 | [TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series](https://arxiv.org/abs/2612.10987) | Time-series anomaly detection |
-| 0.81 | [CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2612.10399) | Time-series anomaly detection |
-| 0.78 | [Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation](https://arxiv.org/abs/2612.08172) | Water networks |
-| 0.77 | [A Neuro-Symbolic Temporal Reasoning Framework for Multivariate Healthcare Time-Series Data](https://arxiv.org/abs/2612.08526) | Time-series anomaly detection |
-| 0.75 | [RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs](https://arxiv.org/abs/2612.08801) | Time-series anomaly detection |
+| 0.84 | [Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2612.12423) | Time-series anomaly detection |
+| 0.79 | [Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks](https://arxiv.org/abs/2612.11929) | Water networks |
+| 0.72 | [Inferring GNSS Spoofing Parameters from Estimator Residual Sequences](https://arxiv.org/abs/2612.12256) | Time-series anomaly detection |
+| 0.69 | [In-Context Learning with Tabular Foundation Models for Methane Emission Classification](https://arxiv.org/abs/2612.12277) | Water networks |
+| 0.68 | [MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data](https://arxiv.org/abs/2612.12986) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
