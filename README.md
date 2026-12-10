@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 9 December 2026** (15 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 10 December 2026** (15 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.84 | [Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2612.12423) | Time-series anomaly detection |
-| 0.79 | [Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks](https://arxiv.org/abs/2612.11929) | Water networks |
-| 0.72 | [Inferring GNSS Spoofing Parameters from Estimator Residual Sequences](https://arxiv.org/abs/2612.12256) | Time-series anomaly detection |
-| 0.69 | [In-Context Learning with Tabular Foundation Models for Methane Emission Classification](https://arxiv.org/abs/2612.12277) | Water networks |
-| 0.68 | [MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data](https://arxiv.org/abs/2612.12986) | Time-series anomaly detection |
+| 0.72 | [Toward Trustworthy Risk Detection: Evaluating Prompting Strategies for Compact Vision-Language Models](https://arxiv.org/abs/2612.14206) | Time-series anomaly detection |
+| 0.71 | [Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes](https://arxiv.org/abs/2612.15320) | Time-series anomaly detection |
+| 0.71 | [Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction](https://arxiv.org/abs/2612.14756) | Time-series anomaly detection |
+| 0.71 | [Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations](https://arxiv.org/abs/2612.14033) | Time-series anomaly detection |
+| 0.69 | [Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection](https://arxiv.org/abs/2612.15134) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why

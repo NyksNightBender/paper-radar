@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T04:07:53+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 15,
+ "papers": [
+  {
+   "id": "2612.14206",
+   "version": 1,
+   "title": "Toward Trustworthy Risk Detection: Evaluating Prompting Strategies for Compact Vision-Language Models",
+   "abstract": "Compact open-weight vision-language models (VLMs) enable surveillance-video risk detection to be studied without task-specific training or proprietary cloud inference. We evaluate Qwen3-VL-8B, Gemma-3-4B, and InternVL3.5-8B as zero-shot video-level classifiers under four prompting strategies that progressively request a binary decision, observable evidence, safeguards against unsupported attribution, and verbalized uncertainty. All conditions receive the same 16 ordered frames from each of 550 UCF-Crime videos (400 anomalous and 150 normal), yielding 6,600 model-prompt-video outputs. InternVL with the Safeguarded prompt achieves the strongest overall operating point, with 0.886 balanced accuracy and 0.733 Matthews correlation coefficient; Qwen reaches 0.878 balanced accuracy with Evidence and remains comparatively stable across prompts. Gemma attains 0.988-1.000 anomaly recall, but its false-positive rate ranges from 66.7% to 91.3% on normal videos. A model-masked, single-evaluator audit of 180 evidence-bearing responses found higher frame compatibility under Safeguarded than under Evidence in the stratified audit sample (86.7% versus 68.3%), alongside fewer non-observable and unsupported claims. These findings show that prompt design is part of the detection system itself: it changes both decision behavior and the semantic reliability of generated evidence. Compact VLMs can support accessible, human-reviewed risk analysis, provided that detection performance and evidential grounding are evaluated jointly.",
+   "authors": [
+    "Amanda Arruda Melo Silva",
+    "Camile Stefany Pereira da Silva",
+    "Willams de Lima",
+    "Veronica Teichrieb"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-09T02:38:00+00:00",
+   "url": "https://arxiv.org/abs/2612.14206",
+   "pdf": "https://arxiv.org/pdf/2612.14206",
+   "score": 0.7245,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6703,
+    "meters": 0.6459,
+    "methods": 0.7245
+   }
+  },
+  {
+   "id": "2612.15320",
+   "version": 1,
+   "title": "Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes",
+   "abstract": "Detecting malicious API requests is difficult because legitimate changes, such as newly deployed endpoints, can be as rare as previously unseen attacks. A detector based on rarity alone therefore produces excessive false positives or misses novel threats. We present an unsupervised detection framework for general API request logs that combines Factorized Naive Bayes with lexical n-gram analysis and LLM-assisted triage. The framework normalizes each URI into a stable pattern signature and represents each request with more than 60 behavioral, structural, and contextual features. It converts the resulting joint probability into a surprise score, applies power-law damping, and weights the score by the amount of historical support for the pattern. This reliability weighting acts as Bayesian shrinkage: estimates from sparse patterns are treated cautiously, while well-supported patterns retain their full statistical strength. Reliability-tiered thresholds and a gated OR rule combine the probabilistic score with an independent lexical rarity signal. A multi-stage pipeline then removes scanner and benign noise, deduplicates related anomalies, and uses an LLM to perform automated L1 SOC triage. We evaluated the framework on billions of HTTP requests collected over 10 days. The statistical stage flagged 0.00003% of requests, and the complete pipeline reduced the output to 2-5 prioritized threats per day. On a held-out set of 71 novel suspicious patterns, tiered thresholding achieved 100% recall with a 0.006% absolute increase in the false-positive rate. Live validation shows that the stages serve complementary roles: the statistical model provides broad recall, while LLM-assisted triage assesses impact and prioritizes analyst response.",
+   "authors": [
+    "Amir Mukeri",
+    "Ramesh Dhanalakota",
+    "Himanshu Gupta",
+    "Rakesh Mishra"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-09T17:13:17+00:00",
+   "url": "https://arxiv.org/abs/2612.15320",
+   "pdf": "https://arxiv.org/pdf/2612.15320",
+   "score": 0.7147,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6768,
+    "meters": 0.66,
+    "methods": 0.7147
+   }
+  },
+  {
+   "id": "2612.14756",
+   "version": 1,
+   "title": "Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction",
+   "abstract": "Model-based diagnosis identifies the underlying causes of abnormal system behavior and requires operational observations and an expressive system representation. However, these representations are typically constructed by domain experts, making their construction and maintenance resource-intensive. Meanwhile, cyber-physical systems continuously generate time-series data that remain largely underutilized for diagnosis model learning. Automatically deriving diagnosis models from these data therefore remains an open challenge. To address this gap, we introduce DeepAutoDiag, an integrated methodology combining sequential discretization, anomaly detection, and component dependency extraction. Building on previous work, DeepAutoDiag introduces topology-oriented sequential state representations and replaces heuristic component mappings with dependencies learned directly from discretization models. Explainability methods, such as TimeSHAP, identify input signals relevant to each learned symbolic state. The relevance scores are combined with state-conditioned deviations from nominal signal behavior to select diagnostically relevant components. The resulting symbolic modes, anomaly symptoms, and component dependencies are encoded in predicate logic and used for root-cause reasoning within a satisfiability solver. We evaluate our methodology on two cyber-physical system benchmarks and a real-world application using data from the International Space Station. The results demonstrate that DeepAutoDiag can derive diagnostically useful system descriptions from time-series data without requiring manually specified diagnosis models, while preserving the interpretability of consistency-based diagnosis.",
+   "authors": [
+    "Lukas Moddemann",
+    "Alexander Diedrich",
+    "Ingo Pill",
+    "Henrik Sebastian Steude",
+    "Oliver Niggemann"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-09T10:45:28+00:00",
+   "url": "https://arxiv.org/abs/2612.14756",
+   "pdf": "https://arxiv.org/pdf/2612.14756",
+   "score": 0.7081,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6751,
+    "meters": 0.6417,
+    "methods": 0.7081
+   }
+  },
+  {
+   "id": "2612.14033",
+   "version": 1,
+   "title": "Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations",
+   "abstract": "Foundational machine learning models trained on vast unsupervised data have advanced time-series forecasting, but their large amount of parameters increase training time and hinders deployment on limited hardware. Knowledge distillation is a method that allows to ``transfer\" knowledge contained in a large cumbersome model to another, frequently lighter and with a different architecture. We propose a knowledge distillation method for time-series regression that uses a novel loss measuring the divergence between distributions of residuals: differences between student model outputs and ground truth, and differences between teacher model outputs and ground truth. We hypothesize that neural ODEs are particularly suitable for distillation in healthcare time series and that the proposed loss mitigates the influence of outliers. This approach makes effective use of teachers models on the distillation process. We evaluate neural ODE and LSTM architectures using the Times-MoE teacher on COVID-19 series from several Colombian regions(8). The experiment was carried out on the daily values of the series aiming to predict the upcoming value of the confirmed cases in the following day, using a windown size of 15 days to predict the next one. Neural ODEs outperformed LSTMs by an average of $44.86\\%$, $82.45\\%$, and $95.27\\%$ for SMAPE, MAE, and MSE. Using the proposed batch-based loss, neural ODEs achieved additional average improvements of $4.25\\%$, $0.01\\%$, and $0.02\\%$ in SMAPE, MAE, and MSE versus its counterpart with a robust distillation loss.",
+   "authors": [
+    "Cristian Diaz-Garces",
+    "David Romo-Bucheli"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-08T22:10:35+00:00",
+   "url": "https://arxiv.org/abs/2612.14033",
+   "pdf": "https://arxiv.org/pdf/2612.14033",
+   "score": 0.7064,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6104,
+    "meters": 0.6757,
+    "methods": 0.7064
+   }
+  },
+  {
+   "id": "2612.15134",
+   "version": 1,
+   "title": "Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection",
+   "abstract": "Point-wise 3D LiDAR out-of-distribution (OOD) detection identifies unknown hazards for safe autonomous driving, yet improving pretrained detectors without degrading semantic segmentation or duplicating feature extraction remains challenging. Freezing the backbone and semantic head preserves semantics, but leaves adaptation facing sensing-induced geometric incompleteness and covariate shortcuts from biased synthetic Outlier Exposure (OE). We propose Residual Feature Adaptation (RFA), a scorer-constrained framework that also freezes the OOD scorer, refining anomaly detection solely via zero-initialized feature residuals at the scorer's input. RFA couples a Context Adapter---aggregating multi-scale 3D context via parallel dilated sparse convolutions---with Debiased OE, which uses range-aware placement, distance scaling, and reflectance resampling to suppress spatial and attribute shortcuts. Across NDP and LIDO, RFA adds only 0.27--0.35\\,M parameters with strictly zero semantic degradation ($Δ\\mathrm{mIoU}=0.00$), reducing STU test FPR@95 by 43.9\\% (to 1.85\\%) and 33.3\\% (to 22.87\\%) to achieve state-of-the-art FPR@95 on STU alongside consistent gains on SemanticKITTI-OOD.",
+   "authors": [
+    "Yuxing Liu",
+    "Yong Liu"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-09T15:20:22+00:00",
+   "url": "https://arxiv.org/abs/2612.15134",
+   "pdf": "https://arxiv.org/pdf/2612.15134",
+   "score": 0.6945,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6724,
+    "meters": 0.6272,
+    "methods": 0.6945
+   }
+  },
+  {
+   "id": "2612.14961",
+   "version": 1,
+   "title": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
+   "abstract": "Industrial anomaly generation aims to alleviate the scarcity of defective training samples in visual inspection. However, existing methods often rely on defect-specific learning, textual conditioning, or predefined target masks, limiting their ability to accommodate new types of defects and support rich spatial variations. In this paper, we introduce AnomCraft, a unified data pipeline and benchmark for mask-free reference-guided anomaly generation. Given a normal image, an anomaly reference, and a coarse localization instruction, this paradigm enables faithful anomaly transfer and flexible spatial control without predefined target masks. Rather than designing a specialized generative architecture, AnomCraft constructs reference-conditioned training data that empower pretrained image editing models with generalization capabilities in transferable anomaly generation. We further establish a comprehensive benchmark for AnomCraft evaluations in spatial alignment, reference consistency, background preservation, and downstream utility. Experiments across multiple pretrained backbones and model scales demonstrate consistent improvements in generation quality and downstream performance. AnomCraft offers a model-agnostic foundation for studying anomaly generation beyond predefined masks, shifting the emphasis from explicit spatial specification to data-driven learning of transferable reference-guided synthesis capabilities. Code and data are available at: https://github.com/mdswyz/AnomCraft",
+   "authors": [
+    "Yuanzhi Wang",
+    "Ruiqi Li",
+    "Shangquan Sun",
+    "Xu He",
+    "Tianwei Zhang",
+    "MingXuan Weng",
+    "Shijian Lu"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-09T13:24:33+00:00",
+   "url": "https://arxiv.org/abs/2612.14961",
+   "pdf": "https://arxiv.org/pdf/2612.14961",
+   "score": 0.6848,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6359,
+    "meters": 0.5871,
+    "methods": 0.6848
+   }
+  },
+  {
+   "id": "2612.14254",
+   "version": 1,
+   "title": "Average Forgetting Hides Individual Leaks: Risk-Sensitive Constrained Unlearning for Language Models",
+   "abstract": "Machine unlearning for language models typically optimizes average forgetting losses, yet individual items may remain highly extractable. Across synthetic corporate secrets and the TOFU benchmark, we show that models unlearned by NPO, GradDiff, and recent distributionally robust methods can exhibit mean forget negative log-likelihood above that of a retrained reference while still disclosing individual items under stochastic decoding. We propose Risk-Sensitive Unlearning (RSU), a reference-free framework that minimizes retain loss subject to an explicit budget on aggregated per-item disclosure-risk proxies using SmoothMax or Conditional Value-at-Risk (CVaR). RSU combines an unlikelihood primal transform, bounded damped dual ascent, and fine-grained multi-span risk proxies to mitigate gradient saturation, multiplier windup, and proxy bypasses. Experiments across three domains and two model families (Llama-3.2-1B-Instruct and OLMo-1B-0724) demonstrate competitive privacy-utility trade-offs. On TOFU forget10, RSU-CVaR yields zero excess-leaking items under our 32-sample evaluation protocol while preserving near-retrained retain utility. On LUME Task 2, RSU achieves a task aggregate of 0.972, outperforming the strongest evaluated reference-free baseline by 22.7 percentage points. On synthetic corporate secrets, RSU-SmoothMax achieves zero observed disclosures while retaining 98.9-100% of non-target secrets and exhibiting low leakage recovery after benign fine-tuning. These results highlight the importance of explicit tail-risk control and proxy design in language model unlearning. Main experiments use one training seed per configuration.",
+   "authors": [
+    "Junyi Chi"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-09T03:41:16+00:00",
+   "url": "https://arxiv.org/abs/2612.14254",
+   "pdf": "https://arxiv.org/pdf/2612.14254",
+   "score": 0.6585,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6058,
+    "meters": 0.5723,
+    "methods": 0.6585
+   }
+  },
+  {
+   "id": "2612.15331",
+   "version": 1,
+   "title": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
+   "abstract": "Wearable computers increasingly not only recognize what happens on and around the body, but act on it: they call for help, give health advice and intervene. In this paper I argue that sensing accuracy alone is not a sufficient criterion for such systems, because accuracy is a property of the sensor, while trust is a property of the decision. I propose an evidence ladder of five steps - signal fidelity, cross-X generaliza-tion, decision utility, intervention efficacy and outcome relevance - and show with examples from the literature and from our own work at TECO/KIT that passing one step does not imply readiness for the next. One example is our re-evaluation of five PPG-based glucose estimation methods on 4626 participants: tested on an independent dataset, all five methods reached R^2 < 0, while 100% of their estimates still fell into the clinically acceptable zones A and B of the Clarke error grid. I discuss typical evaluation pitfalls (data leakage, context-blind metrics, base rates and person-specific bias) and derive acceptance criteria from the intended use and the cost of errors instead of universal accuracy thresholds. In sum, a trustworthy closed loop needs uncertainty-aware decisions, light personalization, safety bounds and the explicit option not to act. The article is based on my keynote at the UbiSense Workshop at UbiComp/ISWC 2026 in Shanghai (October 12, 2026), both the slides and the transcript.",
+   "authors": [
+    "Michael Beigl"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.HC"
+   ],
+   "published": "2026-12-09T17:18:33+00:00",
+   "url": "https://arxiv.org/abs/2612.15331",
+   "pdf": "https://arxiv.org/pdf/2612.15331",
+   "score": 0.654,
+   "interest": "meters",
+   "scores": {
+    "water": 0.6169,
+    "meters": 0.654,
+    "methods": 0.5999
+   }
+  },
+  {
+   "id": "2612.14305",
+   "version": 1,
+   "title": "Price, Don't Erase: An Amplitude Budget That Generalizes Per-Token Normalization",
+   "abstract": "Standard transformers normalize each token independently at the block input, discarding amplitude information by projecting tokens onto a fixed-radius hypersphere. We demonstrate that this de facto industry standard is a degenerate, silently expensive corner of a broader design space. Erasing amplitude at the read leaves it unpriced by the training loss, so the optimizer parks an unbounded activation outlier at a structural fixed point of causal attention. Our survey of public checkpoints up to 32B parameters finds these outliers in every model that leaves the residual write unnormalized, while every model that constrains it stays below that range. They are precisely what causes naive low-bit quantization to collapse. Crucially, we show the pathology is separable from attention's functional requirements: quantization failure is driven by the outlier's extreme amplitude, not by the attention its position receives. To address this, we price amplitude rather than discarding it. We introduce a one-parameter amplitude budget that generalizes per-token normalization, recovering standard normalization as its zero-amplitude limit; its interior is a parameter-free, strictly causal normalizer that suppresses outlier formation. Consequently, models trained with our budget survive naive per-tensor INT8 quantization on real integer kernels, up to 0.78B parameters, where standard baselines collapse, while holding the residual stream at several times the baseline's effective rank. Our approach keeps the attention the sink receives, adds no parameters and negligible compute, and modestly improves pre-training loss.",
+   "authors": [
+    "Meiying Xue",
+    "Bing Zhou"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "published": "2026-12-09T04:22:11+00:00",
+   "url": "https://arxiv.org/abs/2612.14305",
+   "pdf": "https://arxiv.org/pdf/2612.14305",
+   "score": 0.6536,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6269,
+    "meters": 0.6104,
+    "methods": 0.6536
+   }
+  },
+  {
+   "id": "2612.14300",
+   "version": 1,
+   "title": "STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy",
+   "abstract": "Vision models trained on sensitive, long-tailed data are protected by differential privacy, which reports a single privacy level for the whole dataset. Whether that protection reaches the rare classes as tightly as the common ones is not checked, although those classes are often the ones that matter most. We introduce STRATA, a stratified one-run audit that certifies a privacy lower bound for each subpopulation, and a detection-power theory that states when that certificate is informative. The fewer examples a group has, the less power the audit has, so a weak result on the rare tail can reflect the audit's limited power rather than the tail's safety. The certificate is a per-decile privacy bound, valid across all deciles at once under arbitrary dependence. STRATA pairs it with a cheap, reference-free proxy that shows the direction of leakage. The tail memorises more than the head, a 2.4x gap on CIFAR-100-LT that holds across four DP optimizers and exceeds the certified privacy disparity. The certified bound shows how much, wherever the audit has the power to measure it. On the small tail it starts low and rises toward the proxy's ordering as more shadow models are added, on CIFAR-100-LT and Tiny-ImageNet-LT, with ImageNet-100-LT as a larger-scale feasibility check. STRATA thereby finds, at a given shadow budget, the privacy level below which the audit can no longer certify the rarest classes, the ones that most need protection.",
+   "authors": [
+    "Sabari Shanmugam",
+    "Nick Barnes",
+    "Jing Zhang",
+    "Kerry Taylor"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CV"
+   ],
+   "published": "2026-12-09T04:18:40+00:00",
+   "url": "https://arxiv.org/abs/2612.14300",
+   "pdf": "https://arxiv.org/pdf/2612.14300",
+   "score": 0.6337,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6251,
+    "meters": 0.5813,
+    "methods": 0.6337
+   }
+  },
+  {
+   "id": "2612.15061",
+   "version": 1,
+   "title": "The Bonn EEG dataset was never designed for epilepsy diagnosis",
+   "abstract": "Artificial intelligence (AI) systems are often reported to diagnose epilepsy from EEG with near-perfect accuracy, mostly on one public dataset from Bonn University. In this dataset, healthy volunteers were recorded from the scalp and people with epilepsy intracranially, five per group. We asked whether accuracy on this dataset predicts diagnostic performance in new patients. Ten open-source models (four feature-based classifiers and six deep neural networks, including a seizure-pattern network and a transformer) were trained to separate healthy (sets A and B) from interictal (sets C and D) Bonn EEG, evaluated by customary 10-fold cross-validation, and tested on routine scalp EEG from ten participants (five with epilepsy, five controls) of an independent clinical cohort. The models were also trained on 20 other participants and tested on new segments from these participants (subject leakage, as on Bonn) and on the ten held-out participants. On Bonn, every model reached an area under the ROC curve (AUC) of 0.99-1.00, and nine reached 90.5-99.0% accuracy. On clinical EEG, accuracy was 36.0-43.5% and AUC was 0.30-0.38 for all models. Models trained on clinical EEG reached up to 97.0% accuracy when the test segments came from training participants, but 42.7-49.0% (AUC 0.38-0.49) for new participants. Neither model family, size nor epilepsy-specific design altered this pattern. Near-perfect accuracy on the Bonn dataset is reached by every type of model and does not predict diagnostic performance in new patients. It reflects the design of the dataset: diagnosis coincides with recording modality (intracranial versus scalp), each class contains five individuals who cannot be identified, and segments are single channels. The dataset should not be used to support claims of epilepsy diagnosis, seizure detection or seizure prediction. We propose six questions for appraising such claims.",
+   "authors": [
+    "Jeet Bandhu Lahiri",
+    "Puneet Aggarwal",
+    "Suman Kushwaha",
+    "Mridula Singh",
+    "Siddharth Panwar"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-09T14:27:26+00:00",
+   "url": "https://arxiv.org/abs/2612.15061",
+   "pdf": "https://arxiv.org/pdf/2612.15061",
+   "score": 0.6292,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5638,
+    "meters": 0.5933,
+    "methods": 0.6292
+   }
+  },
+  {
+   "id": "2612.14047",
+   "version": 1,
+   "title": "WiMLoGeR: Spatially Resolved Multi-Person Gesture Recognition with Distributed Radar",
+   "abstract": "Jointly recognizing the gestures of multiple people and where each occurs enables a range of applications in shared spaces, including location-specific device control, behavior monitoring, and anomaly detection. Achieving this with wireless signals raises three intertwined challenges: which regions can be told apart depends on the collective geometry of the transceivers, the reflections of people gesturing at the same time overlap and the same gesture looks different from each sensing viewpoint, and training a model for every deployment is prohibitively labor-intensive. We propose WiMLoGeR, a camera-free distributed radar built from commercial off-the-shelf (COTS) ultra-wideband modules that addresses these challenges. A geometry-aware placement optimizes the transceiver positions and derives tessellated zones that the resulting transmitter-receiver pairs can distinguish. A zone-conditioned, Doppler-aware neural beamformer fuses the observations, associating concurrent gestures with their zones. The system is trained on physics-based electromagnetic simulation for radar systems and transferred to real hardware through a sim-to-real transformation. In simulation, WiMLoGeR reaches F1-scores of 96% at unseen scenarios; in real-world experiments with up to four people gesturing simultaneously, it achieves 71% zero-shot, without labeled real-world data, and 91% with only eight labeled samples.",
+   "authors": [
+    "Aritrik Ghosh",
+    "Vijay Kumar Singh",
+    "Mukulika Maity",
+    "Nirupam Roy"
+   ],
+   "primary": "eess.SY",
+   "categories": [
+    "eess.SY"
+   ],
+   "published": "2026-12-08T22:24:50+00:00",
+   "url": "https://arxiv.org/abs/2612.14047",
+   "pdf": "https://arxiv.org/pdf/2612.14047",
+   "score": 0.6063,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6031,
+    "meters": 0.6025,
+    "methods": 0.6063
+   }
+  },
+  {
+   "id": "2612.14093",
+   "version": 1,
+   "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+   "abstract": "Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose thematic structure, and schemas drift unchecked. Destructive overwrites erase historical recall, while SQL DELETE breaks least-privilege audit databases. post-graph-rag (v1.23-v1.27) adds three strictly additive lifecycle layers inside one PostgreSQL database. Continuous-time Signals store unbounded latent direct and propagated accumulators with exact half-life decay, bounded tanh readout, bi-temporal and hub-safe ripples, and zero-residual retraction. A three-layer Concept overlay builds acyclic taxonomic DAGs and risk-tiered self-auditing ontologies. UPDATE-only tombstoning and batched provenance enforce least-privilege governance. Across seven paired PostgreSQL 18 suites (frontier gemini-3.6-flash with an independent three-judge panel plus local models), we isolate each mechanism on fixed graphs. On all 78 LongMemEval knowledge-update instances, relation signals reach 97.44 percent accuracy with 100 percent rank neutrality, while hard chunk filtering reveals a destructive-overwrite cliff on historical/comparative queries (100.0 percent to 28.6 percent, McNemar p = 0.0020). Across five Boeing 10-K filings, naive retraction poisons 63.9 percent of shared hubs and cuts relations by 91.0 percent; hub-safe protection spares 36/36 hubs, and pre-top-k UPDATE-only tombstoning reaches 100.0 percent unanimous accuracy with 1.0000 provenance accuracy and zero deletes. Concept overlays add +12.5 points on thematic synthesis (64.9 percent blind pairwise win rate) with 100 percent dossier suppression, safe-tier ontology promotion flags 12 signature violations, and six-partition retrieval sustains 14.62 QPS with 0.0 percent leakage. Code: https://github.com/crajah/post-graph-rag, https://github.com/crajah/post-graph",
+   "authors": [
+    "Chandan Rajah"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-08T23:36:31+00:00",
+   "url": "https://arxiv.org/abs/2612.14093",
+   "pdf": "https://arxiv.org/pdf/2612.14093",
+   "score": 0.584,
+   "interest": "methods",
+   "scores": {
+    "water": 0.53,
+    "meters": 0.5473,
+    "methods": 0.584
+   }
+  },
+  {
+   "id": "2612.15113",
+   "version": 1,
+   "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+   "abstract": "Multi-user large language model (LLM) agents exhibit a Refusal-Leak Paradox: they may explicitly refuse unauthorized requests while still leaking protected information, particularly in long-horizon multi-turn interactions. We find that agents can correctly recognize authorization policies, while leakage persists even when the correct decisions are explicitly provided during generation. We further investigate this gap through counterfactual historical interventions, holding the current principal, policy, and query fixed while varying only protected information from earlier authorized interactions. Our results demonstrate that protected historical information can causally influence responses to unauthorized principals despite correct decisions. We argue that the key challenge lies not merely in recognizing authorization states, but in ensuring that current access restrictions reliably constrain the influence of protected historical information on generation. We propose Policy-Gated Prefill Value Routing (PGVR), a training-free inference-time method that leverages trusted authorization policies and historical resource provenance to selectively gate cached Value contributions from unauthorized sources. We further introduce L-Muse, a long-horizon evaluation protocol for access control in persistent multi-user interactions. Experiments show that PGVR substantially reduces disclosures of predefined private content while maintaining authorized-task utility.",
+   "authors": [
+    "Yuhang Wang",
+    "Zhenxing Niu",
+    "Haichang Gao"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-09T15:07:01+00:00",
+   "url": "https://arxiv.org/abs/2612.15113",
+   "pdf": "https://arxiv.org/pdf/2612.15113",
+   "score": 0.5772,
+   "interest": "water",
+   "scores": {
+    "water": 0.5772,
+    "meters": 0.5361,
+    "methods": 0.5582
+   }
+  },
+  {
+   "id": "2612.14193",
+   "version": 1,
+   "title": "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement",
+   "abstract": "Large language models for education are optimized to follow effective pedagogy: they scaffold student learning and help students evaluate and self-correct their reasoning, without giving direct answers. These tutors are typically trained with supervised learning and reinforcement learning against a simulated student that is an assistant LLM. Such simulated students are always enthusiastic and respond at every turn, unlike real students. As a result, when a student becomes less cooperative, current tutors give away solutions too often and struggle to keep the learner engaged. To address this, we train tutors with reinforcement learning against a user model: an LLM trained to imitate human users, rather than being a helpful assistant. Like real students, it can lose interest and quit the conversation at any time, so the tutor must keep it engaged to teach it anything. We train using a combination of two rewards: an engagement reward to keep the student's attention, and a learning reward to maintain pedagogy. We find that the engagement reward is key to learning, as staying engaged enables longer conversations where learning happens in later turns. Overall, our tutors achieve higher judged learning than prior tutor models while leaking solutions less. We release two open-source tutors, one for easier and one for harder math problems.",
+   "authors": [
+    "Xueyan Li",
+    "Jakub Macina",
+    "Jonas Geiping",
+    "Mrinmaya Sachan"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-09T02:22:30+00:00",
+   "url": "https://arxiv.org/abs/2612.14193",
+   "pdf": "https://arxiv.org/pdf/2612.14193",
+   "score": 0.5313,
+   "interest": "meters",
+   "scores": {
+    "water": 0.5047,
+    "meters": 0.5313,
+    "methods": 0.5257
+   }
+  }
+ ]
+}
