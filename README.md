@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 10 December 2026** (16 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 11 December 2026** (17 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.72 | [Toward Trustworthy Risk Detection: Evaluating Prompting Strategies for Compact Vision-Language Models](https://arxiv.org/abs/2612.14206) | Time-series anomaly detection |
-| 0.71 | [Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes](https://arxiv.org/abs/2612.15320) | Time-series anomaly detection |
-| 0.71 | [Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction](https://arxiv.org/abs/2612.14756) | Time-series anomaly detection |
-| 0.71 | [Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations](https://arxiv.org/abs/2612.14033) | Time-series anomaly detection |
-| 0.69 | [Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection](https://arxiv.org/abs/2612.15134) | Time-series anomaly detection |
+| 0.81 | [Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment](https://arxiv.org/abs/2612.16283) | Water networks |
+| 0.80 | [SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching](https://arxiv.org/abs/2612.16613) | Time-series anomaly detection |
+| 0.77 | [Resilient One-Class SVM and kNN Under Data Drift](https://arxiv.org/abs/2612.16847) | Time-series anomaly detection |
+| 0.76 | [SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring](https://arxiv.org/abs/2612.16459) | Time-series anomaly detection |
+| 0.73 | [GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection](https://arxiv.org/abs/2612.16458) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why

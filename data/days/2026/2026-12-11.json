@@ -1,0 +1,482 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T06:35:31+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 17,
+ "papers": [
+  {
+   "id": "2612.16283",
+   "version": 1,
+   "title": "Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment",
+   "abstract": "Many anomaly detectors judge a reading against the same entity's recent history. When a fault persists, that history fills with the fault and the contrast disappears. We measured this reference contamination in a service that ranks household water meters for inspection in Anyang, South Korea. Of the 4,722 meters flagged by our night-flow rules, 82.3% already showed a standing condition. In a controlled experiment, injecting a standing leak into 12.5% of the per-meter forecaster's history drove its area under the receiver operating characteristic curve (AUROC) to 0.274, below chance. At 25% contamination it scored 0.500. A rule that compares persistent night flow among similar meters reached 0.956 AUROC on injected standing conditions. On injected new faults, a supervised classifier outperformed the per-meter forecaster by 0.098 AUROC. On 515 labeled public series, a level score referenced to a clean prefix outperformed a normalized residual in the longest-duration band. We added a persistent night-flow ranking alongside the combined inspection ranking. Only 17 meters appeared in both top-100 lists. In an exploratory comparison with later meter replacements, the night-flow and combined rankings had hazard ratios of 1.79 and 1.68, respectively.",
+   "authors": [
+    "Ebenezer Tarubinga",
+    "Young-Shin Kim",
+    "Blessing James Siwonde"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "eess.SP"
+   ],
+   "published": "2026-12-10T07:46:54+00:00",
+   "url": "https://arxiv.org/abs/2612.16283",
+   "pdf": "https://arxiv.org/pdf/2612.16283",
+   "score": 0.8116,
+   "interest": "water",
+   "scores": {
+    "water": 0.8116,
+    "meters": 0.8101,
+    "methods": 0.7987
+   }
+  },
+  {
+   "id": "2612.16613",
+   "version": 1,
+   "title": "SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching",
+   "abstract": "While reconstruction-based methods dominate time series anomaly detection, their reliance on deterministic reconstruction often couples spectral-anchor regularities and irregular temporal fluctuations within the same reconstruction model, failing to sufficiently account for their distinct structural properties and dynamic behaviors.To address this, we propose SAFE (Spectral-Anchor guided Flow matching Enhancement), a plug-and-play enhancement framework for time series anomaly detection. SAFE reuses the original detector to reconstruct spectral anchors and extract dominant spectral semantics as conditional guidance.Built upon this guidance, a lightweight spectral-dynamics generation branch models spectral dynamics over frequency-enhanced temporal representations, while spectral fluctuation masking adaptively defines observation and regeneration regions. This design yields complementary anomaly evidence: the spectral-anchor branch captures deviations from spectral-anchor regularities, while the generation pathway evaluates the distributional compatibility of spectral dynamics that may be weakly exposed by deterministic reconstruction alone. Extensive experiments on TSB-AD univariate and multivariate benchmarks show that SAFE consistently improves diverse reconstruction-based backbones and achieves competitive or state-of-the-art results, demonstrating its effectiveness as a plug-and-play enhancement framework for time series anomaly detection.",
+   "authors": [
+    "Yuxuan Li",
+    "Shengnan Tang",
+    "Chao Li"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-10T12:01:57+00:00",
+   "url": "https://arxiv.org/abs/2612.16613",
+   "pdf": "https://arxiv.org/pdf/2612.16613",
+   "score": 0.8039,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7254,
+    "meters": 0.7167,
+    "methods": 0.8039
+   }
+  },
+  {
+   "id": "2612.16847",
+   "version": 1,
+   "title": "Resilient One-Class SVM and kNN Under Data Drift",
+   "abstract": "One-class classification tools can achieve anomaly detection or outlier detection that only depends on statistical knowledge of legitimate data, but not on statistical knowledge of anomalies. Support vector machines (SVMs) and $k$ nearest neighbours (kNN) are lightweight machine learning techniques that were originally designed for multi-class classification, but for which also one-class versions exist. This work proposes multiple dynamically adaptive one-class SVM and kNN methods that are resilient towards drifts in the data and only depend on a marginal set of model assumptions. A pointed one-class SVM algorithm is created by placing the hyperplane from the centre of the previous measurements in the direction of the new measurement, while having the exact position depend on the distribution of previous measurements. By computing a sphere around the previous measurements, a spherical one-class SVM algorithm is created. One-class kNN algorithms are created by computing a function of the $k$ smallest distances to the previous measurements. Performance is evaluated based on WiFi channel state information (CSI) measurements containing controlled changes in the channel as anomalies. When the feature vector space of legitimate data is close to convex, such as for average amplitudes of multiple CSI vectors, pointed and spherical one-class SVM reach the highest F1-score and balanced accuracy. For non-convex features such as individual CSI amplitude vectors, one-class kNN has the highest F1-score and balanced accuracy. Relatively high balanced accuracy values of one-class kNN with single normalised CSI vectors indicate the potential of this method for anomaly detection when single measurement or a low number of measurements need to be evaluated alone. Pointed one-class SVM and one-class kNN show the highest resilience towards imperfect parameter choices.",
+   "authors": [
+    "Stefan Roth",
+    "Aydin Sezgin"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP",
+    "cs.LG"
+   ],
+   "published": "2026-12-10T14:39:43+00:00",
+   "url": "https://arxiv.org/abs/2612.16847",
+   "pdf": "https://arxiv.org/pdf/2612.16847",
+   "score": 0.7693,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7297,
+    "meters": 0.7057,
+    "methods": 0.7693
+   }
+  },
+  {
+   "id": "2612.16459",
+   "version": 1,
+   "title": "SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring",
+   "abstract": "Graph Anomaly Detection (GAD) plays an important role in various domains, such as e-commerce, social media security, and financial fraud detection. However, existing GAD methods are often misled by the camouflage behavior whereby anomalous nodes establish connections with similar benign entities to blend into normal communities. Such behavior can bias representation learning by smoothing anomalous nodes toward normal ones, making anomaly scoring less discriminative and unreliable. To address this issue, we propose a Spatial-spectral And Frequency-gated lEarning framework for camouflage-aware Graph Anomaly Detection (SAFE-GAD) to learn camouflage-resistant node representations and derive reliable anomaly scores. Specifically, to learn camouflage-resistant node representations, SAFE-GAD introduces a spatial-spectral debiased representation learning module to capture both community semantics and local heterogeneity, together with well-crafted loss functions to provide fine-grained supervision. Furthermore, to increase the reliability of anomaly scoring, a discrepancy-aware frequency-gated scoring module is developed to adaptively fuse low- and high-frequency signals. Experiments on multiple datasets show the superior performance of SAFE-GAD in terms of effectiveness, efficiency, and robustness.",
+   "authors": [
+    "Enguang Zuo",
+    "Lei Song",
+    "Yue Tan",
+    "Cheng Chen",
+    "Chen Chen",
+    "Yixin Liu"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-10T09:55:00+00:00",
+   "url": "https://arxiv.org/abs/2612.16459",
+   "pdf": "https://arxiv.org/pdf/2612.16459",
+   "score": 0.7566,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6765,
+    "meters": 0.6345,
+    "methods": 0.7566
+   }
+  },
+  {
+   "id": "2612.16458",
+   "version": 1,
+   "title": "GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection",
+   "abstract": "Generalist Graph Anomaly Detection (GAD) aims to train a single one-for-all detector that can be directly deployed on diverse unseen graphs without dataset-specific retraining or fine-tuning. To improve cross-domain generalizability, existing methods primarily characterize domain-level shifts in attributes and structure, while overlooking entity-level shifts that more directly govern anomaly detection. To address this limitation, we reframe cross-domain shift from a role-and-normality perspective through two entity-level dimensions: entity role shift and normality manifold shift, which respectively govern the contextual priors and normality references underlying anomaly detection. Guided by this perspective, we propose Generalist GAD with Role-Prior And Normality-Reference Debiasing (GRAND), a backbone-agnostic framework that unifies source-domain debiasing and target-domain calibration. To improve cross-domain generalization, GRAND introduces Entity Role-Invariant Learning and Normality Manifold-Invariant Learning to mitigate role-prior and normality-reference biases in pretrained anomaly knowledge, respectively. Furthermore, when a few labeled normal nodes are available, Few-Shot Domain Shift Calibration estimates the target-domain normality shift and calibrates the prototype manifold without updating the pretrained model parameters. Extensive experiments on eight real-world datasets demonstrate that GRAND not only significantly outperforms competing methods, but also consistently improves the cross-domain generalizability of existing generalist GAD backbones when integrated with them.",
+   "authors": [
+    "Haoran Dan",
+    "Junjun Pan",
+    "Yue Tan",
+    "Min Li",
+    "Enguang Zuo",
+    "Yixin Liu"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-10T09:54:52+00:00",
+   "url": "https://arxiv.org/abs/2612.16458",
+   "pdf": "https://arxiv.org/pdf/2612.16458",
+   "score": 0.7301,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6718,
+    "meters": 0.6183,
+    "methods": 0.7301
+   }
+  },
+  {
+   "id": "2612.16959",
+   "version": 1,
+   "title": "Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa",
+   "abstract": "Early warning of harvest failure is central to famine prevention, but the official subnational yield estimates that anchor food-security monitoring in Sub-Saharan Africa are short, irregular, and noisy, and the agencies that most need forecasts can least afford to build them. Time-series foundation models (TSFMs) promise forecasting without model fitting: a frozen pretrained checkpoint, run on a CPU. We present, to our knowledge, the first zero-shot evaluation of TSFMs on such data: 1,104 maize, sorghum, and millet yield series from 15 countries (HarvestStat-Africa), under a leakage-free rolling-origin protocol (4,152 one-step forecasts, 2019-2024) comparing ten checkpoints from four families against local, global, tabular, and climatological baselines. Three TSFM families lead every time-series baseline on typical error for every crop (relative MAE 0.658-0.664 vs. 0.679), a 2-3% margin that is suggestive rather than decisive and does not extend to RMSE, which ties or trails the best baseline (0.42 vs. 0.42 t/ha for maize, 0.35 vs. 0.34 for sorghum, 0.37 vs. 0.35 for millet). TabPFN on lag features matches them (0.664): the gain comes from pretrained priors, and the TSFM interface removes the feature pipeline. A lightly fine-tuned 48M checkpoint is the best history-only model (relative MAE 0.653, RMSE 0.38 t/ha), and among units that keep reporting, the 205M model best ranks bottom-quintile harvests (AUROC 0.742). The advantage holds only one year ahead; once within-season satellite covariates exist, TabPFN with them is best overall (0.632), while zero-shot covariate conditioning fails. For pre-season risk profiling, a frozen or lightly fine-tuned checkpoint is a defensible default for a small team.",
+   "authors": [
+    "Abdoul Aziz Bonkoungou",
+    "Abdoul Kader Kaboré",
+    "Jacques Klein",
+    "Tegawendé F. Bissyandé"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-10T15:44:37+00:00",
+   "url": "https://arxiv.org/abs/2612.16959",
+   "pdf": "https://arxiv.org/pdf/2612.16959",
+   "score": 0.6786,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5752,
+    "meters": 0.6323,
+    "methods": 0.6786
+   }
+  },
+  {
+   "id": "2612.15763",
+   "version": 1,
+   "title": "Clustering Analysis for Error Detection in Named Entity Recognition Datasets",
+   "abstract": "This paper introduces a method for the automatic detection of annotation errors and corrections in named entity recognition datasets using a novel two-stage dimension reduction of dense sentence embeddings. We first find the top-$n$ principal components of an embedding and then use UMAP for second-stage, non-linear dimension reduction and clustering using different distance metrics. We analyze these entity-type clusters using silhouette scores to flag outlier mentions for correction. Using the corrections in the CoNLL# dataset as a benchmark, all of the top-five outliers needed correction, as did seven of the top-10. This approach also identified 32 of the top-50 outlier mentions that are corrections. This method offers a relatively low-effort way to leverage text embeddings and dimension reduction to identify likely annotation errors. We release related code and data at https://github.com/bltlab/clustering-for-ner.",
+   "authors": [
+    "Matthew Flynn",
+    "Timothy Obiso",
+    "Sam Newman",
+    "Constantine Lignos"
+   ],
+   "primary": "cs.CL",
+   "categories": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "published": "2026-12-09T20:31:27+00:00",
+   "url": "https://arxiv.org/abs/2612.15763",
+   "pdf": "https://arxiv.org/pdf/2612.15763",
+   "score": 0.6786,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5806,
+    "meters": 0.5688,
+    "methods": 0.6786
+   }
+  },
+  {
+   "id": "2612.16876",
+   "version": 1,
+   "title": "Learned Codes for Secure Integrated Sensing and Communications Systems",
+   "abstract": "Integrated sensing and communications (ISAC) systems use shared waveforms for communication and sensing, creating a confidentiality challenge as a sensing target can overhear the transmitted message. We propose a learned short-blocklength wiretap code design that jointly addresses communication reliability, information leakage, and monostatic range sensing of both the legitimate receiver and an eavesdropper via a weighted loss function. We consider Rayleigh block fading and a calibrated deterministic propagation model, where for the latter we derive Cramér-Rao bounds (CRB) for two-target delay estimation and characterize their dependence on the target range and the transmitted codeword. Numerical evaluations characterize the learned encoder designs through block error rate, information leakage, and delay-estimation bounds. The evaluated scenarios are dominated by the reliability-secrecy trade-off, while even modest weighting of the sensing loss can significantly reduce the delay estimation bounds.",
+   "authors": [
+    "Daniel Seifert",
+    "Rafael F. Schaefer",
+    "Onur Günlü"
+   ],
+   "primary": "cs.IT",
+   "categories": [
+    "cs.IT",
+    "cs.LG",
+    "eess.SP"
+   ],
+   "published": "2026-12-10T14:57:53+00:00",
+   "url": "https://arxiv.org/abs/2612.16876",
+   "pdf": "https://arxiv.org/pdf/2612.16876",
+   "score": 0.6779,
+   "interest": "water",
+   "scores": {
+    "water": 0.6779,
+    "meters": 0.5872,
+    "methods": 0.6079
+   }
+  },
+  {
+   "id": "2612.15610",
+   "version": 1,
+   "title": "SafeDecontam: Risk-Controlled Benchmark Decontamination",
+   "abstract": "Benchmark corpus filtering requires an explicit operating point: permissive rules leave leakage in place, whereas aggressive rules delete legitimate related material. SafeDecontam is a source-level deletion rule applied after an upstream retriever returns candidate documents for known benchmark items. Its evidence adapter combines lexical similarity, constraint agreement, answer support, chronology, and page-level pooling; the scorer is fixed before calibration. For each source item, calibration applies an exact one-sided tolerance procedure to the largest score among retain-labeled candidates, and the method abstains when the clean calibration reservoir cannot support the requested collateral-deletion budget. We evaluate SafeDecontam on constructed pairs from public benchmark artifacts and on raw web-search evidence; in a blinded and adjudicated Massive Multitask Language Understanding (MMLU) audit, it achieves 81.71 percent recall, 100 percent precision, and 0.9894 area under the receiver operating characteristic curve (AUROC), with no clean removals among 71 items (one-sided 95 percent exact upper bound 4.13 percent). Recall drops on external benchmark families and a cross-lingual probe, so evidence coverage and calibration data must be established for each family. SafeDecontam is thus a corpus-deletion policy for retrieved candidates with an explicit damage budget and abstention condition; it does not establish model training exposure or score inflation.",
+   "authors": [
+    "Chuhong Xu",
+    "Hang Xiao",
+    "Zhaoyi Li"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-09T09:05:03+00:00",
+   "url": "https://arxiv.org/abs/2612.15610",
+   "pdf": "https://arxiv.org/pdf/2612.15610",
+   "score": 0.6505,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5785,
+    "meters": 0.5901,
+    "methods": 0.6505
+   }
+  },
+  {
+   "id": "2612.16278",
+   "version": 1,
+   "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+   "abstract": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress. Moreover, failure annotations remain costly despite the availability of successful demonstrations. To address these challenges, we propose a runtime diagnosis-to-recovery framework, that leverages successful executions as both priors for learning execution consistency and references for corrective recovery. We construct pseudo-inconsistent samples from successful trajectories to learn joint execution consistency, while independently modeling factor-wise marginal deviations. At runtime, joint consistency scoring detects execution anomalies, while calibrated marginal evidence identifies the affected physical factors. The resulting diagnosis guides recovery target selection from successful execution experience, enabling targeted local corrections while preserving valid task progress. Extensive experiments on LIBERO-10, SimplerEnv, and real-world manipulation tasks demonstrate that SAVER achieves 92.70\\% ROC-AUC on LIBERO-10, outperforming the strongest reported baseline by 12.50 percentage points, and 84.13\\% factor-level attribution accuracy, while improving end-to-end task success from 85.46\\% to 92.24\\% without retraining the underlying VLA policy.",
+   "authors": [
+    "Boxiang Wang",
+    "Huizhi Chen",
+    "Zhiquan Wang",
+    "Zhaolin Yuan",
+    "Chao Yao"
+   ],
+   "primary": "cs.RO",
+   "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "published": "2026-12-10T07:42:23+00:00",
+   "url": "https://arxiv.org/abs/2612.16278",
+   "pdf": "https://arxiv.org/pdf/2612.16278",
+   "score": 0.6447,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6078,
+    "meters": 0.5787,
+    "methods": 0.6447
+   }
+  },
+  {
+   "id": "2612.00074",
+   "version": 3,
+   "title": "Polaris-Mist: Fast Reversible Privacy Gateways for Enterprise Cloud LLM and Agent Workflows",
+   "abstract": "Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud large language model (LLM) services and tool-using agents. To prevent data leakage without disrupting routine workflows, organizations need an inline data-loss-prevention (DLP) gateway that replaces personally identifiable information (PII), live software secrets, and multi-sentence commercial clauses with consistent placeholders within tens of milliseconds, and restores the original values when authorized responses return. Existing defenses fail to satisfy these requirements jointly: rule engines and short-span extractors miss multi-sentence business clauses, generative LLM scrubbers require seconds per document and remain vulnerable to prompt injection, and recent methods that convert causal LLMs into taggers by removing causal masks across all layers degrade pretrained recognition of unseen identifier formats while coupling code false-positive control with contract recall. We present Polaris-Mist, an inline reversible privacy gateway built for this workload. Polaris-Mist normalizes visual look-alikes and ligatures in a separate detection copy without altering the user's raw multilingual text, detects sensitive spans using either a compact native bidirectional encoder (Polaris-Mist-1B) or a selectively unmasked model (Polaris-Mist-8B) that keeps lower layers causal and opens only upper layers, applies separate score offsets for code secrets and prose clauses before sequence decoding, and hashes normalized names under a session key so stateless servers maintain multi-turn references while blocking leaks to external tools.",
+   "authors": [
+    "Jinyuan Liu",
+    "Zhicheng Zhao",
+    "Xinyi Han",
+    "Ziwen Ma"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "published": "2026-11-30T08:02:08+00:00",
+   "url": "https://arxiv.org/abs/2612.00074",
+   "pdf": "https://arxiv.org/pdf/2612.00074",
+   "score": 0.6303,
+   "interest": "water",
+   "scores": {
+    "water": 0.6303,
+    "meters": 0.5918,
+    "methods": 0.5927
+   }
+  },
+  {
+   "id": "2612.15974",
+   "version": 1,
+   "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
+   "abstract": "Federated distillation (FD) enables language models to collaborate by transferring knowledge without exchanging model parameters or private data. This supports heterogeneous federated learning while reducing communication overhead. However, this approach introduces a new attack surface: malicious clients can manipulate the logits they send to the server to promote an attacker-targeted token prediction. These poisoned submissions can remain statistically similar to benign submissions while altering the transferred knowledge, limiting the effectiveness of aggregation rules that rely on outlier detection. In this paper, we introduce TrustDistill-Attack, a client-side logit poisoning attack that promotes attacker-targeted predictions while maintaining statistical similarity to benign submissions. To counter this threat, we propose TrustDistill-Guard, a two-stage server-side defense that combines lightweight statistical screening with an LLM-based semantic consistency check to detect poisoned submissions that evade numerical outlier detection. The defense supports heterogeneous client models without accessing their private data or model parameters. We evaluate TrustDistill-Attack and TrustDistill-Guard in a heterogeneous FedMKT setting with a LLaMA-2-7B model on the server and several small language models (SLMs) on the client side. Our experiments show that TrustDistill-Attack evades cosine-based screening while maintaining model accuracy close to the attack-free baseline. Under attack, TrustDistill-Guard achieves higher final accuracy than cosine-only screening while reducing final training loss toward the attack-free baseline, highlighting the benefit of incorporating semantic consistency",
+   "authors": [
+    "Sahar Ghoflsaz Ghinani",
+    "Elaheh Sadredini"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-10T01:40:05+00:00",
+   "url": "https://arxiv.org/abs/2612.15974",
+   "pdf": "https://arxiv.org/pdf/2612.15974",
+   "score": 0.6226,
+   "interest": "water",
+   "scores": {
+    "water": 0.6226,
+    "meters": 0.5756,
+    "methods": 0.6139
+   }
+  },
+  {
+   "id": "2612.16519",
+   "version": 1,
+   "title": "Dissecting In-Context Continual Learning Under Passive and Active Non-Stationarity",
+   "abstract": "Large language models (LLMs) must adapt in-context to non-stationary environments, spanning passive external shifts (drifting tasks or preferences) and active shifts as agents react to them. Yet it remains unclear how close frontier LLMs are to Bayes-optimal learners, what drives post-shift regret, and whether passive skill transfers to reactive settings. We evaluate 20 LLMs on Non-Stationary Bandit, Exogenous Repeated Rock-Paper-Scissors (RPS), and Endogenous RPS, using counterfactuals to disentangle shift detection, stale-context interference, and stationary exploration or inference. The best model matches a Bayesian change-point Gittins baseline on raw histories and frontier models show no cumulative plasticity loss, yet every frontier model suffers negative transfer from obsolete context. Moreover, passive strength does not reliably transfer to active dynamics: strong passive models can fall below a simple reactive heuristic when \"win-stay\" backfires, whereas weaker ones often outperform them.",
+   "authors": [
+    "Jiuqi Wang",
+    "Tianwei Ni",
+    "Hao Sun",
+    "Jonathan Cook",
+    "Edward Grefenstette",
+    "Martin Klissarov"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-10T10:43:08+00:00",
+   "url": "https://arxiv.org/abs/2612.16519",
+   "pdf": "https://arxiv.org/pdf/2612.16519",
+   "score": 0.6214,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5394,
+    "meters": 0.5473,
+    "methods": 0.6214
+   }
+  },
+  {
+   "id": "2612.17029",
+   "version": 1,
+   "title": "LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11",
+   "abstract": "Reported agreement between large language model (LLM) scores and human ratings in automated essay scoring (AES) varies substantially across studies, which differ in educational contexts, writing tasks, datasets, scoring rubrics, prompting strategies, model types, and agreement metrics, etc. To improve comparability, this meta-analysis focused on studies using the TOEFL11 corpus and reporting quadratic weighted kappa (QWK). A systematic search of published and unpublished studies from January 2022 to August 2026 identified 12 eligible studies contributing 91 QWK estimates, of which 89 were retained after excluding two outliers. A three-level meta-analysis yielded a pooled QWK of .572, with substantial heterogeneity both between and within studies. Moderator analyses indicated that fine-tuning, adaptation procedures, and newer-generation models were significantly associated with higher agreement, whereas chain-of-thought prompting was associated with lower agreement. Implications for automated essay scoring, limitations, and future research directions are discussed.",
+   "authors": [
+    "Hongli Li",
+    "Che-Han Chen",
+    "Chiho Young-Johnson",
+    "Soyoung Lim",
+    "Yali Feng",
+    "Kevin Fan"
+   ],
+   "primary": "cs.CL",
+   "categories": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "published": "2026-12-10T16:18:07+00:00",
+   "url": "https://arxiv.org/abs/2612.17029",
+   "pdf": "https://arxiv.org/pdf/2612.17029",
+   "score": 0.5927,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5207,
+    "meters": 0.5569,
+    "methods": 0.5927
+   }
+  },
+  {
+   "id": "2612.16112",
+   "version": 1,
+   "title": "BRAVER: Animating RGB References into Reusable RGBA Videos",
+   "abstract": "Creating reusable RGBA animations from RGB references requires preserving the intended foreground and its transparency while separating it from the surrounding background. We introduce BRAVER, to our knowledge the first unified framework for text-conditioned RGBA generation, RGB-image-guided animation, and foreground extraction from RGB videos without input mattes. We propose region-aware alpha supervision that combines opaque-core gradient regularization with Fine-grained Alpha Detail Enhancement (FADE) to suppress opacity artifacts while preserving fine boundaries and graded translucency. A pretrained video prior is adapted to this RGBA representation through shared adaptation and task modulation. Background-diverse reference training pairs composited RGB inputs with their original RGBA targets, encouraging foreground preservation across varying backgrounds without a separate output-matting stage. We curate AlphaElements, with approximately 240K videos for reconstruction training and a 60K-pair video-text subset for conditional generation. Our VAE improves reconstruction PSNR over Wan-Alpha, and BRAVER leads the evaluated baselines on most text- and image-conditioned metrics. A direct alpha evaluation on 300 text prompts finds edge defects in 2.3% of its outputs, versus 20.3% for RGB generation followed by matting, and on 500 video cases it reduces alpha MAD by 66.9% and background leakage by 65.5% over the best baseline.",
+   "authors": [
+    "Mingwei Li",
+    "Shuning Chang",
+    "Yi Yang"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-10T04:46:32+00:00",
+   "url": "https://arxiv.org/abs/2612.16112",
+   "pdf": "https://arxiv.org/pdf/2612.16112",
+   "score": 0.5914,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5307,
+    "meters": 0.5541,
+    "methods": 0.5914
+   }
+  },
+  {
+   "id": "2612.16666",
+   "version": 1,
+   "title": "Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance",
+   "abstract": "Outcome-only reinforcement learning can improve final-label accuracy without making discriminative multimodal reasoning evidence-grounded. In tasks with a small label space, GRPO can exploit lexical shortcuts and fabricate forced associations: rhetorically plausible links that reach a target label without a supporting cross-modal evidence chain. Process reward models (PRMs) address this problem in principle, but usually require costly step-level annotations and can mis-score policy traces outside their training distribution. We propose WISE-GRPO, an annotation-free process reward based on evidence recoverability. At each intermediate step, we mask the policy's upfront answer and ask an independent weak-model committee to continue from the reasoning prefix. The prefix is rewarded only when the evidence it contains lets the committee recover the ground-truth label. An answer-first policy and a think-first evaluator prevent answer leakage, while progressive weights emphasize the integrative decisions near the end of the task template. Across four e-commerce benchmarks and two multimodal backbones, WISE-GRPO achieves the best accuracy among the evaluated methods in all eight settings, improving over outcome-only GRPO by +1.5 to +4.8 accuracy points. Analyses show that the reward tracks evidence rather than surface form and reduces forced-association behavior, without step-level human annotation.",
+   "authors": [
+    "Hongjie Zheng",
+    "Jiahao Chao",
+    "Zhiqiang Liu",
+    "Yan Shao",
+    "Jilong Wang",
+    "Shi Qiu",
+    "Yang Luo",
+    "Ping Yi"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.IR",
+    "cs.LG"
+   ],
+   "published": "2026-12-10T12:41:09+00:00",
+   "url": "https://arxiv.org/abs/2612.16666",
+   "pdf": "https://arxiv.org/pdf/2612.16666",
+   "score": 0.5848,
+   "interest": "methods",
+   "scores": {
+    "water": 0.552,
+    "meters": 0.5647,
+    "methods": 0.5848
+   }
+  },
+  {
+   "id": "2612.15593",
+   "version": 1,
+   "title": "PACT: A Self-Explaining Scoring Function for Protein-Ligand Binding Affinity with Context-Dependent Interaction Terms",
+   "abstract": "Structure-based affinity predictors return one number, and an explanation can be added afterward using post-hoc attributions or attention weights that are not expressed in affinity units and whose reliability is contested. Empirical scoring functions instead sum named physical terms but give each term one global weight, pricing a solvent-exposed hydrogen bond like a buried one. We introduce PACT, a predictor whose output is exactly decomposed into signed ligand-atom-residue contributions in pK over twelve interaction channels, with local chemistry and pocket context rescaling each contribution. Additivity determines how affinity is distributed over contacts, not whether that distribution can be trusted, so we evaluate the stability of the contributions under model retraining and contact removal. On a leakage-reduced split, PACT matches the accuracy of the strongest baselines we evaluated while producing faithful and reproducible contributions.",
+   "authors": [
+    "Michał Szymocha",
+    "Tomasz Danel"
+   ],
+   "primary": "physics.chem-ph",
+   "categories": [
+    "physics.chem-ph",
+    "cs.LG",
+    "q-bio.QM"
+   ],
+   "published": "2026-12-07T17:53:41+00:00",
+   "url": "https://arxiv.org/abs/2612.15593",
+   "pdf": "https://arxiv.org/pdf/2612.15593",
+   "score": 0.5174,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5083,
+    "meters": 0.499,
+    "methods": 0.5174
+   }
+  }
+ ]
+}
