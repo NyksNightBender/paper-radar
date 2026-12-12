@@ -1,0 +1,311 @@
+{
+ "week": "2026-W50",
+ "start": "2026-12-07",
+ "end": "2026-12-11",
+ "days": [
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
+ ],
+ "generated_at": "2026-12-12T00:35:51+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 114,
+ "papers": [
+  {
+   "id": "2612.12423",
+   "version": 1,
+   "title": "Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection",
+   "abstract": "Multivariate time series are central to cloud monitoring and industrial telemetry, where anomalies signal service degradation or equipment faults while target-domain labels remain scarce at deployment. Label-free statistical detectors scan long streams quickly, yet their raw anomaly scores cannot be calibrated reliably across unknown fault types and leave event boundaries and affected channels unresolved. Recent LLM detectors offer a zero-shot alternative, yet prompting over long, mostly normal streams forces global search for rare events; scanning channels independently also misses correlation breaks and causes LLM calls to scale with channel count. We present Vista (Verifiable Inspection of Statistical TimeSeries Anomalies), a training-free detect-then-verify framework that separates high-recall statistical screening from LLM verification grounded in local and cross-channel evidence. Stage 1 runs a fixed statistical detector bank to propose structured anomaly claims and merges related triggers by type and channel set. Stage 2 verifies compatible claim batches using bounded local context and cross-channel summaries compared against the rest of the stream, rejecting false alarms while refining accepted event boundaries and supporting channels. We introduce a diagnostic SNR analysis that separates Stage 1 background filtering from Stage 2 verification gain. Across synthetic and real monitoring streams, Vista consistently outperforms zero-shot LLM and VLM detectors in event localization and cross-channel fault detection, ranks first in both mean and median accuracy across all evaluated streams against individual and fused label-free statistical baselines, cuts billed API cost on real monitoring streams by 80.2%, and reduces end-to-end wall-clock latency on long streams.",
+   "authors": [
+    "Yichun Wang",
+    "Minghua Ma",
+    "Hang Dong",
+    "Qingwei Lin",
+    "Yingnong Dang",
+    "Dongmei Zhang",
+    "Saravan Rajmohan",
+    "Kaibo Wang",
+    "Qi Zhang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-08T03:50:32+00:00",
+   "url": "https://arxiv.org/abs/2612.12423",
+   "pdf": "https://arxiv.org/pdf/2612.12423",
+   "score": 0.8373,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7738,
+    "meters": 0.7466,
+    "methods": 0.8373
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "id": "2612.10987",
+   "version": 1,
+   "title": "TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series",
+   "abstract": "Multivariate time-series anomaly detection requires identifying not just unusual temporal patterns but deviations in the relationships among variables. Existing visual foundation-model approaches process variables independently or rely on fixed channel-wise renderings that obscure this joint structure; moreover, they focus predominantly on detection and offer limited support for explaining which variables are responsible for an alarm. We present TRACE, a training-free framework for multivariate time-series anomaly detection and root-cause explanation. TRACE introduces a dependency-aware trajectory rendering, a window-level adaptation of parallel coordinates: each timestep becomes one trace across variables ordered by their dependencies, so a window's joint states and cross-variable structure become a single image. A frozen vision encoder compares these renderings with normal reference patterns, enabling anomaly detection from normal reference data at inference, without task-specific training or encoder adaptation. Because the joint rendering that exposes cross-variable anomalies reduces per-variable spatial separability, TRACE decouples detection from explanation: it contrasts an anomalous window with its nearest normal reference and supplies visual and variable-wise deviation evidence to a frozen vision-language model for ranking likely responsible variables. On TSB-AD-M, TRACE achieves 0.436 VUS-PR, the best reported performance among multimodal methods, and delivers root-cause identification on SWaT and MSDS competitive with methods trained on those systems. These results indicate that, given the right rendering, frozen vision and vision-language models already suffice for accurate anomaly detection and actionable root-cause explanation.",
+   "authors": [
+    "Shashank Mishra",
+    "Anasuya Chattopadhyay",
+    "Hans Schotten",
+    "Didier Stricker",
+    "Jason Rambach"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-07T12:47:31+00:00",
+   "url": "https://arxiv.org/abs/2612.10987",
+   "pdf": "https://arxiv.org/pdf/2612.10987",
+   "score": 0.8322,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7007,
+    "meters": 0.6988,
+    "methods": 0.8322
+   },
+   "date": "2026-12-08"
+  },
+  {
+   "id": "2612.10399",
+   "version": 1,
+   "title": "CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection",
+   "abstract": "Recent representation-based methods have advanced multivariate time series anomaly detection (MTSAD) by measuring deviations between test samples and normal references in latent space. However, prevailing approaches typically pool references across all operating contexts and perform global matching. Consequently, a context-incompatible response may still match normal references from another context, making context-dependent anomalies difficult to detect. To overcome this limitation, we propose CoRE, a novel Context-Compatibility-guided Reference Retrieval framework that evaluates each response only against normal references compatible with its preceding context. To ensure reliable retrieval in dynamically evolving systems, CoRE employs evolution-refined compatibility learning, which first establishes stable state-level regions and then refines them with evolution cues to distinguish similar states following different trends. CoRE further combines reference deviation with context-response incompatibility for anomaly scoring, thereby mitigating misleading cross-context matches and making context-dependent anomalies more distinguishable. Extensive experiments on five real-world datasets demonstrate that CoRE achieves state-of-the-art (SOTA) performance.",
+   "authors": [
+    "Weixu Wang",
+    "Xiaobo Zhou",
+    "Xin Qiao",
+    "Tie Qiu",
+    "Yuto Lim"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-07T06:00:29+00:00",
+   "url": "https://arxiv.org/abs/2612.10399",
+   "pdf": "https://arxiv.org/pdf/2612.10399",
+   "score": 0.8147,
+   "interest": "methods",
+   "scores": {
+    "water": 0.676,
+    "meters": 0.6879,
+    "methods": 0.8147
+   },
+   "date": "2026-12-08"
+  },
+  {
+   "id": "2612.16283",
+   "version": 1,
+   "title": "Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment",
+   "abstract": "Many anomaly detectors judge a reading against the same entity's recent history. When a fault persists, that history fills with the fault and the contrast disappears. We measured this reference contamination in a service that ranks household water meters for inspection in Anyang, South Korea. Of the 4,722 meters flagged by our night-flow rules, 82.3% already showed a standing condition. In a controlled experiment, injecting a standing leak into 12.5% of the per-meter forecaster's history drove its area under the receiver operating characteristic curve (AUROC) to 0.274, below chance. At 25% contamination it scored 0.500. A rule that compares persistent night flow among similar meters reached 0.956 AUROC on injected standing conditions. On injected new faults, a supervised classifier outperformed the per-meter forecaster by 0.098 AUROC. On 515 labeled public series, a level score referenced to a clean prefix outperformed a normalized residual in the longest-duration band. We added a persistent night-flow ranking alongside the combined inspection ranking. Only 17 meters appeared in both top-100 lists. In an exploratory comparison with later meter replacements, the night-flow and combined rankings had hazard ratios of 1.79 and 1.68, respectively.",
+   "authors": [
+    "Ebenezer Tarubinga",
+    "Young-Shin Kim",
+    "Blessing James Siwonde"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "eess.SP"
+   ],
+   "published": "2026-12-10T07:46:54+00:00",
+   "url": "https://arxiv.org/abs/2612.16283",
+   "pdf": "https://arxiv.org/pdf/2612.16283",
+   "score": 0.8116,
+   "interest": "water",
+   "scores": {
+    "water": 0.8116,
+    "meters": 0.8101,
+    "methods": 0.7987
+   },
+   "date": "2026-12-11"
+  },
+  {
+   "id": "2612.07475",
+   "version": 1,
+   "title": "Robust LSTM Forecasting through Iterative Outlier Cleaning",
+   "abstract": "Long short-term memory (LSTM) networks are widely used for time series forecasting, but outliers can severely degrade their performance by distorting data standardization, influencing parameter estimation, and propagating through the input windows used for prediction. We propose a robust LSTM (robLSTM) that combines median-based standardization, the Huber loss, and iterative cleaning of the observed series using one-step-ahead predictions. The cleaning relies on a redescending Hampel function and is alternated with model training. Extensive simulations with stationary and nonstationary series show that robLSTM substantially improves forecast accuracy under additive contamination, especially when outliers occur close to the forecast origin, while matching a standard LSTM on uncontaminated data. An application to electricity load data confirms these findings and shows that the same robustification applies to gated recurrent units and temporal convolutional networks. We also study robLSTM for outlier detection, obtaining strong results for point outliers but less favorable results for persistent pattern outliers. Both the simulations and the real-data application reveal limitations under heavy-tailed innovations and sudden level shifts, where cleaning may remove genuine information. Overall, the approach offers a simple, computationally feasible way to make neural time series forecasts resistant to additive outliers.",
+   "authors": [
+    "Mika Sipilä",
+    "Christophe Croux",
+    "Klaus Nordhausen",
+    "Sara Taskinen"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "stat.ML"
+   ],
+   "published": "2026-12-04T13:41:22+00:00",
+   "url": "https://arxiv.org/abs/2612.07475",
+   "pdf": "https://arxiv.org/pdf/2612.07475",
+   "score": 0.8096,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7021,
+    "meters": 0.7406,
+    "methods": 0.8096
+   },
+   "date": "2026-12-07"
+  },
+  {
+   "id": "2612.16613",
+   "version": 1,
+   "title": "SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching",
+   "abstract": "While reconstruction-based methods dominate time series anomaly detection, their reliance on deterministic reconstruction often couples spectral-anchor regularities and irregular temporal fluctuations within the same reconstruction model, failing to sufficiently account for their distinct structural properties and dynamic behaviors.To address this, we propose SAFE (Spectral-Anchor guided Flow matching Enhancement), a plug-and-play enhancement framework for time series anomaly detection. SAFE reuses the original detector to reconstruct spectral anchors and extract dominant spectral semantics as conditional guidance.Built upon this guidance, a lightweight spectral-dynamics generation branch models spectral dynamics over frequency-enhanced temporal representations, while spectral fluctuation masking adaptively defines observation and regeneration regions. This design yields complementary anomaly evidence: the spectral-anchor branch captures deviations from spectral-anchor regularities, while the generation pathway evaluates the distributional compatibility of spectral dynamics that may be weakly exposed by deterministic reconstruction alone. Extensive experiments on TSB-AD univariate and multivariate benchmarks show that SAFE consistently improves diverse reconstruction-based backbones and achieves competitive or state-of-the-art results, demonstrating its effectiveness as a plug-and-play enhancement framework for time series anomaly detection.",
+   "authors": [
+    "Yuxuan Li",
+    "Shengnan Tang",
+    "Chao Li"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-10T12:01:57+00:00",
+   "url": "https://arxiv.org/abs/2612.16613",
+   "pdf": "https://arxiv.org/pdf/2612.16613",
+   "score": 0.8039,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7254,
+    "meters": 0.7167,
+    "methods": 0.8039
+   },
+   "date": "2026-12-11"
+  },
+  {
+   "id": "2612.11929",
+   "version": 1,
+   "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
+   "abstract": "Modern Water Distribution Networks(WDNs) are critical infrastructures with dynamic conditions, and state estimation of these complex distributed network systems is inherently challenging, especially with dynamic conditions such as leakages, bursts, and demand uncertainties. Sparse sensors are usually imposed due to sensor budgets of WDNs, the state estimation becomes even more challenging on complex topology networks. In this paper, we use Tikhonov Regularization, a Graph Signal Processing framework to reconstruct and estimate the pressure signals of WDNs. The inherent sparsity of these networks is addressed by formulating a reconstruction operator. This operator estimates the pressure of a full WDN from sparse sensors without the need for historical data or model training. The full state estimation is further used to formulate spectral clustering with K-means to achieve District Metered Areas. Furthermore, in order to overcome the black-box nature of ML and graph clustering methods for DMA, we propose a sensor attribution framework which explains the dominant sensor influence for each DMA zone. This explainable layer bypasses computational cost and training as it relies solely on the reconstruction operator , thus providing a lightweight explainable framework. We validated this framework on two real world benchmark WDNs - Modena and L-Town and achieved reconstruction accuracies of 96% and 93%, respectively, thus proving the robustness on complex topological distribution networks",
+   "authors": [
+    "Jaisimha Manipatruni",
+    "Akhil Arava",
+    "Venkata Reddy Palleti"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.LG",
+    "eess.SY"
+   ],
+   "published": "2026-12-07T19:01:39+00:00",
+   "url": "https://arxiv.org/abs/2612.11929",
+   "pdf": "https://arxiv.org/pdf/2612.11929",
+   "score": 0.7915,
+   "interest": "water",
+   "scores": {
+    "water": 0.7915,
+    "meters": 0.7151,
+    "methods": 0.701
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "id": "2612.08172",
+   "version": 1,
+   "title": "Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation",
+   "abstract": "Modern digital substations increasingly integrate information and communication technologies (ICT) and cyber-physical systems (CPS) to enhance monitoring and control capabilities. However, this integration also exposes substations to a growing risk of cyber attacks, making cybersecurity a critical concern. Intrusion Detection Systems (IDS) offer a promising solution for identifying abnormal behaviors and detecting potential threats. Due to the limited availability of labeled attack data, this paper proposes an unsupervised learning approach using a long short-term memory autoencoder (LSTM-Autoencoder) to detect anomalies in Generic Object-Oriented Substation Event (GOOSE) messages transmitted over process and station bus networks. The method relies on analyzing reconstruction errors to identify deviations from normal communication patterns. Both normal and attack network traffic data are captured to train and evaluate the model. Experimental results demonstrate that the proposed approach achieves an intrusion detection of high accuracy, highlighting its effectivenesgs in enhancing substation cybersecurity.",
+   "authors": [
+    "Hong Nhung Nguyen",
+    "Lilia Tightiz",
+    "Sunwoo Kim"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-04T05:45:11+00:00",
+   "url": "https://arxiv.org/abs/2612.08172",
+   "pdf": "https://arxiv.org/pdf/2612.08172",
+   "score": 0.7782,
+   "interest": "water",
+   "scores": {
+    "water": 0.7782,
+    "meters": 0.7014,
+    "methods": 0.7728
+   },
+   "date": "2026-12-08"
+  },
+  {
+   "id": "2612.08526",
+   "version": 1,
+   "title": "A Neuro-Symbolic Temporal Reasoning Framework for Multivariate Healthcare Time-Series Data",
+   "abstract": "Anomaly detection identifies abnormal patterns in healthcare time series data but often lacks patient-specific context, explainability, and explicit temporal reasoning. To address these challenges, we propose an integrated framework combining a neural network model based on a Bidirectional Long Short-Term Memory (BiLSTM) autoencoder to detect anomalies, patient-specific thresholds that adapt anomaly decisions to individual patients, Integrated Gradients (IG) to identify features that influence neural model predictions the most, and symbolic physiological and temporal reasoning that applies physiological rules to characterize anomalies, evaluates their persistence over time, and supports the identification of potential medical events. We evaluate the framework using MIMIC-IV v3.1 ICU data. Results show that patient-specific thresholds reduce neurally detected anomalies by 14.1%, and neural feature attributions agree with rule-based physiological evidence in at least 96.27% of cases. The framework ultimately qualifies 83.58% of identified patient-specific neural anomaly candidates as potential medical events.",
+   "authors": [
+    "Hugues Leger",
+    "Giovani R. Abuaitah"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-05T03:47:23+00:00",
+   "url": "https://arxiv.org/abs/2612.08526",
+   "pdf": "https://arxiv.org/pdf/2612.08526",
+   "score": 0.7707,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6587,
+    "meters": 0.6971,
+    "methods": 0.7707
+   },
+   "date": "2026-12-08"
+  },
+  {
+   "id": "2612.16847",
+   "version": 1,
+   "title": "Resilient One-Class SVM and kNN Under Data Drift",
+   "abstract": "One-class classification tools can achieve anomaly detection or outlier detection that only depends on statistical knowledge of legitimate data, but not on statistical knowledge of anomalies. Support vector machines (SVMs) and $k$ nearest neighbours (kNN) are lightweight machine learning techniques that were originally designed for multi-class classification, but for which also one-class versions exist. This work proposes multiple dynamically adaptive one-class SVM and kNN methods that are resilient towards drifts in the data and only depend on a marginal set of model assumptions. A pointed one-class SVM algorithm is created by placing the hyperplane from the centre of the previous measurements in the direction of the new measurement, while having the exact position depend on the distribution of previous measurements. By computing a sphere around the previous measurements, a spherical one-class SVM algorithm is created. One-class kNN algorithms are created by computing a function of the $k$ smallest distances to the previous measurements. Performance is evaluated based on WiFi channel state information (CSI) measurements containing controlled changes in the channel as anomalies. When the feature vector space of legitimate data is close to convex, such as for average amplitudes of multiple CSI vectors, pointed and spherical one-class SVM reach the highest F1-score and balanced accuracy. For non-convex features such as individual CSI amplitude vectors, one-class kNN has the highest F1-score and balanced accuracy. Relatively high balanced accuracy values of one-class kNN with single normalised CSI vectors indicate the potential of this method for anomaly detection when single measurement or a low number of measurements need to be evaluated alone. Pointed one-class SVM and one-class kNN show the highest resilience towards imperfect parameter choices.",
+   "authors": [
+    "Stefan Roth",
+    "Aydin Sezgin"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP",
+    "cs.LG"
+   ],
+   "published": "2026-12-10T14:39:43+00:00",
+   "url": "https://arxiv.org/abs/2612.16847",
+   "pdf": "https://arxiv.org/pdf/2612.16847",
+   "score": 0.7693,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7297,
+    "meters": 0.7057,
+    "methods": 0.7693
+   },
+   "date": "2026-12-11"
+  }
+ ]
+}
