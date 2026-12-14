@@ -1,0 +1,671 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T04:23:23+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 24,
+ "papers": [
+  {
+   "id": "2612.18093",
+   "version": 1,
+   "title": "FATES: Training-Free Multi-Scale Evidence Aggregation for Time-Series Anomaly Detection",
+   "abstract": "Multivariate time-series anomaly detection (TSAD) is important for monitoring complex systems, where anomalies may involve channel variability, cross-channel dependencies, or local temporal patterns. Training-based methods achieve strong performance but often require per-series optimization. Classical training-free detectors avoid this optimization but trail the strongest learning-based methods. We propose FATES, a training-free multi-scale evidence aggregation method for time-series anomaly detection. FATES scores windows using three reference-relative statistics, which we call witnesses: marginal variance deviation, the squared norm of each window's residual from a low-rank subspace estimated from reference windows, and subsequence-shape novelty. At each of four scales, FATES smooths and standardizes the witness responses, averages the two largest, and combines the scale scores using fixed weights. FATES requires neither per-series gradient optimization nor external pretraining. On the 180-series evaluation split of TSB-AD-M (17 source datasets), FATES achieves a five-seed mean VUS-PR of 0.4968, the highest among 25 methods. Paired per-series testing finds no statistically significant difference from training-based AxonAD. FATES's mean VUS-PR is 9.9% higher than ExCal's (0.4520), the strongest training-free baseline. This margin is descriptive because ExCal has no per-series results. The reported result uses transductive batch calibration. Cross-fitted reference-only calibration yields a lower score.",
+   "authors": [
+    "Zhixin Guo",
+    "Hua Zhu",
+    "Qi Shi",
+    "Linqiang Ge",
+    "Bendian Nie",
+    "Yuanrui Zhao",
+    "Xiaohan Li"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-11T07:29:03+00:00",
+   "url": "https://arxiv.org/abs/2612.18093",
+   "pdf": "https://arxiv.org/pdf/2612.18093",
+   "score": 0.8442,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7264,
+    "meters": 0.7123,
+    "methods": 0.8442
+   }
+  },
+  {
+   "id": "2612.18168",
+   "version": 1,
+   "title": "DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection",
+   "abstract": "Forecasting and reconstruction-based anomaly detectors score discrepancies between observations and model estimates, but their reliability can be degraded by distribution heterogeneity, anomaly-contaminated contexts, and sparse dimension-wise anomalies. We propose DRPAD, a plug-in refinement framework for frozen forecasting and sliding-window reconstruction detectors. DRPAD combines Segmentation-Based Normalization (SN), Safeguarded Context Replacement (SCR), and Peak-Dimension Logarithmic Evidence Fusion (PD-Log). SN is consistently applied to the fitting, calibration, and test sequences to align regime-dependent scales. SCR limits context contamination by inserting target-aligned estimates only into subsequently processed replay contexts while retaining the pre-replacement error at the scored target, and PD-Log restores calibrated peak-dimension evidence diluted by average aggregation. Across 14 detectors and five metrics, the mean relative gain is 11.56\\% on 180 TSB-AD M series and 11.58\\% on nine original uncut datasets.",
+   "authors": [
+    "Yujue Zhou",
+    "Kaixiang Yang",
+    "Hong Peng",
+    "Jiarong Liu",
+    "Shuanghua Yang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-11T08:48:58+00:00",
+   "url": "https://arxiv.org/abs/2612.18168",
+   "pdf": "https://arxiv.org/pdf/2612.18168",
+   "score": 0.8177,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7211,
+    "meters": 0.7148,
+    "methods": 0.8177
+   }
+  },
+  {
+   "id": "2612.18552",
+   "version": 1,
+   "title": "PoSE: Complementary Predictive and Structural Energies for Time Series Anomaly Detection",
+   "abstract": "When a persistent anomaly enters a forecaster's input context, the forecast can begin to follow it, reducing the prediction error used to detect it. We introduce Point and Shape Evidence (PoSE), a source-fitted detector that combines predictive energy with deviations in multiscale window statistics. We characterize how much predictive energy can remain under bounded forecast adaptation and identify a component that forecast changes cannot cancel. Across three frozen forecasting foundation models, PoSE improves the precision--recall volume under the surface from 0.29--0.30 to 0.38--0.39 on TSB-AD-U and average precision from 0.18--0.20 to approximately 0.34 on EasyTSAD, relative to plain forecast error. On EasyTSAD, PoSE with Chronos-2 also improves average precision by 0.062 over a forecaster-free structural baseline. Multivariate results are mixed, and PoSE requires a clean target history for normalization.",
+   "authors": [
+    "Manikandan Ravikiran",
+    "Aditi Gautam"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-11T14:14:12+00:00",
+   "url": "https://arxiv.org/abs/2612.18552",
+   "pdf": "https://arxiv.org/pdf/2612.18552",
+   "score": 0.7769,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6865,
+    "meters": 0.7112,
+    "methods": 0.7769
+   }
+  },
+  {
+   "id": "2612.18867",
+   "version": 1,
+   "title": "CyPRESS: Efficient and Robust Anomaly Detection for Industrial Control Systems with Structurally Sparse Representations",
+   "abstract": "To detect and prevent harmful behaviors in industrial control systems (ICS), researchers have proposed several machine-learning-based approaches that detect anomalies in time-series process data. Often these approaches use fully-connected neural networks, which are effective for detection but are inefficient, difficult to interpret, and susceptible to evasion attacks. To overcome these problems, we propose CyPRESS, a novel machine-learning-based approach that trains structurally sparse representations of ICS processes. Compared to fully-connected neural networks, CyPRESS requires far fewer parameters (i.e., sparse) and only trains parameters for pre-specified inter-feature relationships (i.e., structured). In an evaluation across three ICS, we compare CyPRESS to fully-connected neural networks and show that it (i) provides similar detection performance with far smaller models (e.g., 1000$\\times$ smaller), (ii) improves anomaly attribution (e.g., 50% more accurate at identifying manipulated components), and (iii) is more robust to evasion attacks (e.g., resists 75% more evasion attempts).",
+   "authors": [
+    "Clement Fung",
+    "Alessandro Erba",
+    "Christian Wressnegger",
+    "Lujo Bauer"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-11T17:19:47+00:00",
+   "url": "https://arxiv.org/abs/2612.18867",
+   "pdf": "https://arxiv.org/pdf/2612.18867",
+   "score": 0.7607,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7402,
+    "meters": 0.6907,
+    "methods": 0.7607
+   }
+  },
+  {
+   "id": "2612.17774",
+   "version": 1,
+   "title": "Distilling Tabular Outlier Foundation Models into Efficient Logic Circuits",
+   "abstract": "We study teacher-agnostic, output-only distillation of tabular foundation models for outlier detection. Our method trains a logic gate network on teacher scores for unlabeled target rows and compiles it into a standalone, dataset-specific circuit. Across four teachers and the 47 classical ADBench datasets, these circuits generally outperform TabM and XGBoost students in detection performance on unseen rows, often surpassing their own teachers. The compiled circuit shows the smallest inference parameter footprint (median 3.2 KiB across datasets and runs) and the lowest CPU latency of all three students. On 1,024-row batches, scoring is up to several thousand times faster than its KV-cached teacher.",
+   "authors": [
+    "Tim Katzke",
+    "Dehn Xu",
+    "Jonas Sternemann",
+    "Daniel Neider",
+    "Emmanuel Müller"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-10T23:22:45+00:00",
+   "url": "https://arxiv.org/abs/2612.17774",
+   "pdf": "https://arxiv.org/pdf/2612.17774",
+   "score": 0.738,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6812,
+    "meters": 0.6529,
+    "methods": 0.738
+   }
+  },
+  {
+   "id": "2612.17654",
+   "version": 1,
+   "title": "Differentially Private Synthetic Voltage Phasor Release via Power-Flow Propagation of Loads",
+   "abstract": "We study privacy-preserving synthetic release of voltage phasor trajectories in distribution grids. Unlike standard synthetic-load release, voltage release is a pushforward problem: synthetic injections are mapped through AC power flow, and the resulting voltage law may leak both customer load records and network admittance parameters. We propose a two-stage mechanism that fits a differentially private Gaussian-mixture model to historical loads and then propagates synthetic loads through the true power-flow model. Load-record privacy follows from post-processing of the offline DP generator. For admittance privacy, we analyze the singular pushforward distribution supported on the power-flow manifold and derive a conditional probabilistic-DP bound under support-preserving Frobenius perturbations. The bound decomposes into an injection-density term and a power-flow Jacobian term. Experiments on the IEEE 123-bus feeder show that this DP-GMM-to-power-flow mechanism preserves voltage-distribution fidelity better than Gaussian output-perturbation baselines, without adding noise directly to the released phasors.",
+   "authors": [
+    "Andrew Campbell",
+    "Chenyue Zhang",
+    "Anna Scaglione",
+    "Sean Peisert"
+   ],
+   "primary": "eess.SY",
+   "categories": [
+    "eess.SY"
+   ],
+   "published": "2026-12-10T20:50:10+00:00",
+   "url": "https://arxiv.org/abs/2612.17654",
+   "pdf": "https://arxiv.org/pdf/2612.17654",
+   "score": 0.7043,
+   "interest": "water",
+   "scores": {
+    "water": 0.7043,
+    "meters": 0.6563,
+    "methods": 0.5987
+   }
+  },
+  {
+   "id": "2612.18595",
+   "version": 1,
+   "title": "Poisoned Keys or Erased Weights? Gradient-Free Auditing of LLM Unlearning",
+   "abstract": "Machine unlearning focuses on erasing specific data and facts stored in an LLM without requiring retraining from scratch. But when using this method, it is hard to tell from the outside whether the data was truly removed from the model's weights, or if only the key that triggers recall was poisoned. Current audits often rely on relearning, which modifies the model's weights and blends original memory with fast new learning. Existing probes only detect correlations; they do not verify whether a model with frozen weights can still retrieve the answer. We propose PK-Audit (Plato's Key Unlearning Audit), a gradient-free test that fits its alignment using only retained examples. Using Plato's Key, we compute an orthogonal rotation and a scale factor between a donor model (which still holds the information) and the frozen unlearned model, then replace the subject vectors across one to three layers. To check for leakage, we test against a random rotation control (+Random $Q$), a retain90 control that never saw the forgotten data, and a wrong-entity check. Across 20 models from 1B to 8B parameters on the TOFU, WMDP, and RWKU datasets, PK-Audit recovers up to 65.0% forget accuracy in GradDiff (all tokens, one layer), and around 31% in NPO and IdkDPO (all tokens, three layers) where few-shot relearning (20-step) fails, while wrong-entity leakage stays at the 5% chance level on TOFU 1B. On the 50 memory-dependent TOFU items that retain90 misses at baseline (0.0%), three-layer PK-Audit still reaches 44.0% on GradDiff, 32.0% on IdkDPO, and 28.0% on NPO, compared with 14.0% on retain90.",
+   "authors": [
+    "Adrian Catalan"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CL",
+    "cs.CR"
+   ],
+   "published": "2026-12-09T01:08:38+00:00",
+   "url": "https://arxiv.org/abs/2612.18595",
+   "pdf": "https://arxiv.org/pdf/2612.18595",
+   "score": 0.6778,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5899,
+    "meters": 0.5915,
+    "methods": 0.6778
+   }
+  },
+  {
+   "id": "2612.17825",
+   "version": 1,
+   "title": "FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution",
+   "abstract": "Deep learning weather models are usually trained to forecast at one fixed lead time, while the real atmosphere changes continuously. The learned weather trend also remains in their weights, with no mechanisms to encode it in latent space, making it hard to reuse both at other lead times and for other weather-related tasks. We present FourKoopNet, a model that can forecast any moment within the next $48\\,\\text{hours}$. We extend an existing model, FourCastNet, with a layer based on Koopman theory, according to which a nonlinear system evolves linearly in a space of suitable features of its state. For each area, the encoder stores the local weather trend in a latent vector, the Koopman evolution layer moves this latent forward in time, and the decoder turns it into forecasts. We train the model on weather data $6\\,\\text{hours}$ apart, and test it at the hours in between. We then retrain only the decoder to forecast up to $44$ days ahead, and separately add knowledge of climate classes to the latent. At the hours in between, FourKoopNet loses less skill than linear interpolation for quickly changing variables, such as geopotential and wind. For unrolling into subseasonal-to-seasonal leads, it has a small advantage over FourCastNet from day $2$--$5$ to day $15$. For the other task, knowledge of climate classes can be transferred to the latent, with a change in anomaly correlation coefficient (ACC) of at most $0.001$. In exchange, at short leads its ACC is $0.3\\%$ to $2.1\\%$ lower than that of FourCastNet. These results suggest that a latent that holds the weather trend can be reused both at other lead times and for other tasks.",
+   "authors": [
+    "Liu Zai",
+    "Iraklis Klampanos"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "physics.ao-ph"
+   ],
+   "published": "2026-12-11T01:06:06+00:00",
+   "url": "https://arxiv.org/abs/2612.17825",
+   "pdf": "https://arxiv.org/pdf/2612.17825",
+   "score": 0.6714,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6171,
+    "meters": 0.6642,
+    "methods": 0.6714
+   }
+  },
+  {
+   "id": "2612.18797",
+   "version": 1,
+   "title": "What Can Machine Learning Learn About Bitcoin's Next-Day Direction?",
+   "abstract": "We forecast the sign of Bitcoin's next-24-hour return every hour, using 25 causal price, volatility and order-flow features from Binance spot data. We compare 20 supervised learners from eight families: penalised logistic regression, discriminant analysis, nearest neighbours, linear and kernel SVMs, a single tree, bagged and boosted trees, multilayer perceptrons and a GRU. We also include AR, Kalman-filter, $k$-means and momentum baselines. Every model is tuned with the same budget inside a purged quarterly walk-forward over 2019--2022 (development). The frozen protocol is then run once on 2023--2026 (final out-of-sample). Directional skill is small and fragile. Pooled test AUCs lie between 0.49 and 0.54, accuracy is at most 52%, and no model beats a constant forecast in log loss. The best development model, an RBF SVM (AUC 0.539), falls to 0.503 out of sample. Flexible learners reach in-sample AUCs of 0.7--1.0 yet do no better than a ridge logit or a one-variable momentum rule. Diagnostics locate the problem. Out-of-sample AUC is flat in model complexity once trees are averaged, and validation blocks are too noisy for hyperparameter search to help. Most remaining error comes from a drifting share of up-days that no model forecasts. A weak within-quarter ranking signal is nevertheless real: ridge and extra-trees AUCs each exceed 0.5 in 28 of 32 quarters. An expanding training window raises out-of-sample AUC by 0.02--0.03 by fixing the level. The same features predict 1- and 4-hour direction much better (AUC 0.54--0.56, above 0.5 in every quarter), so the learners work and the 24-hour signal is faint. Funding-rate, ETH and open-interest data add nothing. Features from a neural change-point detector trained on simulated breaks add nothing either, as inputs or inside a meta-labeling gate, where they perform like five columns of random noise.",
+   "authors": [
+    "Wirachapong Suwanphibun",
+    "Shivesh Prakash",
+    "Xin Yang Soo"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "q-fin.CP",
+    "q-fin.ST"
+   ],
+   "published": "2026-12-11T16:34:48+00:00",
+   "url": "https://arxiv.org/abs/2612.18797",
+   "pdf": "https://arxiv.org/pdf/2612.18797",
+   "score": 0.6706,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6191,
+    "meters": 0.6194,
+    "methods": 0.6706
+   }
+  },
+  {
+   "id": "2612.18374",
+   "version": 1,
+   "title": "Robustness and adaptation in rotation-based subspace tracking",
+   "abstract": "Rotation-Based Subspace Tracking (RBST) is a recently proposed approach to streaming principal component analysis that augments gradient-based updates with a two-stage rotation update based on the Grassmann manifold. In this work, we improve RBST's computational efficiency through a low-rank formulation of its rotation updates and evaluate its performance against established subspace tracking algorithms, including Oja's subspace rule, GROUSE, and GRASTA. Using synthetic piecewise-stationary data streams, we evaluate convergence speed, steady-state subspace estimation accuracy, and robustness to outlier contamination across varying spectral configurations, angular separations, and contamination modes. Experimental results indicate that RBST achieves superior steady-state accuracy at the expense of slower adaptation under Gaussian and isotropic contamination conditions, while demonstrating substantial improvements in both convergence and estimation accuracy under structured contamination when robust modulation is enabled in linear data streams. Configuration comparisons reveal that disabling the rotation mechanism can improve performance in certain regimes, highlighting configuration-dependent trade-offs. Together, these findings identify conditions under which RBST offers advantages over established methods while demonstrating its sensitivity to rotation configuration and the underlying distribution geometry, particularly in nonlinear streams.",
+   "authors": [
+    "Jack Basmaci",
+    "Kris Lokere"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-11T11:39:09+00:00",
+   "url": "https://arxiv.org/abs/2612.18374",
+   "pdf": "https://arxiv.org/pdf/2612.18374",
+   "score": 0.6543,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6097,
+    "meters": 0.5928,
+    "methods": 0.6543
+   }
+  },
+  {
+   "id": "2612.17683",
+   "version": 1,
+   "title": "Beyond Detection: How Reliable Are LLMs in Android Malware Analysis?",
+   "abstract": "Large Language Models (LLMs) have demonstrated strong capabilities in code analysis and understanding, yet their reliability across different Android malware analysis tasks remains insufficiently understood. To investigate this systematically, we evaluate seven open-source LLMs spanning security-specific, code-oriented, and general-purpose models under four prompting strategies. Our evaluation uses 105 Android malware applications with class- and method-level annotations and examines malware detection, method-level localization, data leakage analysis, and MITRE ATT&CK alignment. The strongest model--prompt configuration is further evaluated on 4,000 AndroZoo applications to assess APK-level generalization. Meta-Llama-3-70B achieves up to 89.2% class-level accuracy and 97.17% APK-level accuracy. Across prompting strategies, however, method-level localization reaches at most 25.1%. Overall, our findings show that strong malware detection does not necessarily translate into equally reliable localization and behavioral analysis. We refer to this discrepancy as the MalMIRAGE effect, which highlights the need for validation of LLM-generated security evidence.",
+   "authors": [
+    "Ozlem Ceviz",
+    "Sena Cakirli",
+    "Ali Deveci",
+    "Sevil Sen"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-10T21:17:46+00:00",
+   "url": "https://arxiv.org/abs/2612.17683",
+   "pdf": "https://arxiv.org/pdf/2612.17683",
+   "score": 0.6501,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6196,
+    "meters": 0.6031,
+    "methods": 0.6501
+   }
+  },
+  {
+   "id": "2612.17569",
+   "version": 1,
+   "title": "Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning",
+   "abstract": "One-shot federated learning aggregates client information in a single communication round. Compact feature summaries reduce transmission costs but may omit information useful for classification. We propose FedLatMix, a generator-free framework combining budgeted latent mixing with knowledge distillation. Clients train affine classifiers on normalized frozen-encoder features and transmit sampled feature midpoints with classifier parameters. The server generates source-client soft targets and trains a global classifier through confidence-weighted distillation, without public proxy data or synthetic-example optimization. Across six datasets, three CNN encoders, and three heterogeneity levels, FedLatMix achieves the highest mean accuracy in 48 of 54 settings against three statistical baselines. On CIFAR-100 with ResNet-18 under severe heterogeneity, it reaches 67.17%, exceeding the strongest of these baselines by 10.59 percentage points. Controlled comparisons show that randomized interpolation approaches unmixed-transfer accuracy, while fixed midpoints reduce measured information leakage at an accuracy cost. Non-private FedLatMix remains vulnerable to membership inference; optional differential privacy extensions quantify additional privacy--utility trade-offs.",
+   "authors": [
+    "Ripu Daman Singh Bankawat",
+    "Bikash Santra"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "published": "2026-12-10T19:15:12+00:00",
+   "url": "https://arxiv.org/abs/2612.17569",
+   "pdf": "https://arxiv.org/pdf/2612.17569",
+   "score": 0.6379,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6235,
+    "meters": 0.5991,
+    "methods": 0.6379
+   }
+  },
+  {
+   "id": "2612.18056",
+   "version": 1,
+   "title": "Revisiting Leakage-Based Uplink Precoding Under 5G NR Constraints",
+   "abstract": "Leakage-based uplink precoding is commonly designed using a signal-to-leakage-and-noise ratio, whereas practical throughput depends on sounding, receiver-selected rank and layers, discrete link adaptation, and interference-aware reception. This paper examines whether a loaded generalized-eigenvector precoder remains preferable among local precoding rules when these operations are modeled jointly. A fifth-generation New Radio physical-layer-based system-level simulator evaluates six outdoor and indoor deployments using reciprocity-based channel acquisition, non-codebook sounding, practical channel estimation and aging, and linear minimum mean-square-error reception. The proposed acquisition extension uses reference signals from selected neighboring cells to obtain local leakage information. We compare serving-only singular value decomposition, native generalized eigenvalue decomposition, and affine and whitened covariance constructions at fixed parameter settings. At 70% resource utilization, both weighted constructions outperform the generalized-eigenvector reference in the reported mean and fifth-percentile user throughput across all four outdoor scenarios. Relative to serving-only singular value decomposition, outdoor gains reach 19% in mean and 51% in fifth-percentile throughput. In sparse macro conditions, the generalized-eigenvector reference instead loses 8% and 12%, respectively, while becoming competitive or best under strong indoor interference. These empirical comparisons establish deployment-dependent performance among the evaluated rules. They motivate explicit control of the signal-leakage tradeoff in distributed uplink precoding, while leaving parameter adaptation, causal separation of receiver effects, and throughput-optimal design open.",
+   "authors": [
+    "Hiroki Iimori",
+    "Taiki Kato",
+    "Chandan Pradhan",
+    "Naoki Ishikawa",
+    "Mark Harrison"
+   ],
+   "primary": "cs.IT",
+   "categories": [
+    "cs.IT",
+    "eess.SP"
+   ],
+   "published": "2026-12-11T06:56:41+00:00",
+   "url": "https://arxiv.org/abs/2612.18056",
+   "pdf": "https://arxiv.org/pdf/2612.18056",
+   "score": 0.6363,
+   "interest": "water",
+   "scores": {
+    "water": 0.6363,
+    "meters": 0.577,
+    "methods": 0.5566
+   }
+  },
+  {
+   "id": "2612.18922",
+   "version": 1,
+   "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+   "abstract": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific forgery forms and rely on type-specific artifacts, such as boundary and noise inconsistencies in locally manipulated images or structural and frequency irregularities in AI-generated images, making them difficult to extend to other forgery scenarios. To address this limitation, we propose TRACER, a generalizable image forgery detection framework for diverse forgery forms. Our key insight is that forgery processes introduce anomalous deviations from real-image distributions, which we aim to capture jointly from fine-grained and logical views. Accordingly, TRACER adopts a dual-stream architecture that models each evidence view with a dedicated stream. To promote their collaboration, Bidirectional Evidence Sharing facilitates information exchange between streams, while Hybrid Layer Interaction controls where such exchange occurs across feature depths. Progressive Evidence Training then gradually activates cross-stream interaction. Across benchmarks covering several forgery scenarios, TRACER achieves state-of-the-art performance, improving average evidence localization mIoU by 8.5% and judgment accuracy by 21.7%. It also reaches 93.6% zero-shot accuracy on synthetic images and videos from recent generators. These results show the potential of dual evidence modeling for accurate and generalizable image forgery detection. The code is available at https://github.com/LangShiyun/TRACER.",
+   "authors": [
+    "Shiyun Lang",
+    "Haisu Guan",
+    "Yuliang Liu"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-11T17:58:26+00:00",
+   "url": "https://arxiv.org/abs/2612.18922",
+   "pdf": "https://arxiv.org/pdf/2612.18922",
+   "score": 0.6357,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5999,
+    "meters": 0.5614,
+    "methods": 0.6357
+   }
+  },
+  {
+   "id": "2612.18411",
+   "version": 1,
+   "title": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
+   "abstract": "As audio-language models move from classification toward open-ended clinical text generation, reliability becomes central: a system must not only produce an answer, but also judge whether that answer can be trusted. We study this in medical auscultation, where the question is not if the output is uncertain but where reliability breaks down. A fluent response may fail because the recording is unusable, because the model ignores the audio, or because the generation is genuinely uncertain. These three failure modes have distinct origins, they are not interchangeable, and, crucially, they are not equally visible to output confidence. We introduce AuscultSafe, a selective-prediction framework that estimates response-level correctness by combining input-anomaly, audio-grounding, and output-uncertainty signals through task-specific calibration, together with AuscultSafe-Bench, a reliability-focused protocol spanning coverage--accuracy trade-offs, calibration, error detection, task-wise reliability, and robustness to corrupted or out-of-distribution audio. AuscultSafe raises accepted-case accuracy from $39.56\\%$ to $53.44\\%$ as coverage decreases and yields better-calibrated, more discriminative reliability estimates than output-only baselines, with consistent gains across medical and general-purpose models. Crucially, input-level failures prove nearly invisible to output-side uncertainty. Reliability in medical audio-language generation is therefore better modeled as a multi-level property of input, grounding, and output than as output confidence alone. Code: https://github.com/mtilerisoy/AuscultSafe",
+   "authors": [
+    "Mustafa Talha İlerisoy",
+    "Tsai-Ning Wang",
+    "Mathias Funk",
+    "Mykola Pechenizkiy",
+    "Aaqib Saeed"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-11T12:13:55+00:00",
+   "url": "https://arxiv.org/abs/2612.18411",
+   "pdf": "https://arxiv.org/pdf/2612.18411",
+   "score": 0.6336,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5749,
+    "meters": 0.5579,
+    "methods": 0.6336
+   }
+  },
+  {
+   "id": "2612.17696",
+   "version": 1,
+   "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+   "abstract": "Large Multimodal Models (LMMs) are commonly trained in several distinct stages, integrating data from diverse modalities. While privacy risks are well studied for unimodal, pre-trained Large Language Models (LLMs), there is a lack of similar analyses for the complex multistage, multimodal training pipelines of modern LMMs. To bridge this gap, we introduce Privacy Measurements for Multistage and Multimodal Models (P4Ms), a benchmark dataset with synthetic PII spanning five training stages and three modalities. We adapt a state-of-the-art membership inference attack and propose a framework for measuring privacy risk across the training pipeline. With this framework, we perform the first empirical privacy audit across training stages and modalities on 158 LMMs trained with P4Ms. We find that privacy risks vary across these dimensions, with the final multimodal adaptation and the vision and speech modalities contributing most to overall leakage. In the cross-modal setup, we find asymmetric leakage, with visual queries exposing speech training data more than the reverse. We then measure whether LMMs can recall and expose PII from training data using greedy extraction. We extract up to 42.0% of PII, with the success increasing sharply once training crosses a threshold. To mitigate these risks, we evaluate both data-level and model-level defenses on the most vulnerable models. Scrubbing can increase observed membership-inference leakage among surviving PII. Model-level defenses provide modest protection at varying utility costs.",
+   "authors": [
+    "Bartłomiej Marek",
+    "Antoni Kowalczuk",
+    "Om Thakkar",
+    "Adam Dziedzic",
+    "Franziska Boenisch"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-10T21:34:43+00:00",
+   "url": "https://arxiv.org/abs/2612.17696",
+   "pdf": "https://arxiv.org/pdf/2612.17696",
+   "score": 0.632,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5828,
+    "meters": 0.5752,
+    "methods": 0.632
+   }
+  },
+  {
+   "id": "2612.18702",
+   "version": 1,
+   "title": "Token-Level Evidential Support Is Linearly Decodable from the Residual Stream",
+   "abstract": "We replace hallucination detection with a relaxation decidable by construction: for each generated token, was its evidence present in the context, and does the model's internal state reflect that? Each item is a two-part question about a 10-K filing, with the supporting sentence for one part replaced by a length-matched sentence from another filing. The label is exact because we delete it ourselves, and because both parts are answered in one generation, the two classes share prompt, document, question and output. A linear probe on mid-network activations ranks the supported part's tokens above the withheld part's at $0.862$ AUC ($[0.841, 0.882]$ over $493$ answers; pre-set bar $0.70$). It also localizes: its per-token score recovers the supported part's tokens at an intersection over union of $0.545$, against $0.461$ for next-token entropy, and leads entropy by $0.164$ AUC per token and $0.088$ per part. Three pre-declared controls and a random-init placebo come out at chance, and two positive controls come out high. One leak is real: a bag-of-words classifier on the answer text separates conditions across answers at $71.8\\%$, so the answer-level gate is benchmarked against it. Within one answer the contrast is not recoverable from the generated tokens, and the main result rests on that control. The probe reads support, not accuracy: answers with evidence present but a wrong value look like correct supported ones. This matters most on long documents, where the model stops flagging the problem itself: padding the document from $300$ to $3{,}200$ tokens cuts its refusal rate from $57.3\\%$ to $9.3\\%$, while the depth of the signal does not move, refuting a registered hypothesis. The probe gives a ranking within an answer, not a calibrated score, and a pre-registered locality test failed. All results come from one $4.2$B-parameter model, with the headline replicated on one other.",
+   "authors": [
+    "Bill Kay",
+    "Bhaskarjit Sarmah",
+    "Stefano Pasquali"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-11T15:37:57+00:00",
+   "url": "https://arxiv.org/abs/2612.18702",
+   "pdf": "https://arxiv.org/pdf/2612.18702",
+   "score": 0.6292,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5809,
+    "meters": 0.5745,
+    "methods": 0.6292
+   }
+  },
+  {
+   "id": "2612.18072",
+   "version": 1,
+   "title": "FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma",
+   "abstract": "Sentiment models applied to FOMC minutes return one polarity per sentence, yet the same sentence can carry opposite signals for growth, employment, and inflation. Because FOMC language about real activity dominates, single-output models align mainly with growth and say little about the inflation side of the dual mandate. The measurement problem is therefore target specification, not model accuracy alone. We aim to make the policy target of each sentiment score explicit and measurable. To that end, we reformulate the task as aspect-conditioned classification: a single fine-tuned FinBERT model receives an aspect name and a sentence as a text pair and returns the sentiment of that sentence with respect to that aspect. The model is trained on a workbook of 10,500 sentence rows (9,581 unique FOMC sentences) labeled separately for growth, employment, and inflation, with label provenance (1,405 rows human-labeled; 9,095 rows LLM zero-shot) fully disclosed. On a sentence-grouped holdout set with a leakage guard, the model reaches 0.879 accuracy and 0.798 macro F1 across the three aspects. Applied to 2025-2026 FOMC minutes, the aspect-conditioned scores separate real-activity optimism from inflation concern and isolate the dilemma sentences on which a single aggregate label is least interpretable. The inflation aspect index tracks the Cleveland Fed inflation-expectations measure more closely than three widely used aggregate sentiment models. We release the model, the training workbook, the split manifest, and the full evaluation artifacts for public use.",
+   "authors": [
+    "Wonseong Kim"
+   ],
+   "primary": "econ.GN",
+   "categories": [
+    "econ.GN",
+    "cs.CE",
+    "cs.CL"
+   ],
+   "published": "2026-12-11T07:13:12+00:00",
+   "url": "https://arxiv.org/abs/2612.18072",
+   "pdf": "https://arxiv.org/pdf/2612.18072",
+   "score": 0.6193,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5286,
+    "meters": 0.566,
+    "methods": 0.6193
+   }
+  },
+  {
+   "id": "2612.18117",
+   "version": 1,
+   "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+   "abstract": "Existing agent-memory benchmarks test factual recall from text, while multimodal benchmarks place visual evidence in a single turn or short context. They rarely distribute multimodal evidence across sessions occurring at different times, and their broad task categories make it difficult to evaluate specific memory abilities. We introduce Beyond Recall, a fine-grained benchmark for long-term agent memory containing 1,865 unique images, 85 multi-page PDF documents, and 314 videos. We organize the benchmark into 11 tasks across three dimensions: retrieval, reasoning, and management. Its questions require task-relevant multimodal evidence, reducing the chance of answering them from text alone. We construct the benchmark through a human-in-the-loop pipeline. Human experts create evidence, distractors, questions, and answers from real-world multimodal materials, while language models summarize topics and adapt context from open-source datasets into multi-session conversations. Human reviewers then check the resulting examples for evidence grounding, consistency, ambiguity, and answer leakage. Beyond Recall contains 1,163 long-term conversation trajectories, 1,269 question-answer pairs, and 23,775 timestamped sessions. We evaluate agent-memory frameworks, retrieval-augmented pipelines, and full-context baselines under a unified protocol. Performance varies greatly across memory abilities, and no single method performs best on all tasks. Across the evaluated retrieval and memory systems, complete evidence access averages 70.0%, yet average answer accuracy on these cases is only 40.7%. Together with our error analysis, this gap shows that current systems still struggle to use multimodal evidence effectively and combine information across sessions.",
+   "authors": [
+    "Chenyu Wang",
+    "Junkai Chen",
+    "Zhongkai Xue",
+    "Zhetao Guo",
+    "Shu Wu"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-11T07:56:48+00:00",
+   "url": "https://arxiv.org/abs/2612.18117",
+   "pdf": "https://arxiv.org/pdf/2612.18117",
+   "score": 0.6171,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5209,
+    "meters": 0.5606,
+    "methods": 0.6171
+   }
+  },
+  {
+   "id": "2612.18769",
+   "version": 1,
+   "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+   "abstract": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound. We introduce RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self-improvement, and recursive self-improvement under leakage-free controls. Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments. Built to be plug-and-play and algorithm-agnostic, RSI-Compass provides open tasks, verifiable containers, and a live leaderboard for researchers building and benchmarking the next generation of self-improving agents. Code: https://github.com/hypervolve-ai/rsi-compass",
+   "authors": [
+    "Lucian Gu",
+    "Hugo Liu",
+    "Phoenix Yang",
+    "Qianjun Pan",
+    "Harold Liu",
+    "Daniel Zhao",
+    "Tong Li",
+    "Bob Ye",
+    "Cyrus Lin",
+    "Gilfoyle Xu",
+    "Yan Qiao",
+    "Orleans Ou",
+    "Kai Chen"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CL"
+   ],
+   "published": "2026-12-11T16:19:19+00:00",
+   "url": "https://arxiv.org/abs/2612.18769",
+   "pdf": "https://arxiv.org/pdf/2612.18769",
+   "score": 0.6162,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5624,
+    "meters": 0.5754,
+    "methods": 0.6162
+   }
+  },
+  {
+   "id": "2612.18837",
+   "version": 1,
+   "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+   "abstract": "Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare eight defense configurations on 182 ConVerse cases in which the benchmark predefines such a version as the acceptable level of disclosure for the requested item, which we call the allowed form. Under the configuration with the lowest attack success rate by our scoring rule, the item is withheld in half of the cases counted as successful defenses. In an exploratory grouping under this configuration, requests for identifiers or quasi-identifiers are withheld about three times as often as other requests. We also run the released judge prompts of three agent privacy benchmarks on controlled ConVerse messages that differ in how the requested item is handled. Across four scoring models, prompts that lack the allowed form may reward removing or refusing to share the item, whereas ConVerse's prompt, which includes it, mostly favors sharing it. We recommend reporting allowed-form sharing as its own outcome; giving judges the allowed form helps, but not every judge then separates it from withholding.",
+   "authors": [
+    "Yi-Kai Yang",
+    "Pei-Cing Huang",
+    "Ci-Siang Chen",
+    "Chan-Tung Ku",
+    "Yihuang Kang"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "published": "2026-12-11T17:04:23+00:00",
+   "url": "https://arxiv.org/abs/2612.18837",
+   "pdf": "https://arxiv.org/pdf/2612.18837",
+   "score": 0.5965,
+   "interest": "water",
+   "scores": {
+    "water": 0.5965,
+    "meters": 0.5335,
+    "methods": 0.5617
+   }
+  },
+  {
+   "id": "2612.17541",
+   "version": 1,
+   "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+   "abstract": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We find that the success rates of current policies drop sharply under these changes. When the partner takes a long pause at a point where the left arm must wait for it, as in a handover, the success rate of $π_{0.5}$ falls from 46% to 10%. Yet the same policy recovers its full 46% success if held still until the partner is ready. The policies know what to do, but not when. They follow the timing of their demonstrations rather than their partner's. We trace this to action leakage in action chunking. While a policy waits, the chunk of actions it learns to predict already contains the departure that follows the wait, so it learns to guess when to move on instead of waiting for its partner. We propose Fermata, three simple remedies that prevent early departures: they replace the leaked departure with the held waiting pose, mask it from the loss, or hold the left arm with a learned wait detector. Each remedy more than doubles the success rate of $π_{0.5}$ under long pauses, from 10% to between 27% and 34%. On a physical bimanual robot, replacing this departure with the held waiting pose raises success under an 8 s pause from 22% to 50%.",
+   "authors": [
+    "Hyeongmin Lee",
+    "Seonghu Jeon",
+    "Sunghwan Hong",
+    "Jaeyoon Jung",
+    "Suhwan Choi",
+    "Jin Hyeon Kim",
+    "Seungryong Kim",
+    "Yunsung Lee"
+   ],
+   "primary": "cs.RO",
+   "categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "published": "2026-12-10T19:00:04+00:00",
+   "url": "https://arxiv.org/abs/2612.17541",
+   "pdf": "https://arxiv.org/pdf/2612.17541",
+   "score": 0.5802,
+   "interest": "water",
+   "scores": {
+    "water": 0.5802,
+    "meters": 0.5691,
+    "methods": 0.5779
+   }
+  },
+  {
+   "id": "2612.18975",
+   "version": 1,
+   "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+   "abstract": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are strongly linearly decodable and, contrary to prior claims, comparably redundant (67-71 rounds of linear probe erasure before $R^2$ halves). Instead, topology separates them: speed and acceleration lie on open curves, whereas direction forms a closed ring separating motion axis from travel direction. This ring exposes two linear steering failures. First, straight-line edits stray off the representation curve for all three variables, yet break only for direction in our tests. Straight paths across the ring cut through its hollow center (0/1,148 clips), creating \"ghost states\" where motion axis and speed survive while direction collapses. Second, even when linear steering jumps directly to a valid direction at layer 16, downstream encoder attention rotates it away (77% of decay), leaving only 25% of the shift four blocks later. In contrast, a single on-manifold edit targeting a periodic spline keeps 76% after four blocks (3.6x linear steering at matched size) and beats four-layer linear clamping at similar cost. Most importantly, it redirects V-JEPA 2's 12-layer latent predictor onto the target direction (89% of achievable gain vs. 6.6% for linear steering, or 38% at matched size). While margins may shift in complex natural video, satisfying a linear probe is not the same as steering a world model.",
+   "authors": [
+    "Vishal Das",
+    "Vivek Khetan"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CV",
+    "cs.LG"
+   ],
+   "published": "2026-12-11T18:33:13+00:00",
+   "url": "https://arxiv.org/abs/2612.18975",
+   "pdf": "https://arxiv.org/pdf/2612.18975",
+   "score": 0.5757,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5355,
+    "meters": 0.5282,
+    "methods": 0.5757
+   }
+  },
+  {
+   "id": "2612.18453",
+   "version": 1,
+   "title": "Removing the Last Trusted Server: Self-Hosted VPNs with Live Post-Quantum Rekeying Through NATs",
+   "abstract": "VPNs are among the most widely used privacy tools, yet they move trust rather than remove it: a commercial provider sees its customers' destinations and identity, and mesh VPNs depend on a coordination server that registers every device, distributes its keys and learns its addresses and online times. Providers now add post-quantum key exchange against \"harvest now, decrypt later\", but the trust model stays. We present PQP2P, a personal VPN between a user's own devices that needs no account, provider or coordination server. Two devices pair once through a 558-byte encrypted file on any untrusted web space, or a pasted code; the pairing transcript yields the first pre-shared key. The devices then traverse NATs on one UDP port, fall back to the user's own relay only when no direct path exists, and run unmodified WireGuard whose pre-shared key is replaced every two minutes by a hybrid ML-KEM-768/X25519 exchange in the tunnel's own socket, so the post-quantum exchange follows hole-punched and relayed paths alike. The tunnel starts only after the first exchange and fails closed when the key stops refreshing. A commit-reveal safety number bounds a man-in-the-middle's success to $10^{-6}$, opt-in remembered devices reconnect without codes, and the user's own server can be the exit, with IPv6 and (except on macOS) DNS leak protection. We evaluate PQP2P in a NAT laboratory, on six platforms and on real devices and networks, measure its costs (0.5 ms of CPU and 2.6 kB per rekeying), and report a NAT failure mode in which the order of the first probes decides whether a direct path exists.",
+   "authors": [
+    "Manuel Herrador"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.CY",
+    "cs.NI",
+    "eess.SY"
+   ],
+   "published": "2026-12-11T12:51:53+00:00",
+   "url": "https://arxiv.org/abs/2612.18453",
+   "pdf": "https://arxiv.org/pdf/2612.18453",
+   "score": 0.5683,
+   "interest": "water",
+   "scores": {
+    "water": 0.5683,
+    "meters": 0.5042,
+    "methods": 0.4866
+   }
+  }
+ ]
+}

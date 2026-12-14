@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 11 December 2026** (17 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 14 December 2026** (24 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.81 | [Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment](https://arxiv.org/abs/2612.16283) | Water networks |
-| 0.80 | [SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching](https://arxiv.org/abs/2612.16613) | Time-series anomaly detection |
-| 0.77 | [Resilient One-Class SVM and kNN Under Data Drift](https://arxiv.org/abs/2612.16847) | Time-series anomaly detection |
-| 0.76 | [SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring](https://arxiv.org/abs/2612.16459) | Time-series anomaly detection |
-| 0.73 | [GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection](https://arxiv.org/abs/2612.16458) | Time-series anomaly detection |
+| 0.84 | [FATES: Training-Free Multi-Scale Evidence Aggregation for Time-Series Anomaly Detection](https://arxiv.org/abs/2612.18093) | Time-series anomaly detection |
+| 0.82 | [DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection](https://arxiv.org/abs/2612.18168) | Time-series anomaly detection |
+| 0.78 | [PoSE: Complementary Predictive and Structural Energies for Time Series Anomaly Detection](https://arxiv.org/abs/2612.18552) | Time-series anomaly detection |
+| 0.76 | [CyPRESS: Efficient and Robust Anomaly Detection for Industrial Control Systems with Structurally Sparse Representations](https://arxiv.org/abs/2612.18867) | Time-series anomaly detection |
+| 0.74 | [Distilling Tabular Outlier Foundation Models into Efficient Logic Circuits](https://arxiv.org/abs/2612.17774) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
