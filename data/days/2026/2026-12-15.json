@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T03:45:38+00:00",
+ "generated_at": "2026-12-15T10:47:59+00:00",
  "model": "BAAI/bge-small-en-v1.5",
  "interests": [
   {
@@ -16,8 +16,90 @@
    "name": "Time-series anomaly detection"
   }
  ],
- "count": 12,
+ "count": 31,
  "papers": [
+  {
+   "id": "2612.20787",
+   "version": 1,
+   "title": "Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison",
+   "abstract": "Whether a stretch of a time series is anomalous depends on what is normal for the system that produced it. Detectors either fit to a system's normal data, which must be repeated for every system, or are pretrained and score a series with nothing marked as normal. We pose detection as a comparison instead. ICAD (In-Context Anomaly Detector) is a 2.7M-parameter transformer that reads a window next to a reference window of normal data from the same series and returns, for each point, the probability that it would be labelled anomalous. It is trained once, in 0.37 GPU-hours, on synthetic series from a prior that models both anomalies and how benchmarks label them. With one configuration frozen before evaluation, ICAD has the highest mean VUS-PR on four of five tracks of three public benchmarks (0.718 against 0.571 on TAB-U, 0.508 against 0.423 on mTSBench). On the fifth, where the normal data come from a separate recording and the tests are short, detectors trained per series are ahead. We trace this to the pipeline's assumption that the normal data and the test are one continuous recording, and derive two rules that need no retraining; on PATH, a dataset we had not used, they remove the same drop (0.463 to 0.632).",
+   "authors": [
+    "Quy-Anh Dang",
+    "Chris Ngo"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "stat.ML"
+   ],
+   "published": "2026-12-13T14:03:22+00:00",
+   "url": "https://arxiv.org/abs/2612.20787",
+   "pdf": "https://arxiv.org/pdf/2612.20787",
+   "score": 0.8072,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6937,
+    "meters": 0.7107,
+    "methods": 0.8072
+   }
+  },
+  {
+   "id": "2612.21861",
+   "version": 1,
+   "title": "Dual-Coordinate Temporal Evidence Calibration for Multivariate Time-Series Anomaly Detection",
+   "abstract": "Forecasting-based methods for multivariate time-series anomaly detection commonly use prediction errors as anomaly evidence, relying on anomalous segments to produce large prediction errors. However, when the overall adjacent variation of a time series is weak or some local segments exhibit weak adjacent variation, the model may still produce small prediction errors even when these segments are anomalous, causing them to be misclassified as normal. To address these limitations, we propose DTEC, a Dual-Coordinate Temporal Evidence Calibration framework. To account for variations in the effectiveness of prediction errors as anomaly evidence under different levels of overall adjacent variation, DTEC maps prediction error deviations from the training error distribution to a predictive coordinate and calibrates it according to the overall adjacent variation, reducing the influence of prediction error evidence when this variation is weak. Beyond calibrating prediction error evidence using the overall adjacent variation of the training data, DTEC further compares local adjacent variation with the corresponding training distributions at multiple temporal scales, maps the extent of its downward deviation to a motion coordinate, and combines this coordinate with the predictive coordinate to form a dual-coordinate representation. Based on this dual-coordinate representation, DTEC models each window as an empirical distribution of patch-level dual-coordinate points to preserve within-window heterogeneity of localized deviations and the joint pattern of the two evidence types, and uses the transport cost from this distribution to a Wasserstein barycenter learned from the training windows as the anomaly score. Extensive experiments on TSB-AD-M show that DTEC achieves the best overall performance, improving VUS-PR by 18.6% over the strongest baseline while remaining lightweight.",
+   "authors": [
+    "Keyu Shen",
+    "Ying Fu",
+    "Ziliang Wang",
+    "Junbo Zhang",
+    "Tianrui Li"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-14T09:53:05+00:00",
+   "url": "https://arxiv.org/abs/2612.21861",
+   "pdf": "https://arxiv.org/pdf/2612.21861",
+   "score": 0.7954,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6661,
+    "meters": 0.6862,
+    "methods": 0.7954
+   }
+  },
+  {
+   "id": "2612.21927",
+   "version": 1,
+   "title": "Explainability-Guided Diversity for Unsupervised Anomaly Detection Ensembles",
+   "abstract": "Diversity in ensembles of Unsupervised Anomaly Detection (UAD) remains challenging due to the absence of ground-truth labels. While combining complementary detectors improves ensemble performance, maximizing diversity blindly fails when weak detectors are present. In this work, we conduct an analytical study of explanation-based ensemble diversity in UAD, shifting diversity evaluation from 1-dimensional anomaly scores to internal feature attributions and marginal effects. Across a benchmark of 80 selected datasets (23 real-world and 57 synthetic variants spanning 4 anomaly types, between 3 and 166 dimensions) and 14 diverse UAD models, we evaluate 8 diversity metrics derived from local (KernelSHAP, LIME) and global (ALE, PD) explainers against conventional output-based baselines. Comparing purely unsupervised raw correlations with performance-controlled partial correlations yields three core findings. First, when individual performance is unknown, accurate detectors converge while failing detectors diverge arbitrarily, creating a minority-error trap that causes output baselines to fail on nearly 75% of datasets, whereas explainability metrics remain far more resilient. Second, once individual performance is controlled via partial correlation, all metrics achieve significant positive complementarity; whereas output baselines remain unstable across datasets, global ALE and local SHAP provide far greater regularity (exceeding 80% positive datasets for ALE with nearly half the standard deviation), with D ALE Pearson ranking in the top statistical clique. Third, ALE outperforms PD and SHAP outperforms LIME, while rank-based NDCG metrics better resist high-dimensional dilution (d > 10). Together, these findings identify global ALE and rank-based SHAP as reliable complementarity signals for future ensemble selectors pairing XAI diversity with unsupervised performance estimation.",
+   "authors": [
+    "Jordan Levy",
+    "Paul Saves",
+    "Moncef Garouani",
+    "Nicolas Verstaevel",
+    "Benoit Gaudou",
+    "Vincent Talon"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "stat.ML"
+   ],
+   "published": "2026-12-14T10:31:59+00:00",
+   "url": "https://arxiv.org/abs/2612.21927",
+   "pdf": "https://arxiv.org/pdf/2612.21927",
+   "score": 0.7884,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6797,
+    "meters": 0.6219,
+    "methods": 0.7884
+   }
+  },
   {
    "id": "2612.19978",
    "version": 1,
@@ -105,6 +187,33 @@
    }
   },
   {
+   "id": "2612.21365",
+   "version": 1,
+   "title": "Asymmetric Perturbation for Long-Tailed Out-of-Distribution Detection",
+   "abstract": "Long-tailed out-of-distribution (OOD) detection requires identifying OOD samples while preserving the long-tailed in-distribution (ID) recognition. Since head classes contain many more training samples than tail classes, the model tends to assign unseen OOD inputs to dominant head classes. Conversely, the scarce training samples of tail classes cover only a limited portion of the underlying tail distributions, causing unobserved tail variations to receive low ID confidence and be incorrectly detected as OOD. These coupled misclassifications expose complementary gaps between head, tail, and auxiliary OOD samples. Therefore, we propose AsymOOD, a plug-in framework that alleviates the two generalization gaps, i.e., the gap from auxiliary to real OOD data, and the gap between empirical and real tail data, through asymmetric feature perturbations. Specifically, Exposing Head-Near Outliers (EHNO) creates harder auxiliary OOD examples associated with head classes to reduce OOD-to-head misclassification, while Expanding Distributional Features for Tail (EDFT) promotes robustness around scarce tail samples to reduce their false detection. Our analysis provides a conditional risk bound for the separate OOD and tail perturbation neighborhoods. Experiments across multiple vanilla methods and datasets show that AsymOOD generally improves OOD detection while maintaining competitive ID classification.",
+   "authors": [
+    "Yunfan Zhang",
+    "Yiu-ming Cheung",
+    "Yufei Peng",
+    "Mingjie Zhao",
+    "Weifeng Su"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-14T02:43:52+00:00",
+   "url": "https://arxiv.org/abs/2612.21365",
+   "pdf": "https://arxiv.org/pdf/2612.21365",
+   "score": 0.7448,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7007,
+    "meters": 0.6388,
+    "methods": 0.7448
+   }
+  },
+  {
    "id": "2612.20127",
    "version": 1,
    "title": "SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding",
@@ -161,6 +270,31 @@
    }
   },
   {
+   "id": "2612.21959",
+   "version": 1,
+   "title": "Auditing Rank-Based Evaluation with Finite Reference Banks",
+   "abstract": "When spatial support is sparse, a rank test can lose precisely the cases a calibrated alternative would reject. We audit an earthquake test that fits and scores the same simulated catalogs and drops observed events outside their support. With 10,000 reference catalogs per day in California, the test returned no verdict for 11 of 980 simulated targets. It passed 874 cases and leave-one-out passed 876, with 64 reversals among the 969 valid pairs. On identical draws from a neural point process, refining the grid raised invalidity from 1 to 250 of 3,988 targets. These 250 accounted for 207 of 216 leave-one-out rejections under the null. We derive a condition placing unsupported catalogs in the lowest ranks, a proportional limit and a support diagnostic for exchangeable catalogs. In anomaly detection and posterior inference, we use the same rank symmetry criterion to isolate effects of fitting, query composition and input standardization. We release code and panels for auditing coverage and paired decisions.",
+   "authors": [
+    "Xiaofeng Shi",
+    "Qian Kou",
+    "Hua Zhou"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-14T10:52:43+00:00",
+   "url": "https://arxiv.org/abs/2612.21959",
+   "pdf": "https://arxiv.org/pdf/2612.21959",
+   "score": 0.711,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6552,
+    "meters": 0.6289,
+    "methods": 0.711
+   }
+  },
+  {
    "id": "2612.19313",
    "version": 1,
    "title": "Adaptive banding and tapering estimation for high-dimensional covariance matrices under operator norm",
@@ -187,6 +321,58 @@
    }
   },
   {
+   "id": "2612.22815",
+   "version": 1,
+   "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+   "abstract": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information state that determines what to do next. Despite its importance, there is no benchmark designed to evaluate artificial diagnostic assistants for sequential diagnosis. To address this gap, we introduce an interactive simulation benchmark for evaluating diagnostic assistants across the symbolic to neural spectrum. The benchmark is grounded in an analysis of diagnostic difficulty factors drawn from the AI and maintenance engineering literature. Unlike existing benchmarks, which focus on fault detection, passive monitoring, or non-sequential diagnosis, ours explicitly models the iterative action-observation loop of reactive maintenance and supports fully programmatic execution. The benchmark comprises five engineered systems and 135 annotated diagnostic scenarios covering a range of fault types and difficulty factors, an interactive simulation layer, and a metric suite spanning success rate, time cost, stability, and qualitative aspects of diagnostic quality. We also evaluate two assistants - a knowledge-graph-based neuro-symbolic assistant and an LLM-based assistant instantiated across multiple models - showcasing complementary challenges of each paradigm.",
+   "authors": [
+    "Francesco Compagno",
+    "Daira Pinto Prieto",
+    "Jan-Christoph Kalo",
+    "Paul Groth"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-14T18:01:33+00:00",
+   "url": "https://arxiv.org/abs/2612.22815",
+   "pdf": "https://arxiv.org/pdf/2612.22815",
+   "score": 0.6844,
+   "interest": "water",
+   "scores": {
+    "water": 0.6844,
+    "meters": 0.6549,
+    "methods": 0.6825
+   }
+  },
+  {
+   "id": "2612.22030",
+   "version": 1,
+   "title": "Beyond Pooled AUC: Diagnosing Label Circularity, Background Dilution, and Low-FPR Calibration Collapse in LOTL Telemetry",
+   "abstract": "Living-off-the-land (LOTL) attacks abuse native utilities (e.g., powershell.exe, bitsadmin.exe), making them lexically similar to routine administration. Detectors evaluated on public replay captures using randomized splits and pooled ROC-AUC often appear accurate while failing under deployment constraints. We present an empirical audit across an 82,243-event Windows Sysmon/Security replay corpus (213 matched pairs, 81,817 background events) and an independent DARPA OpTC host-attribution benchmark ($n=820$ deduplicated process-creation events across three campaigns). Our experiments isolate four evaluation failure modes. First, heuristic labeling reproduces 213/213 positives with zero negative matches; a blinded two-annotator 100-event audit ($κ=0.634$ three-class; $κ=0.968$ binary-decided) contradicts legacy labels on 29/76 unanimous items, judging 60.0% (24/40) of legacy positives benign and 13.9% (5/36) of legacy negatives malicious. Second, matching split sizes exactly across five seeds still yields $0.989 \\pm 0.004$ ROC-AUC vs. $0.769$ under host-grouped evaluation, showing host/source leakage--not sample size--drives inflated scores. Third, background events dilute lookalike errors: at a 1% validation budget, TF-IDF flags 50.5% (49/97) of paired hard negatives vs. 0.55% of background events, and payload-only grouped recall collapses to zero because the validation threshold ($0.931$) exceeds the max test score ($0.923$). Fourth, 1,404 SigmaHQ rules (pySigma) achieve a 0.036% negative flag rate and 19.8% legacy recall, excelling on obfuscated scripts (72.7%-100%) while missing process-lineage (2.0%) and access-mask (13.3%) attacks. On DARPA OpTC, frozen Qwen3-Embedding-0.6B ($0.841$ macro-mean AUC) and TF-IDF ($0.816$) outperform BGE-small ($0.781$) and SecBERT ($0.652$), yet SecBERT drops to chance ($0.500$) against same-host pre-attack controls.",
+   "authors": [
+    "Vignesh Kondeti",
+    "Niruban R",
+    "Krishna Gupta"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-14T11:34:24+00:00",
+   "url": "https://arxiv.org/abs/2612.22030",
+   "pdf": "https://arxiv.org/pdf/2612.22030",
+   "score": 0.6714,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6704,
+    "meters": 0.6528,
+    "methods": 0.6714
+   }
+  },
+  {
    "id": "2612.19212",
    "version": 1,
    "title": "Quantifying Identity Leakage in Repeated-Measurement Machine Learning",
@@ -208,6 +394,59 @@
     "water": 0.6016,
     "meters": 0.5971,
     "methods": 0.6665
+   }
+  },
+  {
+   "id": "2612.22685",
+   "version": 1,
+   "title": "A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data",
+   "abstract": "Battery machine learning models learn from public data in which experiments often test several cells under one condition. Such cells form a condition group, and we call them twins. When twins fall on both sides of a split, the test includes conditions already seen in training. Whether this is leakage depends on the claim. Matching a split to the claim, and measuring how many test cells have a twin in training, needs file-level metadata that most public datasets lack. RedoX Battery Hub is a catalog of public battery datasets that provides it. Of 441 experiments, 434 have a specification of their test conditions. A metadata record describes the system, the cells, the tests and the supported tasks. A parser converts the raw files into one schema. An AI agent wrote these records, scripts checked them against the sources, and an author reviewed the unconfirmed cases. Split tools build splits matched to a claim and report the exposure of any split.",
+   "authors": [
+    "Emanuele Nicoletti",
+    "Fabrizio Pittorino",
+    "Wesley Qi Tong Poh",
+    "Simon Achatz",
+    "Manuel Roveri"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-14T16:57:41+00:00",
+   "url": "https://arxiv.org/abs/2612.22685",
+   "pdf": "https://arxiv.org/pdf/2612.22685",
+   "score": 0.6509,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6453,
+    "meters": 0.6425,
+    "methods": 0.6509
+   }
+  },
+  {
+   "id": "2612.04031",
+   "version": 2,
+   "title": "Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts: Target Conventions, Model Rankings, and Economic Value",
+   "abstract": "When a futures forecasting study evaluates models on an unadjusted continuous quote series, forecast horizons that cross a contract roll compare prices from two different delivery months. This paper examines how rollover conventions alter accuracy comparisons against no-change persistence, reverse model rankings, and distort backtested economic value across seventeen commodity futures markets. We establish three exact analytical results: a mean squared error decomposition that separates roll-jump capture from underlying price predictability, an equivalence and leakage characterization across four strictly causal rollover conventions, and a necessary and sufficient condition for strict ranking reversal. Empirically, we evaluate eight forecasting models across six model families under both a fixed multi-year holdout and an eight-year expanding-window protocol spanning 2016 through 2023. The suite spans persistence, autoregressive ridge, an ex-ante mechanical roll rule, pooled term-structure ridge, random Fourier kernel regressions, and residual neural networks. On unadjusted active quotes, every curve-aware model and the zero-parameter roll rule beat persistence by roughly 1.5 to 2.4 percent in geometric root-mean-square error, pass Holm-adjusted Clark-West and Diebold-Mariano tests, and eject persistence from the 95 percent Model Confidence Set. Switching to fixed origin contracts, causal Panama additive series, or causal ratio series overturns these findings. Persistence ranks first across all three roll-free conventions, over half of pairwise model rankings invert, and roll-jump alignment accounts for roughly 170 to 212 percent of apparent active-quote squared-error gains while degrading roll-free accuracy. In volatility-targeted portfolios holding identical positions, active-quote Sharpe ratios approaching 3.0 collapse to near zero once scored on actual roll-free returns.",
+   "authors": [
+    "Abhijit Gupta"
+   ],
+   "primary": "cs.CE",
+   "categories": [
+    "cs.CE",
+    "econ.EM",
+    "q-fin.ST",
+    "stat.AP"
+   ],
+   "published": "2026-12-02T15:41:26+00:00",
+   "url": "https://arxiv.org/abs/2612.04031",
+   "pdf": "https://arxiv.org/pdf/2612.04031",
+   "score": 0.6424,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5643,
+    "meters": 0.5892,
+    "methods": 0.6424
    }
   },
   {
@@ -237,6 +476,204 @@
    }
   },
   {
+   "id": "2612.22355",
+   "version": 1,
+   "title": "Verifiable Data Readiness: A Zero-Knowledge Approach to Privacy-Preserving Dataset Auditing",
+   "abstract": "Auditing the quality of datasets used to train Artificial Intelligence (AI) systems is essential to ensure fairness, reliability, and regulatory compliance. Conversely, existing data readiness frameworks universally assume unrestricted access to raw data, creating a fundamental tension with privacy regulations and intellectual property constraints that prevent data providers from exposing sensitive records to external auditors. We present ZKData, a system that resolves this tension by enabling third-party verification of dataset quality properties without ever revealing the underlying data. ZKData leverages Zero-Knowledge Proofs, a cryptographic technique that allows one party to prove the truth of a statement to another without revealing any information beyond the validity of the statement itself. ZKData implements eight data readiness metrics (sample size, completeness, balance, outliers, relevancy, separability, discrimination, and uniqueness) encoded as zk-SNARK circuits, and is extensible to additional metrics. To handle datasets of arbitrary size, which cannot be directly encoded in a fixed-size circuit, the system partitions the data into fixed-size chunks, proves each chunk independently in parallel, and recursively aggregates the resulting proofs via a binary Incrementally Verifiable Computation tree into a single succinct root proof. Regardless of dataset cardinality, the final proof occupies 10,944 bytes and can be verified by any third party in under 60 milliseconds. Experiments on real-world fairness datasets and a scalability benchmark show that proving time scales sub-linearly with dataset size, owing to parallel chunk proving and a logarithmically growing merge phase. To the best of our knowledge, ZKData is the first implementation of privacy-preserving data readiness auditing, and provides a practical foundation for trustworthy, regulation-compliant AI data governance.",
+   "authors": [
+    "Filippo Scaramuzza",
+    "Roya Nasiri",
+    "Cristoffer Leite",
+    "Damian A. Tamburri"
+   ],
+   "primary": "cs.DB",
+   "categories": [
+    "cs.DB",
+    "cs.CR"
+   ],
+   "published": "2026-12-14T14:34:12+00:00",
+   "url": "https://arxiv.org/abs/2612.22355",
+   "pdf": "https://arxiv.org/pdf/2612.22355",
+   "score": 0.637,
+   "interest": "water",
+   "scores": {
+    "water": 0.637,
+    "meters": 0.6039,
+    "methods": 0.6337
+   }
+  },
+  {
+   "id": "2612.22095",
+   "version": 1,
+   "title": "Self-Supervised Hierarchical Representation Learning for Neurological Outcome Prediction from Single-Timepoint EEG After Cardiac Arrest",
+   "abstract": "Electroencephalography (EEG) is central to multimodal neuroprognostication after cardiac arrest, yet clinical deep learning deployment is constrained by heterogeneous montages, variable recording durations, missing clinical metadata, and the absence of continuous multi-day recordings. We present a three-level hierarchical self-supervised framework to predict poor neurological outcome from single-timepoint post-ROSC EEG recordings combined with routine clinical variables. At Level 1, a ConvNeXt-1D and Transformer window encoder is pretrained without outcome labels on 8 s EEG windows via dual masked patch reconstruction and patient-level supervised contrastive learning. At Level 2, a sequence Transformer with learnable attention pooling aggregates up to $N \\le 64$ chronological windows into a patient-level EEG embedding. At Level 3, bidirectional cross-attention fuses the EEG embedding with five clinical variables and explicit missingness indicators. In patient-stratified 5-fold cross-validation across $n=518$ quality-controlled patients from five hospitals in the I-CARE v2.1 cohort, the full multimodal model achieves a pooled out-of-fold ROC AUC of 0.7569 (95% CI [0.7132, 0.7995]), PR AUC of 0.8202, and Brier score of 0.1997. Paired patient-level bootstrap comparisons show that clinical-only logistic regression achieves a ROC AUC of 0.7419 ([0.6988, 0.7841]) and EEG-only modeling achieves 0.7402 ([0.6961, 0.7829]), with paired differences ($Δ\\text{AUC}=+0.0149$, $p=0.58$ vs. clinical-only; $Δ\\text{AUC}=+0.0166$, $p=0.36$ vs. EEG-only) spanning zero. Cross-fold analysis reveals substantial inter-fold variance (AUC 0.6629--0.8180) weakly correlated with site outcome mix ($r=0.110$). We highlight key methodological considerations for single-timepoint EEG prognostication, including leakage control, missingness-aware fusion, and paired statistical benchmarking.",
+   "authors": [
+    "Nabil Hezil",
+    "Ahmed Bouridane",
+    "Ahcene Bounceur",
+    "Rifat Hamoudi"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-14T12:11:55+00:00",
+   "url": "https://arxiv.org/abs/2612.22095",
+   "pdf": "https://arxiv.org/pdf/2612.22095",
+   "score": 0.6357,
+   "interest": "methods",
+   "scores": {
+    "water": 0.555,
+    "meters": 0.6177,
+    "methods": 0.6357
+   }
+  },
+  {
+   "id": "2612.22498",
+   "version": 1,
+   "title": "CSAF: Machine Learning for Survival Analysis in Colon Cancer",
+   "abstract": "Stage II-III colon cancer patients with similar pathological stages may experience substantially different recurrence and survival outcomes, highlighting the need for improved prognostic stratification. Machine learning (ML) models may support this task by combining clinical, pathological, and biomarker information, but their evaluation should reflect the data realistically available at the clinical decision point. We present CSAF, a survival analysis framework evaluated on a curated cohort of 519 stage II-III colon cancer patients. Overall Survival and Disease-free survival are modeled as time-to-event outcomes using Cox Proportional Hazard, Random Survival Forest, Survival Support Vector Machine, and XGBoost Accelerated Failure Time models, evaluated against a clinician-defined score under a nested grouped cross-validation scheme designed to prevent information leakage. We also introduce CSAF-2S, a two-stage variant in which classifier-predicted recurrence probabilities are incorporated as an additional prognostic feature. Models trained with the observed follow-up-derived recurrence variable achieved high apparent performance, inflated by temporal leakage since this variable is not available at the time of surgery. When restricted to perioperative clinical and biomarker-derived variables, performance decreased to clinically realistic estimates comparable to the clinician-defined score. The two-stage variant provided only limited additional improvement in this cohort. These findings highlight the importance of temporal consistency in predictor selection, careful validation of prognostic models, and benchmarking ML models against simple clinical scores in structured oncology cohorts.",
+   "authors": [
+    "Lorenzo Caglioti",
+    "Franco Rugolon",
+    "Daniele Maria Papetti",
+    "Ioanna Miliou"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-14T15:31:06+00:00",
+   "url": "https://arxiv.org/abs/2612.22498",
+   "pdf": "https://arxiv.org/pdf/2612.22498",
+   "score": 0.6263,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5561,
+    "meters": 0.5668,
+    "methods": 0.6263
+   }
+  },
+  {
+   "id": "2612.20607",
+   "version": 1,
+   "title": "Chest X-Ray Counterfactual Generation via Linear Editing and Inversion of Foundation Model Embeddings",
+   "abstract": "In medical imaging, counterfactual image generation is a useful tool for bias assessment, data augmentation, and classifier explainability. However, counterfactuals are mainly realised either by deep structural causal models, which require individually designed and trained mechanisms, or by diffusion models, which are expensive to train and often lack controllability. We demonstrate a simple alternative by fitting a joint ridge regression from findings and covariates to the embeddings of a pretrained foundation model (MedSigLIP). Its coefficients can be used to obtain the closed-form direction in which each finding moves the embedding, while all other findings and covariates are held fixed. To transfer these edits to image space, we introduce embedding pre-image decoding, which optimises the input tokens of a frozen embedding decoder trained for reconstruction until the re-encoded image reflects the desired embedding change. The resulting change is added to the original image, without needing to train a generator on labels or counterfactuals. When adding and removing findings on MIMIC-CXR, our method reaches the highest edit strengths on an independent classifier while leaking substantially less confounder information than diffusion-based editors such as RadEdit. These advantages transfer zero-shot to CheXpert. Code and model weights are available at https://github.com/Felix-012/EPDCounterfactuals",
+   "authors": [
+    "Felix Nützel",
+    "Ömer Durugöl",
+    "Mischa Dombrowski",
+    "Luca Hagen",
+    "Teodora Spasojevic",
+    "Bernhard Kainz"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.LG"
+   ],
+   "published": "2026-12-13T10:05:28+00:00",
+   "url": "https://arxiv.org/abs/2612.20607",
+   "pdf": "https://arxiv.org/pdf/2612.20607",
+   "score": 0.618,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5218,
+    "meters": 0.5406,
+    "methods": 0.618
+   }
+  },
+  {
+   "id": "2612.20605",
+   "version": 1,
+   "title": "PolicyKF: Learning to Control a Kalman Filter",
+   "abstract": "Kalman noted estimation-control duality; learned policies have since reshaped control by mapping sensory evidence to actions. Filtering has not followed: model-driven filters still infer noise under an assumed model family before updating, so reliability hinges on that family and mismatch often forces reselection or retuning. Inspired by legged locomotion, PolicyKF is an interpretable filter-control framework: a small recurrent policy uses dimensionless innovation statistics as sensors, bounded actions on an analytic Kalman filter as actuators, and filter error dynamics as the plant. Backpropagation through the filter uses only reference states in the main loss, without reinforcement learning, amortizing inference into training; runtime needs only nominal noise covariances, without noise-family models or online inference. On a common four-state robust-filtering benchmark, three sizes (widths 16/32/64) use fixed 5213, 13901, and 45101 multiply-accumulates per step, cheaper than 14, 4, and 0 of 20 default variational Bayes recursions; one parameter set beats the retrospective per-family best of 54 baseline configurations on 14 of 15 training families. Both larger sizes beat their per-scenario best on most of eight published benchmarks; beyond training families, PolicyKF beats the per-condition best on most within-trajectory mechanism combinations. For measurement outliers, learned single-step weights are closer to the Bayes reference than classical robust weights; under ambiguity, trade-offs follow the training distribution. Overall, PolicyKF covers more scenarios at similar cost, beats the best retrospective baseline on most composite-noise conditions with one parameter set, and is explainable and predictable via single-step weights and training distributions. Code: https://github.com/yangtaihong59/policykf (public after journal submission).",
+   "authors": [
+    "Taihong Yang",
+    "Junmiao Hu",
+    "Long Zhuang",
+    "Shede Liu",
+    "Bonan Jin",
+    "Liang Zhang",
+    "Yao Li",
+    "Tao Zhang",
+    "Yiqing Yao"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.RO",
+    "eess.SP",
+    "eess.SY"
+   ],
+   "published": "2026-12-13T10:03:13+00:00",
+   "url": "https://arxiv.org/abs/2612.20605",
+   "pdf": "https://arxiv.org/pdf/2612.20605",
+   "score": 0.6167,
+   "interest": "meters",
+   "scores": {
+    "water": 0.5976,
+    "meters": 0.6167,
+    "methods": 0.6049
+   }
+  },
+  {
+   "id": "2612.20394",
+   "version": 1,
+   "title": "SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty",
+   "abstract": "Masked diffusion large language models (dLLMs) generate tokens in parallel by iteratively unmasking a response canvas within a fixed forward-pass budget. Abandoning left-to-right order introduces spatial uncertainty over where a response ends and which masked slots can be committed together. Ranking slots independently can cause premature truncation and same-pass repetition, whereas fixed blocks restrict lookahead and static positional schedules remain sensitive to canvas length. We propose SHORE, a training-free decoder that addresses both global boundary and local positional uncertainty without extra forward passes. Globally, change-point horizon pacing separates active content from tail padding, scales per-pass quotas by entropy, and reopens premature stops within budget. Locally, readout-aligned footprint repulsion spaces out uncertain near-duplicates without delaying confident adjacent tokens. At 64 passes, SHORE improves mean accuracy over the strongest baseline across four math and code benchmarks by 14.77 percentage points on LLaDA-8B and 17.54 on Dream-7B. It remains robust across the tested canvas lengths, transfers directly to Chinese math, and adapts to base models through a structural stopping rule. On a matched timing panel, 32-pass SHORE with horizon-guided dual KV caching achieves lower latency and higher pooled accuracy than 64-pass cached semi-autoregressive decoding. Our code is available at https://github.com/sugarblock233/SHORE.",
+   "authors": [
+    "Junzhao Huang",
+    "Tai Yu",
+    "Yiming Zhou",
+    "Ziyi Guo",
+    "Zhenhua Xu",
+    "Fengqi Yu",
+    "Yunyang Lu",
+    "Ziqian Gao",
+    "Changchun Zhou",
+    "Liang Xie"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-13T03:42:09+00:00",
+   "url": "https://arxiv.org/abs/2612.20394",
+   "pdf": "https://arxiv.org/pdf/2612.20394",
+   "score": 0.6145,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5757,
+    "meters": 0.5473,
+    "methods": 0.6145
+   }
+  },
+  {
+   "id": "2612.22773",
+   "version": 1,
+   "title": "Weight-Space Programming Needs a Standard Library",
+   "abstract": "Autonomous coding agents fail at forward-pass-free Weight-Space Programming because modification requires edits on unobserved activations. We build wsp_toolkit, an open-source toolkit that provides primitives across five static-algebra families (contrast profiling, static weight forensics, surgical steering, hardware compilation, and preflight patch verification) for coding agents to consume via MCP, CLI, and Python SDK. Across 222 verified runs on 20 unmodified WeightBench tasks with Claude Haiku 5.5, Claude Sonnet 5.5, and gpt-6-astra, wsp_toolkit lifts Sonnet on Reasoning-Loop Repair (Variant 3) from 0.110 raw to 0.542, moves Haiku on Dead-Neuron Pruning from 0/3 timeouts to 3/3 solves (15x faster than hints), reaches zero-variance Outlier Migration at 13-15x lower cost than raw Sonnet, and transfers to gpt-6-astra; no run that called the primitives triggered a forward-chain quarantine.",
+   "authors": [
+    "Chandrahas Aroori",
+    "Kirah Sapong"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-14T17:43:06+00:00",
+   "url": "https://arxiv.org/abs/2612.22773",
+   "pdf": "https://arxiv.org/pdf/2612.22773",
+   "score": 0.6132,
+   "interest": "water",
+   "scores": {
+    "water": 0.6132,
+    "meters": 0.5848,
+    "methods": 0.5966
+   }
+  },
+  {
    "id": "2612.19209",
    "version": 1,
    "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
@@ -259,6 +696,60 @@
     "water": 0.6097,
     "meters": 0.5758,
     "methods": 0.5987
+   }
+  },
+  {
+   "id": "2612.20681",
+   "version": 1,
+   "title": "SSGM: A Framework and Evaluation Protocol for Governed Memory in Agentic AI Systems",
+   "abstract": "Persistent memory creates risks beyond retrieval error: agent systems must govern what they store, expose and repair. We present Stability and Safety Governed Memory (SSGM), a framework and evaluation protocol for gated writes, scoped reads, contradiction quarantine and ledger-grounded repair. The protocol evaluates structured governance, raw-to-record induction, provenance stress and benign long-memory utility separately. With trusted structured control fields, SSGM achieves 0% observed risky-write acceptance and leakage success across three stratified 500-scenario LME-Gov resamples, while preserving 99.63--100.00% benign-write acceptance. In the representative Qwen3.5-9B setting, a memory-utility proxy on LongMemEval decreases by 0.10 percentage points relative to write-through, while a separate LoCoMo QA evaluation yields near-baseline answer F1. Raw LME-Gov identifies errors in recovering keys and provenance as the main observed source of unsafe admission. These results support auditable governance of persistent memory under explicit trust assumptions.",
+   "authors": [
+    "Chingkwun Lam",
+    "Jiaxin Li",
+    "KoPang",
+    "Lingfei Zhang",
+    "Zhao Kuo"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-13T11:43:10+00:00",
+   "url": "https://arxiv.org/abs/2612.20681",
+   "pdf": "https://arxiv.org/pdf/2612.20681",
+   "score": 0.6093,
+   "interest": "water",
+   "scores": {
+    "water": 0.6093,
+    "meters": 0.5557,
+    "methods": 0.5708
+   }
+  },
+  {
+   "id": "2612.21497",
+   "version": 1,
+   "title": "Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference",
+   "abstract": "Large language model (LLM) inference places high demands on memory capacity and bandwidth through model weights and the key-value (KV) cache. We present Page Parcels, a memory-system organization that stores these data in a compact, bit-exact form and reconstructs native FP8 or BF16 values before computation. A fixed-width exponent code, an outlier stream, and unchanged sign and mantissa fields provide the evaluated lossless codec. The architectural contribution is the organization around that codec: independently decodable, variable-size chunks; chunk-vector indexing; packing of parcels across physical-frame boundaries; and shared metadata for offline-recoded weights and dynamically generated KV entries. Where Linearly Compressed Pages uses fixed-size compressed cache-line slots, Page Parcels uses independently decodable chunks of variable physical length and packs their parcels across frame boundaries. The design targets read-only weights and write-once KV chunks and requires operating-system and allocation support while retaining native inference arithmetic and kernels. Across four LLMs, checkpoint and captured-KV analysis yields net footprints of 70.9-71.2% of native size for BF16 configurations and 84.4-88.2% for mixed-precision configurations with FP8 weights and BF16 KV data. Two-layer DRAM replay reports 24.7-28.7% lower BF16 traffic. Native-A100-calibrated roofline models project 1.26-1.40$\\times$ decode speedup for three models, conditional on sufficient decoder throughput. These projections establish potential under the modeled conditions; they are not measurements of an integrated Page Parcels system.",
+   "authors": [
+    "Maxwell Michalec",
+    "Swamit Tannu",
+    "Gurindar S. Sohi"
+   ],
+   "primary": "cs.AR",
+   "categories": [
+    "cs.AR",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-14T05:00:43+00:00",
+   "url": "https://arxiv.org/abs/2612.21497",
+   "pdf": "https://arxiv.org/pdf/2612.21497",
+   "score": 0.6038,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5836,
+    "meters": 0.5658,
+    "methods": 0.6038
    }
   },
   {
@@ -325,6 +816,30 @@
     "water": 0.5585,
     "meters": 0.5321,
     "methods": 0.5967
+   }
+  },
+  {
+   "id": "2612.21383",
+   "version": 1,
+   "title": "One Adapter per Token: Plug-and-Play Multi-Concept LoRA Composition on Multimodal Diffusion Transformers",
+   "abstract": "A LoRA adapter teaches a text-to-image model one new subject from a few photos, then loads and unloads without a trace. Creators train and share such adapters across companies and open communities, so generating one learned subject is easy. Generating two or more learned subjects in one image still fails: traits leak, positions go wrong, and identities drift. On the strongest open backbones, blending the adapters at tuned ratios only rescales each subject's update. Every token still receives every adapter. We reframe composition from blending adapters to binding, assigning each prompt word and each image patch to at most one owning concept. Three findings ground the binding. First, two adapters' updates collide rather than mix when summed on the same token, and the collision grows with training. Second, no tested merge weight escapes: an update below its trained strength loses its subject. Third, in the tested settings the base model, not the adapters, sets where each subject stands, as routing moves a subject less than a new seed does. From these findings we propose Token-Wise Exclusive LoRA Routing (TWLR), a generation-time binding with no retraining and no user-drawn layout. We also enable plug-and-play over a loaded LoRA library through the same binding. The prompt alone picks which adapters act, and adapters it never names never touch the image. On the MMDiT backbone FLUX, TWLR outperforms or matches every training-free composition method we test, on Qwen-Image it beats merging, and its Random Split configuration delivers most of the gain at 1.26x merging's cost.",
+   "authors": [
+    "Yerin Yoon",
+    "Ho Bae"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-14T02:53:01+00:00",
+   "url": "https://arxiv.org/abs/2612.21383",
+   "pdf": "https://arxiv.org/pdf/2612.21383",
+   "score": 0.5688,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5514,
+    "meters": 0.5412,
+    "methods": 0.5688
    }
   },
   {

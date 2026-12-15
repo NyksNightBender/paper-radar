@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 15 December 2026** (12 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 15 December 2026** (31 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
+| 0.81 | [Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison](https://arxiv.org/abs/2612.20787) | Time-series anomaly detection |
+| 0.80 | [Dual-Coordinate Temporal Evidence Calibration for Multivariate Time-Series Anomaly Detection](https://arxiv.org/abs/2612.21861) | Time-series anomaly detection |
+| 0.79 | [Explainability-Guided Diversity for Unsupervised Anomaly Detection Ensembles](https://arxiv.org/abs/2612.21927) | Time-series anomaly detection |
 | 0.77 | [A Novel Node-based Modulo-K Clustering Tree for Automatic Traffic Incident Classification](https://arxiv.org/abs/2612.19978) | Time-series anomaly detection |
 | 0.77 | [Generalized Multimodal Industrial Anomaly Detection](https://arxiv.org/abs/2612.19150) | Time-series anomaly detection |
-| 0.77 | [Prototype-Guided Representation Learning for Open-Set Graph-Level Anomaly Detection](https://arxiv.org/abs/2612.19630) | Time-series anomaly detection |
-| 0.73 | [SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding](https://arxiv.org/abs/2612.20127) | Time-series anomaly detection |
-| 0.72 | [Robust Tensor Autoregression with Heavy-Tailed Losses](https://arxiv.org/abs/2612.19659) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
