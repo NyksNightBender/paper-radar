@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T03:45:38+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 12,
+ "papers": [
+  {
+   "id": "2612.19978",
+   "version": 1,
+   "title": "A Novel Node-based Modulo-K Clustering Tree for Automatic Traffic Incident Classification",
+   "abstract": "Outlier detection (OD) is popular in data science. It is essential and important to detect outliers such as abnormal situations and data errors in traffic data in order to deal with abnormal traffic situation for the development in road network management. In this paper, a novel node-based modulo-k (MK) clustering tree OD method is proposed for a real large-scale traffic database from a 4-arm junction at Hong Kong. Traffic data in the traffic database was proceeded a transformation from a video format to a spatial-temporal (ST) signal format. The ST-signal is projected as two-dimensional (2D) or three-dimensional (3D) datapoints by a principal component analysis (PCA). This proposed MK method is a hybrid method of three classical clustering-based, density-based and distance-based approaches. It contains advantages in three classical approaches and outperforms all of them in OD. It is a binary tree structure that all left nodes contain inliers only and there is a right node only extension, in which the elements in the last right node are regarded as potential outliers. With the elements at the bottommost right node, an identification of a real outlier is based on a valuable outlier score composed by Euclidean distance and local outlier. Since outliers are spatially overlapped with inliers in the dataset, a modified MK method is proposed to remedy the problem. Afterward, an Automatic Incident Classification (AIC) aims to determine three categories of outliers. Herein, the modified MK method is firstly applied to classify inliers and outliers, with a special design of a statistical inlier-and-outlier ratio to classify the two categories of outliers. An overall DSRs in the 2D and 3D extended traffic datasets for OD are 95.30% and 96.80%. In AIC, the classification rates of the modified MK method are 94.29% and 96.25% for 2D and 3D datasets, respectively.",
+   "authors": [
+    "Carol H. M. Wong",
+    "Henry Y. T. Ngan",
+    "Nelson H. C. Yung",
+    "Alan Wee-Chung Liew"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-12T14:08:30+00:00",
+   "url": "https://arxiv.org/abs/2612.19978",
+   "pdf": "https://arxiv.org/pdf/2612.19978",
+   "score": 0.7745,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7053,
+    "meters": 0.6732,
+    "methods": 0.7745
+   }
+  },
+  {
+   "id": "2612.19150",
+   "version": 1,
+   "title": "Generalized Multimodal Industrial Anomaly Detection",
+   "abstract": "Multimodal industrial anomaly detection (MIAD) aims to detect and localize subtle defects from sensor inputs (e.g., RGB images (R), point clouds (P)), and/or text descriptions (T). Despite great advances, a couple of limitations remain: (1) Separate investigation of individual problem settings (e.g., distinct inputs), leading to minimal knowledge transfer and sharing of technical insights in between. (2) Limited study of generalizable detectors able to tackle varying settings all together. In response, we put forward the \\textit{generalized MIAD} task, a unified perspective characterized by (1) maximizing the joint use of whatever data are available for model training; (2) maximizing the usability and harnessing of such a trained model across diverse deployment settings. As the first attempt to address this, we introduce \\textit{GemiAD}, a generalized MIAD framework that supports a variety of input configurations (e.g., R, P, R+P, R+T, R+P+T) in a single architecture. This is made possible by learning per-modality representations and learning to aggregate heterogeneous matching cues from whatever input modalities are in place end to end. To enhance optimization, we generate synthetic anomalies spatially aligned across images and point clouds in the feature space of training data, and derive a modality dropout scheme. Extensive experiments on two standard benchmarks, MVTec 3D-AD and Eyecandies, show that GemiAD consistently outperforms state-of-the-art methods across a variety of input configurations and evaluation conditions (e.g., full-shot single-class and multiclass learning, zero-shot cross-class and cross-dataset transfer). Code and models will be publicly available.",
+   "authors": [
+    "Zhe Zhang",
+    "Mingxiu Cai",
+    "Gaochang Wu",
+    "Jing Zhang",
+    "Dacheng Tao",
+    "Tianyou Chai",
+    "Xiatian Zhu"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "eess.IV"
+   ],
+   "published": "2026-12-08T03:24:26+00:00",
+   "url": "https://arxiv.org/abs/2612.19150",
+   "pdf": "https://arxiv.org/pdf/2612.19150",
+   "score": 0.7685,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7062,
+    "meters": 0.6723,
+    "methods": 0.7685
+   }
+  },
+  {
+   "id": "2612.19630",
+   "version": 1,
+   "title": "Prototype-Guided Representation Learning for Open-Set Graph-Level Anomaly Detection",
+   "abstract": "Supervised graph-level anomaly detection (GLAD) typically assumes that the anomaly classes encountered at test time are represented in training. In open-set GLAD, a detector trained on labeled normal graphs and seen anomalies must also recognize anomalies from previously unseen classes. We propose Open-Set Graph-Level Anomaly Detection (OSGLAD), a framework that uses learned normal patterns to guide both graph representation and anomaly scoring. OSGLAD first trains a graph encoder and clusters the embeddings of normal training graphs to obtain a set of prototypes. These prototypes provide a context for weighting nodes during graph readout, allowing different normal patterns to guide attention when multiple prototypes are used. A separate set of reference vectors is initialized from the prototypes and trained to score each graph by its highest cosine similarity to a reference. A low similarity to every reference yields a high anomaly score. On both open-set benchmarks, OSGLAD leads the evaluated methods on unseen anomalies in mean area under the receiver operating characteristic curve (AUROC) and mean area under the precision-recall curve (AUPR). Under closed-set evaluation, it achieves the highest AUROC on 11 of 12 datasets and the highest AUPR on eight.",
+   "authors": [
+    "Yunfei Zhang",
+    "Yawen Zou",
+    "Yijin Wei",
+    "Shunsuke Sakai",
+    "Zi Wang",
+    "Chunzhi Gu",
+    "Chao Zhang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-12T04:20:24+00:00",
+   "url": "https://arxiv.org/abs/2612.19630",
+   "pdf": "https://arxiv.org/pdf/2612.19630",
+   "score": 0.7663,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7178,
+    "meters": 0.6484,
+    "methods": 0.7663
+   }
+  },
+  {
+   "id": "2612.20127",
+   "version": 1,
+   "title": "SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding",
+   "abstract": "Video Anomaly Detection (VAD) has gained significant attention with the emergence of Large Language Models (LLMs) and Multimodal Large Language Models (MLLMs), enabling increasingly sophisticated anomaly understanding. However, recent approaches predominantly focus on multi-scene benchmarks featuring recognizable anomaly categories, often overlooking the more challenging problem of detecting deviations from scene-specific normal behavior. Moreover, existing evaluations largely emphasize anomaly recognition and temporal detection, with limited attention to spatial localization, object tracking, and contextual understanding. To address these limitations, we introduce SceneVAU-Bench, a benchmark for scene-specific Video Anomaly Understanding (VAU). We enrich established single-scene VAD datasets with natural-language anomaly descriptions and evaluate twelve existing methods across multiple dimensions of anomaly understanding. Our results reveal significant limitations in current approaches, highlighting the gap between recognizing anomalous actions and accurately detecting, localizing, and explaining context-dependent anomalies.",
+   "authors": [
+    "Furkan Mumcu",
+    "Lokman Bekit",
+    "Nghia T. Nguyen",
+    "Michael J. Jones",
+    "Anoop Cherian",
+    "Yasin Yilmaz"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-12T17:14:49+00:00",
+   "url": "https://arxiv.org/abs/2612.20127",
+   "pdf": "https://arxiv.org/pdf/2612.20127",
+   "score": 0.7333,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6587,
+    "meters": 0.6298,
+    "methods": 0.7333
+   }
+  },
+  {
+   "id": "2612.19659",
+   "version": 1,
+   "title": "Robust Tensor Autoregression with Heavy-Tailed Losses",
+   "abstract": "High-dimensional time series models such as vector autoregression (VAR) suffer from over-parameterization and from sensitivity to heavy-tailed noise and outliers. We propose a robust tensor autoregression (TAR) framework that combines a low-rank Tucker decomposition model of the coefficient tensor with a family of smoothed robust losses governed by a shape parameter $p\\in[0,1]$ and a threshold $δ>0$. The family has a quadratic core and interpolates between the convex Huber loss ($p=1$) and the nonconvex log-Huber loss ($p=0$), with $\\ell_p$-type tails for $0<p<1$; we bound its gradients and identify the residual densities it implies. The resulting nonconvex problem is solved by alternating minimization with iteratively reweighted least squares (IRLS) block updates, each reduced to a linear system that is solved by warm-started conjugate gradient (CG) and evaluated by an Einstein-summation scheme that avoids forming Kronecker products. Under bounded-iterate and uniform-curvature assumptions, we show that every block update decreases the objective, that the squared gradient norm is summable along the iterates, and that every limit point is a stationary point. On Wikipedia page views with additive Student-$t$ noise, the Huber loss significantly reduces the error under Cauchy noise but the error reduction becomes marginal for a relatively large degree of freedom. On high-dimensional hourly Wikipedia page views and daily North American temperatures, the TAR model achieves the best prediction performance with robust losses and outperforms the baseline models.",
+   "authors": [
+    "Xinyu Chen",
+    "Christian Kümmerle",
+    "Jinhua Zhao"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.LG"
+   ],
+   "published": "2026-12-12T05:15:30+00:00",
+   "url": "https://arxiv.org/abs/2612.19659",
+   "pdf": "https://arxiv.org/pdf/2612.19659",
+   "score": 0.721,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6077,
+    "meters": 0.6448,
+    "methods": 0.721
+   }
+  },
+  {
+   "id": "2612.19313",
+   "version": 1,
+   "title": "Adaptive banding and tapering estimation for high-dimensional covariance matrices under operator norm",
+   "abstract": "Banding and tapering are widely used to estimate high-dimensional covariance matrices with bandable structures. However, selecting their bandwidths from the data while retaining minimax optimality under the operator norm is challenging. For general bandable covariance matrices, we develop a two-index information criterion for bandwidth selection and show that the resulting banding and tapering estimators adaptively attain the minimax rate. For Toeplitz covariance matrices, we adapt the criterion to the distinct bias--variance structure induced by the Toeplitz constraint and obtain adaptive minimax rates for estimating both the covariance matrix and its inverse, even from a single realization. In both settings, our results hold under conditions that allow short-range temporal dependence across observations. We use simulations to compare the proposed methods with competing approaches and two applications to illustrate their use in forecasting temperature anomalies and sea surface temperatures.",
+   "authors": [
+    "Hsueh-Han Huang",
+    "Ching-Kang Ing",
+    "Ruey S. Tsay"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.LG"
+   ],
+   "published": "2026-12-11T19:41:22+00:00",
+   "url": "https://arxiv.org/abs/2612.19313",
+   "pdf": "https://arxiv.org/pdf/2612.19313",
+   "score": 0.6859,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6269,
+    "meters": 0.6378,
+    "methods": 0.6859
+   }
+  },
+  {
+   "id": "2612.19212",
+   "version": 1,
+   "title": "Quantifying Identity Leakage in Repeated-Measurement Machine Learning",
+   "abstract": "In repeated-measurement data, each subject contributes many trials or windows, so a model evaluated with a record-wise split can score well by recognizing the subject instead of solving the task. Subject-disjoint evaluation avoids this, but it cannot say whether an existing record-wise result is evidence. We show that a record-wise protocol admits a classifier of accuracy at least $\\tildeρκ$, where $\\tildeρ$ is subject re-identifiability and $κ$ is the share of records whose label equals their subject's modal training label. Both factors are estimated from the data before the target model is trained, and the classifier that attains the bound is identity prediction followed by a training-label lookup. On two gait datasets, this identity-only classifier reaches 99.3% and 96.1% window-level accuracy, matching or exceeding every model trained on the diagnosis, while the best window-level subject-disjoint accuracies are 75.7% and 63.7%. When we vary $κ$ by relabeling gaitndd, a random forest's leakage gap tracks it ($r=0.98$), and on EEG, the audit predicted a large effect before any task model was trained (identity-only accuracy 94.6%). On EEG, the restricted permutation test passes a random forest whose record-wise score the audit flags, because the two answer different questions. We also measure a model-selection channel that subject-disjoint splitting does not close, and show that folds formed over walk files rather than subjects account for part of a published gaitpdb result.",
+   "authors": [
+    "Mihir Parashar",
+    "Aarya Bajaj"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-11T06:54:01+00:00",
+   "url": "https://arxiv.org/abs/2612.19212",
+   "pdf": "https://arxiv.org/pdf/2612.19212",
+   "score": 0.6665,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6016,
+    "meters": 0.5971,
+    "methods": 0.6665
+   }
+  },
+  {
+   "id": "2612.19646",
+   "version": 1,
+   "title": "Documented False Conductors as Negative Labels for Copper Prospect Ranking in Massive Sulfide Exploration",
+   "abstract": "We introduce a drillhole-centred, geophysically informed formulation for the exploration of massive sulfide mineralization in which conventional assay-based positive prospectivity labels are contrasted with geologically characterized false-conductor negative labels. Non-target conductive materials, such as graphitic horizons, can produce electromagnetic anomalies resembling those associated with mineralization. Our task is to incorporate these geologically characterized false conductors as negative training labels for the purpose of copper prospectivity ranking. We utilize a large language model-assisted workflow that converts historical mineral assessment reports into traceable drillhole labels, including geologically verified false conductors such as graphitic horizons, and links them to local airborne electromagnetic and magnetic raster neighbourhoods. Therefore, the resulting classifier operates on a geophysically informed prospectivity problem involving contrasting geological drilling outcomes. A compact convolutional neural network trained on these labels was able to effectively discriminate between copper-enriched and false-conductor drillhole settings using local electromagnetic, magnetic, and structural raster data. The model achieved a pooled out-of-fold ROC-AUC of 0.733 under spatially grouped cross-validation, with a spatial-group bootstrap 95% confidence interval of 0.645 to 0.806. Results of this study demonstrate that in the context of local massive sulfide exploration, a classifier can distinguish potentially overlapping geophysical responses when provided with local geophysical observations linked to geological evidence. The workflow provided in this study forms a basis for future priority ranking of detected electromagnetic anomalies to support informed decision making in mineral exploration.",
+   "authors": [
+    "Arya Kimiaghalam",
+    "Mohammad Parsa",
+    "Andrei Swidinsky"
+   ],
+   "primary": "physics.geo-ph",
+   "categories": [
+    "physics.geo-ph",
+    "cs.AI"
+   ],
+   "published": "2026-12-12T04:55:46+00:00",
+   "url": "https://arxiv.org/abs/2612.19646",
+   "pdf": "https://arxiv.org/pdf/2612.19646",
+   "score": 0.6378,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6077,
+    "meters": 0.5778,
+    "methods": 0.6378
+   }
+  },
+  {
+   "id": "2612.19209",
+   "version": 1,
+   "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+   "abstract": "Deploying LLM agents in evolving workflows relies on recursive self-improvement (RSI) of the agent harness---iteratively revising skill files (SKILL.md) and Python wrappers against a small operational suite ($D_{\\mathrm{ev}}$) around frozen weights. While harness updates improve $D_{\\mathrm{ev}}$, deployed agents frequently degrade under out-of-distribution traffic ($D_{\\mathrm{ood}}$). Existing regularizers pair task-ID denylists with token-cost penalties, missing paraphrased entity/PII leaks while favoring verification-omitting heuristics that cut token usage. We show harness overfitting spans two regimes: (i) information-inefficient memorization (instance literals, narrow patches, branch bloat, high-churn edits), and (ii) information-compact spurious shortcuts (low-entropy edits omitting preconditions, policy confirmations, or test checks). We introduce a single-backbone two-stage verification cascade on one Qwen3-1.7B-Base model (3.52 GiB VRAM) requiring zero extra rollouts. Stage I (MDL-Gate) disables adapters for an exact Shannon prior ($\\mathrm{NetMDL} > 0$) with parameter-free $O(1/\\sqrt{N})$ capacity and Bernoulli non-regression bounds. Stage II (RSI-Verifier) activates a domain-disjoint calibrated LoRA head ($p_{\\mathrm{gen}} \\ge τ^*$) with MDL/AST telemetry and 1-pass batched Leave-One-Hunk-Out (LOHO) pruning (~45 ms). Across 124 diagnostics and five public shift benchmarks spanning Qwen3-4B, Qwen3-14B, and Codex CLI (HotpotQA/MuSiQue, GSM-Symbolic, tau-bench, BigCodeBench/HumanEval+, and SWE-bench Verified) with zero retraining, our cascade lifts compact-shortcut rejection from 0.0% to 91.7% (AUROC = 0.972), raises TextGrad OOD accuracy from 69.45% to 75.56% (-43% bytes), lifts HumanEval+ to 77.09%--83.85%, and raises cross-repo SWE-bench OOD resolve rate from 50.00% to 62.50% while halving regression breakage.",
+   "authors": [
+    "Jinyuan Liu",
+    "Zhicheng Zhao"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-11T06:19:46+00:00",
+   "url": "https://arxiv.org/abs/2612.19209",
+   "pdf": "https://arxiv.org/pdf/2612.19209",
+   "score": 0.6097,
+   "interest": "water",
+   "scores": {
+    "water": 0.6097,
+    "meters": 0.5758,
+    "methods": 0.5987
+   }
+  },
+  {
+   "id": "2612.19828",
+   "version": 1,
+   "title": "FlowPPO: Proximal Policy Optimization for Deterministic Flow Models",
+   "abstract": "Reinforcement learning for diffusion and flow models adapts pretrained generators to human preferences while preserving fast deterministic ODE sampling. Across reinforcement learning domains, Proximal Policy Optimization works reliably because clipped probability ratios reuse rollouts across stable updates without trajectory backpropagation. However, likelihood ratio policy gradients require stochastic transition densities, whereas deterministic ODE trajectories lack transition probabilities and observe rewards only at the final image. Existing methods bypass this by injecting rollout noise, backpropagating gradients across denoising steps, or fitting local targets, causing a mismatch between training and inference, heavy memory cost, or unverified trajectory shifts. To resolve these bottlenecks, we propose FlowPPO, a deterministic alignment framework wrapping each clean latent prediction in a calibrated Gaussian surrogate for noiseless probability ratios. Along the terminal reward gradient, FlowPPO evaluates symmetric forward continuations to verify downstream gains without generator backpropagation. During optimization, coordinatewise dual clipping bounds outlier latent updates, while online microgroup synchronization refreshes early denoising states across shared parameters. Across 15 single reward and joint alignment tasks, FlowPPO consistently outperforms baselines, improving PickScore by up to 7.6%, lifting held out HPSv3 by up to 10.2% over DiffusionOPSD v2, and exceeding three human wins per loss on PickScore specialists. Wall clock comparisons under official configurations further show FlowPPO reaches baseline alignment threefold faster on SD3.5-M and cuts training compute by 68% versus full batch regeneration. Overall, FlowPPO offers a practical framework for optimizing deterministic flows without a critic.",
+   "authors": [
+    "Wei Chow",
+    "Xiongwei Zhu",
+    "Lingdong Kong",
+    "XiuYu Zhang",
+    "Jingxi Duan",
+    "Xian Sun",
+    "Yingshuo Wang",
+    "Qinyi Shen",
+    "Alan Liang",
+    "Dongyue Lu",
+    "Yifei Dong",
+    "Guian Fang",
+    "Shengqiong Wu",
+    "Jiayi Lyu",
+    "Leigang Qu",
+    "Tat-Seng Chua"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CV"
+   ],
+   "published": "2026-12-12T10:17:58+00:00",
+   "url": "https://arxiv.org/abs/2612.19828",
+   "pdf": "https://arxiv.org/pdf/2612.19828",
+   "score": 0.6001,
+   "interest": "water",
+   "scores": {
+    "water": 0.6001,
+    "meters": 0.5758,
+    "methods": 0.5769
+   }
+  },
+  {
+   "id": "2612.19637",
+   "version": 1,
+   "title": "Identity Lives in the Task Outputs: Measuring Re-identification Risk in Multitask Face and Body Embeddings",
+   "abstract": "A single embedding that serves many face and body tasks suits settings such as driver monitoring, where one camera must read emotion, gaze, pose and action. Such an embedding is also biometric data. We measure how much identity a multitask face-and-body embedding carries, built on frozen CLIP and DINOv2 ViT-B backbones, using a learned attacker evaluated on unseen identities. Our main finding is that identity is carried by the task outputs themselves. Given only the 154 outputs of the emotion, age, gaze, pose and action heads, the attacker verifies CelebA identities with AUC 0.85-0.91, against 0.89-0.94 from the full 1024-D embedding, and random projections of the embedding to the same width leak slightly more. This is not specific to our models: the non-demographic outputs of two public multitask models, FaceXFormer for faces and Hulk for bodies, verify identities outside their training data at AUC 0.92. Hard decisions still leak: four class labels alone give AUC 0.69-0.76, and every hard-decision interface we tested falls outside our utility tolerance. This persistent leakage is consistent with what happens when we try to remove identity. Linear subspace removal (including iterative null-space projection), gradient-reversal adversaries and two nonlinear erasers either leave identity recoverable (CelebA AUC at least 0.86 wherever utility is kept) or break a task, and the nonlinear erasers met our gender and race targets in none of 18 runs. Cosine-similarity evaluation hides this: after linear identity removal on DINOv2, cosine AUC falls to 0.53-0.58 while the learned attacker still reaches 0.74-0.86. Privacy claims for shared human representations should be tested with learned attackers on disjoint identities.",
+   "authors": [
+    "Ricardo Ornelas",
+    "Kianna Ng",
+    "Ross Greer"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-12T04:39:39+00:00",
+   "url": "https://arxiv.org/abs/2612.19637",
+   "pdf": "https://arxiv.org/pdf/2612.19637",
+   "score": 0.5967,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5585,
+    "meters": 0.5321,
+    "methods": 0.5967
+   }
+  },
+  {
+   "id": "2612.19658",
+   "version": 1,
+   "title": "Active Power Decoupling Under Non-Unity Power Factor for a Current-Fed DAB-Based Single-Stage Microinverter",
+   "abstract": "Single-stage microinverters conventionally rely on bulky electrolytic capacitors to buffer the double-line-frequency power ripple, which limits their reliability and power density. This article repurposes the clamping capacitor of a current-fed dual active bridge (DAB) converter as an active power decoupling (APD) element, without adding any power-stage component. A modulation strategy with bidirectional power transfer is proposed so that APD is maintained not only under unity power factor but also under non-unity power factors, where the instantaneous output power reverses polarity near the grid zero crossings. The clamping capacitance and its peak voltage are selected from the APD and power transfer constraints. At the voltage zero crossings, the phase shift must reverse its polarity; a volt-second analysis of the DAB equivalent circuit shows that applying this step directly leaves a DC offset in the leakage inductor current, which is avoided by a blanking interval that starts and ends at the center of a DC side bridge voltage pulse. Under resistive, capacitive, and inductive loads, a 300W prototype suppresses the double-line-frequency input current with only 250 μF, more than 95% smaller than DAB-based passive decoupling, and reaches peak efficiency of 96.9% and a power density of 2.2 W/cm^3.",
+   "authors": [
+    "Xipei Yu",
+    "Tianyi Jiang",
+    "Qiang Li",
+    "Liyan Zhu"
+   ],
+   "primary": "eess.SY",
+   "categories": [
+    "eess.SY"
+   ],
+   "published": "2026-12-12T05:15:12+00:00",
+   "url": "https://arxiv.org/abs/2612.19658",
+   "pdf": "https://arxiv.org/pdf/2612.19658",
+   "score": 0.5379,
+   "interest": "meters",
+   "scores": {
+    "water": 0.5362,
+    "meters": 0.5379,
+    "methods": 0.4246
+   }
+  }
+ ]
+}

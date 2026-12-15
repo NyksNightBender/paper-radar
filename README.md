@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 14 December 2026** (24 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 15 December 2026** (12 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.84 | [FATES: Training-Free Multi-Scale Evidence Aggregation for Time-Series Anomaly Detection](https://arxiv.org/abs/2612.18093) | Time-series anomaly detection |
-| 0.82 | [DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection](https://arxiv.org/abs/2612.18168) | Time-series anomaly detection |
-| 0.78 | [PoSE: Complementary Predictive and Structural Energies for Time Series Anomaly Detection](https://arxiv.org/abs/2612.18552) | Time-series anomaly detection |
-| 0.76 | [CyPRESS: Efficient and Robust Anomaly Detection for Industrial Control Systems with Structurally Sparse Representations](https://arxiv.org/abs/2612.18867) | Time-series anomaly detection |
-| 0.74 | [Distilling Tabular Outlier Foundation Models into Efficient Logic Circuits](https://arxiv.org/abs/2612.17774) | Time-series anomaly detection |
+| 0.77 | [A Novel Node-based Modulo-K Clustering Tree for Automatic Traffic Incident Classification](https://arxiv.org/abs/2612.19978) | Time-series anomaly detection |
+| 0.77 | [Generalized Multimodal Industrial Anomaly Detection](https://arxiv.org/abs/2612.19150) | Time-series anomaly detection |
+| 0.77 | [Prototype-Guided Representation Learning for Open-Set Graph-Level Anomaly Detection](https://arxiv.org/abs/2612.19630) | Time-series anomaly detection |
+| 0.73 | [SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding](https://arxiv.org/abs/2612.20127) | Time-series anomaly detection |
+| 0.72 | [Robust Tensor Autoregression with Heavy-Tailed Losses](https://arxiv.org/abs/2612.19659) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
