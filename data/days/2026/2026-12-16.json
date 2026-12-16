@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T02:58:57+00:00",
+ "generated_at": "2026-12-16T06:32:25+00:00",
  "model": "BAAI/bge-small-en-v1.5",
  "interests": [
   {
@@ -16,8 +16,64 @@
    "name": "Time-series anomaly detection"
   }
  ],
- "count": 8,
+ "count": 19,
  "papers": [
+  {
+   "id": "2612.24635",
+   "version": 1,
+   "title": "Testable knowledge from past evaluations guides anomaly detector selection across processes",
+   "abstract": "No single anomaly detector performs best across industrial processes, and rankings from past evaluations record which detector worked without indicating when it will work again. We show that past evaluations and the published literature can be converted into testable claims about which temporal patterns and relationships among variables favor particular detectors. Each claim is linked to its supporting evidence and the conditions under which it holds. On 213 cases from 16 industrial datasets, language model agents test these claims by evaluating at most five of 122 configurations per case, and revise them when measurements conflict. Experience accumulated across cases raised the top-five selection rate from 39.9% to 54.5% in all 10 folds, with a mean selection rank of 12.16, and the framework achieved the best mean rank among seven selectors on 50 nonindustrial cases without domain-specific knowledge. Detector-selection experience can thus be tested and revised, not merely stored.",
+   "authors": [
+    "Ziyang Wang",
+    "Gengyuan Xu",
+    "Haotian Yang",
+    "Chongyang Pan",
+    "Tianchi Yuan",
+    "Chunhui Zhao"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-15T15:07:49+00:00",
+   "url": "https://arxiv.org/abs/2612.24635",
+   "pdf": "https://arxiv.org/pdf/2612.24635",
+   "score": 0.7669,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7127,
+    "meters": 0.6857,
+    "methods": 0.7669
+   }
+  },
+  {
+   "id": "2612.23958",
+   "version": 1,
+   "title": "Change-Point Detection with the Shortest Hamiltonian Path: Exact Inference and Optimal Localisation in Any Dimension",
+   "abstract": "We propose a nonparametric method for detecting and locating a change in the distribution of a sequence of observations, in any dimension, including dimensions far larger than the sample size. The observations are joined by a shortest Hamiltonian path, the shortest route that visits each of them once, and a change shows up as a split of the sequence that the path rarely crosses. Because the path is a line, the null distribution of the test statistic is the same for all data of a given sample size: p-values are exact and need no resampling, and the method also gives a confidence set for the change-point with exact coverage in finite samples. A single quantity, the purity of the path at the change-point, governs how well the change is detected and located. It splits into a part that depends only on the two distributions and a part that depends only on the path, and this tells us which cheaper orderings can replace the shortest path, among them greedy and 2-opt paths and the order along a Hilbert curve. In fixed dimension the test is consistent against any change and the change-point is located with error bounded in probability, which is optimal; in high dimension, with the sample size fixed, a greedy version of the path detects changes in mean and in scale at the minimax rates. The method extends to several change-points and to serially dependent data, and is illustrated on simulated and real data.",
+   "authors": [
+    "Spandan Ghoshal",
+    "Trisha Dawn",
+    "Angshuman Roy",
+    "Anil K. Ghosh"
+   ],
+   "primary": "stat.ME",
+   "categories": [
+    "stat.ME",
+    "math.ST",
+    "stat.AP"
+   ],
+   "published": "2026-12-15T07:56:01+00:00",
+   "url": "https://arxiv.org/abs/2612.23958",
+   "pdf": "https://arxiv.org/pdf/2612.23958",
+   "score": 0.7041,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6558,
+    "meters": 0.635,
+    "methods": 0.7041
+   }
+  },
   {
    "id": "2612.23670",
    "version": 1,
@@ -70,6 +126,111 @@
    }
   },
   {
+   "id": "2612.24095",
+   "version": 1,
+   "title": "STEP-NC edge-cloud manufacturing system featuring real-time workingstep navigation for tool breakage monitoring",
+   "abstract": "Machining monitors should interpret signals in the context of the running process. Commercial numerical controllers, however, do not report which workingstep of the process plan is running. A monitor that sees only the signal therefore cannot tell a broken tool from a planned parameter change. In an edge-cloud manufacturing system, the STEP-NC process plan is available next to the machine. Each workingstep links a feature, an operation, a tool, a toolpath and cutting parameters. This paper uses this knowledge for tool breakage monitoring. The plan is converted into a toolpath map whose primitives carry their workingstep, operation and tool. A three-dimensional R-tree retrieves the primitives near each tool position, and an online hidden Markov model infers the running workingstep from the position sequence. The operation type of the workingstep selects the monitored signal, vibration for milling and the controller spindle load for drilling. The workingstep also supplies a normal reference and the planned feed and spindle speed. Breakage detection thus becomes a one-sided test that separates a loss of cutting from a planned parameter change. On shop-floor recordings, the navigation agreed with the controller-derived workingstep group on 97.84% of frames and with 99.13% of fine-workingstep anchors. The test raised no false alarm under more aggressive parameters. It detected all three drill fractures from the spindle load. From vibration, it detected both end-mill fractures with a tool-level reference and one with the workingstep reference. Learned anomaly detectors responded to the loss of cutting mainly when they received the navigated context.",
+   "authors": [
+    "Mingkang Zhang",
+    "Wenlei Xiao",
+    "Songyuan Xue",
+    "Yan Liu",
+    "Chen Yang",
+    "Gang Zhao"
+   ],
+   "primary": "cs.CE",
+   "categories": [
+    "cs.CE"
+   ],
+   "published": "2026-12-15T09:38:17+00:00",
+   "url": "https://arxiv.org/abs/2612.24095",
+   "pdf": "https://arxiv.org/pdf/2612.24095",
+   "score": 0.6711,
+   "interest": "water",
+   "scores": {
+    "water": 0.6711,
+    "meters": 0.623,
+    "methods": 0.6426
+   }
+  },
+  {
+   "id": "2612.24820",
+   "version": 1,
+   "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+   "abstract": "Early failure detection for frozen vision-language-action (VLA) policies remains a key challenge for enabling timely intervention by upper-level robot-use agents (RUAs), as existing monitors rely on monotonic accumulation or time-varying conformal bands that drift or destabilize across unseen tasks. In contrast, sequential change-point detection naturally accumulates sustained anomalies while resetting after transient false scares. Motivated by this, we propose ReSET (Resetting Sequential Evidence Testing), a lightweight causal monitor that tracks ordered action-chunk evolution using only binary episode-level supervision. ReSET trains a three-branch relative sequence model with a length-normalized terminal objective and supermartingale regularization, and deploys the self-resetting Shiryaev-Roberts recursion with a constant threshold from inner leave-one-task-out calibration. Experiments across seven cohorts spanning three VLAs and three benchmarks show that one ReSET model per fold outperforms strong monitoring baselines in timeliness and stability, while triggering timely RUA takeover that substantially improves closed-loop recovery on alarmed episodes.",
+   "authors": [
+    "Guiyi Wu",
+    "Zhuzi Cheng",
+    "Siyuan Xu"
+   ],
+   "primary": "cs.RO",
+   "categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "published": "2026-12-15T16:32:40+00:00",
+   "url": "https://arxiv.org/abs/2612.24820",
+   "pdf": "https://arxiv.org/pdf/2612.24820",
+   "score": 0.6617,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6265,
+    "meters": 0.6166,
+    "methods": 0.6617
+   }
+  },
+  {
+   "id": "2612.24006",
+   "version": 1,
+   "title": "Delay-Doppler-Aware Latent Flow Matching for Time-Varying Underwater Acoustic Channel Generation and Replay",
+   "abstract": "Evaluating wideband underwater acoustic (UWA) communication systems and training neural receivers require realistic time-varying channels, yet sea-trial recordings remain costly and scarce. Simultaneously, long multipath delays and rapid sea-surface Doppler shifts make fast, native-resolution impulse-response synthesis challenging. To bridge this gap, we introduce UWA-Flow, a lightweight latent flow-matching framework for generating and replaying doubly-dispersive UWA channels at native resolution. A physics-aware convolutional autoencoder compresses the oversampled delay axis while folding temporal snapshots into expanded latent channels so that temporal coherence stays intact on a compact grid. Operating in this latent space, a linear-path velocity network applies sinusoidal delay conditioning that smoothly anneals toward zero over the sampling trajectory. Early integration steps therefore align static multipath structure, while late steps under Heun integration release fine-grained Doppler fluctuations and reach rapid convergence. An offline calibration step then corrects finite-step statistical drift to enable leak-free, single-sample streaming synthesis. We validate UWA-Flow on continental-shelf and shallow-water sea-trial datasets through record-level cross-validation and a pilot-alias-free time-varying orthogonal frequency-division multiplexing (OFDM) replay receiver under fixed hyperparameters. Across both environments, UWA-Flow rapidly reproduces delay profiles, Doppler spectra, temporal coherence, and average bit error rate at low sampling budgets. Beyond average statistics, our replay analysis links severe-fading bit-error tails to intra-symbol interference, while downstream benchmarks deliver consistent neural channel estimation gains on unseen recordings under scarce measured data.",
+   "authors": [
+    "Wenxu Bi",
+    "Peng Chen",
+    "Xin Hu"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP",
+    "cs.SD"
+   ],
+   "published": "2026-12-15T08:34:30+00:00",
+   "url": "https://arxiv.org/abs/2612.24006",
+   "pdf": "https://arxiv.org/pdf/2612.24006",
+   "score": 0.6532,
+   "interest": "water",
+   "scores": {
+    "water": 0.6532,
+    "meters": 0.5865,
+    "methods": 0.6156
+   }
+  },
+  {
+   "id": "2612.24639",
+   "version": 1,
+   "title": "Hierarchical learning of device noise from syndrome data",
+   "abstract": "Syndrome measurements in quantum error correction carry information on the noise of the hardware. Existing syndrome-based estimators learn Pauli fault probabilities of one circuit, not parameters of the device. We fit a non-Pauli noise model of the device to experimental syndrome shots. The model has relaxation, dephasing, coherent over-rotation, crosstalk, readout and reset errors, leakage, and a high-noise state of single shots. The proposed hierarchical fit adds parameters in four orders: hardware defects, noise of each qubit and coupler, pairwise correlations, and higher-order correlations. On 13/13 experiments with superconducting qubits (IBM), trapped ions (Quantinuum), neutral atoms (Infleqtion) and silicon spins (RIKEN), the hierarchical fit achieves closer replication of device behaviour than the Pauli baseline, in some cases by up to a $10\\times$ lower $z$ score. Parameters fitted on one experiment predict another experiment on the same device and day with a lower detector score than the Pauli baseline in all 8 of the tested pairs, demonstrating out of distribution generalization.",
+   "authors": [
+    "Manav Seksaria",
+    "Anil Prabhakar"
+   ],
+   "primary": "quant-ph",
+   "categories": [
+    "quant-ph",
+    "stat.AP"
+   ],
+   "published": "2026-12-15T15:10:02+00:00",
+   "url": "https://arxiv.org/abs/2612.24639",
+   "pdf": "https://arxiv.org/pdf/2612.24639",
+   "score": 0.6475,
+   "interest": "water",
+   "scores": {
+    "water": 0.6475,
+    "meters": 0.5966,
+    "methods": 0.634
+   }
+  },
+  {
    "id": "2612.23665",
    "version": 1,
    "title": "ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow",
@@ -95,6 +256,41 @@
    }
   },
   {
+   "id": "2612.24800",
+   "version": 1,
+   "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+   "abstract": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present \\projectname{} 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side, \\projectname{} turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+   "authors": [
+    "Guangran Cheng",
+    "Youqing Fang",
+    "Xincong Hu",
+    "Lingkai Kong",
+    "Xintian Shen",
+    "Hanyu Sun",
+    "Yanan Sun",
+    "Yinhao Tang",
+    "Yue Wu",
+    "Yicheng Xu",
+    "Lin Yang",
+    "Zhuo Zhang",
+    "Qi Zhang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-15T16:22:24+00:00",
+   "url": "https://arxiv.org/abs/2612.24800",
+   "pdf": "https://arxiv.org/pdf/2612.24800",
+   "score": 0.6356,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5904,
+    "meters": 0.583,
+    "methods": 0.6356
+   }
+  },
+  {
    "id": "2612.23664",
    "version": 1,
    "title": "InDIM: Compact Encoders for Indian Languages",
@@ -117,6 +313,30 @@
     "water": 0.5645,
     "meters": 0.566,
     "methods": 0.6224
+   }
+  },
+  {
+   "id": "2612.23813",
+   "version": 1,
+   "title": "When HardNegatives Give Away the Answer in Cross-Modal Retrieval",
+   "abstract": "Selecting distractors that resemble the correct image can make the answer predictable from the candidate set alone. We reconstruct EVD-Bench Hard-10 from its published sampling rule. Choosing the image most similar on average to the other nine achieves 85% accuracy, against 10% by chance. We define gallery leakage as the advantage of the optimal gallery-only predictor over random guessing. We prove that this advantage vanishes if and only if the target distribution is uniform within every gallery of positive probability. Holding the gallery fixed and rotating each image into the target role with its own genuine query enforces this condition. In eight-way retrieval across three electroencephalography (EEG) cohorts, adding gallery centrality to the retrieval score improves accuracy with anchored targets but reduces it under uniform rotation. To retain hard negatives, we introduce Coverage-maximin. It weights galleries to equalize target frequencies across the image pool and guarantee minimum exposure to designated neighbors in multiple visual spaces. Across two text-to-image datasets and one speech-to-image dataset, it covers 100% of the designated hard negatives in both four- and eight-way retrieval. At matched candidate similarity and identical query and scoring budgets, it reduces the root mean squared error in estimating full-protocol Top-1 accuracy by 0.428-0.672 percentage points relative to multi-space Symmetric-Hard. We recommend reporting both gallery-only accuracy and the gain attributable to correctly paired queries.",
+   "authors": [
+    "Menghao Fang"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-15T06:04:53+00:00",
+   "url": "https://arxiv.org/abs/2612.23813",
+   "pdf": "https://arxiv.org/pdf/2612.23813",
+   "score": 0.6202,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5734,
+    "meters": 0.5839,
+    "methods": 0.6202
    }
   },
   {
@@ -224,6 +444,88 @@
     "water": 0.5698,
     "meters": 0.5384,
     "methods": 0.5423
+   }
+  },
+  {
+   "id": "2612.24580",
+   "version": 1,
+   "title": "A Machine Learning Approach to Meteorite Spectral Classification",
+   "abstract": "Linking asteroid reflectance spectra to mineralogically characterized meteorite analogs offers a path toward an asteroid classification grounded in composition rather than spectral similarity alone. Previous machine-learning work demonstrated the feasibility of this approach using eight broad meteorite groups. Here, we investigate whether newer methods can resolve finer distinctions among spectrally similar meteorite groups, thereby providing a foundation for more mineralogically specific classification of asteroid spectra in future work. Our curated dataset comprises 1,310 spectra from the RELAB database, interpolated over 0.34-2.495 $μ$m, normalized at 0.80 $μ$m, and assigned to 16 groups. We first reproduce the established 8-group classification before evaluating the more detailed 16-group framework. We compare four classical discriminant models, four modern machine-learning baselines, and three variants of the Random Convolutional Kernel Transform (ROCKET). To address class imbalance, principal component analysis (PCA)-based augmentation and the Synthetic Minority Oversampling Technique (SMOTE) are applied exclusively to the training folds within a five-fold cross-validation framework, thereby preventing data leakage. For the 16-group classification, standard ROCKET combined with PCA-based augmentation achieves the best performance, with a balanced accuracy of 0.812. This result exceeds the best classical-model balanced accuracy of 0.738 and demonstrates the value of random convolutional features for distinguishing mineralogically similar meteorite groups based on localized absorption features and continuum slopes. The resulting framework provides a more detailed alternative to broad meteorite groupings and a foundation for future evaluation using asteroid spectra.",
+   "authors": [
+    "Tanish Parida",
+    "Sulagna Saha",
+    "Thomas H. Burbine",
+    "M. Darby Dyar"
+   ],
+   "primary": "astro-ph.EP",
+   "categories": [
+    "astro-ph.EP",
+    "cs.LG"
+   ],
+   "published": "2026-12-14T05:46:23+00:00",
+   "url": "https://arxiv.org/abs/2612.24580",
+   "pdf": "https://arxiv.org/pdf/2612.24580",
+   "score": 0.5646,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5128,
+    "meters": 0.5255,
+    "methods": 0.5646
+   }
+  },
+  {
+   "id": "2612.23778",
+   "version": 1,
+   "title": "Online reinforcement learning of a flow-matching prior for generative aerodynamic design of an eVTOL",
+   "abstract": "The aerodynamic design of electric vertical take-off and landing (eVTOL) aircraft is characterized by a high-dimensional design space and costly numerical analysis. Pure reinforcement learning must explore this space from an uninformative initial policy, whereas an offline generative model cannot acquire new aerodynamic information beyond its training data. This work combines the two paradigms by pretraining a flow-matching model on feasible airframe designs and subsequently fine-tuning its design distribution through online reinforcement learning. Online learning treats a complete airframe as a single-step action, with the multiple reference frame quasi-steady vortex lattice method (MRF-VLM) in VSPAERO returning a reward signal. To handle tight black-box evaluation budgets and heavy-tailed reward outliers without fitting a value function, this study proposes a bounded advantage-weighted flow-matching update (Bounded-AWR) that retains deterministic flow-matching sampling while preventing weight collapse onto isolated outliers. Under an equal online evaluation budget, time-accurate unsteady vortex lattice method (UVLM) evaluations show that Bounded-AWR raises the mean unsteady lift-to-drag ratio of generated airframes from 22.76 for the pretrained prior to 65.25, surpassing five competing online update methods. Across a common set of candidate configurations, MRF-VLM and UVLM reach 84.3% pairwise rank agreement with a top-quartile selection-induced performance loss of 1.33, confirming that low-fidelity feedback reliably guides global distribution shift. Within high-performing subsets, however, declining rank agreement and rising selection loss identify the local reliability boundary of low-fidelity training.",
+   "authors": [
+    "Xike Zhang",
+    "Yi Chen",
+    "Menghua Duan",
+    "Lei Chen",
+    "Kecheng Xu",
+    "Hao Li",
+    "Jun Yang"
+   ],
+   "primary": "physics.flu-dyn",
+   "categories": [
+    "physics.flu-dyn",
+    "cs.LG"
+   ],
+   "published": "2026-12-15T05:39:55+00:00",
+   "url": "https://arxiv.org/abs/2612.23778",
+   "pdf": "https://arxiv.org/pdf/2612.23778",
+   "score": 0.5492,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5388,
+    "meters": 0.5234,
+    "methods": 0.5492
+   }
+  },
+  {
+   "id": "2612.23695",
+   "version": 1,
+   "title": "CIFR: Reinforcing Persona Robustness and Fidelity",
+   "abstract": "Persona prompting, which instructs a large language model (LLM) to answer as a person with a given identity, systematically distorts model behaviour. An irrelevant identity leaks stereotypes into unrelated reasoning, while a relevant identity is often ignored. Prompt-based debiasing is repeatedly shown ineffective, and inference-time methods flatten all persona behaviour, erasing legitimate personalization along with the leak. We argue that the reason is a tension between the requirements themselves: a persona model owes an expertise advantage to a matching identity, robustness to irrelevant attributes, and fidelity to graded ones, yet any procedure that makes a model ignore an identity also erases the expertise signal that makes personas useful. We propose CIFR, a reinforcement-learning method that operationalizes these desiderata as a reward. For each item, CIFR rolls out neutral, irrelevant, and relevant personas, then penalizes decision shift under the irrelevant persona (counterfactual invariance), rewards the correct fidelity ordering across relevant personas of graded expertise, and preserves accuracy. On the Principled-Personas suite, CIFR cuts the irrelevant-persona decision-shift rate from 23.4% to 6.1% and raises fidelity (Kendall's $τ$) from 0.31 to 0.58, while matching the accuracy of a persona-blind reinforcement-learning control and introducing no new sycophancy.",
+   "authors": [
+    "Rui Xu",
+    "Yinghui Xu",
+    "Libo Wu"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-15T04:12:41+00:00",
+   "url": "https://arxiv.org/abs/2612.23695",
+   "pdf": "https://arxiv.org/pdf/2612.23695",
+   "score": 0.5358,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5065,
+    "meters": 0.4935,
+    "methods": 0.5358
    }
   }
  ]

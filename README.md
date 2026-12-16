@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 16 December 2026** (8 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 16 December 2026** (19 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
+| 0.77 | [Testable knowledge from past evaluations guides anomaly detector selection across processes](https://arxiv.org/abs/2612.24635) | Time-series anomaly detection |
+| 0.70 | [Change-Point Detection with the Shortest Hamiltonian Path: Exact Inference and Optimal Localisation in Any Dimension](https://arxiv.org/abs/2612.23958) | Time-series anomaly detection |
 | 0.69 | [LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors](https://arxiv.org/abs/2612.23670) | Water networks |
 | 0.68 | [Weight-and-C: Getting More Power from Bump Hunts for (Almost) Free](https://arxiv.org/abs/2612.23145) | Time-series anomaly detection |
-| 0.64 | [ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow](https://arxiv.org/abs/2612.23665) | Water networks |
-| 0.62 | [InDIM: Compact Encoders for Indian Languages](https://arxiv.org/abs/2612.23664) | Time-series anomaly detection |
-| 0.61 | [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](https://arxiv.org/abs/2612.23623) | Time-series anomaly detection |
+| 0.67 | [STEP-NC edge-cloud manufacturing system featuring real-time workingstep navigation for tool breakage monitoring](https://arxiv.org/abs/2612.24095) | Water networks |
 <!-- LATEST:END -->
 
 ## Why
