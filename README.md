@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 15 December 2026** (31 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 16 December 2026** (8 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.81 | [Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison](https://arxiv.org/abs/2612.20787) | Time-series anomaly detection |
-| 0.80 | [Dual-Coordinate Temporal Evidence Calibration for Multivariate Time-Series Anomaly Detection](https://arxiv.org/abs/2612.21861) | Time-series anomaly detection |
-| 0.79 | [Explainability-Guided Diversity for Unsupervised Anomaly Detection Ensembles](https://arxiv.org/abs/2612.21927) | Time-series anomaly detection |
-| 0.77 | [A Novel Node-based Modulo-K Clustering Tree for Automatic Traffic Incident Classification](https://arxiv.org/abs/2612.19978) | Time-series anomaly detection |
-| 0.77 | [Generalized Multimodal Industrial Anomaly Detection](https://arxiv.org/abs/2612.19150) | Time-series anomaly detection |
+| 0.69 | [LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors](https://arxiv.org/abs/2612.23670) | Water networks |
+| 0.68 | [Weight-and-C: Getting More Power from Bump Hunts for (Almost) Free](https://arxiv.org/abs/2612.23145) | Time-series anomaly detection |
+| 0.64 | [ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow](https://arxiv.org/abs/2612.23665) | Water networks |
+| 0.62 | [InDIM: Compact Encoders for Indian Languages](https://arxiv.org/abs/2612.23664) | Time-series anomaly detection |
+| 0.61 | [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](https://arxiv.org/abs/2612.23623) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why

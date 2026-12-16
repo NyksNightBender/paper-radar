@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T02:58:57+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 8,
+ "papers": [
+  {
+   "id": "2612.23670",
+   "version": 1,
+   "title": "LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors",
+   "abstract": "A gain reported for a learned physical-design predictor can come from the evaluation instead of the model, yet machine learning for electronic design automation has, to our knowledge, no instrument that checks for this. Because the EDA data generator is a staged, re-runnable flow, three such artifacts can be checked mechanically: stage leakage, where a feature postdates the claimed prediction stage; duplicate leakage, where identical inputs fall on both sides of a split; and noise-floor violations, where the claimed margin is smaller than the tool's response to negligible input perturbations. LeakAudit checks them with a flow-stage ontology, duplicate clustering that yields an exposure-free split, and a noise-floor-adjusted significance test. A 3,818-sample CircuitNet-N14 subset contains only 1,484 distinct inputs, so a random five-fold split puts an exact duplicate of the test input in training for 87.5% of samples. A nearest-neighbor memorizer reaches a congestion structural similarity of 0.921, against 0.378 when duplicates are kept together. OpenROAD-flow-scripts runs of five designs are bit-identical for identical inputs, so the floor needs input perturbation. Of 69 single-run quality-of-results changes of 1-3% from real knob changes, 39 cannot be distinguished, at the 5% level, from a +/-0.5% clock-period jitter (30 on sky130hd); 33 remain so against the conservative detrended floor (24 on sky130hd). A placement-density jitter gives same-order floors on both sky130hd designs; 23 of the 38 sky130hd changes fall below both floors. One global-route metric raises the leave-one-design-out R^2 of a \"pre-route\" wirelength predictor from 0.595 to 0.947. On an emulated flow, none of nine layout-level-significant AUC gains among seven hotspot predictors survives the combined noise-floor and design-level test. A twelve-item checklist condenses the findings.",
+   "authors": [
+    "Jeffery Wu"
+   ],
+   "primary": "cs.AR",
+   "categories": [
+    "cs.AR",
+    "cs.LG"
+   ],
+   "published": "2026-12-15T03:46:28+00:00",
+   "url": "https://arxiv.org/abs/2612.23670",
+   "pdf": "https://arxiv.org/pdf/2612.23670",
+   "score": 0.6862,
+   "interest": "water",
+   "scores": {
+    "water": 0.6862,
+    "meters": 0.6535,
+    "methods": 0.6448
+   }
+  },
+  {
+   "id": "2612.23145",
+   "version": 1,
+   "title": "Weight-and-C: Getting More Power from Bump Hunts for (Almost) Free",
+   "abstract": "Many new physics searches in collider physics reduce to the question: is there a bump or not? Traditional \"Cut-and-Count\" bump hunts cut on a function $f(x)$ of signal-vs-background discriminating features $x$ in the hopes of enriching a signal and improving the chances of finding the signal through a binned Poissonian likelihood test. We show that there is a better use of the discriminating function $f(x)$: as an event weight rather than a cut. We formalize the idea of event weighting within the context of anomaly detection as \"Weight-and-C\", highlighting two desirable properties. First, Weight-and-C is calibrated and therefore gives reliable p-values out of the box; it is not subject to miscalibration effects that Cut-and-Count analyses may have under too-strict selection cuts. Second, Weight-and-C is at least as powerful as Cut-and-Count analyses as the discriminator $f(x)$ approaches the signal-to-background likelihood ratio, and it is still powerful even when the likelihood ratio is only an approximation. This weighting method can be easily applied to any Cut-and-Count analysis with no additional network training or calibration required. We show that Weight-and-C outperforms standard Cut-and-Count analyses on a set of anomaly detection tasks, including toy experiments and the LHC Olympics dataset, to extract calibrated significances.",
+   "authors": [
+    "Rikab Gambhir",
+    "Radha Mastandrea",
+    "Jesse Thaler"
+   ],
+   "primary": "hep-ph",
+   "categories": [
+    "hep-ph",
+    "hep-ex",
+    "physics.data-an"
+   ],
+   "published": "2026-12-14T19:00:04+00:00",
+   "url": "https://arxiv.org/abs/2612.23145",
+   "pdf": "https://arxiv.org/pdf/2612.23145",
+   "score": 0.6797,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6488,
+    "meters": 0.6107,
+    "methods": 0.6797
+   }
+  },
+  {
+   "id": "2612.23665",
+   "version": 1,
+   "title": "ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow",
+   "abstract": "Learned physical-design predictors are scored by accuracy, but flows act on them through decisions with error rates to budget. Conformal prediction and risk control bound such rates in finite samples, but only over exchangeable units, which in physical-design data are neither samples nor tool runs. Samples form exact-duplicate clusters: on CircuitNet-N14, sample-level calibration of a high-capacity regressor covers new placements at 0.505 instead of 0.90, near the leakage lower bound (0.480). Design families are few: a family-max rule over K exchangeable families unseen in training certifies a new family with confidence at most K/(K+1), and on held-out designs only in-design recalibration restored the interval coverage of trained predictors. A label is a distribution: under +/-0.5% clock-period perturbations of fourteen OpenROAD designs, the standard deviation of worst negative slack is 1.1-9.2 times that of the period. We define (tau, alpha) label-distribution coverage and a multi-draw calibration that certifies it. Calibrated on these designs, 16 perturbed runs each, with two parameter-free predictors, it certifies (0.75,0.1) for a new design exchangeable with them (threshold: the largest of 14 unit scores), whereas calibration on run averages reaches content 0.75 for slack on only 7 of 14 held-out designs. On 43,200 seed-randomized routing runs that emulate the effect, it meets its target on every counting basis, while single-draw calibration falls below it when units hold one input and draw-averaged calibration on every basis. ConformalEDA holds the per-design false-negative rate of congestion hotspots at 0.091 on CircuitNet-N14 and the false-abort rate at 0.088 in a research flow, against 0.1 budgets.",
+   "authors": [
+    "Jeffery Wu"
+   ],
+   "primary": "cs.AR",
+   "categories": [
+    "cs.AR",
+    "cs.LG",
+    "stat.ML"
+   ],
+   "published": "2026-12-15T03:41:51+00:00",
+   "url": "https://arxiv.org/abs/2612.23665",
+   "pdf": "https://arxiv.org/pdf/2612.23665",
+   "score": 0.6374,
+   "interest": "water",
+   "scores": {
+    "water": 0.6374,
+    "meters": 0.6354,
+    "methods": 0.6362
+   }
+  },
+  {
+   "id": "2612.23664",
+   "version": 1,
+   "title": "InDIM: Compact Encoders for Indian Languages",
+   "abstract": "Indian-language text arrives in native scripts, in Latin-script romanization and mixed with English, yet most Indic encoders are trained mainly on native-script text and spend most of their parameters on large vocabularies. We present InDIM-small, a 32M-parameter encoder for 12 Indian languages and English. It pairs a 128K-piece Unigram tokenizer, built for native, romanized and code-mixed text, with a factorized 128-dimensional embedding that keeps the large vocabulary cheap. We initialise it from mmBERT-small and continue training on Indian-language text. Along the way we find that an activation outlier inherited from the initial model grows during continued training until it overflows fp16 and damages int8 inference; weight decay, a residual cap and a penalty on MLP inputs during the learning-rate decay remove the problem at no cost in loss. Fine-tuned on 15 benchmarks under one protocol, InDIM-small is never clearly worse than its 140M-parameter parent, is clearly better on intent, slot filling and one PII benchmark, and runs 2.7x faster on CPU. It is clearly ahead of the same-size IndicBERT v1 on seven of the 12 benchmarks with three seeds and level on the other five. It is competitive with 278-307M-parameter encoders on PII detection, hate detection and named entities, slightly behind IndicBERT v2 on intent and slot filling, and clearly behind on sentiment. Unlike the 278M IndicBERT v2, it stays accurate under int8 quantisation. We release the model, its tokenizer, ONNX exports and four fine-tuned task models under Apache-2.0.",
+   "authors": [
+    "Sudalai Rajkumar",
+    "Sairaam Varadarajan"
+   ],
+   "primary": "cs.CL",
+   "categories": [
+    "cs.CL",
+    "cs.LG"
+   ],
+   "published": "2026-12-15T03:39:53+00:00",
+   "url": "https://arxiv.org/abs/2612.23664",
+   "pdf": "https://arxiv.org/pdf/2612.23664",
+   "score": 0.6224,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5645,
+    "meters": 0.566,
+    "methods": 0.6224
+   }
+  },
+  {
+   "id": "2612.23623",
+   "version": 1,
+   "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
+   "abstract": "Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only one part of this capability and differ in software environments, hardware, budgets, and metrics, preventing direct comparison across models. We introduce RSI-Index, a living, versioned evaluation index powered by Novix-Infra, the execution infrastructure of our autonomous research platform Novix. Novix-Infra runs heterogeneous CPU and GPU task packages concurrently via composable runtime overlays and grades frozen submissions in isolated containers separate from the research workspace. Its inaugural release, RSI-Index v1.0.0, aggregates 104 long-horizon tasks from 13 benchmarks across five categories onto a difficulty-weighted 0-100 scale. Across 728 runs evaluating seven frontier models, we find that: (1) Opus 5.5 (60.89) and Sonnet 5.5 (60.75) lead a weighting-stable ranking that still masks 30-50 point divergences across individual benchmarks; (2) larger time and reasoning-effort budgets bring limited mean gains yet alter which model leads; and (3) isolated verification eliminates observed reference-answer leakage while research trajectories reveal methodological differences hidden behind tied final scores. Together, RSI-Index and Novix-Infra provide an open, continuously maintained benchmark and execution backbone for measuring frontier RSI capabilities as models and tasks evolve.",
+   "authors": [
+    "Kaizhi Xu",
+    "Xiaohan Wang",
+    "Yuliang Zhang",
+    "Yunzhe Liu",
+    "Miao Su",
+    "Jinyan Su",
+    "Guijia Zhang",
+    "Chad Shi",
+    "Jiabin Tang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CL"
+   ],
+   "published": "2026-12-15T02:55:24+00:00",
+   "url": "https://arxiv.org/abs/2612.23623",
+   "pdf": "https://arxiv.org/pdf/2612.23623",
+   "score": 0.608,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5767,
+    "meters": 0.5932,
+    "methods": 0.608
+   }
+  },
+  {
+   "id": "2612.23087",
+   "version": 1,
+   "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
+   "abstract": "Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. However, we identify two barriers that limit naive weight autoencoders: (1) continuous dimensionality-reducing bottlenecks (2x latent reduction in FP16) hit an information-theoretic approx 3.01 dB Signal-to-Noise Ratio (SNR) ceiling because trained LLM weight tiles are locally near-white rather than low-pass like natural images; and (2) standard Conv2d/ConvTranspose2d codecs require hundreds of multiply-accumulate operations (MACs) per reconstructed weight, making dequantization far costlier than microscaling formats such as MXFP6. We propose 2D-TCAE (2D Transform-Coding Autoencoder), an asymmetric single-codec architecture shared across all target linear layers of an LLM. Offline, a depthwise-separable 2D Conv encoder (98.5 MACs/weight) predicts residual outlier-smoothing corrections around an orthogonal 4x4 Walsh--Hadamard backbone over 8x8 weight tiles (64 dimensions preserved), trained under Straight-Through Estimator (STE) quantization and variance-normalized NMSE loss. Online, a lightweight split-matrix nonlinear decoder combines grouped 1x1 convolutions, SiLU activation, a zero-MAC cross-group transpose shuffle, and the inverse 4x4 Hadamard transform in only 8.0 MACs/weight (of which 4.0 are multiply-free additions) using fewer than 5K codec parameters (4,784 trainable parameters) for the entire model. Across INT8 (8.25 BPW) and packed INT4 (4.25 BPW) regimes, 2D-TCAE bridges the gap between neural weight codecs and fast hardware-friendly quantization.",
+   "authors": [
+    "Harsh Kumar"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-13T18:42:13+00:00",
+   "url": "https://arxiv.org/abs/2612.23087",
+   "pdf": "https://arxiv.org/pdf/2612.23087",
+   "score": 0.5971,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5702,
+    "meters": 0.5394,
+    "methods": 0.5971
+   }
+  },
+  {
+   "id": "2612.23635",
+   "version": 1,
+   "title": "SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs",
+   "abstract": "Skills (SKILL.md) often boost pass rates; however, single-environment benchmarks cannot distinguish verified applicability from blind following. We introduce SkillSkepticBench, 35 counterfactual task pairs with byte-identical instructions and skills across applicable ($E_{\\mathrm{app}}$) and inapplicable ($E_{\\mathrm{inapp}}$) workspaces; Studies 2--3 evaluate DeepSeek-v4.1-Flash and Claude-Haiku-4.5 on 25 unedited pairs. Our pre-registered primary hypothesis---that zero-leakage probing beats execution scaffolding on $E_{\\mathrm{inapp}}$---is not confirmed (Haiku $+12.0$ pp, $p_{\\mathrm{Holm}} = 0.0625$; DeepSeek $-8.0$ pp, $p_{\\mathrm{Holm}} = 0.3335$), and a 1,200-episode concurrency-controlled replication agrees. In pre-specified secondary analyses, standalone $E_{\\mathrm{inapp}}$ drops are non-significant; DeepSeek's scaffolding gain ($+16.0$ pp, nominal $p = 0.0039$) recurs upon replication, while Haiku's $+28.0$ pp skill-by-environment interaction (nominal $p = 0.023$) was re-estimated at $+13.3$ pp (non-significant). Study 2's synergy failed to replicate after fixing serialization and budget-reporting bugs, underscoring the need for bug-audited, pre-registered agent ablations.",
+   "authors": [
+    "Haozhe Zhang",
+    "Zhen Long",
+    "Zining Yin"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.SE"
+   ],
+   "published": "2026-12-15T03:11:05+00:00",
+   "url": "https://arxiv.org/abs/2612.23635",
+   "pdf": "https://arxiv.org/pdf/2612.23635",
+   "score": 0.5897,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5764,
+    "meters": 0.5551,
+    "methods": 0.5897
+   }
+  },
+  {
+   "id": "2612.23651",
+   "version": 1,
+   "title": "DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems",
+   "abstract": "Prefix caching allows large language model (LLM) serving systems to reuse key-value (KV) states computed for previous queries, reducing redundant prefill computation. When the prefix cache is shared across users, however, timing differences caused by cache hits can leak information about one user's query to another. Existing defenses either isolate users, forfeiting cross-user reuse, or rely on heuristics without formal privacy guarantees. We present DP-Prefix, a differentially private admission mechanism for shared prefix caches. DP-Prefix builds on sparse histogram mechanisms to bound the information of any individual query or user being leaked through the shared cache state, providing formal query- or user-level differential privacy guarantees. To improve utility under the noisy and limited signals exposed by the admission mechanism, DP-Prefix introduces several optimizations to prefix-cache management. Compared with isolating queries or users (private but inefficient), DP-Prefix improves cache utilization and reduces time-to-first-token (TTFT) by up to $31.61\\times$, even under a strong privacy setting of $\\varepsilon=1$ and $δ=N^{-1.1}$ for $N$ queries. Compared with unrestricted prefix sharing (efficient but not private), DP-Prefix keeps, on average, 78% of the cache hits that unrestricted sharing achieves on published traces while providing formal privacy guarantees. We further show that even an attacker with exact knowledge of the prefix-cache state cannot infer private information beyond what is permitted by the differential privacy guarantee.",
+   "authors": [
+    "Seokjin Hwang",
+    "Kiwan Maeng"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-15T03:22:55+00:00",
+   "url": "https://arxiv.org/abs/2612.23651",
+   "pdf": "https://arxiv.org/pdf/2612.23651",
+   "score": 0.5698,
+   "interest": "water",
+   "scores": {
+    "water": 0.5698,
+    "meters": 0.5384,
+    "methods": 0.5423
+   }
+  }
+ ]
+}
