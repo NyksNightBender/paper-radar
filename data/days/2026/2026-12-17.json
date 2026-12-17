@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T07:16:52+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 9,
+ "papers": [
+  {
+   "id": "2612.25968",
+   "version": 1,
+   "title": "LENS: Learning an Ensemble of Normality Subspaces for Unsupervised Anomaly Detection",
+   "abstract": "Unsupervised anomaly detection is critical in real-world applications where labels are scarce, and dimensionality reduction has been widely employed. However, compressing data into a latent space may discard diverse aspects of normality, and existing ensemble methods do not explicitly address normality missed by a single space. This paper presents LENS, a boosting-based ensemble framework that focuses subsequent latent spaces on data points with high reconstruction errors. LENS uses contribution-aware filtering to exclude points that dominate individual latent spaces and reliability-aware weighting to suppress points whose contributions are unstable across consecutive spaces. In comprehensive experiments on 57 datasets, LENS achieved higher average detection performance than the compared methods. It also trained in seconds and provided fast, memory-efficient inference by compressing its ensemble into a single interpretable scoring function whose inference cost is independent of ensemble size. The source code and supplementary material are available at https://myeongchun.github.io/LENS/.",
+   "authors": [
+    "Myeongchun Kim",
+    "Susik Yoon"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-16T06:14:26+00:00",
+   "url": "https://arxiv.org/abs/2612.25968",
+   "pdf": "https://arxiv.org/pdf/2612.25968",
+   "score": 0.7879,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6762,
+    "meters": 0.6572,
+    "methods": 0.7879
+   }
+  },
+  {
+   "id": "2612.26749",
+   "version": 1,
+   "title": "Anomaly detection in tree-structured datasets for application in industrial automotive design for crashworthiness",
+   "abstract": "The increasing requirements on vehicle crash safety have made virtual design methods an essential tool in automotive industry. These methods enable the generation of a large number of variants, while their comparison poses a major challenge for the engineer. There are already numerous approaches to support the evaluation of the simulation results using data driven methods. The structure of industrial project work poses particular challenges for the methods used. This paper presents an incremental anomaly detection framework designed to detect particularly interesting effects in the simulation results in an ongoing project. The method combines voxel based discretization of simulation output with a principal component analysis derived outlier metric that remains robust even in early project phases with limited reference data. The application is demonstrated on a side pole impact data set. The results show that the method reliably distinguishes normal from outlying structural behavior in terms of nodal displacements and element failure taking into account the sequential order, in which the models are generated in project work.",
+   "authors": [
+    "Maximilian Neururer",
+    "Georg Eichmueller"
+   ],
+   "primary": "cs.CE",
+   "categories": [
+    "cs.CE"
+   ],
+   "published": "2026-12-16T15:13:20+00:00",
+   "url": "https://arxiv.org/abs/2612.26749",
+   "pdf": "https://arxiv.org/pdf/2612.26749",
+   "score": 0.7409,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6583,
+    "meters": 0.6054,
+    "methods": 0.7409
+   }
+  },
+  {
+   "id": "2612.26420",
+   "version": 1,
+   "title": "Mean-teacher-guided iterative data refinement for self-supervised distributed acoustic sensing data denoising",
+   "abstract": "Distributed acoustic sensing (DAS) records are often contaminated by strong random and coupling noise, and clean labels for supervised denoising are rarely available. Self-supervised methods based on Noisier2Noise and iterative data refinement (IDR) avoid this requirement by progressively refining pseudo-labels produced by the network itself. In IDR, however, the teacher network that generates the pseudo-labels is a hard copy of the student from the previous epoch. The training target therefore changes abruptly between epochs, and errors in the copied weights can accumulate during refinement. To address this issue, a Mean Teacher-based IDR (MTIDR) method was proposed for robust self-supervised denoising of DAS data. MTIDR inherits the two-stage warm-up and refinement structure of IDR but replaces the hard copy with a teacher whose weights are an exponential moving average (EMA) of the student weights and are updated at every iteration. An adaptive decay schedule lets the teacher follow the student closely during warm-up and become more stable during refinement, and a consistency loss between the student and teacher outputs provides additional supervision. The method requires no clean labels and adds no trainable parameters. Synthetic experiments demonstrated that MTIDR suppresses coupling noise more completely than IDR, causes less damage to the effective signal, and remains stable throughout training, whereas the performance of IDR fluctuates and degrades in the late stage. Applications to a DAS vertical seismic profile record and two Utah FORGE records with strong and weak signals showed that MTIDR reduces signal leakage and removes strong coherent noise more completely than IDR.",
+   "authors": [
+    "Huanhuan Tang",
+    "Shijun Cheng",
+    "Xiangfang Zeng",
+    "Weijian Mao"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "physics.geo-ph"
+   ],
+   "published": "2026-12-16T11:49:56+00:00",
+   "url": "https://arxiv.org/abs/2612.26420",
+   "pdf": "https://arxiv.org/pdf/2612.26420",
+   "score": 0.6579,
+   "interest": "methods",
+   "scores": {
+    "water": 0.63,
+    "meters": 0.6205,
+    "methods": 0.6579
+   }
+  },
+  {
+   "id": "2612.27149",
+   "version": 1,
+   "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+   "abstract": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-powered inference (PPI) to correct the bias. The resulting label-efficient estimator uses a small set of expert labels ($\\sim$100 reports) to quantify and remove the LLM bias, returning a corpus-level statistic with a confidence interval whose coverage is guaranteed under a representativeness assumption. To our knowledge, this is the first published-case-report mining pipeline to combine out-of-sample calibrated LLM pseudo-labels with prediction-powered corpus-rate estimation. On two truth-known biomedical benchmarks, nominal 95% PPI intervals attain 0.91-0.96 empirical coverage and are on average 15-21% narrower than expert-only intervals. Adjusted Classify-and-Count attains comparable coverage but produces intervals 2.5-3 times wider, while naive pseudo-label counting has zero coverage under systematic prediction bias. Targeted stress tests show that cross-fitting prevents calibration leakage and that representative expert sampling is necessary for valid correction.",
+   "authors": [
+    "Jing Wang",
+    "Jie Shen",
+    "Amar Sra",
+    "Yiming Luo",
+    "Qiaomin Xie",
+    "Jeremy C. Weiss"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CL",
+    "stat.ML"
+   ],
+   "published": "2026-12-16T18:34:52+00:00",
+   "url": "https://arxiv.org/abs/2612.27149",
+   "pdf": "https://arxiv.org/pdf/2612.27149",
+   "score": 0.6577,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5551,
+    "meters": 0.5898,
+    "methods": 0.6577
+   }
+  },
+  {
+   "id": "2612.26761",
+   "version": 1,
+   "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
+   "abstract": "Distributed machine learning methods like Federated Learning (FL) and Split Learning (SL) meet the growing demands of processing large-scale datasets under privacy restrictions. Recently, FL and SL are combined in hybrid SL-FL (SFL) frameworks to exploit both methods' advantages to facilitate ubiquitous intelligence in the Internet of Things (IoT), for example, smart finance. Despite its significant impact on the performance and costs of SFL, model decomposition that splits an ML model into the client-server pair has not been sufficiently studied, especially for SFL in a large-scale dynamic IoT environment. In this paper, we propose a new SFL framework HSFL with lightweight model decomposition method to offload a part of model training to the edge server. Specifically, we develop a method for estimating the training latency of HSFL and design a metric for measuring privacy leakage in HSFL, based on which we formulate model decomposition in HSFL as an optimization problem with privacy protection as a constraint. Then, we transform the formulated problem into a contextual bandit problem and design an efficient algorithm to solve it. We have conducted thorough evaluations of the proposed HSFL framework through extensive experiments on a prototype testbed and a simulation platform. The experimental results validate the superiority of HSFL over the state-of-the-art benchmarks in terms of training latency, efficiency, scalability, and privacy protection.",
+   "authors": [
+    "Ruijun Deng",
+    "Xin Du",
+    "Zhihui Lu",
+    "Qiang Duan",
+    "Shih-Chia Huang",
+    "Jie Wu"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-16T15:16:38+00:00",
+   "url": "https://arxiv.org/abs/2612.26761",
+   "pdf": "https://arxiv.org/pdf/2612.26761",
+   "score": 0.6519,
+   "interest": "meters",
+   "scores": {
+    "water": 0.6514,
+    "meters": 0.6519,
+    "methods": 0.6235
+   }
+  },
+  {
+   "id": "2612.26190",
+   "version": 1,
+   "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+   "abstract": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies for quality control rather than feedback from the target VideoLLM. To address these limitations, we propose VideoFoundry, a self-evolving agentic data engine that jointly automates video collection and annotation to construct domain-relevant training data for a target benchmark with minimal human intervention. VideoFoundry comprises a video collector that retrieves videos from YouTube using benchmark descriptions and a video annotator that generates annotations for the collected videos. The collector iteratively refines search queries based on verifier feedback, while the annotator refines annotation policies based on verifier assessments of the target VideoLLM's performance. Experiments with two backbone VideoLLMs on six benchmarks covering diverse domains, including robotics, medical applications, and video anomaly detection, demonstrate that VideoFoundry substantially improves target VideoLLM performance over agentic pipelines that rely on fixed annotation policies or pre-collected videos. Moreover, VideoFoundry outperforms human annotation by 10.9% while being 10.3x cheaper and 6.9x faster. Our code is available at https://mlv.kaist.ac.kr/VideoFoundry/.",
+   "authors": [
+    "Seohyun Lee",
+    "Dohwan Ko",
+    "Jihwan Park",
+    "Jinyoung Park",
+    "Sihyeon Kim",
+    "Joonmyung Choi",
+    "Jaewon Chu",
+    "Heera Kim",
+    "Noo-ri Kim",
+    "Minho Kim",
+    "Hyunwoo J. Kim"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-16T09:10:30+00:00",
+   "url": "https://arxiv.org/abs/2612.26190",
+   "pdf": "https://arxiv.org/pdf/2612.26190",
+   "score": 0.6195,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5584,
+    "meters": 0.5786,
+    "methods": 0.6195
+   }
+  },
+  {
+   "id": "2612.25873",
+   "version": 1,
+   "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+   "abstract": "Memory-augmented LLM agents may retain user-/institution-specific information via two distinct but compositionally coupled paths: adapted model parameters and external-memory records retrieved into the model context. Existing interventions typically control only one path: parameter-based unlearning leaves external memory unchanged, whereas disabling memory leaves parametric recall intact. We formalize the resulting gap between the intervention scope and deployed agent's leakage surface as \\textbf{Dual-Path Unlearning Mismatch}. Our evaluation reveals two failures: controlling either path alone leaves agent-level disclosure through the other, while aggressive parameter suppression reduces disclosure at the cost of retained utility. We introduce \\mute, which coordinates memory-path control and parameter-path alignment under a shared sanitized-prompt policy. Its memory controller uses query-role classification, provenance-aware reranking, and prompt admission to exclude target-linked records while preserving admissible retained evidence. Its parameter alignment operates on the same sanitized prompts and combines forget-abstention and retain-preservation objectives with conflict-aware optimization. Across two backbones and both QA and session memory on LongMemEval and AgentEHR, \\mute consistently improves the unlearning-utility trade-off. On Qwen3-8B-base with LongMemEval QA memory, it reduces disclosure on original and paraphrased forget queries to 6--7\\% while preserving approximately 97\\% retained accuracy.",
+   "authors": [
+    "Xiaoyu Xu",
+    "Minxin Du",
+    "Zi Liang",
+    "Yulin Jin",
+    "Shiming Wang",
+    "Zhicong Huang",
+    "Cheng Hong",
+    "Qingqing Ye",
+    "Haibo Hu"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-15T11:30:05+00:00",
+   "url": "https://arxiv.org/abs/2612.25873",
+   "pdf": "https://arxiv.org/pdf/2612.25873",
+   "score": 0.6104,
+   "interest": "methods",
+   "scores": {
+    "water": 0.563,
+    "meters": 0.5479,
+    "methods": 0.6104
+   }
+  },
+  {
+   "id": "2612.25794",
+   "version": 1,
+   "title": "Emergent Effective Physics Inside Frozen Neural World Models",
+   "abstract": "If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? Across five recurrent, Transformer, and diffusion paradigms, we pair an exact Bayesian laboratory with blind scientists. We show that a world model's engineering choices silently become the laws of physics inside its simulated universe. First, finite memory sets a sharp precision floor, while stateless sliding windows carry evicted history through generated pixels---decoupling what is retained from what is usefully forecast. More subtly, imbalanced losses and unscaled diffusion breed silent calibration illusions that hold inside yet shatter in reality; balancing objectives or scaling the sampler rescues transfer whenever uncertainty is learned, whereas deterministic bias resists repair. Most fundamentally, global mixing leaks early signals outside the physical propagation cone that persist across $64\\times$ more training data under matched compute. Sparse factorized conduits learn physical wave speed straight from pixels, suppress instantaneous shortcuts, and---under frozen gate swaps---causally rewrite the speed of light discovered by blind scientists.",
+   "authors": [
+    "Teng Cao",
+    "Yu Deng",
+    "Kristian Kersting"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-16T02:58:32+00:00",
+   "url": "https://arxiv.org/abs/2612.25794",
+   "pdf": "https://arxiv.org/pdf/2612.25794",
+   "score": 0.6019,
+   "interest": "water",
+   "scores": {
+    "water": 0.6019,
+    "meters": 0.5853,
+    "methods": 0.59
+   }
+  },
+  {
+   "id": "2612.26491",
+   "version": 1,
+   "title": "Hierarchical Encoders Outperform Large Language Models on Speaker and Role Attribution in Court Judgments",
+   "abstract": "Standard chunk-based legal RAG indexes court judgments without separating who is speaking from what legal role each sentence performs. Scoring all 2,581,578 digitized Indian court and tribunal judgments (247.18M sentences across 12 forums) reveals that 55.89% of judicial sentences are not spoken in the deciding court's own voice, consisting instead of counsel submissions (18.63%), quoted precedents (12.87%), headers (8.07%), lower-court orders (7.13%), exhibits (6.13%), and statutory extracts (3.05%), while 28.65% reside in long judgments exceeding 250 sentences. We introduce Cassie-Juris-400M, a 395M-parameter hierarchical tagger combining an 8,192-token domain-adapted ModernBERT-large encoder, a 2-layer document Transformer, dual Linear-Chain CRFs (6 Roles, 7 Speakers, 4 Parties) with an asymmetric Argument-to-Court leakage penalty, and a zero-parameter Verbatim-Paraphrase Discourse Guard (VP-Guard). Across a 200-judgment blind multi-forum benchmark (31,993 sentences across 8 court and tribunal categories, $κ= 0.9542$), Cassie-Juris-400M outperforms frontier LLMs on India's empirical 2.58M-case distribution (87.30% Role-6 and 88.15% Core-4 F1 vs. 85.15% and 83.38% for Claude Sonnet 5.5) and on unweighted Core-4 F1 (84.41% vs. 83.28% Claude Sonnet 5.5, 82.33% Gemini 3.5 Flash, and 82.30% Gemini 3.8 Flash), with 0.97% outcome leakage, 60-262x higher throughput (1,916 sentences/s), and under USD 50 total corpus compute.",
+   "authors": [
+    "Ashraya Singh"
+   ],
+   "primary": "cs.CL",
+   "categories": [
+    "cs.CL",
+    "cs.IR",
+    "cs.LG"
+   ],
+   "published": "2026-12-16T12:38:46+00:00",
+   "url": "https://arxiv.org/abs/2612.26491",
+   "pdf": "https://arxiv.org/pdf/2612.26491",
+   "score": 0.568,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5278,
+    "meters": 0.5477,
+    "methods": 0.568
+   }
+  }
+ ]
+}

@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 16 December 2026** (19 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 17 December 2026** (9 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.77 | [Testable knowledge from past evaluations guides anomaly detector selection across processes](https://arxiv.org/abs/2612.24635) | Time-series anomaly detection |
-| 0.70 | [Change-Point Detection with the Shortest Hamiltonian Path: Exact Inference and Optimal Localisation in Any Dimension](https://arxiv.org/abs/2612.23958) | Time-series anomaly detection |
-| 0.69 | [LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors](https://arxiv.org/abs/2612.23670) | Water networks |
-| 0.68 | [Weight-and-C: Getting More Power from Bump Hunts for (Almost) Free](https://arxiv.org/abs/2612.23145) | Time-series anomaly detection |
-| 0.67 | [STEP-NC edge-cloud manufacturing system featuring real-time workingstep navigation for tool breakage monitoring](https://arxiv.org/abs/2612.24095) | Water networks |
+| 0.79 | [LENS: Learning an Ensemble of Normality Subspaces for Unsupervised Anomaly Detection](https://arxiv.org/abs/2612.25968) | Time-series anomaly detection |
+| 0.74 | [Anomaly detection in tree-structured datasets for application in industrial automotive design for crashworthiness](https://arxiv.org/abs/2612.26749) | Time-series anomaly detection |
+| 0.66 | [Mean-teacher-guided iterative data refinement for self-supervised distributed acoustic sensing data denoising](https://arxiv.org/abs/2612.26420) | Time-series anomaly detection |
+| 0.66 | [Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels](https://arxiv.org/abs/2612.27149) | Time-series anomaly detection |
+| 0.65 | [HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services](https://arxiv.org/abs/2612.26761) | Meters and consumption |
 <!-- LATEST:END -->
 
 ## Why
