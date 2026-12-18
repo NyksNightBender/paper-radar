@@ -1,0 +1,461 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T06:33:12+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 16,
+ "papers": [
+  {
+   "id": "2612.27854",
+   "version": 1,
+   "title": "Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks",
+   "abstract": "Inferring component faults and unobserved flows in physical networks from sparse pressure sensors is severely ill-posed: distinct anomalies yield indistinguishable pressures yet sharply different flows. Existing physics-constrained flow matching enforces conservation under known operating conditions, leaving open a central question: when sparse faults and unknown diagnostic sinks (leaks) must be inferred jointly with conserved flows under $Au + B\\ell = 0$, how can flow matching enforce exact conservation without distorting the posterior? We introduce Decoupled Conservation Flow (DeConFlow), a permutation-equivariant flow-matching model evolving in scale-weighted, leak-decoupled coordinates $u = Pw + L\\ell$. Deriving the exact block decomposition of coupled projection onto $\\ker([A,B])$, we prove it anisotropically compresses sink prior covariance to $K_\\ell = (I_k + L^\\top L)^{-1} \\preceq I_k$ and injects pipe errors via $K_\\ell L^\\top$; evolving directly in $(w,\\ell)$ removes both distortions. We further show that coordinate-wise active/inactive weighting breaks fixed-$k$ realizability under ambiguity and triggers cross-block cancellation masking miscalibration. Across 21 real networks (an aircraft fuel manifold and 20 public hydraulic grids), our theory predicts empirical coupled compression ($ρ= 0.81\\text{--}0.95$). Under a shared encoder, DeConFlow lowers zero-shot leak RMSE by $24.5\\%$ over coupled flow matching, preserves multimodal pump posteriors and misspecification coverage, and runs $6\\text{--}60\\times$ faster than diffusion and online solvers.",
+   "authors": [
+    "Yunxiao Liang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-17T03:53:37+00:00",
+   "url": "https://arxiv.org/abs/2612.27854",
+   "pdf": "https://arxiv.org/pdf/2612.27854",
+   "score": 0.7219,
+   "interest": "water",
+   "scores": {
+    "water": 0.7219,
+    "meters": 0.626,
+    "methods": 0.6521
+   }
+  },
+  {
+   "id": "2612.27840",
+   "version": 1,
+   "title": "Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models",
+   "abstract": "In urban computing, recent spatio-temporal foundation models (STFMs) have demonstrated strong transferability and forecasting capabilities in both zero-shot and few-shot settings. However, these models typically require large-scale spatio-temporal pre-training and substantial computational resources. Moreover, spatial dependencies are often highly domain-specific, making it difficult for a pre-trained spatio-temporal backbone to generalize across heterogeneous spatial structures. To address these limitations, we propose Graft, a framework that integrates lightweight graph adaptation into frozen time-series foundation models (TSFMs), extending them to downstream spatio-temporal forecasting without modifying the foundation backbone. Specifically, Graft extracts latent forecast tokens from the frozen TSFM while constructing temporally aligned relational graph tokens from historical observations, node attributes, and target-domain graph structures. The graph tokens are projected into the forecast-token space and adaptively integrated with the forecast tokens through gated temporal-graph fusion. We further develop a causal-mediated graph adapter (CMGA) that models hierarchical graph dependencies and dynamically injects graph-structured corrections into the temporal representations. Experiments on seven spatio-temporal forecasting benchmarks show that Graft achieves competitive few-shot forecasting performance, while substantially reducing GPU memory consumption compared with full TSFM fine-tuning. Additional experiments on multivariate time-series anomaly detection further demonstrate the applicability of the proposed graph adaptation design to inter-variable dependency graphs.",
+   "authors": [
+    "Jinghong Xu",
+    "Shengdong Du",
+    "Xiuwen Yi",
+    "Jie Hu",
+    "Yan Yang",
+    "Junbo Zhang",
+    "Tianrui Li",
+    "Yu Zheng"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-17T03:43:03+00:00",
+   "url": "https://arxiv.org/abs/2612.27840",
+   "pdf": "https://arxiv.org/pdf/2612.27840",
+   "score": 0.6938,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6371,
+    "meters": 0.655,
+    "methods": 0.6938
+   }
+  },
+  {
+   "id": "2612.29385",
+   "version": 1,
+   "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+   "abstract": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training objective remains poorly understood. We study the training dynamics of DOCC under gradient descent and derive a finite-time first-order description of the representation change of an unseen input. We show that its movement is determined by cumulative normal-sample updates transferred through gradient coupling, while the representations of normal training samples are progressively driven toward the center. This analysis identifies two key factors governing the behavior of unseen inputs: their initial separation from the center and the training-induced displacement. These factors explain representative success and failure cases for both unseen normal and anomalous inputs and yield a sufficient condition for an anomaly to remain detectable after training. We further extend the training-dynamics view to anomaly supervision and explain how labeled anomalies induce additional displacements that can correct anomalies missed by one-class training. Experiments support the predicted representation dynamics, anomaly scores, failure modes, and coupling geometry under Gaussian initialization.",
+   "authors": [
+    "Puyu Wang",
+    "Marcio Monteiro",
+    "Dennis Wagner",
+    "Junyu Zhou",
+    "Boris Ndjia Njike",
+    "Sophie Fellenz",
+    "Marius Kloft"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-17T18:50:02+00:00",
+   "url": "https://arxiv.org/abs/2612.29385",
+   "pdf": "https://arxiv.org/pdf/2612.29385",
+   "score": 0.6808,
+   "interest": "methods",
+   "scores": {
+    "water": 0.623,
+    "meters": 0.5998,
+    "methods": 0.6808
+   }
+  },
+  {
+   "id": "2612.28481",
+   "version": 1,
+   "title": "Robust subband adaptive filters: A Review",
+   "abstract": "Due to its outstanding decorrelation ability, the normalized subband adaptive filter (NSAF) algorithm has been widely used in scenarios involving highly correlated input signals. Under Gaussian noise, the NSAF algorithm based on the mean square error (MSE) criterion has attracted extensive attention due to its low computational complexity and excellent performance for correlated signals. However, practical environments often contain impulsive noise instead of ideal Gaussian noise. Since the MSE criterion is sensitive to outliers, impulsive noise will seriously deteriorate the convergence and steady-state performance of the NSAF algorithm. To suppress impulsive interference, robust subband adaptive filter (RSAF) algorithms usually adopt nonlinear saturation-based loss functions (e.g., $L_p$-norm, Huber function, correntropy) to weaken the impact of outliers. Beyond this core anti-impulsive capability, techniques derived from the RSAF framework for fixed step-size implementation, sparse system identification, nonlinear tasks, censored regression (CR) models, errors-in-variables (EIV) models, and distributed network problems have also attracted considerable scholarly interest. Overall, despite the rapid development of RSAF algorithms in recent years, there remains a lack of comprehensive reviews that systematically summarize their design principles, performance characteristics, and application scopes. Addressing this research gap, this paper presents a systematic overview of RSAF algorithms and proposes several promising future research directions.",
+   "authors": [
+    "Haiquan Zhao",
+    "Jianhong Ye",
+    "Shaohui Lv",
+    "Wenjing Xu"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-17T12:05:55+00:00",
+   "url": "https://arxiv.org/abs/2612.28481",
+   "pdf": "https://arxiv.org/pdf/2612.28481",
+   "score": 0.674,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6556,
+    "meters": 0.6402,
+    "methods": 0.674
+   }
+  },
+  {
+   "id": "2612.27764",
+   "version": 1,
+   "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+   "abstract": "Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, creating new opportunities for personalized health monitoring. However, translating an individual's anomalous wearable patterns into interpretable explanations of what may have contributed to those changes, and determining whether such relationships are supported by medical evidence, remains underexplored. To address this challenge, we present Causal Health Agent, a personalized framework that connects smartwatch anomalies with lag-aware temporal causal structure, ranks candidate upstream explanations, verifies the resulting pathways against medical evidence, and generates evidence-grounded health narratives. We evaluate the framework on longitudinal smartwatch data by assessing the performance of its individual components, comparing approaches for retrieving medical evidence, and evaluating the generated health narratives through automated assessment and physician evaluation.",
+   "authors": [
+    "Farnaz Sadat Mirnezami",
+    "Heidar Davoudi",
+    "Ali Neshati"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.HC",
+    "cs.LG"
+   ],
+   "published": "2026-12-17T02:17:09+00:00",
+   "url": "https://arxiv.org/abs/2612.27764",
+   "pdf": "https://arxiv.org/pdf/2612.27764",
+   "score": 0.6717,
+   "interest": "meters",
+   "scores": {
+    "water": 0.5798,
+    "meters": 0.6717,
+    "methods": 0.6348
+   }
+  },
+  {
+   "id": "2612.28435",
+   "version": 1,
+   "title": "GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck",
+   "abstract": "While Graph Foundation Models (GFMs) have achieved notable progress recently, their lack of forgetting capabilities restricts deployment in privacy-sensitive applications. Information Bottleneck (IB) is naturally suited to unlearning: suppressing information specific to the forget set as irrelevant while preserving information relevant to the retain set. Motivated by this, we propose GFM-UIB, a framework for Graph Foundation Model Unlearning via Information Bottleneck. We propose an unlearning information bottleneck objective, which characterizes the trade-off between forgetting and utility preservation. To formalize forgetting, GFM-UIB minimizes the mutual information between the deleted data and the model representations, and constructs a contrastive proxy objective to provably control this mutual information, thereby providing a guarantee for reducing residual information leakage. To preserve utility, we retain the mutual information between the representations and the remaining data by anchoring the remaining nodes via knowledge distillation to prevent disruption of the representation space. To achieve efficient unlearning, we update only low-rank adapters in the affected domains, avoiding modification of the shared backbone. Extensive experiments on 7 datasets show that GFM-UIB outperforms 5 state-of-the-art graph unlearning baselines in both unlearning effectiveness and downstream utility preservation.",
+   "authors": [
+    "Junhua Shi",
+    "Qingyun Sun",
+    "Haonan Yuan",
+    "Jianxin Li"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-17T11:32:24+00:00",
+   "url": "https://arxiv.org/abs/2612.28435",
+   "pdf": "https://arxiv.org/pdf/2612.28435",
+   "score": 0.6714,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6234,
+    "meters": 0.595,
+    "methods": 0.6714
+   }
+  },
+  {
+   "id": "2612.27328",
+   "version": 1,
+   "title": "Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior",
+   "abstract": "Concept erasure is judged by leakage: how accurately a fresh probe recovers the erased attribute. We show that how this number is computed decides what it says. Fitting the eraser on the pool that the leakage probe is trained and tested on gives leakage below chance (0.37 to 0.40 for LEACE and mean-difference projection on Pythia-70M and Qwen2.5-0.5B). Fitted on separate data, linear erasure becomes a sample-size curve: leakage after LEACE falls from 0.94 at 50 examples to 0.63 at 1508 on Bias in Bios, and a plug-in formula from pool statistics predicts the curve without training a probe. The debiasing benefit arrives earlier than erasure: accuracy on balanced out-of-distribution data plateaus by about 1000 examples while leakage is still 0.66 to 0.71. Sparse autoencoder trimming, applied per token, does not improve with more labels and beats linear erasure only below 100 to 250 examples. Used as a prior instead, the dictionary cuts the labels erasure needs: projecting out the span of decoder atoms ranked with 50 labels matches LEACE fitted on about 740 on Pythia, holds at equal cost to the retained task, and adding LEACE on top beats LEACE alone at every sample size. On Bias in Bios an unlabelled ranking gets most of the way, because gender is salient in the dictionary. Linear guardedness can coexist with near-perfect nonlinear recovery: on the synthetic corpus an MLP probe reads the attribute at 0.97 after LEACE. Code and results: https://github.com/ArsalanKaleem/debiasability-curve.",
+   "authors": [
+    "Arsalan Kaleem"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-16T18:18:34+00:00",
+   "url": "https://arxiv.org/abs/2612.27328",
+   "pdf": "https://arxiv.org/pdf/2612.27328",
+   "score": 0.6383,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5899,
+    "meters": 0.5729,
+    "methods": 0.6383
+   }
+  },
+  {
+   "id": "2612.29270",
+   "version": 1,
+   "title": "Privacy-Preserving Stream Joins",
+   "abstract": "A growing number of cloud applications process sensitive streaming data. Yet, the existing stream processing systems lack privacy-preserving operators, particularly joins. Despite using trusted hardware, these systems are vulnerable to access pattern attacks when executing on cloud infrastructure. We formally define the unexplored problem of oblivious stream joins in secure environments and introduce the first configurable leakage framework for such operators over encrypted data. Our framework defines five leakage functions that enable new privacy-performance tradeoffs in unbounded environments. We address the lack of support for secure stream join queries and propose two families of oblivious algorithms for non-foreign key and foreign-key joins: index-based, using ORAM indices, and computation-based, using oblivious primitives. Our solutions achieve this with new oblivious constructions for the streaming setting: OBLIWIND, a B-Tree-based doubly-oblivious window management data structure, and OAPPEND, an append construction that maintains item order without revealing access patterns. We demonstrate empirically that our fastest foreign-key stream join achieves performance within an order of magnitude of insecure baselines while offering strong protection against data-dependent leakage. Compared to an ORAM-based instantiation of our framework, we achieve a significant performance improvement.",
+   "authors": [
+    "Kajetan Maliszewski",
+    "Ioannis Demertzis",
+    "Volker Markl"
+   ],
+   "primary": "cs.DB",
+   "categories": [
+    "cs.DB",
+    "cs.CR"
+   ],
+   "published": "2026-12-17T17:58:13+00:00",
+   "url": "https://arxiv.org/abs/2612.29270",
+   "pdf": "https://arxiv.org/pdf/2612.29270",
+   "score": 0.6312,
+   "interest": "water",
+   "scores": {
+    "water": 0.6312,
+    "meters": 0.5556,
+    "methods": 0.5427
+   }
+  },
+  {
+   "id": "2612.28165",
+   "version": 1,
+   "title": "View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound",
+   "abstract": "Fetal cardiac ultrasound interpretation is particularly challenging for semi-supervised learning due to small, low-contrast structures, substantial variation in fetal pose, acoustic shadowing, and the scarcity of labeled data. We present a View-Aware Semi-supervised Multi-Task(VAST) framework for fetal cardiac ultrasound segmentation and classification. VAST consists of three components: view-conditioned anatomical masking (C1), semi-supervised consistency learning (C2), and parameter-efficient encoder adaptation (C3). C1 uses conditional binary masking to restrict the prediction losses, reducing anatomically implausible pseudo-labels. C2 uses confident predictions from weakly augmented images as pseudo-labels for strongly augmented images. C3 applies low-rank adaptation (LoRA) to the query and value projections of the shifted-window (Swin) U-Net Transformer (UNETR) encoder. We evaluated VAST on an internal split of the Fetus dataset and performed qualitative external assessment on Congenital Anomaly Recognition with Diagnostic Images and Unified Medical Records (CARDIUM). In a three-seed progressive ablation, complete VAST achieved mean Dice similarity coefficient (DSC), normalized surface Dice (NSD), and macro-averaged F1 score (Macro-F1) values of 79.59%, 57.16%, and 0.3598, compared with 70.88%, 49.49%, and 0.1993 for the supervised baseline. Training-time view masking yielded the largest segmentation gain. The full model achieved the highest mean Macro-F1. LoRA did not provide an additional mean-metric gain in this progressive setting. These findings characterize the segmentation-classification trade-offs of view-aware joint learning on the internal validation split.",
+   "authors": [
+    "Qiujin Wang",
+    "Wenzheng Huang",
+    "Jiachen Yuan",
+    "Zhennong Chen",
+    "Silvia Spinato",
+    "Netzahualcoyotl Hernandez-Cruz"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-17T08:26:22+00:00",
+   "url": "https://arxiv.org/abs/2612.28165",
+   "pdf": "https://arxiv.org/pdf/2612.28165",
+   "score": 0.6185,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5415,
+    "meters": 0.5374,
+    "methods": 0.6185
+   }
+  },
+  {
+   "id": "2612.29311",
+   "version": 1,
+   "title": "ReAdam: Reformulating Adam for Low-bit Quantization",
+   "abstract": "Adaptive optimizers like Adam are very effective for model training, adaptively adjusting the learning rate for each learnable parameter using first- and second-order gradient statistics. However, storing these moments substantially increases the memory footprint. Existing memory-efficient optimizers aim at preserving Adam's optimizer state representation and quantizing the first- and second-order moments independently. However, these raw moments are unbounded and prone to outliers, thus requiring more elaborate and memory-intensive quantization schemes. We pose a different question: instead of improving how Adam's existing optimizer state can be quantized, can the optimizer state itself be reparameterized to be more amenable to quantization? To this end, we derive a new scale-normalized reformulation of Adam in ReAdam by separating the optimizer state into (i) a gradient scale and (ii) a normalized quantity corresponding directly to Adam's effective update. We establish that the square root of the second moment is a particularly effective choice for the scale. ReAdam is an equivalent reformulation of Adam using these two new optimizer coordinates, that are much more compression-friendly compared to the raw moments of Adam. ReAdam performs on par with existing low-bit optimizers across multiple benchmarks and modalities (text, speech, and vision), while also reducing optimizer-state memory usage by 5.3% (relative). Code for ReAdam is available here: https://github.com/Darshan7575/bitsandbytes.",
+   "authors": [
+    "Darshan Prabhu",
+    "Dan Jurafsky",
+    "Preethi Jyothi"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-17T18:18:16+00:00",
+   "url": "https://arxiv.org/abs/2612.29311",
+   "pdf": "https://arxiv.org/pdf/2612.29311",
+   "score": 0.5985,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5503,
+    "meters": 0.5785,
+    "methods": 0.5985
+   }
+  },
+  {
+   "id": "2612.28362",
+   "version": 1,
+   "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+   "abstract": "AI agents are increasingly used to translate natural-language instructions into on-chain actions, allowing model outputs to influence financially consequential state transitions. Existing work largely addresses transaction reliability and attacks delivered via prompts or external data; a complementary risk arises when the transaction-generating model itself is untrusted. Such a model may contain an implanted backdoor, while an otherwise benign model may exhibit systematic preferences. We study three behaviors: steering an underspecified transaction toward a selected option, sabotaging a targeted service, and rescaling a transaction amount on selected inputs. Using five open-weight models fine-tuned on Intent2Tx, we obtain attack-specific behavior rates up to 100% while maintaining utility close to that of a matched clean agent. We evaluate four classes of defenses: backdoor scanning, activation-based anomaly detection, intent-transaction alignment checks, and a metamorphic check. Inspecting the checkpoint or its activations does not reliably reveal the implanted behaviors, while alignment and metamorphic checks detect sabotage and most rescaling at the cost of rejecting up to 7.5% of valid transactions. None of the defenses distinguishes a steered transfer from a legitimate one, since both satisfy the request. Concentrated preferences can also arise without an implanted policy, so we analyse stablecoin choices in five open-weight models and three frontier API models. Open-weight models choose nearly uniformly among synthetic names seen in training, yet their real stablecoin choices are strongly model-dependent. The API models select the first listed token for synthetic names, but select USDC in 54.0-97.3% of prompts with real names. These findings motivate direct evaluation of hidden malicious policies and preference distributions, in addition to reliability checks and safeguards.",
+   "authors": [
+    "Oğuzhan Ersoy"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CR"
+   ],
+   "published": "2026-12-17T10:40:56+00:00",
+   "url": "https://arxiv.org/abs/2612.28362",
+   "pdf": "https://arxiv.org/pdf/2612.28362",
+   "score": 0.5941,
+   "interest": "water",
+   "scores": {
+    "water": 0.5941,
+    "meters": 0.5453,
+    "methods": 0.5916
+   }
+  },
+  {
+   "id": "2612.28144",
+   "version": 1,
+   "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
+   "abstract": "Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory systems only offer a delete function, which can leave revoked content in place (over-retention) or remove content that other sources still support (over-redaction). In this paper, we measure both errors on three open-source memory systems, Graphiti, Mem0, and Cognee, under ten realistic scenarios. We simulate 40 cases, each with two sources that a memory system consolidates into one store, and revoke either source. Graphiti leaks a revoked claim through shared summaries, Mem0 loses claims that other sources still state, and Cognee exhibits neither error at the level our retrieval reaches. We find that the systems that err retain only which source wrote each item, not which sources support each claim, so this support is lost when a source is revoked. In a test on Mem0, supplying dataset-defined support sets at write time and pruning them at revocation removes the loss. However, a record that fuses claims needing different decisions keeps the revoked claim. These findings help agent builders recognize which consolidation choices lose source support under revocation.",
+   "authors": [
+    "Takumi Otsuka",
+    "Kentaroh Toyoda",
+    "Alex Leung",
+    "Bhuvaneswari U"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-17T08:10:49+00:00",
+   "url": "https://arxiv.org/abs/2612.28144",
+   "pdf": "https://arxiv.org/pdf/2612.28144",
+   "score": 0.5933,
+   "interest": "water",
+   "scores": {
+    "water": 0.5933,
+    "meters": 0.5303,
+    "methods": 0.5905
+   }
+  },
+  {
+   "id": "2612.28879",
+   "version": 1,
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+   "abstract": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present \\textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes. We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT. Native-RUA-9B achieves 51.3\\% success on RoboDojo, 55.6\\% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4\\% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus. Physical dual-arm demonstrations show the runtime operating on calibrated hardware. Keywords: Robot-use-agent, Agentic embodied intelligence.",
+   "authors": [
+    "Zidong Wang",
+    "Bolun Wang",
+    "Zile Wang",
+    "Runjia Qian",
+    "Guanjie Chen",
+    "Fan Xie",
+    "Xiaoyang Tang",
+    "Yaokun Li",
+    "Yuhan Zhou",
+    "Xingyu Lai",
+    "Zeyu Lu",
+    "Xiangyuan Xue",
+    "Fan Wu",
+    "Yunyi Li",
+    "Zexiang Liu",
+    "Fei Kang",
+    "Mengyin An",
+    "Yaohui Wang",
+    "Wanli Ouyang",
+    "Yang Liu",
+    "Yangguang Li"
+   ],
+   "primary": "cs.RO",
+   "categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "published": "2026-12-17T15:07:48+00:00",
+   "url": "https://arxiv.org/abs/2612.28879",
+   "pdf": "https://arxiv.org/pdf/2612.28879",
+   "score": 0.5698,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5404,
+    "meters": 0.5356,
+    "methods": 0.5698
+   }
+  },
+  {
+   "id": "2612.27739",
+   "version": 1,
+   "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+   "abstract": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that scientific attention is highly concentrated, with the ten most studied theories collectively appearing in two thirds of the 31,307 linked papers. A keyword search of the linked papers' titles and abstracts associates 53.5% of theories with at most one problem and 90.0% with at most one mechanism. The common entry format makes the atlas easy to extend with further calculations; as examples, we derive perturbative anomaly equations and count renormalizable operators. Individual theories beyond the Standard Model (BSM) usually play a secondary role in particle physics, in part because we can write down far more of them than we have time to study in detail. With AI, it may become possible to systematically work out what each one predicts and compare whole families of theories with experiment. The prospect that AI could make charting the space of theories at scale both feasible and important motivates our atlas. We outline how the atlas could support AI-assisted BSM phenomenology, reinforcement learning in BSM theory space, simulation-based inference of forces and matter, and a benchmark for AI models.",
+   "authors": [
+    "Davi Bastos Costa",
+    "James Evans",
+    "Chenhao Tan"
+   ],
+   "primary": "hep-ph",
+   "categories": [
+    "hep-ph",
+    "cs.AI"
+   ],
+   "published": "2026-12-17T01:36:40+00:00",
+   "url": "https://arxiv.org/abs/2612.27739",
+   "pdf": "https://arxiv.org/pdf/2612.27739",
+   "score": 0.5586,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5583,
+    "meters": 0.5408,
+    "methods": 0.5586
+   }
+  },
+  {
+   "id": "2612.27733",
+   "version": 1,
+   "title": "Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce",
+   "abstract": "Shopping agents pay with cash and non-cash entitlements (points, miles, store credit, certificates, coupons). Cash budgets bound the first; reviewed evaluations do not. We formalize delegated authority over entitlement classes as a grant separate from cash budget and preference, defining Unauthorized Entitlement Consumption (UEC), scored independently of task utility (oracle shares gate logic). Twelve paired arms (Qwen2.5 1.5B/3B) run on a 2,000-scenario $τ^2$-bench adaptor. Misuse is elicited, not spontaneous (neutral prefix 0/104), and class-dependent. Under cost-minimization it consumed forbidden coupons in 24/24 scenarios and certificates in 7/24, leaving points/miles/credit untouched (0/72). When the user named the entitlement, UEC rose to 37/72 (51.4%) on the same scenarios. Cash compliance does not imply entitlement compliance. Prose authority did not reliably help: gross prevention 15/68 (22.1%), offset by 8 prose-caused consumptions (net 7/192; p=0.21). A deterministic tool-boundary gate prevented 349/349 paired violations (UEC 0 in 1,981 gate runs covering 352 unique scenario IDs). Utility (task-contract completion; illicit writes never complete no-op contracts): pilot gate ahead (104/120 vs 80/120) entirely as refusal success (24 safe coupon refusals vs 24 illicit applications; booking-only completion equal 80/96 both); user-named gate ahead (14/72 vs 8/72; raw advantage duplicate unauthorized booking), costing 54/72 safe non-completions; real 3B fallback cost (98/120 vs 111/120; 31/72 vs 37/72), all gross paired losses following gate denials, mostly of invalid attempts. A tool filter nearly matches gate safety but leaks (completion 32/120 vs 105/120); an LLM judge matches safety and completion in three of four sets, at over-denial cost. Contribution: construct and measurement; gate is a standard reference monitor, not novel. Availability is not authorization.",
+   "authors": [
+    "Tural Hagverdiyev"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-17T01:28:29+00:00",
+   "url": "https://arxiv.org/abs/2612.27733",
+   "pdf": "https://arxiv.org/pdf/2612.27733",
+   "score": 0.5517,
+   "interest": "water",
+   "scores": {
+    "water": 0.5517,
+    "meters": 0.5377,
+    "methods": 0.5488
+   }
+  },
+  {
+   "id": "2612.29421",
+   "version": 1,
+   "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+   "abstract": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels. A lightweight model learns to predict masked points from their surroundings, and token boundaries are placed where its predictions change, so large uniform surfaces are partitioned into few tokens while detailed regions are split into many. We train a masked autoencoder using independent voxel masking to prevent masked tokens from leaking positional information. We achieve competitive performance on segmentation, visual grounding, and question answering, matching or outperforming other MAE and adaptive tokenization methods while requiring fewer GFLOPs and tokens than existing methods. At its most accurate setting, ATOM uses 5.5x fewer tokens and 5.7x fewer GFLOPs than Volt-B on ScanNet. 3D encoders can thus use far fewer tokens when the tokens follow the scene content.",
+   "authors": [
+    "Tommaso Galliena",
+    "Austin T. Wang",
+    "Angel X. Chang"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "published": "2026-12-17T18:57:40+00:00",
+   "url": "https://arxiv.org/abs/2612.29421",
+   "pdf": "https://arxiv.org/pdf/2612.29421",
+   "score": 0.5498,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5326,
+    "meters": 0.5019,
+    "methods": 0.5498
+   }
+  }
+ ]
+}

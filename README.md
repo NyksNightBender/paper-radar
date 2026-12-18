@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 17 December 2026** (9 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 18 December 2026** (16 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.79 | [LENS: Learning an Ensemble of Normality Subspaces for Unsupervised Anomaly Detection](https://arxiv.org/abs/2612.25968) | Time-series anomaly detection |
-| 0.74 | [Anomaly detection in tree-structured datasets for application in industrial automotive design for crashworthiness](https://arxiv.org/abs/2612.26749) | Time-series anomaly detection |
-| 0.66 | [Mean-teacher-guided iterative data refinement for self-supervised distributed acoustic sensing data denoising](https://arxiv.org/abs/2612.26420) | Time-series anomaly detection |
-| 0.66 | [Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels](https://arxiv.org/abs/2612.27149) | Time-series anomaly detection |
-| 0.65 | [HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services](https://arxiv.org/abs/2612.26761) | Meters and consumption |
+| 0.72 | [Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks](https://arxiv.org/abs/2612.27854) | Water networks |
+| 0.69 | [Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models](https://arxiv.org/abs/2612.27840) | Time-series anomaly detection |
+| 0.68 | [Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint](https://arxiv.org/abs/2612.29385) | Time-series anomaly detection |
+| 0.67 | [Robust subband adaptive filters: A Review](https://arxiv.org/abs/2612.28481) | Time-series anomaly detection |
+| 0.67 | [Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations](https://arxiv.org/abs/2612.27764) | Meters and consumption |
 <!-- LATEST:END -->
 
 ## Why
