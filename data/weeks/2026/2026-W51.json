@@ -1,0 +1,314 @@
+{
+ "week": "2026-W51",
+ "start": "2026-12-14",
+ "end": "2026-12-18",
+ "days": [
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18"
+ ],
+ "generated_at": "2026-12-19T06:10:51+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 99,
+ "papers": [
+  {
+   "id": "2612.18093",
+   "version": 1,
+   "title": "FATES: Training-Free Multi-Scale Evidence Aggregation for Time-Series Anomaly Detection",
+   "abstract": "Multivariate time-series anomaly detection (TSAD) is important for monitoring complex systems, where anomalies may involve channel variability, cross-channel dependencies, or local temporal patterns. Training-based methods achieve strong performance but often require per-series optimization. Classical training-free detectors avoid this optimization but trail the strongest learning-based methods. We propose FATES, a training-free multi-scale evidence aggregation method for time-series anomaly detection. FATES scores windows using three reference-relative statistics, which we call witnesses: marginal variance deviation, the squared norm of each window's residual from a low-rank subspace estimated from reference windows, and subsequence-shape novelty. At each of four scales, FATES smooths and standardizes the witness responses, averages the two largest, and combines the scale scores using fixed weights. FATES requires neither per-series gradient optimization nor external pretraining. On the 180-series evaluation split of TSB-AD-M (17 source datasets), FATES achieves a five-seed mean VUS-PR of 0.4968, the highest among 25 methods. Paired per-series testing finds no statistically significant difference from training-based AxonAD. FATES's mean VUS-PR is 9.9% higher than ExCal's (0.4520), the strongest training-free baseline. This margin is descriptive because ExCal has no per-series results. The reported result uses transductive batch calibration. Cross-fitted reference-only calibration yields a lower score.",
+   "authors": [
+    "Zhixin Guo",
+    "Hua Zhu",
+    "Qi Shi",
+    "Linqiang Ge",
+    "Bendian Nie",
+    "Yuanrui Zhao",
+    "Xiaohan Li"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-11T07:29:03+00:00",
+   "url": "https://arxiv.org/abs/2612.18093",
+   "pdf": "https://arxiv.org/pdf/2612.18093",
+   "score": 0.8442,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7264,
+    "meters": 0.7123,
+    "methods": 0.8442
+   },
+   "date": "2026-12-14"
+  },
+  {
+   "id": "2612.18168",
+   "version": 1,
+   "title": "DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection",
+   "abstract": "Forecasting and reconstruction-based anomaly detectors score discrepancies between observations and model estimates, but their reliability can be degraded by distribution heterogeneity, anomaly-contaminated contexts, and sparse dimension-wise anomalies. We propose DRPAD, a plug-in refinement framework for frozen forecasting and sliding-window reconstruction detectors. DRPAD combines Segmentation-Based Normalization (SN), Safeguarded Context Replacement (SCR), and Peak-Dimension Logarithmic Evidence Fusion (PD-Log). SN is consistently applied to the fitting, calibration, and test sequences to align regime-dependent scales. SCR limits context contamination by inserting target-aligned estimates only into subsequently processed replay contexts while retaining the pre-replacement error at the scored target, and PD-Log restores calibrated peak-dimension evidence diluted by average aggregation. Across 14 detectors and five metrics, the mean relative gain is 11.56\\% on 180 TSB-AD M series and 11.58\\% on nine original uncut datasets.",
+   "authors": [
+    "Yujue Zhou",
+    "Kaixiang Yang",
+    "Hong Peng",
+    "Jiarong Liu",
+    "Shuanghua Yang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-11T08:48:58+00:00",
+   "url": "https://arxiv.org/abs/2612.18168",
+   "pdf": "https://arxiv.org/pdf/2612.18168",
+   "score": 0.8177,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7211,
+    "meters": 0.7148,
+    "methods": 0.8177
+   },
+   "date": "2026-12-14"
+  },
+  {
+   "id": "2612.20787",
+   "version": 1,
+   "title": "Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison",
+   "abstract": "Whether a stretch of a time series is anomalous depends on what is normal for the system that produced it. Detectors either fit to a system's normal data, which must be repeated for every system, or are pretrained and score a series with nothing marked as normal. We pose detection as a comparison instead. ICAD (In-Context Anomaly Detector) is a 2.7M-parameter transformer that reads a window next to a reference window of normal data from the same series and returns, for each point, the probability that it would be labelled anomalous. It is trained once, in 0.37 GPU-hours, on synthetic series from a prior that models both anomalies and how benchmarks label them. With one configuration frozen before evaluation, ICAD has the highest mean VUS-PR on four of five tracks of three public benchmarks (0.718 against 0.571 on TAB-U, 0.508 against 0.423 on mTSBench). On the fifth, where the normal data come from a separate recording and the tests are short, detectors trained per series are ahead. We trace this to the pipeline's assumption that the normal data and the test are one continuous recording, and derive two rules that need no retraining; on PATH, a dataset we had not used, they remove the same drop (0.463 to 0.632).",
+   "authors": [
+    "Quy-Anh Dang",
+    "Chris Ngo"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "stat.ML"
+   ],
+   "published": "2026-12-13T14:03:22+00:00",
+   "url": "https://arxiv.org/abs/2612.20787",
+   "pdf": "https://arxiv.org/pdf/2612.20787",
+   "score": 0.8072,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6937,
+    "meters": 0.7107,
+    "methods": 0.8072
+   },
+   "date": "2026-12-15"
+  },
+  {
+   "id": "2612.21861",
+   "version": 1,
+   "title": "Dual-Coordinate Temporal Evidence Calibration for Multivariate Time-Series Anomaly Detection",
+   "abstract": "Forecasting-based methods for multivariate time-series anomaly detection commonly use prediction errors as anomaly evidence, relying on anomalous segments to produce large prediction errors. However, when the overall adjacent variation of a time series is weak or some local segments exhibit weak adjacent variation, the model may still produce small prediction errors even when these segments are anomalous, causing them to be misclassified as normal. To address these limitations, we propose DTEC, a Dual-Coordinate Temporal Evidence Calibration framework. To account for variations in the effectiveness of prediction errors as anomaly evidence under different levels of overall adjacent variation, DTEC maps prediction error deviations from the training error distribution to a predictive coordinate and calibrates it according to the overall adjacent variation, reducing the influence of prediction error evidence when this variation is weak. Beyond calibrating prediction error evidence using the overall adjacent variation of the training data, DTEC further compares local adjacent variation with the corresponding training distributions at multiple temporal scales, maps the extent of its downward deviation to a motion coordinate, and combines this coordinate with the predictive coordinate to form a dual-coordinate representation. Based on this dual-coordinate representation, DTEC models each window as an empirical distribution of patch-level dual-coordinate points to preserve within-window heterogeneity of localized deviations and the joint pattern of the two evidence types, and uses the transport cost from this distribution to a Wasserstein barycenter learned from the training windows as the anomaly score. Extensive experiments on TSB-AD-M show that DTEC achieves the best overall performance, improving VUS-PR by 18.6% over the strongest baseline while remaining lightweight.",
+   "authors": [
+    "Keyu Shen",
+    "Ying Fu",
+    "Ziliang Wang",
+    "Junbo Zhang",
+    "Tianrui Li"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-14T09:53:05+00:00",
+   "url": "https://arxiv.org/abs/2612.21861",
+   "pdf": "https://arxiv.org/pdf/2612.21861",
+   "score": 0.7954,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6661,
+    "meters": 0.6862,
+    "methods": 0.7954
+   },
+   "date": "2026-12-15"
+  },
+  {
+   "id": "2612.21927",
+   "version": 1,
+   "title": "Explainability-Guided Diversity for Unsupervised Anomaly Detection Ensembles",
+   "abstract": "Diversity in ensembles of Unsupervised Anomaly Detection (UAD) remains challenging due to the absence of ground-truth labels. While combining complementary detectors improves ensemble performance, maximizing diversity blindly fails when weak detectors are present. In this work, we conduct an analytical study of explanation-based ensemble diversity in UAD, shifting diversity evaluation from 1-dimensional anomaly scores to internal feature attributions and marginal effects. Across a benchmark of 80 selected datasets (23 real-world and 57 synthetic variants spanning 4 anomaly types, between 3 and 166 dimensions) and 14 diverse UAD models, we evaluate 8 diversity metrics derived from local (KernelSHAP, LIME) and global (ALE, PD) explainers against conventional output-based baselines. Comparing purely unsupervised raw correlations with performance-controlled partial correlations yields three core findings. First, when individual performance is unknown, accurate detectors converge while failing detectors diverge arbitrarily, creating a minority-error trap that causes output baselines to fail on nearly 75% of datasets, whereas explainability metrics remain far more resilient. Second, once individual performance is controlled via partial correlation, all metrics achieve significant positive complementarity; whereas output baselines remain unstable across datasets, global ALE and local SHAP provide far greater regularity (exceeding 80% positive datasets for ALE with nearly half the standard deviation), with D ALE Pearson ranking in the top statistical clique. Third, ALE outperforms PD and SHAP outperforms LIME, while rank-based NDCG metrics better resist high-dimensional dilution (d > 10). Together, these findings identify global ALE and rank-based SHAP as reliable complementarity signals for future ensemble selectors pairing XAI diversity with unsupervised performance estimation.",
+   "authors": [
+    "Jordan Levy",
+    "Paul Saves",
+    "Moncef Garouani",
+    "Nicolas Verstaevel",
+    "Benoit Gaudou",
+    "Vincent Talon"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "stat.ML"
+   ],
+   "published": "2026-12-14T10:31:59+00:00",
+   "url": "https://arxiv.org/abs/2612.21927",
+   "pdf": "https://arxiv.org/pdf/2612.21927",
+   "score": 0.7884,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6797,
+    "meters": 0.6219,
+    "methods": 0.7884
+   },
+   "date": "2026-12-15"
+  },
+  {
+   "id": "2612.25968",
+   "version": 1,
+   "title": "LENS: Learning an Ensemble of Normality Subspaces for Unsupervised Anomaly Detection",
+   "abstract": "Unsupervised anomaly detection is critical in real-world applications where labels are scarce, and dimensionality reduction has been widely employed. However, compressing data into a latent space may discard diverse aspects of normality, and existing ensemble methods do not explicitly address normality missed by a single space. This paper presents LENS, a boosting-based ensemble framework that focuses subsequent latent spaces on data points with high reconstruction errors. LENS uses contribution-aware filtering to exclude points that dominate individual latent spaces and reliability-aware weighting to suppress points whose contributions are unstable across consecutive spaces. In comprehensive experiments on 57 datasets, LENS achieved higher average detection performance than the compared methods. It also trained in seconds and provided fast, memory-efficient inference by compressing its ensemble into a single interpretable scoring function whose inference cost is independent of ensemble size. The source code and supplementary material are available at https://myeongchun.github.io/LENS/.",
+   "authors": [
+    "Myeongchun Kim",
+    "Susik Yoon"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-16T06:14:26+00:00",
+   "url": "https://arxiv.org/abs/2612.25968",
+   "pdf": "https://arxiv.org/pdf/2612.25968",
+   "score": 0.7879,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6762,
+    "meters": 0.6572,
+    "methods": 0.7879
+   },
+   "date": "2026-12-17"
+  },
+  {
+   "id": "2612.18552",
+   "version": 1,
+   "title": "PoSE: Complementary Predictive and Structural Energies for Time Series Anomaly Detection",
+   "abstract": "When a persistent anomaly enters a forecaster's input context, the forecast can begin to follow it, reducing the prediction error used to detect it. We introduce Point and Shape Evidence (PoSE), a source-fitted detector that combines predictive energy with deviations in multiscale window statistics. We characterize how much predictive energy can remain under bounded forecast adaptation and identify a component that forecast changes cannot cancel. Across three frozen forecasting foundation models, PoSE improves the precision--recall volume under the surface from 0.29--0.30 to 0.38--0.39 on TSB-AD-U and average precision from 0.18--0.20 to approximately 0.34 on EasyTSAD, relative to plain forecast error. On EasyTSAD, PoSE with Chronos-2 also improves average precision by 0.062 over a forecaster-free structural baseline. Multivariate results are mixed, and PoSE requires a clean target history for normalization.",
+   "authors": [
+    "Manikandan Ravikiran",
+    "Aditi Gautam"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-11T14:14:12+00:00",
+   "url": "https://arxiv.org/abs/2612.18552",
+   "pdf": "https://arxiv.org/pdf/2612.18552",
+   "score": 0.7769,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6865,
+    "meters": 0.7112,
+    "methods": 0.7769
+   },
+   "date": "2026-12-14"
+  },
+  {
+   "id": "2612.19978",
+   "version": 1,
+   "title": "A Novel Node-based Modulo-K Clustering Tree for Automatic Traffic Incident Classification",
+   "abstract": "Outlier detection (OD) is popular in data science. It is essential and important to detect outliers such as abnormal situations and data errors in traffic data in order to deal with abnormal traffic situation for the development in road network management. In this paper, a novel node-based modulo-k (MK) clustering tree OD method is proposed for a real large-scale traffic database from a 4-arm junction at Hong Kong. Traffic data in the traffic database was proceeded a transformation from a video format to a spatial-temporal (ST) signal format. The ST-signal is projected as two-dimensional (2D) or three-dimensional (3D) datapoints by a principal component analysis (PCA). This proposed MK method is a hybrid method of three classical clustering-based, density-based and distance-based approaches. It contains advantages in three classical approaches and outperforms all of them in OD. It is a binary tree structure that all left nodes contain inliers only and there is a right node only extension, in which the elements in the last right node are regarded as potential outliers. With the elements at the bottommost right node, an identification of a real outlier is based on a valuable outlier score composed by Euclidean distance and local outlier. Since outliers are spatially overlapped with inliers in the dataset, a modified MK method is proposed to remedy the problem. Afterward, an Automatic Incident Classification (AIC) aims to determine three categories of outliers. Herein, the modified MK method is firstly applied to classify inliers and outliers, with a special design of a statistical inlier-and-outlier ratio to classify the two categories of outliers. An overall DSRs in the 2D and 3D extended traffic datasets for OD are 95.30% and 96.80%. In AIC, the classification rates of the modified MK method are 94.29% and 96.25% for 2D and 3D datasets, respectively.",
+   "authors": [
+    "Carol H. M. Wong",
+    "Henry Y. T. Ngan",
+    "Nelson H. C. Yung",
+    "Alan Wee-Chung Liew"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-12T14:08:30+00:00",
+   "url": "https://arxiv.org/abs/2612.19978",
+   "pdf": "https://arxiv.org/pdf/2612.19978",
+   "score": 0.7745,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7053,
+    "meters": 0.6732,
+    "methods": 0.7745
+   },
+   "date": "2026-12-15"
+  },
+  {
+   "id": "2612.19150",
+   "version": 1,
+   "title": "Generalized Multimodal Industrial Anomaly Detection",
+   "abstract": "Multimodal industrial anomaly detection (MIAD) aims to detect and localize subtle defects from sensor inputs (e.g., RGB images (R), point clouds (P)), and/or text descriptions (T). Despite great advances, a couple of limitations remain: (1) Separate investigation of individual problem settings (e.g., distinct inputs), leading to minimal knowledge transfer and sharing of technical insights in between. (2) Limited study of generalizable detectors able to tackle varying settings all together. In response, we put forward the \\textit{generalized MIAD} task, a unified perspective characterized by (1) maximizing the joint use of whatever data are available for model training; (2) maximizing the usability and harnessing of such a trained model across diverse deployment settings. As the first attempt to address this, we introduce \\textit{GemiAD}, a generalized MIAD framework that supports a variety of input configurations (e.g., R, P, R+P, R+T, R+P+T) in a single architecture. This is made possible by learning per-modality representations and learning to aggregate heterogeneous matching cues from whatever input modalities are in place end to end. To enhance optimization, we generate synthetic anomalies spatially aligned across images and point clouds in the feature space of training data, and derive a modality dropout scheme. Extensive experiments on two standard benchmarks, MVTec 3D-AD and Eyecandies, show that GemiAD consistently outperforms state-of-the-art methods across a variety of input configurations and evaluation conditions (e.g., full-shot single-class and multiclass learning, zero-shot cross-class and cross-dataset transfer). Code and models will be publicly available.",
+   "authors": [
+    "Zhe Zhang",
+    "Mingxiu Cai",
+    "Gaochang Wu",
+    "Jing Zhang",
+    "Dacheng Tao",
+    "Tianyou Chai",
+    "Xiatian Zhu"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "eess.IV"
+   ],
+   "published": "2026-12-08T03:24:26+00:00",
+   "url": "https://arxiv.org/abs/2612.19150",
+   "pdf": "https://arxiv.org/pdf/2612.19150",
+   "score": 0.7685,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7062,
+    "meters": 0.6723,
+    "methods": 0.7685
+   },
+   "date": "2026-12-15"
+  },
+  {
+   "id": "2612.24635",
+   "version": 1,
+   "title": "Testable knowledge from past evaluations guides anomaly detector selection across processes",
+   "abstract": "No single anomaly detector performs best across industrial processes, and rankings from past evaluations record which detector worked without indicating when it will work again. We show that past evaluations and the published literature can be converted into testable claims about which temporal patterns and relationships among variables favor particular detectors. Each claim is linked to its supporting evidence and the conditions under which it holds. On 213 cases from 16 industrial datasets, language model agents test these claims by evaluating at most five of 122 configurations per case, and revise them when measurements conflict. Experience accumulated across cases raised the top-five selection rate from 39.9% to 54.5% in all 10 folds, with a mean selection rank of 12.16, and the framework achieved the best mean rank among seven selectors on 50 nonindustrial cases without domain-specific knowledge. Detector-selection experience can thus be tested and revised, not merely stored.",
+   "authors": [
+    "Ziyang Wang",
+    "Gengyuan Xu",
+    "Haotian Yang",
+    "Chongyang Pan",
+    "Tianchi Yuan",
+    "Chunhui Zhao"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-15T15:07:49+00:00",
+   "url": "https://arxiv.org/abs/2612.24635",
+   "pdf": "https://arxiv.org/pdf/2612.24635",
+   "score": 0.7669,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7127,
+    "meters": 0.6857,
+    "methods": 0.7669
+   },
+   "date": "2026-12-16"
+  }
+ ]
+}
