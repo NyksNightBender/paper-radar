@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 18 December 2026** (16 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 21 December 2026** (18 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.72 | [Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks](https://arxiv.org/abs/2612.27854) | Water networks |
-| 0.69 | [Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models](https://arxiv.org/abs/2612.27840) | Time-series anomaly detection |
-| 0.68 | [Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint](https://arxiv.org/abs/2612.29385) | Time-series anomaly detection |
-| 0.67 | [Robust subband adaptive filters: A Review](https://arxiv.org/abs/2612.28481) | Time-series anomaly detection |
-| 0.67 | [Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations](https://arxiv.org/abs/2612.27764) | Meters and consumption |
+| 0.78 | [External Knowledge Augmented Anomaly Detection](https://arxiv.org/abs/2612.31122) | Time-series anomaly detection |
+| 0.72 | [Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization](https://arxiv.org/abs/2612.30929) | Time-series anomaly detection |
+| 0.70 | [Adaptive Trustworthy AIoT Digital Twins for Climate-Resilient Railway Infrastructure: Architecture and Controlled Evaluation](https://arxiv.org/abs/2612.30484) | Water networks |
+| 0.66 | [A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning](https://arxiv.org/abs/2612.30664) | Time-series anomaly detection |
+| 0.64 | [Privacy leakage or distribution shift? Post-hoc Privacy Auditing of foundation models](https://arxiv.org/abs/2612.30256) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why

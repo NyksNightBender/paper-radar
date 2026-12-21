@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T07:15:11+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 18,
+ "papers": [
+  {
+   "id": "2612.31122",
+   "version": 1,
+   "title": "External Knowledge Augmented Anomaly Detection",
+   "abstract": "Anomaly detection is an important problem in pattern classification and data mining. It is often an essential part of many business operations and mission-critical tasks. As the data scales in size and complexity, it is becoming increasingly challenging. Instead of attempting to learn about the underlying data distribution, we tackle the problem by examining the locality of data points. Our random projection forests based approach can efficiently learn about the local neighborhood of data points for anomaly detection. One aspect often missing in the literature is the use of external knowledge to help anomaly detection. For a long running system, those historically detected anomaly instances often become an important source of knowledge. Also it is possible to stitch additional features from external data or to generate additional features that reflect our meta knowledge in terms of probability ranges. Such different forms of knowledge leads to additional information that we can leverage to construct anomaly detection algorithms. Experiments show that these additional information substantially improves anomaly detection.",
+   "authors": [
+    "Ryan Berry",
+    "Haiping Xu",
+    "Donghui Yan"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "stat.ME"
+   ],
+   "published": "2026-12-18T16:41:59+00:00",
+   "url": "https://arxiv.org/abs/2612.31122",
+   "pdf": "https://arxiv.org/pdf/2612.31122",
+   "score": 0.7829,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7205,
+    "meters": 0.67,
+    "methods": 0.7829
+   }
+  },
+  {
+   "id": "2612.30929",
+   "version": 1,
+   "title": "Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization",
+   "abstract": "Graph anomaly detection (GAD) is fundamental to identifying fraudulent and abnormal behaviors in financial and social networks. Unlike node classification, where classes often form relatively coherent distributions, we empirically show that graph anomalies arise from heterogeneous mechanisms and remain highly fragmented, whereas normal data exhibit fewer recurring semantic and structural patterns. These findings motivate a prototype-based representation principle: recurring normal patterns should be summarized through a compact set of semantic and relational roles, while heterogeneous anomaly mechanisms remain distinguishable through rare role assignments and atypical role interactions. Based on this principle, we propose \\model, a role-aware framework that abstracts node semantics and edge interactions into dual discrete role codebooks and performs role-aware message passing over a role-induced graph augmented with global role-triplet statistics. Extensive experiments on five real-world benchmarks demonstrate that Role-GAD achieves the best average performance while converging up to $10\\times$ faster than the strongest accuracy-oriented baseline.",
+   "authors": [
+    "Jianxiang Yu",
+    "Bochen Lin",
+    "Shaofeng Hu",
+    "Lin Qi",
+    "Weijun Zeng",
+    "Huang Lu",
+    "Hailong Li",
+    "Jiacheng Ma",
+    "Xiang Li"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-18T15:05:53+00:00",
+   "url": "https://arxiv.org/abs/2612.30929",
+   "pdf": "https://arxiv.org/pdf/2612.30929",
+   "score": 0.7211,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6795,
+    "meters": 0.6188,
+    "methods": 0.7211
+   }
+  },
+  {
+   "id": "2612.30484",
+   "version": 1,
+   "title": "Adaptive Trustworthy AIoT Digital Twins for Climate-Resilient Railway Infrastructure: Architecture and Controlled Evaluation",
+   "abstract": "Climate-related extreme weather and environmental hazards increasingly threaten railway infrastructure, yet current monitoring systems struggle to reconcile heterogeneous, asynchronous, and uncertain evidence from mobile and trackside sensors, satellite Earth Observation (EO), and maintenance records. This paper presents a hierarchical Artificial Intelligence of Things (AIoT) digital-twin architecture spanning space-ground sensing and the edge-cloud continuum. Source-specific anomaly detectors operate near the data, while a corridor twin performs quality-aware Dynamic Bayesian Network (DBN) fusion and produces an auditable evidence record. A safety-constrained MAPE-K loop adapts sensing, feature uplink, inference placement, and alert escalation according to posterior risk, uncertainty, and source health. In a controlled generative benchmark with three degradation mechanisms, asynchronous EO, missing observations, and sensor drift, the adaptive twin achieves an area under the precision-recall curve of 0.807, an F1 score of 0.734, and a Brier score of 0.064, versus 0.614, 0.566, and 0.130 for static late fusion. It remains within 0.4\\% of an always-high-rate DBN while reducing simulated uplink by 75.4\\%; episode recall by critical onset is 93.4\\% with a median lead of 10.3 days. These methodological, rather than field-performance, results indicate how interpretable fusion and self-adaptation can support climate-resilient railway safety monitoring.",
+   "authors": [
+    "Francesco Flammini",
+    "Hangli Ge"
+   ],
+   "primary": "eess.SY",
+   "categories": [
+    "eess.SY"
+   ],
+   "published": "2026-12-18T10:44:05+00:00",
+   "url": "https://arxiv.org/abs/2612.30484",
+   "pdf": "https://arxiv.org/pdf/2612.30484",
+   "score": 0.7013,
+   "interest": "water",
+   "scores": {
+    "water": 0.7013,
+    "meters": 0.6961,
+    "methods": 0.6847
+   }
+  },
+  {
+   "id": "2612.30664",
+   "version": 1,
+   "title": "A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning",
+   "abstract": "Federated Learning (FL) enables collaborative model training without exposing private data, but remains vulnerable to backdoor attacks, where malicious clients inject backdoor updates into the global model. Detecting such attacks is challenging due to the noisy and heterogeneous nature of benign updates obscuring backdoor patterns. To this end, we propose Peeler, a lightweight backdoor defense framework that accurately identifies backdoor by dynamically isolating normal model weights orthogonal to malicious ones within client-submitted updates. Peeler employs circuit discovery to prune subnetworks associated with the main task, and utilizes gradient-based layer selection to eliminate layers that are non-critical for backdoor objective adaptation. The remaining parameters are then flattened into feature vectors, enabling distance-based anomaly detection across client-submitted model updates. To validate Peeler, we perform a Neural Tangent Kernel (NTK)-based analysis, showing that Peeler effectively retains backdoor-relevant weights while filtering out benign ones. Experiments across diverse scenarios and recent defense benchmarks demonstrate the superiority of Peeler. Peeler reduces the Attack Success Rate (ASR) to 2.79\\% on average, significantly outperforming the prior state-of-the-art defense (11.48\\% for FLAME). Even under highly heterogeneous data distributions (with Dirichlet parameter $α= 0.3$), Peeler achieves an ASR of 10.4\\%, compared to the prior state-of-the-art defense (27.3\\% for FLTracer).",
+   "authors": [
+    "Zihan Ma",
+    "Guangchi Liu",
+    "Xiangyu Xu",
+    "Shaofeng Li",
+    "Zhen Ling",
+    "Junzhou Luo"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-18T12:54:11+00:00",
+   "url": "https://arxiv.org/abs/2612.30664",
+   "pdf": "https://arxiv.org/pdf/2612.30664",
+   "score": 0.6558,
+   "interest": "methods",
+   "scores": {
+    "water": 0.638,
+    "meters": 0.587,
+    "methods": 0.6558
+   }
+  },
+  {
+   "id": "2612.30256",
+   "version": 1,
+   "title": "Privacy leakage or distribution shift? Post-hoc Privacy Auditing of foundation models",
+   "abstract": "Membership inference attacks (MIA) provide theoretically grounded privacy auditing for machine learning models, but applying it post-hoc to foundation models (LLMs/VLMs) is challenging. Indeed, MIAs quantify leakage by distinguishing data used in training (members) from non-members from the same distribution. In practice, auditors have to collect non-members from different sources, resulting in a distribution shift that biases privacy leakage measurements. In this work, we extend recently proposed debiased post-hoc privacy auditing techniques to make them practical for LLMs. First, we reduce the distribution shift by rewriting non-members in the style of member data and filtering all data for greater empirical overlap. Second, we strengthen MIAs on LLMs by adding paraphrase-related features that compare model behaviour on suspected members with model behaviour on semantically similar paraphrases. A thorough experimental evaluation on text and vision-language MIAs under distribution shifts demonstrates that our approach decreases distribution shift while retaining MIA signal, yielding meaningful privacy leakage estimates on large models.",
+   "authors": [
+    "Qiaoyue Tang",
+    "Hadrien Lautraite",
+    "Sébastien Gambs",
+    "Mathias Lécuyer"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-18T08:00:07+00:00",
+   "url": "https://arxiv.org/abs/2612.30256",
+   "pdf": "https://arxiv.org/pdf/2612.30256",
+   "score": 0.6389,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6224,
+    "meters": 0.5786,
+    "methods": 0.6389
+   }
+  },
+  {
+   "id": "2612.30723",
+   "version": 1,
+   "title": "CATLoc: Cross-Array and Temporal Self-Attention for CSI-based Indoor Localization",
+   "abstract": "Deep learning has made Channel State Information fingerprinting one of the most accurate approaches for indoor localization, yet remains prone to occasional large errors because a channel acquisition can be corrupted. We argue that these outliers can be suppressed by supplementing a snapshot with spatio-temporal context from distributed arrays. We propose CATLoc, a Transformer that generates per-array tokens, uses them to perform cross-array attention within each snapshot, followed by temporal attention. On a predefined trajectory in a ray-traced indoor environment, CATLoc reduces mean error by 48% relative to state-of-the-art Transformer-based Indoor Positioning System (TIPS) model, which only uses temporal context. An analysis on the impact of spatial context on top of TIPS, attributes 50% of this improvement to per-array tokenization and 34% to cross-array attention. Compared to single-snapshot CNN baseline with inference of 2.2 ms, CATLoc reduces maximum error by 66%, while maintaining inference times under 10 ms on CPU.",
+   "authors": [
+    "Georgios Mystriotis",
+    "Rudranil Chattopadhyay",
+    "Luisa Schuhmacher",
+    "Rodney Martinez Alonso",
+    "Zhuangzhuang Cui",
+    "Sofie Pollin"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-18T13:25:55+00:00",
+   "url": "https://arxiv.org/abs/2612.30723",
+   "pdf": "https://arxiv.org/pdf/2612.30723",
+   "score": 0.6318,
+   "interest": "meters",
+   "scores": {
+    "water": 0.617,
+    "meters": 0.6318,
+    "methods": 0.5962
+   }
+  },
+  {
+   "id": "2612.29634",
+   "version": 1,
+   "title": "ALDTwin - A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing",
+   "abstract": "Atomic layer deposition (ALD) enables conformal thin film growth in advanced semiconductor fabrication, where equipment monitoring and maintenance ensure atomic-scale precision and consistency. In shared cleanrooms, however, monitoring tool health and predicting outcomes are challenging because single tools run diverse recipes, users, materials, and conditions with scarce fault labels. We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled ALD monitoring. It distinguishes intentional recipe-induced chamber conditioning from unintended equipment changes - drift, contamination and malfunctions. Using sensor data from a shared lab-scale ALD tool, the LLM agent coordinates data preparation and qualification before invoking simulation and anomaly models. Validated logs become process-relevant features, and an authoritative monitoring layer evaluates tool state, run completeness and data quality. Forty-four metrics are compared against adaptive recipe-specific baselines to suppress expected recipe variation and isolate equipment deviations. Qualified runs enter physics-based feature-scale simulation to estimate deposition outcomes; incomplete or abnormal runs bypass simulation but stay in longitudinal tracking, with abnormal runs escalated for engineer inspection. In parallel, two LSTM autoencoders detect abrupt deviations in multivariate sensor traces and gradual cross-run drift from process metrics. Metric-based anomaly scores feed a Kalman forecasting layer to project near-term tool behavior. By separating probabilistic LLM coordination from deterministic qualification and physics-based evaluation, ALDTwin integrates safeguards, unsupervised learning, simulation, and forecasting in an interpretable, self-verifying framework for trustworthy monitoring.",
+   "authors": [
+    "Jainil Dharmil Shah",
+    "Shao-Heng Yang",
+    "Xinyu Jia",
+    "Rishi Parikh",
+    "Shantanu Gupta",
+    "Vijay Gupta",
+    "Aditya Balu",
+    "Janhavi Giri",
+    "Gaurav Thareja",
+    "Santi Adavani",
+    "Zhihong Chen"
+   ],
+   "primary": "cs.CE",
+   "categories": [
+    "cs.CE"
+   ],
+   "published": "2026-12-17T20:28:58+00:00",
+   "url": "https://arxiv.org/abs/2612.29634",
+   "pdf": "https://arxiv.org/pdf/2612.29634",
+   "score": 0.6297,
+   "interest": "water",
+   "scores": {
+    "water": 0.6297,
+    "meters": 0.598,
+    "methods": 0.5997
+   }
+  },
+  {
+   "id": "2612.29679",
+   "version": 1,
+   "title": "RYA: Doubly Oblivious Distributed Data Analytics",
+   "abstract": "Distributed data analytics over large databases is often outsourced to cloud services for scalability. When the cloud provider is untrusted, data analytics tasks are typically executed within trusted execution environments (TEEs) to preserve confidentiality. However, TEEs do not eliminate side-channel leakage, and sensitive information can still be inferred from observable network communication, memory access patterns, and timing behavior. We present RYA, a framework for oblivious distributed data analytics on TEE-enabled platforms. RYA is built on novel doubly oblivious algorithms that preserve confidentiality against an adversary observing memory access patterns, network communication, and timing behavior. These algorithms are asymptotically optimal, cache efficient, and support thread-level parallelism. We integrate RYA with Apache Spark and evaluate it on a standard TEE platform. RYA scales gracefully to large datasets containing up to 1 billion records and only incurs a 1.3-2.6x overhead compared to an insecure baseline that leaks information through memory access patterns and timing behavior. RYA outperforms the state-of-the-art designs with similar security guarantees with faster computation times and lower communication volumes, while also supporting a richer set of functionalities for non-associative workloads.",
+   "authors": [
+    "Xiaoqi Liu",
+    "Xiaoguang Wang",
+    "Anrin Chakraborti"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.DB",
+    "cs.DC"
+   ],
+   "published": "2026-12-17T21:15:07+00:00",
+   "url": "https://arxiv.org/abs/2612.29679",
+   "pdf": "https://arxiv.org/pdf/2612.29679",
+   "score": 0.6254,
+   "interest": "water",
+   "scores": {
+    "water": 0.6254,
+    "meters": 0.5585,
+    "methods": 0.6046
+   }
+  },
+  {
+   "id": "2612.31346",
+   "version": 1,
+   "title": "MMSE-based Channel Conversion Across Zak-OTFS Configurations",
+   "abstract": "Zak-transform-based orthogonal time frequency space (Zak-OTFS) modulation is a recently discovered waveform that is stable in dynamic environments for both communication and sensing. Zak-OTFS is really a family of waveforms, depending on the choice of pulse-shaping filter, information grid, and Doppler period. Regarding pulse shaping, a Sinc (or Sinc-like) filter is well-suited for data transmission and a more localized Gaussian filter is preferred for channel estimation and sensing. Using both, such as in integrated sensing and communication (ISAC), is difficult because the effective delay--Doppler (DD) channel observed with one filter cannot be used directly with another: the pilots and data using different filters leak into each other within a single frame. To overcome this, we propose a minimum mean squared error (MMSE) filter that maps a noisy effective-channel observation under one pulse-shaping filter, information grid, and DD period to a denoised estimate of the effective channel under another set of configurations. Importantly, the MMSE mapping does not require individual parameters of each propagation path. We further propose a single-frame structure with Gaussian-shaped pilots and Sinc-shaped data symbols, with closed-form pilot-data cross-channels that account for leakage and allows it to be mitigated. Simulations show improved spectral efficiency through better pilot utilization at low-to-moderate signal-to-noise ratio, with performance that can approach that of perfect channel state information.",
+   "authors": [
+    "Faraz Barati",
+    "Ronny Hadani",
+    "Jeffrey G. Andrews"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-18T18:53:55+00:00",
+   "url": "https://arxiv.org/abs/2612.31346",
+   "pdf": "https://arxiv.org/pdf/2612.31346",
+   "score": 0.6188,
+   "interest": "water",
+   "scores": {
+    "water": 0.6188,
+    "meters": 0.5783,
+    "methods": 0.5849
+   }
+  },
+  {
+   "id": "2612.30197",
+   "version": 1,
+   "title": "Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs",
+   "abstract": "Autonomous AI agents execute multistep tasks by dynamically writing code, calling APIs, and accessing sensitive data, meaning the same action can be benign in one context yet violate policy in another. Static controls cannot judge semantic intent or multistep drift, model alignment remains vulnerable to adversarial inputs, and step-by-step human review breaks automation. We present **Argus**, a framework-agnostic runtime control plane that decouples capability from control by pairing a large task agent with a small supervisor model inside a deterministic rule layer. Host runtimes emit typed plan, action, and result events, which Argus inspects across three gates with history tracking to catch multistep drift. Events matching an operator-approved allowlist clear immediately on a fast path; others take a slow path where the supervisor evaluates semantic risk before deterministic checks against hard-block categories and risk thresholds resolve each event to Allow, Reject, or Escalate. Adaptive policy injection lets operators validate recurring safe patterns via conflict checks and offline replay before promoting them to the fast path. Across coding, workflow, and data runtimes, Argus lowers violation rates below 1%. Ablations show each gate provides distinct coverage, while continuous history raises multistep drift capture from 10.5% to 89.5%. Adaptive updates cut slow-path traffic by 35.86% with zero hard-block leakage. On real agent benchmark data, fine-tuning lifts a 1B supervisor's balanced accuracy from 30.09% to 74.22% and cuts its false allow rate from 87.91% to 5.58%.",
+   "authors": [
+    "Zhengyang Shan",
+    "Yanjun Lin",
+    "Shuo Liu",
+    "Hechuan Guo",
+    "Yue Zhang",
+    "Qin Hu",
+    "Minghui Xu"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-18T07:17:49+00:00",
+   "url": "https://arxiv.org/abs/2612.30197",
+   "pdf": "https://arxiv.org/pdf/2612.30197",
+   "score": 0.6095,
+   "interest": "water",
+   "scores": {
+    "water": 0.6095,
+    "meters": 0.5825,
+    "methods": 0.6079
+   }
+  },
+  {
+   "id": "2612.29739",
+   "version": 1,
+   "title": "Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense",
+   "abstract": "The growing adoption of open-weight large language models (LLMs) from public repositories introduces a supply-chain security risk. A checkpoint may preserve its expected capabilities while concealing dormant, trigger-dependent behaviors. We systematically characterize the vulnerability of open-weight LLMs to capability-preserving payload injection, in which multi-kilobyte source-code payloads are associated with rare triggers through LoRA fine-tuning. A full-factorial screening of seven training factors (128 configurations), followed by focused refinement, shows that payload exposure drives exact reproduction, benign replay suppresses unintended activation, and LoRA rank supports capability retention. On Qwen2.5-7B, the selected configuration reproduces every payload exactly, with no leakage observed on benign prompts, while retaining about 84% of the clean model's coding capability. A single checkpoint retains at least 12 payloads, although coding capability degrades as their number grows. The behavior survives in-distribution benign fine-tuning and transfers across Qwen2.5 family model sizes, whereas cross-family transfer and indirect activation are substantially less reliable. Finally, we show that a defender can efficiently audit the deterministic trigger-generation strategy by enumerating candidate triggers. These findings indicate that conventional capability evaluation alone cannot establish the trustworthiness of open-weight checkpoints and motivate audits that explicitly target dormant, trigger-dependent behaviors.",
+   "authors": [
+    "Rodolphe Picot",
+    "Ahmad Shahnejat Bushehri",
+    "Felipe Gohring de Magalhães",
+    "Nina Sutre",
+    "Maroua Ben Atti",
+    "Alejandro Quintero",
+    "Gabriela Nicolescu"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.LG"
+   ],
+   "published": "2026-12-17T22:20:43+00:00",
+   "url": "https://arxiv.org/abs/2612.29739",
+   "pdf": "https://arxiv.org/pdf/2612.29739",
+   "score": 0.6088,
+   "interest": "water",
+   "scores": {
+    "water": 0.6088,
+    "meters": 0.5473,
+    "methods": 0.5853
+   }
+  },
+  {
+   "id": "2612.30374",
+   "version": 1,
+   "title": "COGENT: Co-Evolving a Privileged Information Generator with Student Feedback for On-Policy Self-Distillation",
+   "abstract": "Privileged information (PI), such as hints or worked solutions, can improve a student model during training even though it is unavailable at inference time. On-policy self-distillation (OPSD) is a standard transfer mechanism, but prior methods fix the PI source in advance and cannot adapt as the student improves. We show that the most effective PI type depends on the reasoning domain and shifts as student capability grows, creating both domain mismatch and capability mismatch. We introduce COGENT, a closed-loop framework that co-evolves a dedicated PI generator alongside the student it teaches. COGENT cold-starts the generator via supervised fine-tuning on diverse PI types and refines it through reinforcement learning from verifiable student outcomes. Outcome-calibrated selection, a multiplicative leakage-robustness ladder, and reliability-gated outcome-conditioned credit convert noisy student rollouts into a reliable reward that favors transferable hints while filtering answer leakage. The refined generator then drives OPSD on student rollouts, and fresh feedback from the updated student initiates the next refinement round. Across nine mathematical, code, and financial reasoning benchmarks, COGENT achieves the highest solve rate on every dataset. Under matched student updates and distillation rollouts from the same base model, COGENT raises the equal-weighted average solve rate from 56.37% to 63.82%, outperforming the strongest baseline by +5.78 points (95% CI [+4.50, +7.00]) with zero inference-time overhead. Gains are largest on difficult tasks, lifting code_contests from 21.82% to 35.00%. COGENT maintains strong accuracy under both answer-perturbation tests and structural or topical distribution shifts while preserving general capabilities across three external benchmarks.",
+   "authors": [
+    "Shaojie Shi",
+    "Teqi Hao",
+    "Bohao Lv",
+    "Yuxuan Fu",
+    "Rui Xu",
+    "Zhengyu Shi",
+    "Xihe Qiu",
+    "Libo Wu",
+    "Yinghui Xu"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-18T09:24:50+00:00",
+   "url": "https://arxiv.org/abs/2612.30374",
+   "pdf": "https://arxiv.org/pdf/2612.30374",
+   "score": 0.6039,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5915,
+    "meters": 0.5812,
+    "methods": 0.6039
+   }
+  },
+  {
+   "id": "2612.30580",
+   "version": 1,
+   "title": "ACTS: Controlling Evidence Acquisition Before Writing Questions for Search Agents",
+   "abstract": "Training search agents for open-world problems requires high-quality long-horizon trajectories that remain scarce and costly. The bottleneck begins before teacher rollout: a synthetic question can appear semantically complex yet collapse to one lookup when its clues reside on a single page, while a larger evidence graph may add redundancy without requiring new retrieval. Existing synthesis methods control end-product properties such as hop count, graph size, or question-level difficulty, but not the acquisition process realized during task construction. This creates a search-demand gap between apparent complexity and realized acquisition. We introduce ACTS (Acquisition-Controlled Task Synthesis), which designs a task's evidence-acquisition topology before writing its question. From construction-time retrieval, ACTS builds linked entity and document-navigation hypergraphs that record grounded evidence and the queries and documents that made it reachable. Complementary search policies expand a shared state, and a lexicographic max-min objective selects the branch subset that maximizes the weaker of its semantic and acquired-evidence scores, with mean quality and nonredundancy as later tie-breakers. ACTS separately chooses evidence for question writing and the next construction frontier, preserving exploration without exposing every observation to the writer. Generated questions are screened for answer leakage and no-tool shortcuts, then independently solved by a tool-using teacher. In matched construction, ACTS increases mean committed evidence sources from 4.50 to 9.69 while achieving a 70.17% teacher solve rate. Under anti-contamination evaluation, ACTS-trained models reach 67.61% on full BrowseComp and 52.13% on HLE-Text with SFT alone, demonstrating that acquisition-controlled synthesis produces effective supervision across diverse search settings.",
+   "authors": [
+    "Yidan Huang",
+    "Wentao Tan",
+    "Yicheng Wang",
+    "Zhixiang Liang",
+    "Yifei Liu",
+    "Qiong Cao"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-18T11:59:15+00:00",
+   "url": "https://arxiv.org/abs/2612.30580",
+   "pdf": "https://arxiv.org/pdf/2612.30580",
+   "score": 0.5951,
+   "interest": "methods",
+   "scores": {
+    "water": 0.555,
+    "meters": 0.5584,
+    "methods": 0.5951
+   }
+  },
+  {
+   "id": "2612.30995",
+   "version": 1,
+   "title": "Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models",
+   "abstract": "Post-training compression via low-rank matrix factorizations and tensor networks offers an efficient way to reduce the memory and inference costs of large language models (LLMs) without retraining. However, standard decompositions minimize unweighted reconstruction error in weight space, overlooking the anisotropic nature of input activation distributions. Through layer-wise sensitivity analyses, we show that functional degradation under compression is highly non-uniform across transformer depth, with specific layers exhibiting extreme fragility. Most notably, compressing the layer-2 MLP of Qwen3-1.7B triggers catastrophic functional collapse even at low compression ratios, an anomaly missed by conventional weight-space diagnostics, yet sharply exposed by activation- and Fisher-weighted error metrics. To address this discrepancy within tensor-network compression, we introduce the Activation-Aware Matrix Product Operator (AMPO), a post-training formulation that rescales input channels using empirical activation statistics prior to sequential TT-SVD truncation and compensates for the scaling at inference time without fine-tuning, alongside a gradient-derived, Fisher-like extension (FWMPO). Through controlled, rank-matched comparisons against matrix factorizations (SVD and ASVD) across Qwen3-1.7B and Qwen3-8B, spanning single-layer sweeps and simultaneous multi-layer compression at 10% and 20% global parameter reduction, we demonstrate that AMPO prevents catastrophic collapse in acutely sensitive layers and consistently lowers perplexity over weight-only MPO on WikiText-2 and Penn Treebank. Nevertheless, gains across the broader network remain modest and residual fragility persists in early attention layers, indicating that effective post-training compression requires pairing functional preconditioning with sensitivity-aware rank allocation.",
+   "authors": [
+    "Jorge Martínez Martín",
+    "Jordi Duch",
+    "Alejandro Mata Ali",
+    "Miguel Franco Hernando",
+    "Sergio Muñiz Subiñas",
+    "Javier Sedano",
+    "Kevin Monsálvez Pozo"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "published": "2026-12-18T15:41:49+00:00",
+   "url": "https://arxiv.org/abs/2612.30995",
+   "pdf": "https://arxiv.org/pdf/2612.30995",
+   "score": 0.5904,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5588,
+    "meters": 0.5321,
+    "methods": 0.5904
+   }
+  },
+  {
+   "id": "2612.30548",
+   "version": 1,
+   "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+   "abstract": "AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manual input to specialized tasks. Recent advances in large language models (LLMs) have accelerated hardware-design automation, especially hardware description language (HDL) generation. Yet the key challenge extends beyond code generation: designs must also be reliable, synthesizable, and secure. In cryptographic circuits, even small implementation differences can introduce unintended information leakage through side channels, including in designs intended to be protected. We present an AI-powered EDA framework that generates synthesized gate-level netlists for complex hardware designs. While most existing AI-driven tools focus on behavioral HDL generation, our framework addresses the synthesis stage. To our knowledge, it is the first to generate both generic gate-level and technology-mapped netlists targeting contemporary open-source process design kits (PDKs). Few existing tools address security-aware design, and generated HDL may still contain vulnerabilities. Our framework generates masking-enabled netlists using a retrieval-augmented generation (RAG) knowledge base and a multi-agent pipeline. Specialized agents handle security-primitive selection, synthesis planning, and technology mapping, while the knowledge base supplies security templates and implementation constraints. An iterative generate-check-refine workflow validates candidate netlists for structural correctness, masking compliance, and technology compatibility before finalization. This approach helps reduce hallucinations and enables the generation of synthesis-ready secure hardware.",
+   "authors": [
+    "Tishya Sarma Sarkar",
+    "Upasana Mandal",
+    "Sarani Bhattacharya",
+    "Debdeep Mukhopadhyay"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-18T11:35:56+00:00",
+   "url": "https://arxiv.org/abs/2612.30548",
+   "pdf": "https://arxiv.org/pdf/2612.30548",
+   "score": 0.5803,
+   "interest": "water",
+   "scores": {
+    "water": 0.5803,
+    "meters": 0.5467,
+    "methods": 0.4915
+   }
+  },
+  {
+   "id": "2612.30513",
+   "version": 1,
+   "title": "Learning Quantum Boltzmann Machines from Certified Phase-Estimation Gibbs Samplers",
+   "abstract": "Training a fully visible quantum Boltzmann machine (QBM) whose Hamiltonian is linear in its parameters requires Gibbs-state expectation values at each gradient step. Finite-resolution quantum phase estimation (QPE) can bias these values, so sampler design affects both learning accuracy and resource cost. We express the accepted state of a windowed QPE sampler as a Gibbs state reweighted by an energy-dependent distortion. Its logarithmic spread controls trace distance and gradient bias, yielding projected-gradient guarantees with separate optimisation, sampler-bias and shot-noise terms. An autocorrelation formulation enables convex window design under throughput and far-leakage constraints. Dual bounds and interval arithmetic verify $18$ windows over a continuous spectral interval and certify $14$ within $25\\%$ of the constrained minimum log spread. Under explicit kernel conditions, standard decoding has a boundary-induced distortion floor; extended decoding reduces this obstruction. In small Ising and transverse-field Ising simulations, the tested smooth windows with extended decoding match exact-Gibbs training loss to the reported precision. In a four-qubit example, the expected ideal evolution-cost bound is within $5\\%$ of the trajectory-evaluated cost for the prescribed training budget, although the corresponding loss guarantee remains conservative.",
+   "authors": [
+    "Kourosh Mirsohi"
+   ],
+   "primary": "quant-ph",
+   "categories": [
+    "quant-ph",
+    "cs.LG",
+    "stat.ML"
+   ],
+   "published": "2026-12-18T11:03:17+00:00",
+   "url": "https://arxiv.org/abs/2612.30513",
+   "pdf": "https://arxiv.org/pdf/2612.30513",
+   "score": 0.5597,
+   "interest": "water",
+   "scores": {
+    "water": 0.5597,
+    "meters": 0.544,
+    "methods": 0.5533
+   }
+  },
+  {
+   "id": "2612.31051",
+   "version": 1,
+   "title": "State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions",
+   "abstract": "Protein-protein interactions (PPIs) govern essential biological processes, yet most protein language models (PLMs) are transformers trained on single sequences. Our goal is to encode the semantics of the interaction: we ask which architectures are best suited to model PPIs, whether the sequence mixer matters, and at what scale it begins to. We present PRIMA, a family of PPI foundation models that differ only in their sequence mixer: bidirectional state-space layers (PRIMA-M), full FlashAttention (PRIMA-A), and a hybrid state-space/attention stack (PRIMA-H). Each is trained at 8M and 150M parameters in two phases: pre-trained on single sequences and post-trained on PPI pairs; PRIMA-H is scaled up to 650M. We evaluate against ESM2, LC-PLM 740M and the PPI specialist MINT 813M, and we build SKEMPI-R to expose homology leakage and recall. At 8M the benchmarks barely separate the mixers. At 150M they separate, and PRIMA-H matches or outperforms models several times larger. On SKEMPI-R it reaches Pearson 0.451, level with LC-PLM (0.453) and ahead of ESM2 650M (0.382) and MINT (0.401). On Gold Standard PPI it matches MINT and PRIMA-M, surpassed only by PRIMA-H 650M. Scaling PRIMA-H to 650M buys a better language model but yields diminishing returns as an interaction model: our analysis points to the extra capacity going mostly into representing each chain rather than the interaction. We believe a different approach is necessary. PRIMA-H needs no positional encoding, proved only for causal models. At 16,384 tokens PRIMA-H 150M encodes a complex in 74ms and 0.8GB against 10.5s and 78GB for MINT, and runs 65,536-token inputs on which MINT runs out of memory on an 80GB GPU; below $\\sim$2,000 tokens the state-space stacks hold no speed advantage. PRIMA shows that a mixed state-space/attention stack produces specialist-level PPI representations at a fraction of the size and training budget.",
+   "authors": [
+    "Arturo Fiorellini-Bernardis",
+    "Sebastien Boyer",
+    "Oliver Bent"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-18T16:04:18+00:00",
+   "url": "https://arxiv.org/abs/2612.31051",
+   "pdf": "https://arxiv.org/pdf/2612.31051",
+   "score": 0.5479,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5127,
+    "meters": 0.5218,
+    "methods": 0.5479
+   }
+  },
+  {
+   "id": "2612.29735",
+   "version": 1,
+   "title": "Virtual life from first principles and recursive self-improvement: eight virtual organs as case studies",
+   "abstract": "We build eight virtual organs and tissues - cardiomyocyte, hepatocyte, tumour-immune co-culture, gut epithelium, alveolar niche, pancreatic beta-cell, oocyte spindle and neural stem cell - each from a first-principles physical law and each improved by 120 generations of verifier-gated recursive self-improvement (RSI). First principles set the hypothesis space: from charge balance, mass balance, kill/birth flux, paracellular conductance, loop gain, stimulus-secretion coupling, spindle mechanics and gene-regulatory priming we derive dimensionless groups, ratios and thresholds and hand them to the search as candidate interaction genes. RSI acts on a structured twin whose genome is a weight vector plus binary architecture genes: a 5-fold cross-validated verifier on the train+development pool scores every proposal, a verifier-guided sweep tests all inactive candidates each generation, a residual scan proposes terms from fitting residuals, and a held-out paired-bootstrap gate with permutation and leakage probes decides whether an improvement counts. Across 20,000 simulated scenarios and 811 candidate genes (218 from first principles), the eight runs accept 50 gene additions, log 18 milestones and move mean held-out R^2 from 0.726 to 0.806 (0.618-0.953); all eight organs reach Tier A (permutation false-pass rate 0.0, leakage probe clear). The sweep and residual scan add most of the gain in generations 2-7; later generations refine or swap terms while cross-validated and held-out scores track closely (r = 0.996). We read every kept gene back in the language of the law it came from, and trace how fixing a sign-projection bug and moving the verifier inside the loop took the project from two Tier-B organs to eight Tier-A organs. Simulators, logs, results and live dashboard: https://ww20hust.github.io/virtual-organ-atlas/",
+   "authors": [
+    "Wei Wu"
+   ],
+   "primary": "q-bio.QM",
+   "categories": [
+    "q-bio.QM",
+    "cs.AI"
+   ],
+   "published": "2026-12-16T05:39:00+00:00",
+   "url": "https://arxiv.org/abs/2612.29735",
+   "pdf": "https://arxiv.org/pdf/2612.29735",
+   "score": 0.5074,
+   "interest": "meters",
+   "scores": {
+    "water": 0.5028,
+    "meters": 0.5074,
+    "methods": 0.4897
+   }
+  }
+ ]
+}
