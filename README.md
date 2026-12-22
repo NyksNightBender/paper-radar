@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 21 December 2026** (18 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 22 December 2026** (26 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.78 | [External Knowledge Augmented Anomaly Detection](https://arxiv.org/abs/2612.31122) | Time-series anomaly detection |
-| 0.72 | [Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization](https://arxiv.org/abs/2612.30929) | Time-series anomaly detection |
-| 0.70 | [Adaptive Trustworthy AIoT Digital Twins for Climate-Resilient Railway Infrastructure: Architecture and Controlled Evaluation](https://arxiv.org/abs/2612.30484) | Water networks |
-| 0.66 | [A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning](https://arxiv.org/abs/2612.30664) | Time-series anomaly detection |
-| 0.64 | [Privacy leakage or distribution shift? Post-hoc Privacy Auditing of foundation models](https://arxiv.org/abs/2612.30256) | Time-series anomaly detection |
+| 0.81 | [Retrieving Historical Forecast Errors for Time Series Anomaly Detection](https://arxiv.org/abs/2612.34302) | Time-series anomaly detection |
+| 0.79 | [FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage](https://arxiv.org/abs/2612.31805) | Water networks |
+| 0.74 | [Anomaly detection using a lite PatchCore for mobile robotic industrial application](https://arxiv.org/abs/2612.32391) | Time-series anomaly detection |
+| 0.73 | [Uncertainty-Aware and Risk-Controlled Identification of Abnormal Parametric Changes in Space Launcher Electrical Valve Actuators](https://arxiv.org/abs/2612.34471) | Water networks |
+| 0.72 | [Intermittent Hardware Faults in ML Training: Modeling Fidelity and Detection Gaps](https://arxiv.org/abs/2612.32094) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why

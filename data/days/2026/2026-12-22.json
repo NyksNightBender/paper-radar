@@ -1,0 +1,707 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T07:31:51+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 26,
+ "papers": [
+  {
+   "id": "2612.34302",
+   "version": 1,
+   "title": "Retrieving Historical Forecast Errors for Time Series Anomaly Detection",
+   "abstract": "A forecaster may repeatedly miss the same peak during normal operation. An anomaly detector that ranks errors by magnitude can then overlook a smaller error with no historical precedent. We propose predictive discrepancy retrieval (PDR), which compares errors in the predicted value and local shape with errors recorded in an unlabeled history of the target series. A geometric bound gives sufficient conditions for a smaller error to outrank a recurrent one. Across three frozen forecasters and three benchmark tracks, PDR consistently improves mean volume under the precision--recall surface (VUS-PR) over likelihood scoring. With Chronos-2, it raises VUS-PR from 0.4147 to 0.5023 on univariate TSB-AD, from 0.3395 to 0.3686 on multivariate TSB-AD and from 0.2929 to 0.3355 on mTSBench. When we hold the search rule fixed, observed window statistics achieve the highest mean on both TSB-AD tracks and raw forecast errors lead on mTSBench.",
+   "authors": [
+    "Manikandan Ravikiran",
+    "Aditi Gautam"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-21T08:40:32+00:00",
+   "url": "https://arxiv.org/abs/2612.34302",
+   "pdf": "https://arxiv.org/pdf/2612.34302",
+   "score": 0.8105,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6866,
+    "meters": 0.6943,
+    "methods": 0.8105
+   }
+  },
+  {
+   "id": "2612.31805",
+   "version": 1,
+   "title": "FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage",
+   "abstract": "Real-world flow networks are only partially observed. Sensors are typically installed on only a subset of edges, leaving much of the network without direct measurements. As a result, the network state is only partially known, and anomalous events outside sensor coverage can easily go undetected. We introduce FlowGMAE, a physics-constrained graph learning framework for learning virtual sensors on partially observed networks. We make three main contributions: (1) a physics-guided graph masked autoencoder operating on the full physical network, with incidence-aware message passing and adaptive masking; (2) a decoder in which conservation directly parameterizes the reconstruction space, analytically determining the constrained component of missing flow while learning only the remaining degrees of freedom; and (3) transferable virtual sensing that combines a time-series foundation model (TSFM) with graph learning for zero-shot transfer and anomaly detection beyond sensor coverage. Experiments on physical flow networks show that FlowGMAE substantially improves flow reconstruction over diverse baselines, with particularly strong gains as the distance from observed sensors increases. Moreover, anomalies on unobserved edges remain detectable from the reconstructed flows, demonstrating the potential of virtual sensing to extend monitoring beyond the physical sensor network.",
+   "authors": [
+    "Delaram Pirhayatifard"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-19T00:56:16+00:00",
+   "url": "https://arxiv.org/abs/2612.31805",
+   "pdf": "https://arxiv.org/pdf/2612.31805",
+   "score": 0.789,
+   "interest": "water",
+   "scores": {
+    "water": 0.789,
+    "meters": 0.7089,
+    "methods": 0.7348
+   }
+  },
+  {
+   "id": "2612.32391",
+   "version": 1,
+   "title": "Anomaly detection using a lite PatchCore for mobile robotic industrial application",
+   "abstract": "This study presents an enhanced anomaly detection approach based on PatchCore, developed in the context of autonomous robotic inspection by Acwa Robotics. The proposed method is designed to run on embedded single board computer, drastically reducing memory usage while maintaining high detection performance. By integrating early stopping during coreset construction, multi-class unification and dimensionality reduction, our method compresses high-dimensional features and simplifies memory management. Experiments on the MVTec-AD datasets show an over 3% increase in AUROC instance score alongside a memory bank size reduction exceeding 98%. The approach also demonstrates robust performances under deteriorated conditions and on the VisA dataset.",
+   "authors": [
+    "Lelio Lardon",
+    "Vincente Guis",
+    "Eric Busvelle"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-16T09:38:05+00:00",
+   "url": "https://arxiv.org/abs/2612.32391",
+   "pdf": "https://arxiv.org/pdf/2612.32391",
+   "score": 0.7433,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6839,
+    "meters": 0.6295,
+    "methods": 0.7433
+   }
+  },
+  {
+   "id": "2612.34471",
+   "version": 1,
+   "title": "Uncertainty-Aware and Risk-Controlled Identification of Abnormal Parametric Changes in Space Launcher Electrical Valve Actuators",
+   "abstract": "In the context of health monitoring for the next generation of reusable space launchers, this work presents an uncertainty-aware method for detecting and diagnosing off-nominal parameter variations in the electrical system that drives engine valves. The study relies on data generated from a physics-based model, where deviations of nine key parameters simulate realistic faults and degradations. The proposed pipeline combines domain-driven segmentation to isolate valve-motion intervals, automated statistical feature extraction, and multiclass gradient-boosting-based classification, together with out-of-distribution detection using an isolation forest. To enable uncertainty-aware decisions with user-defined confidence levels, all predictive stages are calibrated through a learn-then-test risk-control framework, providing finite-sample guarantees for out-of-distribution rejection, fault detection, and diagnosis via prediction sets. Numerical results on the available data demonstrate the effectiveness of the pipeline and an improvement over our previously published approach. However, a class-separability analysis reveals intrinsic limitations of the available signals for near-nominal fault classes, underscoring the need for improved observability or alternative modeling assumptions in future real-data deployments.",
+   "authors": [
+    "Luis Basora",
+    "Julien Demange-Chryst",
+    "Sebastien Priotto",
+    "Mohammad Ghousein",
+    "Serge Le Gonidec"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "eess.SY"
+   ],
+   "published": "2026-12-21T10:24:34+00:00",
+   "url": "https://arxiv.org/abs/2612.34471",
+   "pdf": "https://arxiv.org/pdf/2612.34471",
+   "score": 0.7294,
+   "interest": "water",
+   "scores": {
+    "water": 0.7294,
+    "meters": 0.6758,
+    "methods": 0.7077
+   }
+  },
+  {
+   "id": "2612.32094",
+   "version": 1,
+   "title": "Intermittent Hardware Faults in ML Training: Modeling Fidelity and Detection Gaps",
+   "abstract": "Recent hyperscaler reports identify intermittent hardware faults as a growing threat to machine learning training. Understanding their impact requires full training runs, but gate-level simulation is prohibitively slow. Prior studies therefore use software injection with simplifying assumptions about error placement, values, and timing. We present ENDURE, a framework for faithful software injection that preserves these aspects through reverse binding, netlist-derived, operand-keyed tables, and intermittent activation. Modeling three Transformer architectures on processing element arrays, we identify two gaps in training-anomaly detectors, which flag excursions in training signals: faults can harm model quality without triggering them (damaged but undetected runs), or cause substantial damage before detection (late detection). Prior simplifications distort these findings: sampled error values make faults appear detectable, while random placement hides them. We propose a fingerprint detector that leverages recurring spatial error patterns of a localized defect. It catches faults prior detectors miss and helps localize them.",
+   "authors": [
+    "Anubhav Bhatla",
+    "Vincent Quentin Ulitzsch",
+    "Peter W. Deutsch",
+    "Sudhanva Gurumurthi",
+    "Vilas Sridharan",
+    "Joel S. Emer",
+    "Mengjia Yan"
+   ],
+   "primary": "cs.AR",
+   "categories": [
+    "cs.AR",
+    "cs.LG"
+   ],
+   "published": "2026-12-19T12:25:48+00:00",
+   "url": "https://arxiv.org/abs/2612.32094",
+   "pdf": "https://arxiv.org/pdf/2612.32094",
+   "score": 0.7175,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6757,
+    "meters": 0.636,
+    "methods": 0.7175
+   }
+  },
+  {
+   "id": "2612.34086",
+   "version": 1,
+   "title": "Multiscale Surface Equilibrium Responses for Unified 3D Anomaly Detection",
+   "abstract": "Two geometric deviations of the same magnitude can carry different evidence of a defect: a narrow bump is often anomalous where a broad variation is not. Reliable 3D anomaly detection therefore requires interpreting not only the size of a deviation but its spatial pattern, relative to the variation observed in normal shapes. We propose a unified framework that uses a nominal surface as the analysis domain and represents each query through four multiscale equilibrium responses. Signed query-to-surface discrepancies are lifted into a scalar field, and screened-Poisson equilibria reveal how this field responds to increasing spatial coupling. This four-channel decomposition is exactly additive: it preserves the input discrepancy while exposing its structure across spatial scales. A single geometry-conditioned Gaussian potential, shared across categories and trained only on normal scans, evaluates the joint responses against the variation expected at each surface location. Anomaly scores measure the energy gap from the expected normal response, assigning high cost to departures along directions with little normal variation. Despite using one shared model per dataset, our method surpasses not only unified baselines but also the strongest category-specific methods: it achieves point-level AUROC of 92.7% and 97.2% on Real3D-AD and Anomaly-ShapeNet, exceeding the previous best by 4.9 and 3.6 points, respectively, while also attaining the best mean object-level AUROC among unified methods on both benchmarks. Code will be made publicly available at the MSER repository",
+   "authors": [
+    "GiJeong Park",
+    "Geonho Kim",
+    "YoungJoon Yoo"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-21T06:00:45+00:00",
+   "url": "https://arxiv.org/abs/2612.34086",
+   "pdf": "https://arxiv.org/pdf/2612.34086",
+   "score": 0.7158,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6553,
+    "meters": 0.6002,
+    "methods": 0.7158
+   }
+  },
+  {
+   "id": "2612.31686",
+   "version": 1,
+   "title": "Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks",
+   "abstract": "Machine-learning intrusion detection systems (IDSs) for IoT networks are increasingly paired with conformal prediction to produce distribution-free prediction sets and route ambiguous traffic to analysts. The established safeguard for rare attacks is class-conditional (Mondrian) calibration at the attack-family level. We show this safeguard is insufficient: attack families are mixtures of sub-types with widely varying difficulty, so a family-level guarantee is satisfied by easy, abundant sub-types while hard, rare ones fail silently. On CICIoMT2024, CICIoT2023 and Edge-IIoTset, after removing a capture-time artefact and other leakage sources, family-level Mondrian calibration attains its nominal 95% family coverage, yet the worst-covered sub-type is covered in only 0.01--0.66 of cases across three classifier families. We propose Sub-type-Max Conformal Prediction (SubMax-CP), a post-hoc rule that computes a conformal threshold per attack sub-type, assigns each family the most permissive threshold of its sub-types, and pools sub-types too rare for individual calibration, while the IDS still predicts only families at run time. We prove that SubMax-CP guarantees $1 - α$ coverage for every sub-type with at least $\\lceil (1 - α)/α\\rceil$ calibration samples. Across 216 settings (three datasets, three classifiers, two scores, four miscoverage levels, three seeds), SubMax-CP meets the per-sub-type target in 81--90% of settings, versus 3--17% for family-level Mondrian CP and 26--42% for clustered CP. At $α= 0.05$, it raises worst sub-type coverage to 0.93--0.95 while escalating 1.6--18.3% of flows, whereas a bottom-up sub-type classifier escalates 28--100%. SubMax-CP thus turns conformal triage from an average-case into a per-attack guarantee at a viable analyst workload.",
+   "authors": [
+    "Alireza Mohammadi",
+    "Ali Yavari"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.NI"
+   ],
+   "published": "2026-12-18T21:41:27+00:00",
+   "url": "https://arxiv.org/abs/2612.31686",
+   "pdf": "https://arxiv.org/pdf/2612.31686",
+   "score": 0.708,
+   "interest": "water",
+   "scores": {
+    "water": 0.708,
+    "meters": 0.6374,
+    "methods": 0.6746
+   }
+  },
+  {
+   "id": "2612.31744",
+   "version": 1,
+   "title": "AI-Enabled BMS Architecture with Security-by-Design and Systematic TARA per ISO/SAE 21434",
+   "abstract": "This paper presents a security-by-design Battery Management System (BMS) architecture derived from a systematic Threat Analysis and Risk Assessment (TARA) performed according to ISO/SAE 21434. The proposed platform is analyzed across 14 assets, including communication links, sensing components, control units, actuators, and backend interfaces. The assessment retains 47 high-severity threat scenarios, consisting of 28 Critical and 19 High risks. From these results, 11 cybersecurity goals are derived and mapped to an eight-layer software architecture covering Controller Area Network Flexible Data-rate (CAN-FD) authentication, replay protection, Hardware Security Module (HSM)-backed secure boot, authenticated diagnostics, Artificial Intelligence (AI)-supported anomaly detection, secure Over-the-Air (OTA) updates, and protected cloud telemetry. The proposed design provides design-time coverage for the retained threats through explicit mappings between threat scenarios, cybersecurity goals, and architectural countermeasures. The AI layer remains advisory and does not override the ISO 26262-oriented Safety Layer. The paper contributes a traceable BMS reference architecture and identifies the validation steps required before deployment.",
+   "authors": [
+    "Constantin-Laurentiu Paraschiv",
+    "Marius-Constantin Vochin"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "eess.SY"
+   ],
+   "published": "2026-12-18T23:17:48+00:00",
+   "url": "https://arxiv.org/abs/2612.31744",
+   "pdf": "https://arxiv.org/pdf/2612.31744",
+   "score": 0.6736,
+   "interest": "water",
+   "scores": {
+    "water": 0.6736,
+    "meters": 0.663,
+    "methods": 0.6193
+   }
+  },
+  {
+   "id": "2612.33484",
+   "version": 1,
+   "title": "Bayesian Change-Point Detection in Dynamic Gaussian Graphical Models via Joint Graph-Duration Modeling",
+   "abstract": "Detecting structural changes in evolving conditional dependence networks requires joint inference on change-point locations and graph structures, while accounting for uncertainty in all unobserved model components. We develop a tailored Markov chain Monte Carlo (MCMC) framework for Bayesian change-point inference in dynamic Gaussian graphical models (DGGMs). The method incorporates the graph and its integer-valued duration into a unified state that gives rise to a Feynman-Kac model, thus enabling their joint propagation within a particle system. To facilitate exploration of competing posterior configurations, we introduce tempered `mutation' moves that update both change points and graph structures or perturb graphs while preserving the segmentation, together with a Metropolis-Hastings mechanism for locally relocating change points without changing their number. Unlike approaches combining an outer reversible-jump MCMC scheme for change-point configurations with an inner particle filter for graph sequences, our framework integrates joint graph and change-point inference, with dedicated moves for exploring and refining segmentation states. Simulation studies across graph dimensions from $5$ to $20$ nodes demonstrate accurate identification of known change points and provide complementary diagnostics of posterior exploration and graph evolution. We apply the method to weekly log returns of nine U.S. industry portfolios from January $2019$ to December $2021$. The inferred change-point probabilities show strong support for transitions at certain time points, broadly agreeing with previous analyses, while configuration-level posterior summaries quantify uncertainty for alternative segmentations. These results illustrate the potential of the proposed framework for joint Bayesian inference on temporal segmentation and evolving dependence structures.",
+   "authors": [
+    "Erdong Guo",
+    "Alexandros Beskos",
+    "Maria De Iorio"
+   ],
+   "primary": "stat.ME",
+   "categories": [
+    "stat.ME",
+    "stat.AP",
+    "stat.CO"
+   ],
+   "published": "2026-12-20T17:00:18+00:00",
+   "url": "https://arxiv.org/abs/2612.33484",
+   "pdf": "https://arxiv.org/pdf/2612.33484",
+   "score": 0.669,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6121,
+    "meters": 0.6064,
+    "methods": 0.669
+   }
+  },
+  {
+   "id": "2612.32476",
+   "version": 1,
+   "title": "Cross-Split Near-Duplicates in MS COCO: A Compact Audit of Train$\\leftrightarrow$Val Leakage and What It Does to Detector mAP",
+   "abstract": "Near-duplicates shared between a benchmark's training and evaluation splits can inflate reported scores, but their effect on detection metrics within a benchmark has, to our knowledge, not been measured. We audit MS COCO 2017 train$\\leftrightarrow$val and estimate the effect. On the 194 affected images, no inflation of AP is detectable for four COCO-trained detectors: in a difference-in-differences design against an Objects365-trained control, every pre-specified 95% interval includes zero, though these intervals remain compatible with effects of up to 6.3 AP. Scaled by the affected images' share of val2017's non-crowd instances, this corresponds to roughly 0.25 AP of val2017 mAP, a first-order magnitude estimate rather than a strict bound, since AP is not additive over images. Leakage is real but mostly same-session. With DINOv2 retrieval at an off-benchmark-calibrated threshold and an independent pHash / local-feature verification tier, 194 of 5,000 val images (3.88% [3.38, 4.45]) have a verified train near-duplicate, mostly frames from the same shooting session rather than re-posted photographs. A blind spot-check finds 84% [76, 90] of verified pairs to be leakage. No val file is byte-identical to a train file. We close with a five-point reporting checklist.",
+   "authors": [
+    "Harsh C. Parikh"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.LG"
+   ],
+   "published": "2026-12-15T10:29:26+00:00",
+   "url": "https://arxiv.org/abs/2612.32476",
+   "pdf": "https://arxiv.org/pdf/2612.32476",
+   "score": 0.6651,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6359,
+    "meters": 0.5899,
+    "methods": 0.6651
+   }
+  },
+  {
+   "id": "2612.31972",
+   "version": 1,
+   "title": "TIVI: Internalizing Visual Inspection through Tool-Guided Exploration for AI-Generated Image Detection",
+   "abstract": "As AI-generated images become increasingly realistic, reliable detection is becoming more challenging. Existing detectors often rely on generator-specific artifacts, limiting their generalization to unseen generators. Vision-language models (VLMs) offer broader visual-semantic understanding but can overlook subtle anomalies, while tool-augmented methods incur additional inference-time costs. We propose TIVI (Tool-guided Internalization of Visual Inspection), a framework that uses tool observations only during training to strengthen a VLM's ability to detect and interpret subtle visual cues independently. TIVI probes which tools help correct base-model errors and rewards training trajectories that invoke the identified tools and yield correct predictions. On difficult images where direct predictions repeatedly fail, these trajectories reveal details the model overlooks and guide it toward closer inspection and more accurate interpretation of visual evidence. TIVI jointly trains direct and tool-assisted responses under a shared policy through dual-path GRPO while gradually decaying tool-specific incentives, encouraging the model to apply learned inspection abilities to direct judgments. Across seven benchmarks, TIVI raises Qwen3.5-4B's averaged detection accuracy from 76.43% to 84.60%, compared with 77.7% for the GRPO baseline. Without tool calls, the trained model also corrects some errors that none of the six tools helped the base model resolve. These results highlight the potential of VLMs for generalizable AI-generated image detection.",
+   "authors": [
+    "Yuting Wang",
+    "Zixian Guo",
+    "Hongxiang Jiang",
+    "Qixiong Wang",
+    "Xi Xiang",
+    "Maofei Que",
+    "Xiaolong Jiang",
+    "Wangmeng Zuo"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-19T05:42:16+00:00",
+   "url": "https://arxiv.org/abs/2612.31972",
+   "pdf": "https://arxiv.org/pdf/2612.31972",
+   "score": 0.6622,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6082,
+    "meters": 0.5966,
+    "methods": 0.6622
+   }
+  },
+  {
+   "id": "2612.33196",
+   "version": 1,
+   "title": "Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution",
+   "abstract": "Carrier-phase integer ambiguity resolution is crucial for achieving rapid and precise positioning with global navigation satellite systems (GNSS). However, GNSS precise positioning with ambiguity resolution may produce hazardously large position errors due to measurement faults and incorrect ambiguity fixes. To ensure navigation integrity for safety-critical applications such as advanced air mobility and autonomous driving, we propose the first integrity monitoring approach for GNSS precise positioning that rigorously protects against both threats simultaneously. Two challenges that were not addressed in prior studies are identified: (a) the probability density of measurement faults is unknown, and (b) the occurrence of measurement faults affects the probability of incorrect ambiguity fixing. In response, the proposed approach introduces a dual-layer multiple hypothesis solution separation (DL-MHSS) scheme, where the first-layer hypotheses are associated with measurement faults and the second-layer hypotheses correspond to incorrect-fix events of each fault-tolerant solution. Ambiguities are fixed using integer bootstrapping, so that the probabilities of the second-layer events are available in closed form. This scheme enables fault detection based on solution separation and a rigorous evaluation of protection levels, which requires neither the distribution of measurement faults nor the assumption on the probability of incorrect-fix events. Also, partial ambiguity resolution is considered to improve the integrity performance. Illustrative examples demonstrate the effectiveness of the proposed approach and show that enabling ambiguity resolution benefits navigation accuracy and integrity performance.",
+   "authors": [
+    "Shizhuang Wang",
+    "Yuhang Gong",
+    "Jiaju Wang",
+    "Xingqun Zhan"
+   ],
+   "primary": "cs.RO",
+   "categories": [
+    "cs.RO",
+    "stat.AP"
+   ],
+   "published": "2026-12-20T12:30:28+00:00",
+   "url": "https://arxiv.org/abs/2612.33196",
+   "pdf": "https://arxiv.org/pdf/2612.33196",
+   "score": 0.649,
+   "interest": "water",
+   "scores": {
+    "water": 0.649,
+    "meters": 0.5899,
+    "methods": 0.6441
+   }
+  },
+  {
+   "id": "2612.33790",
+   "version": 1,
+   "title": "Auditing Causal Teleconnections: An Identification-First Framework for Regional SST and Extreme Precipitation in ERA5",
+   "abstract": "Observational studies routinely link sea-surface temperature (SST) variability to extreme precipitation in the western United States, but a correlation is not a causal estimand, and causal-discovery algorithms applied to coupled ocean-atmosphere data rest on assumptions (acyclicity, no hidden confounding) that such systems often violate. We propose an identification-first workflow in which causal discovery is advisory: discovery output is projected onto an explicit graph, the adjustment set is derived from that graph with Pearl's backdoor criterion, and the resulting estimate must survive a fixed battery of falsification, holdout, and sensitivity checks before it is reported. We demonstrate the workflow on ERA5 monthly reanalysis (1979-2023) for two western-US regions. The target estimand is the risk difference in 90th-percentile precipitation extremes caused by warm regional SST anomalies during the October-March (ONDJFM) cool season in the Pacific Northwest. Inverse-probability weighting (IPW) estimates 0.146 (95% CI 0.026, 0.237) and a doubly robust (DR) estimator 0.160 (95% CI 0.040, 0.245). The effect remains positive in a 2000-2023 temporal holdout with nuisance models fit on 1979-1999 (IPW 0.180; DR 0.066), is null in California, and does not survive broad, non-graph-based covariate adjustment. These boundaries are reported as results, not omissions: the contribution is a transparent template for stating what a climate-ML causal claim does and does not support.",
+   "authors": [
+    "Pradyumna Sripada",
+    "Tiffany Soerianto",
+    "Nate Sheibley",
+    "Suditi Singh",
+    "Anirudh Sai Yetikuri"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-21T00:48:15+00:00",
+   "url": "https://arxiv.org/abs/2612.33790",
+   "pdf": "https://arxiv.org/pdf/2612.33790",
+   "score": 0.6452,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6237,
+    "meters": 0.6226,
+    "methods": 0.6452
+   }
+  },
+  {
+   "id": "2612.34527",
+   "version": 1,
+   "title": "PII-RADAR: RApid Detection And Replacement for PII Scrubbing",
+   "abstract": "Large language models have been shown to leak their training data, which becomes a privacy risk when this data contains personal information. That vulnerable data is commonly removed using scrubbers, i.e., tools that detect personally identifiable information (PII) in a document. However, scrubbers are imperfect and miss some PII in the training data. In this work, we first show that, while scrubbing leaves less information exposed, the PII it misses becomes significantly more vulnerable. The leakage we observe increases with the detection rate, so scrubbers with stronger detectors increase the risk for missed PII. We identify PII removal as the primary cause of this leakage, because it leaves only a small amount of real PII in the dataset, which the model then memorizes. While synthetic rewriting of the detected PII should, in theory, resolve this issue, current rewriting tools generate highly repetitive or malformed text, increasing the risk similarly to removal. To address this issue, we propose PII-RADAR, a novel scrubber that replaces each detected PII with a realistic one of the same type, drawn from a pool of validated synthetic identities and formatted to match the original document. Contrary to other rewriting scrubbers, PII-RADAR's replacements are diverse, well-formed, and non-repetitive, lowering the privacy risk of any PII it misses by up to 3x compared to baselines. Moreover, PII-RADAR outperforms all evaluated scrubbers on five of seven benchmarks, establishing a new state of the art in PII detection, while being up to 10x faster than other scrubbers that replace rather than redact. Our code and data are available at https://sprintml.com/PII_RADAR.",
+   "authors": [
+    "Antoni Kowalczuk",
+    "Bartłomiej Marek",
+    "Om Thakkar",
+    "Adam Dziedzic",
+    "Franziska Boenisch"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-21T11:04:18+00:00",
+   "url": "https://arxiv.org/abs/2612.34527",
+   "pdf": "https://arxiv.org/pdf/2612.34527",
+   "score": 0.6401,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6304,
+    "meters": 0.6083,
+    "methods": 0.6401
+   }
+  },
+  {
+   "id": "2612.31984",
+   "version": 1,
+   "title": "LegoMark: Efficient and Traceable Black-Box Watermarks for Federated Fine-Tuning",
+   "abstract": "Federated fine-tuning (FFT) enables clients to collaboratively adapt a large language model to downstream tasks without sharing their local data, but clients may redistribute the trained adapters without authorization. Existing traceable black-box watermarks identify the source of a leaked model through its outputs, but injecting and verifying a distinct watermark for every client incurs costs that grow linearly with the client population $n$. We propose \\textsc{LegoMark}, a watermarking method for FFT that constructs client-specific watermarks by composing shared watermark bases. The server encodes each client's identity with a unique non-zero binary message, learns one watermark base for each bit position, and combines the bases selected by the active positions of the message, reducing both the number of injection procedures per round and the number of watermark datasets queried per suspect model from $Θ(n)$ to $Θ(\\log n)$. To address interference when independently trained bases are combined, we introduce composition-aware refinement that optimizes each watermark base to survive when combined with other bases. Motivated by an empirical asymmetry in decoding errors that is well approximated by a Z-channel, whereby active bits may be lost while inactive bits are essentially never activated, we adopt a constant-weight codebook in which all messages share the same number of active bits. Under this approximation, a damaged message cannot match any valid one, so active-bit losses lead to withheld attribution rather than misattribution. Extensive experiments show that \\textsc{LegoMark} preserves main-task accuracy while achieving a high attribution rate and never misattributes under the evaluated post-processing attacks. At $n=100$, it reduces the wall-clock injection time per round by $4.4\\times$ and the verification time per suspect adapter by $12.3\\times$ compared to TraMark.",
+   "authors": [
+    "Jiahao Xu",
+    "Rui Hu",
+    "Zikai Zhang",
+    "Olivera Kotevska"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-19T05:56:20+00:00",
+   "url": "https://arxiv.org/abs/2612.31984",
+   "pdf": "https://arxiv.org/pdf/2612.31984",
+   "score": 0.6342,
+   "interest": "water",
+   "scores": {
+    "water": 0.6342,
+    "meters": 0.6122,
+    "methods": 0.5999
+   }
+  },
+  {
+   "id": "2612.31735",
+   "version": 1,
+   "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+   "abstract": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national identifiers violating Indonesia's Personal Data Protection Law (UU PDP No. 27/2022), dialect and code-switching collapse, domain hallucination, and edge quantization instability. We present NusaStack v2.4 and NusaBench 1.0, an open-weight, zero-PyTorch 15-model sovereign Indonesian AI suite spanning 12-genre multimodal document OCR (NusaDoc v3.0: 3.01%->95.14% exact record, 99.52% field accuracy across n=432 with standalone Q4_K_M + mmproj GGUF), speech ASR/TTS (NusaVoice, NusaSpeak), UU-PDP privacy guardrails (TamengNusa: 0.9756 ONNX / 0.9967 judge F1), eight Nusantara regional varieties (NusaDialek-4B: 11.25%->70.00% register accuracy, 96.74% strict code-switch JSON), 8K Matryoshka retrieval (NusaRAG: 0.994570 cosine parity at 162.85 MB, 26.4 ms/query), six vertical 8B specialists (NusaEdu-8B 69.72%, NusaHukum-8B 68.61%, NusaMed-8B 75.83% with 100% IGD triage recall, NusaFin-8B 63.06% with 66.67% live SQLite, NusaCode-8B 48.89% v1 exec, NusaAgri-8B 60.56% v1 exact), tool-calling agents (NusaAgent-4B 99.76%, NusaAgent-8B v2), and token-level span auditing (NusaVerif: 0.9824 long-context F1, 0.0000 drop). Using sensitivity-guided DP knapsack GGUF quantization (LAMQ Tier B, 1.95 GB), 4B edge models match BF16 accuracy (99.76% at 87.65 tok/s) without the 54.98-60.77 MB/tok cold flash I/O bottleneck of 35B MoE models. We release NusaBench 1.0 (pip/CLI zero-leakage and SHA-256 parity auditor), all 18 clean-room benchmarks, 31 models, and 19 interactive Spaces openly.",
+   "authors": [
+    "Ridlo Abelian"
+   ],
+   "primary": "cs.CL",
+   "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.IR",
+    "cs.SE"
+   ],
+   "published": "2026-12-18T23:03:23+00:00",
+   "url": "https://arxiv.org/abs/2612.31735",
+   "pdf": "https://arxiv.org/pdf/2612.31735",
+   "score": 0.6336,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5953,
+    "meters": 0.5834,
+    "methods": 0.6336
+   }
+  },
+  {
+   "id": "2612.33476",
+   "version": 1,
+   "title": "FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models",
+   "abstract": "When reasoning models are quantized to low bit-widths, long chains of thought can collapse even when overall weight error is small: tiny rounding errors on a handful of critical weights can redirect decisions at reasoning forks. Existing methods focus on local numerical error and cannot separate harmless perturbations from errors that steer reasoning trajectories off course. We propose FisherQuant (FQ), an offline, rotation-free quantization framework that requires neither answer labels nor long target-domain calibration traces. Sampling multiple short responses per easy prompt and observing which weight perturbations cause competing solutions to trade probability mass yields the prompt-centered trajectory Fisher sensitivity, identifying the weights that govern reasoning forks. Whereas fixed, uncompensated online rotations (such as RHT) smear large and ordinary weights together and degrade long-chain closure rates, we adjust block scales before packing according to trajectory sensitivity, prioritizing critical weights rather than rounding small sensitive weights to zero to accommodate isolated outliers. Across identical affine 3-bit grids with zero BF16 retention, FisherQuant improves AIME accuracy over unweighted MSE search by 28.1 percentage points on Qwen3-8B and 15.0 percentage points on Qwen3.5-35B-A3B, while shortening mean response length by about 18%. Under W4A4, adding our mixed-precision extension (FQ-H) to retain 2% of linear weights in BF16 based on trajectory sensitivity lifts coarse single-level MXFP4 by another 6.5 percentage points. In contrast, three-level HiFloat4 with fine nested scaling requires no mixed precision: pure 4-bit alignment alone restores cross-domain accuracy close to BF16.",
+   "authors": [
+    "Qihong Lin",
+    "Zongzuo Wang",
+    "Huabing Yan"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-20T16:52:19+00:00",
+   "url": "https://arxiv.org/abs/2612.33476",
+   "pdf": "https://arxiv.org/pdf/2612.33476",
+   "score": 0.6264,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5757,
+    "meters": 0.5679,
+    "methods": 0.6264
+   }
+  },
+  {
+   "id": "2612.33921",
+   "version": 1,
+   "title": "When Entropy Approximations Turn Negative: Consistent Information Acquisition under Right Censoring",
+   "abstract": "Budgeted lifetime optimization (such as fast-charging battery design and coating endurance testing) yields right-censored observations at chosen horizons and often relies on inexpensive early-life surrogates whose accuracy varies across designs. Under right censoring, standard global entropy-search approximations subtract the averaged entropy of an approximate conditional family from the analytic unconstrained marginal entropy. We prove that whenever a scale-equivariant conditional approximation biases the induced failure probability ($p \\neq q$), this mismatch breaks marginal consistency, destroys coordinate scale invariance ($D(a) = D(1) + (p-q)\\log a$), can flip the chosen experiment solely when switching between $\\ln$ and $\\log_{10}$ even with strictly positive winning scores (defeating clip-zero), and produces negative scores even in an unconstrained scalar ($N=1$) event-relaxed Max-value Entropy Search (MES) example with exact Gaussian noise convolution. We separate structural conditional mismatch, finite outer Monte Carlo mismatch, and quadrature error, and derive the exact correlated Gaussian disintegration across winning faces. To avoid intractable orthant probabilities, we build a shared-sample consistent quantized estimator unifying Censored MES, Joint Entropy Search (JES), Predictive Entropy Search (PES), and multi-fidelity surrogates on common posterior paths and nested cutoff grids. It guarantees deterministic nonnegativity without clamping, cutoff monotonicity, and fixed-partition convergence bounds. Across 2,840 hard-budget episodes (synthetic benchmarks, a 180-cell MIT/Stanford MATR battery audit and leak-free fast-charging replay, and a derived four-stage stress test), consistent acquisition eliminates all negative scores and monotonicity violations and yields Holm-verified gains over Tobit-EI on all four synthetic benchmarks.",
+   "authors": [
+    "Ziqian Bai",
+    "Guoxin Xie"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-21T03:25:15+00:00",
+   "url": "https://arxiv.org/abs/2612.33921",
+   "pdf": "https://arxiv.org/pdf/2612.33921",
+   "score": 0.6233,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5907,
+    "meters": 0.5998,
+    "methods": 0.6233
+   }
+  },
+  {
+   "id": "2612.32043",
+   "version": 1,
+   "title": "Privacy Has Memory: Cross-Step Numerical State Leakage in Mixed-Precision Differentially Private Training",
+   "abstract": "Differentially private stochastic gradient descent (DP-SGD) bounds single-record influence by clipping per-example gradients to an $\\ell_2$ norm threshold $C$ and adding Gaussian noise. Low-precision recipes for FP8, Blackwell NVFP4, and FP16 can keep unclipped, un-noised statistics outside the accounted transcript, such as delayed absolute-maximum (amax) ring buffers and dynamic loss scales, or share one per-tensor scale across a minibatch. A single step-0 record alters scaling on benign batches for up to $H_{\\mathrm{buf}}$ future steps, bypassing clipping and defeating per-step Poisson subsampling amplification. We prove an exact Gaussian privacy profile for frozen transcripts and a constructive $Ω(\\sqrt{H_{\\mathrm{buf}}})$ lower bound, analyze shared-trigger subsampling, and give sufficient isolation conditions. On an NVIDIA RTX PRO 5000 Blackwell GPU, linear-layer witnesses yield hidden separation $R_{\\mathrm{hidden}}/C = 2.773 \\pm 0.135$ (FP8 delayed, $H_{\\mathrm{buf}}=128$; $7.842 \\pm 0.598$ at $1024$) and $6.416 \\pm 0.313$ (NVFP4 delayed, $128$; $9.138 \\pm 0.439$ at $256$, inflating subsampled $\\varepsilon$ at $q=0.01$ by $602.5\\times$). On 28-layer Qwen2.5-7B-Instruct, replacing one ordinary WikiText-2 record breaks the $2C$ bound at $H_{\\mathrm{buf}}=32$ through $96=3H_{\\mathrm{buf}}$ steps ($5.837$ FP8, $12.700$ NVFP4; $6.128$ and $13.619$ on MedMCQA). Under adaptive DP-SGD at nominal replace-one $\\varepsilon=3.0$, white-box LLR auditing reaches ROC-AUC $0.744$ (FP8) and $0.820$ (NVFP4), and $0.922$ ($p=4.28\\times 10^{-11}$) vs. $0.477$ null with shared $θ_1$. Stateless per-row FP8 (RowWise) measures $0.000$ leakage across all audits while matching or exceeding delayed FP8 in MedMCQA perplexity ($10.150$ vs. $10.230$ at nominal $\\varepsilon=8$) and throughput ($3,179.0$ vs. $3,120.7$ tok/s).",
+   "authors": [
+    "Daniel Commey"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-19T07:41:32+00:00",
+   "url": "https://arxiv.org/abs/2612.32043",
+   "pdf": "https://arxiv.org/pdf/2612.32043",
+   "score": 0.6212,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5967,
+    "meters": 0.555,
+    "methods": 0.6212
+   }
+  },
+  {
+   "id": "2612.32483",
+   "version": 1,
+   "title": "Modeling Temporal and Semantic Contradictions in Bangla YouTube Clickbait",
+   "abstract": "Clickbait detection is well studied for text headlines and, more recently, for static thumbnail article pairs. Yet no earlier work asks whether a video's own progression over time gives away a lie, and no one has directly weighed a visual timeline signal against a speech based one for a low resource language. We close this gap with two matched architecture systems for Bangla YouTube clickbait detection. VTCF pairs a title encoder (BanglaBERT) with a Vision Transformer that reads three frames sampled over time, hook, context, and delivery, fusing them through cross modal attention and training in part on a new Temporal Divergence Score (TDS) that captures how much the hook and delivery frames differ. SemanticVTCF, on the other hand, compares the title against an LLM generated summary of the full spoken transcript, guided by an analogous Semantic Divergence Score (SDS). The results make a clear case for looking at video, not just text: VTCF reaches F1=0.9963 on our held out test set, matching a vision only version and comfortably beating a text only baseline (F1=0.9851). The gap widens on a small, deliberately hard subset of videos where the text only model is confidently wrong: VTCF recovers 100% of the cases it can evaluate, while SemanticVTCF manages only 64%. A manual read of the failures traces this gap to one root cause: LLM summarization flattens speech into a neutral register, washing out exactly the production style cues, banners, B roll editing, and channel branding, that visual modeling picks up on directly. This paper presents a comprehensive verification pass, including leakage screening, an isolated title only control, and manual inspection of model inputs. The code is available at: https://github.com/KraKEn-bit/Multi-Modal-Clickbait-Analysis.",
+   "authors": [
+    "Rafsan Kabir Taaseen",
+    "Mueej Al Basit",
+    "Mahfuz Kamal Sohan",
+    "Mehedi Ahamed"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CV"
+   ],
+   "published": "2026-12-19T18:26:39+00:00",
+   "url": "https://arxiv.org/abs/2612.32483",
+   "pdf": "https://arxiv.org/pdf/2612.32483",
+   "score": 0.6144,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5453,
+    "meters": 0.5506,
+    "methods": 0.6144
+   }
+  },
+  {
+   "id": "2612.33088",
+   "version": 1,
+   "title": "Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation",
+   "abstract": "Despite its strong generalization, SAM3 struggles with fine-grained boundaries in complex scenes, particularly for camouflaged and transparent objects. Yet, the factors underlying these difficulties remain underexplored. To fill this gap, we conduct a frequency-domain analysis of SAM3's feature propagation. Our analysis reveals that boundary-related high-frequency cues remain present in the pretrained encoder but are unevenly transmitted across SimpleFPN branches -- a phenomenon we term the high-frequency transmission bottleneck. We further observe anomalous background responses associated with high-norm tokens in pretrained Vision Transformers, suggesting that direct frequency compensation may amplify irrelevant activations. Guided by these findings, we propose Semantic-guided High-frequency Transmission Restoration, a parameter-efficient framework with complementary internal and external paths. The internal path extracts structural cues from shallow encoder features and injects semantically filtered responses into deep features before FPN projection. The external path leverages image-domain high-frequency priors to refine high-resolution FPN features. Both paths share a semantic-guided purification mechanism designed to preserve target-relevant structures while mitigating background textures, noise, and anomalous responses. Extensive experiments on camouflaged, glass, and transparent object segmentation datasets demonstrate that our method substantially improves SAM3's fine-grained segmentation and outperforms competitive baselines. The code is available at https://github.com/hby123123/SAM3-HFTR.",
+   "authors": [
+    "Boyang Hou",
+    "Yubin Gu",
+    "Wenting Luo",
+    "Yijuan Ye",
+    "Yuan Meng",
+    "Jiayi Ji",
+    "Xiaoshuai Sun"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-20T10:11:50+00:00",
+   "url": "https://arxiv.org/abs/2612.33088",
+   "pdf": "https://arxiv.org/pdf/2612.33088",
+   "score": 0.6018,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5784,
+    "meters": 0.5698,
+    "methods": 0.6018
+   }
+  },
+  {
+   "id": "2612.32453",
+   "version": 1,
+   "title": "The beta window, betatone filters, and FIR auditory filterbanks",
+   "abstract": "We introduce the beta window, a beta-distribution density on a finite interval, and the betatone filter, a finite-impulse-response (FIR) filter whose impulse response is a tone modulated by a beta window. Symmetric beta windows are powers of the parabolic or Welch window; having no truncation step, their spectra decay faster than the truncated Gaussian's $-6$ dB/octave, and their betatones approximate Gabor filters with constant group delay. Asymmetric beta windows give gammatone-like betatones with fast onsets; they relax toward symmetry for narrow-bandwidth filters, and approach gammatones for wide ones. Betatone filters can be designed for any 3 dB bandwidth above the rectangular-window limit of 0.886 cycles per window length, exactly or with closed forms accurate to about 0.2% (symmetric) and 0.4% (asymmetric, along the gammatone peak rule). In an auditory filterbank on Moore's ERB scale, the lowest channels request noise bandwidths narrower than a 25 ms FIR filter allows. There, a truncated Gabor filter with LEAF's closed-form $σ$ silently comes out up to 29% wider than requested; no 25 ms filter can meet those requests, and a betatone makes the limit explicit with a configurable floor, delivering the requested bandwidth wherever it is feasible. With 32 ms filters, a 40-channel auditory betatone bank can match every channel's noise bandwidth to the Glasberg-Moore ERB at its center frequency. Judged against 3 dB bandwidth rather than harris's worst-case processing loss, beta windows have far-out leakage comparable to Kaiser-Bessel and sine-power windows and lower than truncated Gaussians, at the cost of higher near-in sidelobes. For a 155 Hz channel with 53 Hz bandwidth and 25 ms support, the symmetric betatone's response from 1 to 8 kHz is 28 to 53 dB below that of a truncated Gabor filter with the same 3 dB bandwidth.",
+   "authors": [
+    "Richard F. Lyon"
+   ],
+   "primary": "eess.AS",
+   "categories": [
+    "eess.AS",
+    "cs.SD",
+    "eess.SP"
+   ],
+   "published": "2026-12-19T17:51:30+00:00",
+   "url": "https://arxiv.org/abs/2612.32453",
+   "pdf": "https://arxiv.org/pdf/2612.32453",
+   "score": 0.5948,
+   "interest": "meters",
+   "scores": {
+    "water": 0.5931,
+    "meters": 0.5948,
+    "methods": 0.5908
+   }
+  },
+  {
+   "id": "2612.32873",
+   "version": 1,
+   "title": "Ultrasonic Tomography of Geomaterials with Adaptive Regularization and Change-Point Pooling",
+   "abstract": "Ultrasonic travel-time tomography maps the wave velocity inside geomaterials. When few paths cross a specimen, timing errors can make a uniform material appear heterogeneous, and conventional criteria for the regularization parameter can amplify these errors or smooth out real variations. This study proposes a rule that compares the estimated reduction in error with its uncertainty to decide whether to depart from a uniform velocity field and, if so, how strongly to smooth the reconstruction. When rays bend, numerical-error estimates screen the paths and weight their travel times. For monitoring, change-point pooling detects changes in a sequence of measurements and inverts the averaged travel times between them. In 32 simulated straight-ray conditions, the error of the rule was at most 1.149 times that of the best conventional method of each condition (identified only with the true field), against 1.620-3.195 times for six conventional methods. In simulated monitoring sequences of 16 measurements with fixed paths and 1 $μ$s timing errors, change-point pooling detected a step change in 97.4% of the sequences, against at most 60.6% when the same detection procedure was applied to joint-inversion fields. On two three-layer specimens, the rule found the faster and the slower middle layer at their design height in 95% and 100% of 2000 resamples of the recorded waveforms and had the lowest median error of four methods. One rule selects the regularization parameter in every test, and the detected changes set the monitoring periods.",
+   "authors": [
+    "Shuijin Bi",
+    "Qingchun Hu",
+    "Longjun Dong",
+    "Hui Wei",
+    "Sérgio D. N. Lourenço"
+   ],
+   "primary": "cs.CE",
+   "categories": [
+    "cs.CE"
+   ],
+   "published": "2026-12-20T05:23:49+00:00",
+   "url": "https://arxiv.org/abs/2612.32873",
+   "pdf": "https://arxiv.org/pdf/2612.32873",
+   "score": 0.5938,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5913,
+    "meters": 0.5872,
+    "methods": 0.5938
+   }
+  },
+  {
+   "id": "2612.32320",
+   "version": 1,
+   "title": "Regional Secrecy of Coherent Multi-Satellite LEO Downlinks With Artificial Noise",
+   "abstract": "We propose coherent joint transmission with artificial noise for a compact cluster of low-Earth-orbit satellites that serves a ground user under a common power-flux-density limit. Under the same limit, total power and artificial-noise capability, this scheme raises the 10th-percentile regional secrecy rate above the better of a single-satellite and an independent-stream architecture in 136 of 144 configurations. Both multi-satellite architectures place artificial noise in the $G-1$ between-satellite directions orthogonal to the user; without artificial noise, coherent transmission stays below the advantage threshold in every configuration. For an eavesdropper with $m$ antennas and aperture $D$, we prove a rank condition and a small-aperture leakage law, giving a two-regime design rule. When $m<G$, the between-satellite noise fills every eavesdropper dimension and the advantage holds in 99--100% of the configurations. When $m\\ge G$, for three or four satellites, up to 16 eavesdropper antennas and up to 18 dB more eavesdropper signal-to-noise ratio, the advantage holds in most configurations while $D$ stays below a tenth of the adjacent-satellite fringe spacing, or about a quarter up to 6 dB. An out-of-sample test with three eavesdropper antennas confirms this split. The advantage holds in 113 of 136 configurations at a synchronization time loss of 8%, and in 134 and 103 of 136 at phase errors of $8.46^\\circ$ and $31^\\circ$, the same timing error at 5.4 and 20 GHz. At 1000 km altitude, the tenth-spacing limit ranges from 45 m for a compact S-band cluster to 9 cm for a wide Ka-band cluster.",
+   "authors": [
+    "Haofan Dong",
+    "Xiaofang Wen",
+    "Houtianfu Wang",
+    "Hanlin Cai",
+    "Dianxin Luan"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-19T15:47:26+00:00",
+   "url": "https://arxiv.org/abs/2612.32320",
+   "pdf": "https://arxiv.org/pdf/2612.32320",
+   "score": 0.5871,
+   "interest": "water",
+   "scores": {
+    "water": 0.5871,
+    "meters": 0.5088,
+    "methods": 0.5281
+   }
+  },
+  {
+   "id": "2612.32448",
+   "version": 1,
+   "title": "Reasoning under a cover text: the \"last-loop\" memory of a looped transformer can make its chain of thought silent about its computation",
+   "abstract": "Monitoring a language model's chain of thought (CoT) assumes that the written text carries the computation. For an ordinary transformer this has a mechanical basis: the depth per token is bounded, so a long sequential computation must pass through written tokens. A looped transformer whose K/V cache keeps only the last loop of each token (last_loop) escapes this bound: every generated token adds the full depth of the recurrent block to a hidden chain of computation, whatever the text says. On Dory 4B, distilled to inject its input only at the first loop, we trained a model that solves unseen sequential arithmetic programs of 10 to 40 steps while writing a thought such as \"The the the...\" that passes a lexical leak monitor (16/91 problems in free generation), or under an imposed, unrelated English cover text (44-45%), against 0% without a thought. The same thought, replayed on a twin problem, solves that problem. With the J-lens (Jacobian lens), we recover 99-100% of the intermediate values of solved problems in the states of the \"the\" tokens, and grafting the memory of a twin problem onto six such tokens makes the model give the twin's answer in 71-72% of cases. Under the same recipe and pressure, the per_loop memory rule (each loop reads the same loop of the past) learns nothing, not even one hidden step, and neither does the original Dory, which also uses last-loop memory but re-injects its input at every loop; the J-lens shows that the latter's state stops moving after the first loop. These comparisons measure ease of learning under one recipe, not impossibility: last-loop memory with first-loop injection learns latent computation much more easily. For such models, the text of the thought is not a reliable basis for interpretability; their internal states remain readable.",
+   "authors": [
+    "Marine Cases-Thomas"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-19T17:49:26+00:00",
+   "url": "https://arxiv.org/abs/2612.32448",
+   "pdf": "https://arxiv.org/pdf/2612.32448",
+   "score": 0.5857,
+   "interest": "water",
+   "scores": {
+    "water": 0.5857,
+    "meters": 0.5636,
+    "methods": 0.585
+   }
+  },
+  {
+   "id": "2612.34304",
+   "version": 1,
+   "title": "O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence",
+   "abstract": "As agents take on longer tasks, limited human attention favors a single persistent interface for conversation, external triggers, and background work. A new message may ask an unrelated question or revise a task already underway. A sequential ReAct loop delays the question, while eager execution can make the revision arrive too late. We introduce O-Machine, an asynchronous harness that lets a single agent run multiple tasks concurrently. It runs speculative trajectories on shared snapshots, coalesces revisions while effects remain revocable, and checks semantic commutativity before commit. Across AppWorld with InterventionBench, Gaia2, and 2,000 simulated worlds spanning 8K to 1M initial tokens, O-Machine cuts quick-request latency by a factor of 11 to 18 and session API cost by 38% to 55% relative to queueing. It reduces cost by 16% to 49% relative to buffered strict optimistic concurrency control. In simulation, the mean commit violation rate is 0.14%, with zero uncommitted action leaks.",
+   "authors": [
+    "Xiaohang Nie",
+    "Zhengxi Yu",
+    "Youling Xiang",
+    "Zihan Guo",
+    "Hanwen Zhu",
+    "Yuanjian Zhou",
+    "Weinan Zhang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.DC"
+   ],
+   "published": "2026-12-21T08:41:31+00:00",
+   "url": "https://arxiv.org/abs/2612.34304",
+   "pdf": "https://arxiv.org/pdf/2612.34304",
+   "score": 0.5788,
+   "interest": "water",
+   "scores": {
+    "water": 0.5788,
+    "meters": 0.5688,
+    "methods": 0.5623
+   }
+  }
+ ]
+}
