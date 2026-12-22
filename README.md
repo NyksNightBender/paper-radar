@@ -8,7 +8,7 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 22 December 2026** (26 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 22 December 2026** (30 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
