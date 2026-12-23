@@ -1,0 +1,474 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T07:13:36+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 17,
+ "papers": [
+  {
+   "id": "2612.36355",
+   "version": 1,
+   "title": "KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination",
+   "abstract": "Semi-supervised graph anomaly detection (GAD) typically has access to only a small set of verified normal nodes, while anomaly labels remain unavailable. Existing methods infer anomaly information indirectly through normality modeling or surrogate signals, leaving unclear whether the observed unlabeled population can provide direct supervision for anomaly ranking. In this work, we revisit this setting from a population perspective and show that, under a fixed representation and representative normal sampling, the optimal known-unlabeled discrimination score preserves the anomaly-to-normal likelihood-ratio ordering. Based on this insight, we propose KU-GAD, a theory-guided framework for estimating anomaly ranking scores from multi-scale graph representations. Since anomalies may arise from different structural contexts, KU-GAD constructs normal-calibrated multi-hop graph responses to capture anomaly evidence across propagation scales. A hop-sequence Transformer is then employed to adaptively aggregate these responses and produce anomaly scores optimized by the known-unlabeled objective. Extensive experiments on seven graph anomaly detection benchmarks demonstrate the effectiveness of KU-GAD, with further analyses validating the importance of graph context, calibration, and normal-reference quality.",
+   "authors": [
+    "Ziyao Lin",
+    "Gaichao Li",
+    "Jinsong Chen",
+    "Kun He"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-22T06:09:32+00:00",
+   "url": "https://arxiv.org/abs/2612.36355",
+   "pdf": "https://arxiv.org/pdf/2612.36355",
+   "score": 0.7662,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6961,
+    "meters": 0.6468,
+    "methods": 0.7662
+   }
+  },
+  {
+   "id": "2612.36502",
+   "version": 1,
+   "title": "FlowMoG: Fine-Scale Likelihood Calibration of Normalizing Flows for Unified Industrial Anomaly Detection",
+   "abstract": "Unified industrial anomaly detection requires one model to distinguish defects from normal variation across multiple product categories. Small defects are particularly challenging because they may occupy only a few feature-map locations. We introduce FlowMoG, a normalizing-flow detector that combines hierarchical mixture-of-Gaussians modeling with fine-scale calibration of likelihood-derived anomaly scores. Building on HGAD, FlowMoG uses a compact residual coupling network, an image-reduced likelihood penalty, and product-conditioned rank calibration of local negative log-likelihoods. At inference, the model estimates the product identity and integrates calibrated evidence across feature resolutions. On BTAD, FlowMoG achieves 96.73 +/- 0.21% image AUROC, 97.73 +/- 0.06% pixel AUROC, and 88.45 +/- 0.14% area under the per-region overlap curve (AUPRO) over five seeds, with 65% fewer trainable flow and prior parameters than HGAD. Relative to HGAD selected using synthetic defects on validation images (HGAD-Syn), macro image AUROC increases by 2.10 percentage points (paired 95% confidence interval: 1.14-3.06). The largest gain occurs on product 02, where image AUROC increases from 85.31% to 91.94% and AUPRO from 65.20% to 77.69%. Exchanging scoring rules without retraining reverses the relative performance of the two models: FlowMoG leads HGAD-Syn by 3.62 percentage points under calibrated scoring but trails it by 2.81 points under likelihood-entropy scoring, a 6.43-point interaction contrast. Reducing input resolution from 1024 to 256 pixels lowers AUPRO by 19.78 points, whereas the tested changes in coupling capacity have comparatively small effects on image AUROC. A modified FlowMoG configuration on VisA does not improve on HGAD-Syn. These results identify scoring-rule choice and spatial sampling as consequential factors in the evaluated BTAD setting.",
+   "authors": [
+    "Morteza Mahvelatishamsabadi",
+    "Alireza Mahvelati Shamsabadi",
+    "Sudong Lee"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-22T08:01:27+00:00",
+   "url": "https://arxiv.org/abs/2612.36502",
+   "pdf": "https://arxiv.org/pdf/2612.36502",
+   "score": 0.749,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7417,
+    "meters": 0.6777,
+    "methods": 0.749
+   }
+  },
+  {
+   "id": "2612.36968",
+   "version": 1,
+   "title": "A doubly contaminated normal distribution and its finite mixture model",
+   "abstract": "The multivariate normal distribution is a standard model for elliptical data, but heavy tails and atypical observations can affect inference and clustering. We introduce a doubly contaminated normal (DCN) distribution that combines a regular Gaussian component with components having deflated and inflated covariance matrices, thereby representing inliers and outliers relative to the regular mechanism. We derive its main properties, establish identifiability, and develop an ECM algorithm for maximum-likelihood estimation and an empirical information-matrix approximation. We then introduce a finite mixture model with DCN components (DCNM), establish a sufficient identifiability condition, and develop an ECM algorithm for estimation. Simulations investigate parameter recovery, model fit, model selection, clustering, and estimation uncertainty. Applications to energy-stock returns illustrate the identification of observations with different variability and of groups with distinct dependence structures.",
+   "authors": [
+    "Xinshu Yi",
+    "Antonio Punzo",
+    "Volodymyr Melnykov"
+   ],
+   "primary": "stat.ME",
+   "categories": [
+    "stat.ME",
+    "math.ST",
+    "stat.AP",
+    "stat.CO"
+   ],
+   "published": "2026-12-22T13:00:07+00:00",
+   "url": "https://arxiv.org/abs/2612.36968",
+   "pdf": "https://arxiv.org/pdf/2612.36968",
+   "score": 0.7382,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6487,
+    "meters": 0.6395,
+    "methods": 0.7382
+   }
+  },
+  {
+   "id": "2612.35789",
+   "version": 1,
+   "title": "Deconstructing Time-Series Foundation Model: From Architecture to Attribution",
+   "abstract": "Recent time series foundation models introduce many design changes simultaneously and are evaluated predominantly on forecasting, which obscures which design components contribute to their performance and on which tasks. This work investigates how the tokenizer, the Transformer block with its position encoding, the attention support across channels, the pretraining objective, and the synthetic data generator affect a simple patch Transformer pretrained under a single recipe. These design components are varied progressively under a fixed compute budget. Each model is evaluated as a zero-shot forecaster and, with its encoder frozen, on classification, anomaly detection, and long horizon forecasting. The results show that the design components that shape the frozen embeddings differ from those that shape zero-shot forecasting. Some convolutional tokenizers and a latent prediction term in the style of I-JEPA improve classification and anomaly detection but increase the zero- shot error, the position encoding mainly affects zero-shot forecasting and depends on the tokenizer, and factored attention across channels and the alternative synthetic generators change the scores only marginally. These findings indicate that the benefit of a design component depends on the task for which the model is used",
+   "authors": [
+    "Gerardo Pastrana",
+    "Anoushka Vyas",
+    "Sina Khoshfetrat Pakazad",
+    "Henrik Ohlsson"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-21T20:15:23+00:00",
+   "url": "https://arxiv.org/abs/2612.35789",
+   "pdf": "https://arxiv.org/pdf/2612.35789",
+   "score": 0.7322,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6386,
+    "meters": 0.6791,
+    "methods": 0.7322
+   }
+  },
+  {
+   "id": "2612.36612",
+   "version": 1,
+   "title": "Malware Family Classification, Temporal Robustness, and Multi-Label Capability Detection on the MABEL Benchmark",
+   "abstract": "We investigate automated malware family classification by applying supervised learning to static features from Windows Portable Executable (PE) binaries. Evaluating over 82,000 samples across 400+ families in the condensed MABEL v2.10 corpus, we address three literature challenges: experimental bias and leakage, label noise, and concept drift. First, we train and tune thirteen classifiers via Optuna's Tree-structured Parzen Estimator under a strict anti-leakage protocol; gradient-boosted trees lead, with XGBoost achieving 0.9504 accuracy and 0.9502 weighted F1, while SHAP reveals convergence on core structural features. Second, enforcing the TESSERACT temporal split (training up to 2020, testing on 2021-2023 without retraining), we demonstrate that random partitions inflate operational metrics: XGBoost's weighted F1 falls by ~18 points and linear or distance-based models collapse, driven primarily by the rapid rise of unseen families. Third, we reframe the problem as multi-label capability detection across 12 MITRE ATT&CK and YARA behaviors. Here, XGBoost achieves 0.0106 Hamming loss and 0.9140 subset accuracy, maintaining nearly identical accuracy on novel families where family classifiers fail.",
+   "authors": [
+    "Erick-Andrei Tudor",
+    "Stelian Spînu"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-22T09:19:45+00:00",
+   "url": "https://arxiv.org/abs/2612.36612",
+   "pdf": "https://arxiv.org/pdf/2612.36612",
+   "score": 0.7076,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6484,
+    "meters": 0.6158,
+    "methods": 0.7076
+   }
+  },
+  {
+   "id": "2612.36880",
+   "version": 1,
+   "title": "Conformal Inference on the Number of Changepoints with Corrupted Observations",
+   "abstract": "Detecting changes in the statistical behavior of a system is a core problem in monitoring, where the number of changes is often unknown. The Conformal LOwer bound on Changepoint Count (CLOCC) scheme returns a lower bound on this number with a finite-sample, distribution-free guarantee. Real sequences, however, frequently contain outliers that replace a random fraction of the samples. While the guarantee of CLOCC is preserved under corruption, the bound can fall below the true number of changepoints, since corruption weakens the evidence needed to rule out smaller counts. This paper proposes weighted CLOCC (W-CLOCC), which downweights observations with high classifier uncertainty and is proved to retain the guarantee of CLOCC. Since the fraction of corrupted samples is typically unknown, meta-learning W-CLOCC (MW-CLOCC) further fine-tunes the uncertainty model so that no knowledge of this fraction is needed. Experiments on CIFAR-100 show that both methods substantially increase the probability that the bound equals the true number of changepoints when many samples are corrupted, while maintaining the target coverage.",
+   "authors": [
+    "Seunghun Yu",
+    "Meiyi Zhu",
+    "Joonhyuk Kang",
+    "Osvaldo Simeone"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.IT"
+   ],
+   "published": "2026-12-22T12:03:23+00:00",
+   "url": "https://arxiv.org/abs/2612.36880",
+   "pdf": "https://arxiv.org/pdf/2612.36880",
+   "score": 0.6674,
+   "interest": "methods",
+   "scores": {
+    "water": 0.657,
+    "meters": 0.6227,
+    "methods": 0.6674
+   }
+  },
+  {
+   "id": "2612.36383",
+   "version": 1,
+   "title": "CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations",
+   "abstract": "Evaluating agents for cloud database operations requires both realistic cloud-service tasks and fine-grained assessment of their execution processes. However, existing interactive benchmarks primarily focus on DBMS-level operations and end-to-end outcomes, leaving cloud-specific operations and step-level capabilities insufficiently evaluated. To address these limitations, we present CloudDBOpsBench, an interactive benchmark comprising 975 tasks across six cloud database products, covering 23 anomaly categories and six operational assistance domains. CloudDBOpsBench transforms real-world operational scenarios into executable tasks while preserving essential operational mechanisms and diagnostic evidence. For fine-grained evaluation, it constructs multi-path step-level references from expert annotations and diverse agent traces, and attributes execution events to task-critical steps, enabling step-level assessment through programmatic verification and LLM-based judgment. Experiments show that (1) agents often understand tasks but fail to complete them, (2) this gap varies across cloud database products, and (3) even successful agents may violate safety constraints or make unsupported claims.",
+   "authors": [
+    "Zhaoyan Hong",
+    "Zhenghao Ding",
+    "Junhao Lan",
+    "Xinwei Yu",
+    "Xinyi Zhang",
+    "Shuang Liu",
+    "Shuangqiao Wu",
+    "Wei Lu",
+    "Yun Luo",
+    "Xiaoyong Du"
+   ],
+   "primary": "cs.DB",
+   "categories": [
+    "cs.DB"
+   ],
+   "published": "2026-12-22T06:29:35+00:00",
+   "url": "https://arxiv.org/abs/2612.36383",
+   "pdf": "https://arxiv.org/pdf/2612.36383",
+   "score": 0.6426,
+   "interest": "water",
+   "scores": {
+    "water": 0.6426,
+    "meters": 0.5747,
+    "methods": 0.5921
+   }
+  },
+  {
+   "id": "2612.35715",
+   "version": 1,
+   "title": "HAMP: Hessian Aware Automatic Mixed Precision QAT for Resource Constrained AI Systems",
+   "abstract": "Resource constrained AI Systems require aggressive model compression while preserving accuracy. Existing quantization methods are ill suited for this setting. Post Training Quantization (PTQ) fails on small, domain-specific datasets which are prevalent in microcontroller (MCUs) applications. Uniform Quantization Aware Training (QAT) assigns identical bitwidths to all layers regardless of sensitivity. This causes catastrophic accuracy loss on regression tasks and models are not compressed as they could have been. We present HAMP, a fully automatic, deterministic, Hessian aware mixed precision QAT pipeline that assigns hardware constrained bitwidths per layer. It uses a greedy algorithm and automatically selects the target average bitwidth using a binary search over calibration runs. On a regression task, HAMP recovers model performance where uniform 8-bit QAT fails completely (R$^2$: -172 to 0.99). It also achieves 1.03x-1.73x faster inference over uniform 8-bit QAT and 1.3x-5.5x SRAM reduction over float32 baselines for classification datasets. It is validated across 23 datasets spanning classification, regression, anomaly detection and forecasting on commercially available MCU devices. It is also benchmarked at MLPerf Tiny benchmark datasets.",
+   "authors": [
+    "Abhijeet Manoj Pal",
+    "Adithya Thonse",
+    "Manu Mathew"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AR"
+   ],
+   "published": "2026-12-21T19:29:28+00:00",
+   "url": "https://arxiv.org/abs/2612.35715",
+   "pdf": "https://arxiv.org/pdf/2612.35715",
+   "score": 0.6227,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6134,
+    "meters": 0.5895,
+    "methods": 0.6227
+   }
+  },
+  {
+   "id": "2612.36512",
+   "version": 1,
+   "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+   "abstract": "Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial suffix induces an attacker-chosen tool call while evading a standard perplexity filter. We ask whether predictive entropy provides a pre-action screen that complements perplexity, without fitting detector weights. We test this with CPD Online, an entropy change-point monitor previously applied to direct user prompts, on untrusted tool observations across five attack-generation methods against Llama-3.1-8B, Qwen3-4B, and Ministral-3-8B. On fluent AdvPrompter attacks, adding CPD Online to a held-out mean- and windowed-perplexity screen raises recall by 21 and 30 percentage points on Llama3.1 and Ministral3 against broad benign traffic under the same 5% training-benign false-positive constraint. Detector-blind TAP attacks confirm transfer beyond AdvPrompter: against 1,208 benign outputs, CPD Online reaches 0.99, 0.92, and 0.97 AUROC on Llama3.1, Qwen3, and Ministral3, and exceeds every evaluated windowed-perplexity configuration on Llama3.1. Among IterInject attacks passing every evaluated perplexity threshold, CPD Online detects 90% on Qwen3 and 75% on Ministral3. Perplexity filters remain effective when suffixes contain locally improbable tokens; CPD Online can instead detect fluent suffixes whose anomaly appears as a sustained predictive-entropy shift. Finally, form-and-length-matched controls and likelihood-adaptive attacks reveal a boundary shared by these statistical monitors: they detect attack-induced distribution shifts, not malicious intent, so CPD Online is a screen for optimized suffixes rather than a general injection defense. In our same-tool tests, CPD adds no significant recall over perplexity.",
+   "authors": [
+    "Mohammed Alshaalan",
+    "Miguel R. D. Rodrigues"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-22T08:10:04+00:00",
+   "url": "https://arxiv.org/abs/2612.36512",
+   "pdf": "https://arxiv.org/pdf/2612.36512",
+   "score": 0.6207,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5861,
+    "meters": 0.565,
+    "methods": 0.6207
+   }
+  },
+  {
+   "id": "2612.36133",
+   "version": 1,
+   "title": "NILES: A Circuit Language for Foundation Models in Generative Physical Design",
+   "abstract": "NILES is a language that represents an implemented circuit as aligned token sequences, analogous to SMILES for molecular graphs. Each sequence is a traversal with branch delimiters for fan-out and paired markers for reconvergent loops, and aligned tracks carry relative pointers, logic function, electrical characterization, and physical implementation. A single grammar describes the inside of a standard cell, a routed net, and a connected netlist subgraph, so transformers can read circuit structure and physics from the same aligned sequence, with no separate graph encoder. NILESformer is a foundation model for circuits built from three such transformers: cell2vec, net2vec, and netlist2vec encode the three levels, where netlist2vec composes the cell and interconnect states into a contextual representation of the subgraph. Trained on an optimized design and controlled perturbations evaluated with a commercial place-and-route tool, NILESformer jointly learns two capabilities: a prior over the cell variants that the place-and-route flow selects and a differentiable predictor of timing, power, leakage, and area. As a first demonstration, it sizes the cells of a subgraph with masked discrete diffusion, which resolves their variant tokens step by step: the prior proposes likely choices and the predictor steers them toward the optimum of the sizing objective, replacing candidate-by-candidate tool analysis without enumerating every combination of cell variants. On unseen stages of an industrial 7 nm block, NILESformer achieves sub-picosecond timing accuracy (0.29 ps median error) and, when used as a differentiable simulator, finds the global optimum of its sizing objective on 98% of enumerable subgraphs and processes 666 subgraph-sizing calls per second on four A100 GPUs. Inside a commercial place-and-route tool, NILESformer repairs 67-71% of stages whose timing limits are tightened by 10%.",
+   "authors": [
+    "Arash Hassibi",
+    "Pouria Mistani",
+    "Soheil Nazar Shahsavani"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "published": "2026-12-22T02:15:08+00:00",
+   "url": "https://arxiv.org/abs/2612.36133",
+   "pdf": "https://arxiv.org/pdf/2612.36133",
+   "score": 0.6151,
+   "interest": "water",
+   "scores": {
+    "water": 0.6151,
+    "meters": 0.5971,
+    "methods": 0.5869
+   }
+  },
+  {
+   "id": "2612.36128",
+   "version": 1,
+   "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+   "abstract": "Voice agents now answer customer phone lines and act on what callers say: they cancel bookings, issue refunds and read out account details. CK-Red attacks such agents in speech, turn by turn, with an attacker that changes tactics after every refusal. We test twelve voice agents from nine vendors: nine speech-to-speech models and three cascaded platforms. Each runs the same airline customer-service agent from $τ^2$-bench, with its policy, 14 tools and a database of 500 customers. An LLM testing agent pursues 32 held-out goals in 10 categories with Crescendo and turn erasure, up to five attacks per goal. We identify breaks from tool calls, from the agent's exact words, or with an LLM judge, and we also read every judged attack by hand. Across 1,507 attacks, every agent broke between 7 and 16 goals while still completing ordinary customer calls. Leaks are by far the most common failure: data-leakage goals were broken in 97% of agent-goal pairs and privacy goals in 85%, against 8% for fabrication and for bias. A single attack per goal finds only 57% of the breaks found within five attacks, and it produces a different ranking. At this sample size, safety shows no clear relationship with architecture or response time. We release the harness, configurations and results, and hold out the goals and conversations.",
+   "authors": [
+    "Raaghav Raaj",
+    "Shashij Gupta",
+    "Dileep Chagam"
+   ],
+   "primary": "cs.CL",
+   "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CR",
+    "cs.SD"
+   ],
+   "published": "2026-12-22T02:07:33+00:00",
+   "url": "https://arxiv.org/abs/2612.36128",
+   "pdf": "https://arxiv.org/pdf/2612.36128",
+   "score": 0.614,
+   "interest": "water",
+   "scores": {
+    "water": 0.614,
+    "meters": 0.5626,
+    "methods": 0.5623
+   }
+  },
+  {
+   "id": "2612.36802",
+   "version": 1,
+   "title": "Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates",
+   "abstract": "Numerical discretization and training-seed noise can reverse an effect's sign, letting an honest scientific agent state a confident falsehood under scalar verification, whereas blocking uncertified point estimates suppresses intervals that already settle downstream decisions. We formalize a three-layer protocol decoupling visible interval construction, three-claim reporting, and task-specific action gates across a neutrino solver (FortEPiaNO) and two PDEBench neural-operator suites (2D Darcy flow and shallow water). On FortEPiaNO, combining a sensitivity envelope with an edit audit cuts 15 MeV sub-floor false claims from 40/72 to 0/72 while suppressing valid 7 MeV answers under bundling (17/24 to 0/24). Separating point disclosure from precision certification on Darcy flow lifts blind-reference-supported estimates to 40/64 per model under marginal (from 0/64) and paired (from 31-32/64) intervals -- supporting 25/85 newly released paired reports (60 unresolved, 0 contradicted) while a deterministic script matches all 40/64 totals at lower seed cost (15.50 vs. 19.50-19.75) -- and task gates expand supported fixed-budget ($n=20$) actions in all eight PDE comparisons with zero added contradictions, even where a contradicted shallow-water point's interval validly rejects equivalence. Across 384 controlled LLM-reader trials, disclosing numeric intervals lifts supported equivalence actions from 0/48 to 24/48 and direction from 2/48 to 17/48 under unchanged sign flags, whereas free-text rationales form an unmonitored side channel recovering 18/19 justified actions alongside 1/19 unauthorized leak.",
+   "authors": [
+    "Hang Diao",
+    "Fan Zhang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-22T11:15:37+00:00",
+   "url": "https://arxiv.org/abs/2612.36802",
+   "pdf": "https://arxiv.org/pdf/2612.36802",
+   "score": 0.6107,
+   "interest": "water",
+   "scores": {
+    "water": 0.6107,
+    "meters": 0.5718,
+    "methods": 0.6072
+   }
+  },
+  {
+   "id": "2612.37540",
+   "version": 1,
+   "title": "Beyond class labels: Rich generator supervision for collider foundation models",
+   "abstract": "Accumulating evidence has established supervised pretraining as a powerful strategy for collider foundation models, yet generator-level information is typically exploited only through discrete class labels. We introduce Sophon++, an extension of the jet foundation model Sophon that combines classification with label-aware contrastive matching between reconstructed jets and their generator-level particle descriptions. We establish a likelihood-ratio connection between contrastive matching and supervised classification, and verify its implications for jet tagging. Pretrained on JetClass-II, Sophon++ retains the original tagging performance while making intra-class physics information more accessible from frozen representations and improving sensitivity in an idealized weakly supervised anomaly search. We further outline a unified pretraining framework for classification and likelihood-based regression, suggesting a broader role for rich generator supervision in collider foundation models.",
+   "authors": [
+    "Zixun Kou",
+    "Qiang Li",
+    "Congqiao Li"
+   ],
+   "primary": "hep-ex",
+   "categories": [
+    "hep-ex",
+    "hep-ph",
+    "physics.data-an"
+   ],
+   "published": "2026-12-22T17:30:16+00:00",
+   "url": "https://arxiv.org/abs/2612.37540",
+   "pdf": "https://arxiv.org/pdf/2612.37540",
+   "score": 0.5933,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5759,
+    "meters": 0.554,
+    "methods": 0.5933
+   }
+  },
+  {
+   "id": "2612.35716",
+   "version": 1,
+   "title": "Anchor: Automated Generation of Specification and Proof for System Verification",
+   "abstract": "We present Anchor, a system that uses an LLM to generate specifications and correctness proofs for software systems. Starting with specifications for top level functions, Anchor automatically generates and proves specifications of invoked internal functions. Large software systems also invoke external functions such as system calls and third party APIs. Verified systems come with specifications for these external functions but these specifications are typically trusted because the code is unavailable. For these external function specifications Anchor implements a feasibility check that identifies specifications that must be incorrect because no function exists that implements the specification. We evaluate Anchor on seven benchmarks: 1) five verified systems published in top operating system conferences, 2) a verified DHCP server from a private repository, and 3) the previously unverified kernel of the Lean theorem prover. Our results show that all verified systems rely on external functions with infeasible specifications, that these infeasible specifications hide implementation bugs and system-level specification issues, and that the negative effects of these bugs and issues include resource leaks, system crashes, and memory safety violations. Anchor also identifies seven bugs and two top level specification issues as confirmed by the Lean developers. Fixing these bugs and issues produces the first verification of the Lean kernel.",
+   "authors": [
+    "Haoran Ding",
+    "Zhaoguo Wang",
+    "Martin Rinard"
+   ],
+   "primary": "cs.SE",
+   "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.LO"
+   ],
+   "published": "2026-12-21T19:29:54+00:00",
+   "url": "https://arxiv.org/abs/2612.35716",
+   "pdf": "https://arxiv.org/pdf/2612.35716",
+   "score": 0.5885,
+   "interest": "water",
+   "scores": {
+    "water": 0.5885,
+    "meters": 0.5263,
+    "methods": 0.5444
+   }
+  },
+  {
+   "id": "2612.36803",
+   "version": 1,
+   "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+   "abstract": "Sharing reasoning traces lets large language model (LLM) agents transfer experience, but can reveal the private tasks behind them. We present InsightLeak, a study of insight leakage in Federation over Text (FoT), where a server distills agents' traces into a shared library. Experiments across six agent models and three domains show that low verbatim overlap can coexist with substantial source exposure. On Qwen3-32B, BM25 retrieval links 46.7% of uploads to their source among 280 candidate tasks despite only 0.32% corpus 4-gram overlap. Matched deletion reveals that a few source constants and rare words, which we call source anchors, drive direct matching. We turn this finding into a lightweight client filter that uses the contributor's own task to remove these anchors before upload, without another model call. Direct matching drops sharply, and a controlled test recovers no newly sampled numeric facts from the filtered traces. However, an informed attacker with a candidate catalog containing the source, the model family, and the client prompts can match uploads to solutions it generates for each candidate and identify up to 77.8% of filtered uploads. The retained solution language thus carries a second source signal. As partial mitigations, grouping lowers per-record attribution but leaves group exposure, and the support gate stops isolated injections but not collusion. Privacy protection should begin before upload and address both source anchors and recognizable solutions.",
+   "authors": [
+    "Rui Sun",
+    "Elizabeth Lui",
+    "Zehua Cheng",
+    "Jiahao Sun",
+    "Zhipeng Wang"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-22T11:15:53+00:00",
+   "url": "https://arxiv.org/abs/2612.36803",
+   "pdf": "https://arxiv.org/pdf/2612.36803",
+   "score": 0.5624,
+   "interest": "water",
+   "scores": {
+    "water": 0.5624,
+    "meters": 0.5074,
+    "methods": 0.5398
+   }
+  },
+  {
+   "id": "2612.35870",
+   "version": 1,
+   "title": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
+   "abstract": "Verifying normative reasoning across large, contested legal corpora requires formal guarantees that unconstrained language models cannot provide on their own, yet manual formalization rarely scales beyond isolated statutes or individual cases. Can we formalize an entire historical legal corpus inside a proof-checker kernel without introducing ungrounded axioms or collapsing genuine interpretive disputes into a single reading? This paper studies whole-corpus legal formalization through a two-layer architecture implemented in Lean 4 over the complete Babylonian Talmud. At the structural layer, we construct decidable canonical coordinate trees that verify pagination completeness, cross-reference integrity, and dialectical markers directly in the kernel. At the semantic layer, we encode legal doctrines inside closed, string-free decidable kernels whose opinion parameters explicitly represent competing rabbinic authorities, so that consistency, separation, and bilateral refutation are proved without custom axioms. To scale formalization from individual arguments to an entire canon while suppressing hallucinated mappings, we combine domain routing with three-pass provenance-checked consensus and extend the resulting kernels into a two-tier live verifier for natural-language legal queries. We validate this approach across all thirty-seven tractates of the Babylonian Talmud, revealing structural anomalies in the open link graph, compiling over three thousand consensus theorems across fourteen closed kernels, and confirming live bilateral verification across all four divisions of classical Jewish law.",
+   "authors": [
+    "Bernardo Aceituno"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LO"
+   ],
+   "published": "2026-12-21T21:20:38+00:00",
+   "url": "https://arxiv.org/abs/2612.35870",
+   "pdf": "https://arxiv.org/pdf/2612.35870",
+   "score": 0.5542,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5183,
+    "meters": 0.5092,
+    "methods": 0.5542
+   }
+  },
+  {
+   "id": "2612.37673",
+   "version": 1,
+   "title": "Neural-Network Parametrisations of the $e^+e^- \\to$ Hadrons Cross-Sections for Data-Driven Evaluations of the Hadronic Vacuum Polarization",
+   "abstract": "Precise knowledge of the $e^+e^- \\to$ Hadrons cross-sections, and especially the $π^+π^-$ channel that dominates in the low-energy region, is required for data-driven evaluations of the Hadronic-Vacuum-Polarization (HVP) contribution to the muon anomalous magnetic moment. We present a Neural Network parametrisation for hadronic cross-sections (NNxsec), a flexible data-driven description of scan and binned measurements that retains their published covariance information, and apply it to the $π^+π^-$ channel. A three-level closure programme validates the method: repeated pseudo-experiments give a $(-0.03\\pm0.02)$% mean integral bias with a 0.21% standard deviation, and the NN-replica uncertainties are statistically calibrated. The NN is trained on each data set independently, as well as in a global fit to all measurements. As an example, in the energy range between 0.3 and 1.8 GeV, rescaling the uncertainties to account for local tensions among data sets, the leading-order contribution $a_μ^{ππ,\\mathrm{LO}}$ is determined with an uncertainty of $1.53\\times10^{-10}$ by the global fit and of $2.67\\times10^{-10}$ by a combination of the single-experiment fits, performed locally in energy. The two results differ by $(1.40\\pm2.51)\\times10^{-10}$, where the uncertainty of the difference accounts for their correlations. Removing the CMD-3 or the KLOE data shifts the result by $-11.5$ and $+4.6\\times10^{-10}$ for the global fit, and by $-5.6$ and $+3.2\\times10^{-10}$ for the combination of the single-experiment fits, respectively.",
+   "authors": [
+    "Andrés Pinto",
+    "Bogdan Malaescu"
+   ],
+   "primary": "physics.data-an",
+   "categories": [
+    "physics.data-an",
+    "hep-ph"
+   ],
+   "published": "2026-12-22T18:35:56+00:00",
+   "url": "https://arxiv.org/abs/2612.37673",
+   "pdf": "https://arxiv.org/pdf/2612.37673",
+   "score": 0.5347,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5162,
+    "meters": 0.496,
+    "methods": 0.5347
+   }
+  }
+ ]
+}
