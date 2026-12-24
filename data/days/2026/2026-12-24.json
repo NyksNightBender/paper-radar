@@ -1,0 +1,540 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T07:25:47+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 16,
+ "papers": [
+  {
+   "id": "2612.39027",
+   "version": 1,
+   "title": "SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection",
+   "abstract": "Given millions of invoices flagged daily by enterprise anomaly detectors, how can we reliably separate genuine errors from benign anomalies without drowning human investigators, when a single missed error can cost millions and vendor-specific retraining is infeasible? We present SimGuard, a context-aware error-detection framework built on two ideas: asymmetric temperature decoupling in the InfoNCE loss, which prevents feature suppression on heterogeneous tabular data, and a curriculum over the denominator temperature $τ_{\\mathrm{denom}}$ and corruption rate $p_{\\mathrm{corr}}$ that sharpens hard-negative discrimination without losing rare-error sensitivity. At inference, SimGuard retrieves the k most similar historical cases within a vendor partition and filters anomalies that match known benign patterns via a similarity-weighted vote over investigator-verified labels. SimGuard operates as a post-hoc filtering layer downstream of foundation-model classifiers such as TabPFN (Hollmann et al., 2025), whose high recall (0.92) generates excessive false positives that domain-specific filtering must resolve. On enterprise-scale invoice datasets SimGuard reduces flagged anomalies by 15% while keeping recall loss below 1%; paired with TabPFN on public fraud benchmarks it achieves Santander F1 of 0.53 (vs. TabPFN alone 0.51) and Credit Card Fraud F1 of 0.77 to 0.78 (vs. 0.73) at volume reductions of 9.4% to 31.0%. Each SimGuard prediction comes with its retrieved neighbors as case-level explanations, and the system absorbs new error patterns by adding investigator-labeled cases to the repository, with no retraining required (full results in App. D).",
+   "authors": [
+    "Amir Raza",
+    "Mayank Jauhari",
+    "Vikash Sharma",
+    "Vipul Joshi",
+    "Boris N Oreshkin",
+    "Anurag Tripathi"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-23T12:49:29+00:00",
+   "url": "https://arxiv.org/abs/2612.39027",
+   "pdf": "https://arxiv.org/pdf/2612.39027",
+   "score": 0.7586,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6955,
+    "meters": 0.6504,
+    "methods": 0.7586
+   }
+  },
+  {
+   "id": "2612.38447",
+   "version": 1,
+   "title": "Anomaly Detection in Industrial Settings: Are Autoencoders Still Enough?",
+   "abstract": "Anomaly detection is a rapidly growing field, and Autoencoders have become a widely adopted method for identifying anomalous samples through the use of a threshold on the reconstruction error. In this study, we introduce a novel extension of Convolutional Autoencoders to address the challenge of handling datasets with multiple categories, such as the MVTec AD dataset containing industrial products. Previous solutions for this benchmark have utilized separate models for different sub-categories, like objects and textures. Our approach instead utilizes a single model, trained on all classes simultaneously, with the incorporation of denoising and contractive strategies to improve anomaly detection performance. Additionally, a classification module is integrated on the latent space to determine the optimal threshold for each class, resulting in a significant improvement of over 1.5 times compared to the baseline model.",
+   "authors": [
+    "Dennis Rotondi",
+    "Leonardo Lavalle"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "published": "2026-12-22T15:15:10+00:00",
+   "url": "https://arxiv.org/abs/2612.38447",
+   "pdf": "https://arxiv.org/pdf/2612.38447",
+   "score": 0.7515,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7009,
+    "meters": 0.6624,
+    "methods": 0.7515
+   }
+  },
+  {
+   "id": "2612.39747",
+   "version": 1,
+   "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+   "abstract": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its inter-arrival-time statistics contain that packet's absolute Unix time. This affects 38-75% of flows. Re-extracting a day of CIC-IDS2017 from packets reproduces the leak, and patching only this fault removes it. On identical splits with leaky and fixed features, the leak distorts results in both directions. At a 1% false-positive rate, XGBoost's detection of unseen attacks rises from 13.7% to 58.6% on one release and falls from 93.7% to 23.6% on another. The sign depends on when the held-out attacks were captured, and one release is almost unaffected, so leaky results cannot be corrected afterwards. On our main testbed, tree ensembles exploit the leak under every input transform we tried, and neural models only under a quantile transform. Fixing the leak does not remove the capture schedule: benign traffic recorded during attacks remains distinguishable in four of the six releases, and detectors exploit this in two. We contribute a leak checker, a reporting checklist and a leak-free unseen-attack baseline for the testbed.",
+   "authors": [
+    "Kamrul Hasan"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-23T18:54:28+00:00",
+   "url": "https://arxiv.org/abs/2612.39747",
+   "pdf": "https://arxiv.org/pdf/2612.39747",
+   "score": 0.7475,
+   "interest": "water",
+   "scores": {
+    "water": 0.7475,
+    "meters": 0.6638,
+    "methods": 0.716
+   }
+  },
+  {
+   "id": "2612.38777",
+   "version": 1,
+   "title": "Badgers: Generating Bad Data from Causal Graphs to Test Data-Driven Software",
+   "abstract": "Data quality deficits can cause unexpected failures in data-driven software. Existing injection methods often ignore causal dependencies, and causal approaches to analysing, detecting, and generating defects for robustness testing remain emerging. In this paper, we present an extension of the open-source Python library badgers and a causal approach for generating data quality deficits such as missingness, imbalance, drift, noise, and outliers. The goal is to support robustness testing through reproducible, causally specified data deficits. We illustrate the potential through a simple structural causal model.",
+   "authors": [
+    "Julien Siebert"
+   ],
+   "primary": "cs.SE",
+   "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-23T10:21:27+00:00",
+   "url": "https://arxiv.org/abs/2612.38777",
+   "pdf": "https://arxiv.org/pdf/2612.38777",
+   "score": 0.6847,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6359,
+    "meters": 0.6038,
+    "methods": 0.6847
+   }
+  },
+  {
+   "id": "2612.38117",
+   "version": 1,
+   "title": "SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning",
+   "abstract": "Vertical federated learning (VFL) enables organi zations holding disjoint feature sets for common samples to train a joint model without exposing raw features. This feature partitioned protocol also creates a distinctive attack surface: a malicious client can poison its uploaded embeddings while preserving clean-test accuracy, implanting a backdoor in the server model. We propose SMT-LRGuard, an algorithm that detects and repairs poisoned client-sample embeddings during VFL training. Its premise is that a batch of benign embeddings has low effective rank, while the attacks considered here create sparse row outliers with components outside the benign subspace. SMT-LRGuard formulates poisoned-row selection as a bounded Boolean search problem solved with a Satisfiability Modulo Theory (SMT) solver, scores each candidate by a cardinality penalized residual singular-value tail, and repairs detected rows by Gaussian perturbation followed by projection onto the recov ered low-rank subspace. We prove exact support recovery under bounded noise and an explicit separation margin, bound subspace and repair errors, and characterize the protection provided by gradient masking. In the reported MNIST and Human Activity runs, SMT-LRGuard reduces final attack success rate from 95.89% to 43.44% and from 62.02% to 39.78%, respectively, while final cumulative poisoned-row recall reaches 93.67% and 86.93%.",
+   "authors": [
+    "Qingchong Zhu",
+    "Mingyang Xue",
+    "Sirui Li",
+    "Ruibin Bai",
+    "Yanwen Mao"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-22T14:12:40+00:00",
+   "url": "https://arxiv.org/abs/2612.38117",
+   "pdf": "https://arxiv.org/pdf/2612.38117",
+   "score": 0.6544,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6132,
+    "meters": 0.5729,
+    "methods": 0.6544
+   }
+  },
+  {
+   "id": "2612.39494",
+   "version": 1,
+   "title": "Learning Dynamics Reveal Adversarial Distance and Membership Risk",
+   "abstract": "Deep neural networks memorize individual training samples to different degrees, with consequences for both adversarial robustness and privacy. Yet sample-level adversarial distance and membership vulnerability are expensive to measure at scale because they typically require iterative attacks, auxiliary models, or repeated retraining. We show that both quantities are encoded in the learning trajectory itself. We study Cumulative Sample Loss (CSL) and Cumulative Sample Gradient (CSG), which summarize how a sample's loss and input gradient evolve during training and can be collected with negligible overhead. Theoretically, we first establish a direct relation between CSL and CSG. We then derive two-sided bounds on adversarial distance from sample loss and input-gradient statistics and extend these results to trajectory-level quantities. Under stability, generalization, and model-bias assumptions, we yield a formal connection between memorization, adversarial vulnerability, and privacy leakage. These results motivate efficient sample-level vulnerability estimators from training dynamics. Our adversarial-distance proxy improves mislabeled-sample detection and achieves near-perfect duplicate detection on CIFAR-10 and CIFAR-100. For privacy auditing, we introduce CSL-Diff, which identifies samples vulnerable to LiRA, AttackR, and RMIA without auxiliary models at deployment and consistently outperforms prior artifact-based predictors. Together, our results turn learning dynamics into a reusable signal for auditing robustness, privacy, and dataset quality at the cost of standard training.",
+   "authors": [
+    "Aprameyo Chakrabartty",
+    "Krishnopreya Chakraborty",
+    "Arjun Roy",
+    "Dhruv Sarkar",
+    "Deepak Ravikumar",
+    "Kaushik Roy"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-23T16:53:22+00:00",
+   "url": "https://arxiv.org/abs/2612.39494",
+   "pdf": "https://arxiv.org/pdf/2612.39494",
+   "score": 0.6518,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5989,
+    "meters": 0.5596,
+    "methods": 0.6518
+   }
+  },
+  {
+   "id": "2612.39225",
+   "version": 1,
+   "title": "A Lightweight Physical Layer Security Scheme for OFDM-Based IoT Systems",
+   "abstract": "Secure multicarrier transmission for resource constrained Internet of Things (IoT) systems requires mechanisms that improve reliability and confidentiality without introducing high computational or hardware overhead. To this end, this paper proposes a lightweight physical layer security (PLS) scheme for single-input single-output (SISO) orthogonal frequency division multiplexing (OFDM) systems over frequency selective Rayleigh fading channels. The proposed transceiver integrates channel state information (CSI)-based seed extraction, seed-controlled permuted Walsh-Hadamard transform (P-WHT) spreading, and subcarrier index permutation before the inverse fast Fourier transform (IFFT). Bob's and Eve's post-processing signal-to-interference-plus-noise ratios (SINRs) are derived, their average $M$-ary quadrature amplitude modulation (QAM) bit error probability (BEP) is evaluated semi-analytically via an inverse Gaussian fit, and the secrecy outage probability (SOP) is assessed under the assumed model. Computer simulations show significant reliability gains over conventional OFDM and other representative PLS benchmarks, while a passive, spatially decorrelated eavesdropper with a mismatched CSI-derived seed exhibits near-random detection behavior. Our analysis also quantifies seed leakage to a spatially correlated and more sophisticated eavesdropper exploiting public reconciliation syndromes and assesses implementation cost.",
+   "authors": [
+    "Adil Z. Babar",
+    "Ertugrul Basar"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-23T14:42:05+00:00",
+   "url": "https://arxiv.org/abs/2612.39225",
+   "pdf": "https://arxiv.org/pdf/2612.39225",
+   "score": 0.6508,
+   "interest": "water",
+   "scores": {
+    "water": 0.6508,
+    "meters": 0.5677,
+    "methods": 0.5517
+   }
+  },
+  {
+   "id": "2612.37994",
+   "version": 1,
+   "title": "Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning",
+   "abstract": "Thermoacoustic instability poses a major challenge to the reliable operation of combustion systems, yet many existing prediction approaches rely on system-specific training data and therefore require retraining or calibration when applied to new configurations. Here, we present two frameworks for instability prediction, both based on phase-space reconstruction of scalar pressure measurements, and evaluate them on two distinct experimental setups: an annular combustor fueled with a hydrogen-methane blend exhibiting isolated instability episodes, and a small-scale methane-air combustor exhibiting rapidly recurring instability events. A cluster-based anomaly detection framework serves as a data-driven baseline by computing a probabilistic atlas of the system attractor directly from experimental data. A convolutional neural network trained on synthetic data consisting of 766 labeled recurrence matrices generated from a reduced-order model is evaluated zero-shot on both configurations. On the annular combustor, the deep learning approach achieves a mean warning time of 11.1 seconds, compared to 7.8 seconds for the cluster-based baseline on the same holdout set. On the small-scale combustor, the deep learning approach yields a mean warning time of 1.692 seconds, compared to 0.119 seconds for the baseline. The results indicate that recurrence structure encodes precursor patterns that remain informative across synthetic and experimental combustor dynamics, supporting zero-shot instability prediction without combustor-specific retraining.",
+   "authors": [
+    "Rahul Agarwal",
+    "Mustafa A. Mohamad"
+   ],
+   "primary": "cs.CE",
+   "categories": [
+    "cs.CE",
+    "cs.LG",
+    "physics.flu-dyn"
+   ],
+   "published": "2026-12-22T22:17:01+00:00",
+   "url": "https://arxiv.org/abs/2612.37994",
+   "pdf": "https://arxiv.org/pdf/2612.37994",
+   "score": 0.6318,
+   "interest": "water",
+   "scores": {
+    "water": 0.6318,
+    "meters": 0.5809,
+    "methods": 0.6279
+   }
+  },
+  {
+   "id": "2612.39364",
+   "version": 1,
+   "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+   "abstract": "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference attacks (MIA). Code Division Modulation Layers (CDML) conceal task embeddings behind secret pseudo-random sequences reducing MIA success, but the limits introduced by a shared backbone decrease accuracy unless replay is used. This paper proposes a task-specific adapt-and-modulate strategy for continual gait identification: after the first task the backbone is frozen, each task trains only a Low-Rank Adaptation (LoRA) adapter pair, and a CDML layer modulates the embedding with a per-task secret; Wavelet Generative Replay (WGR) can further replace stored samples with synthetic ones. We evaluate the proposed configurations against replay, regularization, and MIA-defense baselines on three IMU gait datasets (whuGAIT, UCI-HAR, WISDM) with a convolutional and a selective state-space backbone (FB-Mamba), under six inference attacks. With the correct task configuration, adding adapters to CDML improves final mean identification accuracy by 20.5 to 51.5 percentage points across the six dataset--backbone combinations. Moreover, under four different adversarial scenarios with increasing levels of access, membership inference performance remains close to chance when the attacker lacks the task-specific components or possesses those of another task. In contrast, conventional CL adapters and replay-based strategies mitigate forgetting but, without CDML, exhibit greater information leakage.",
+   "authors": [
+    "Mattia Tamiazzo",
+    "Tommaso Danieli",
+    "Simone Milani"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-23T15:38:14+00:00",
+   "url": "https://arxiv.org/abs/2612.39364",
+   "pdf": "https://arxiv.org/pdf/2612.39364",
+   "score": 0.6246,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5808,
+    "meters": 0.574,
+    "methods": 0.6246
+   }
+  },
+  {
+   "id": "2612.37769",
+   "version": 1,
+   "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+   "abstract": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says nothing about a player the model has not seen. We model the players as individual agents instead, each described by what he usually does and how well: a few statistics and ratings from his club seasons before the tournament. We test this on broadcast tracking of the 2022 FIFA World Cup. At every action on the ball we forecast the type of action, and for a pass the intended receiver, the height and the end point; for a carry, its end point. First, the network reads the scene: where every player is and how he moves, but not who he is. Then the descriptors are added, and each forecast gets its own set of them. In cross-validation over 44 matches and on ten held-out test matches, the descriptors improve the forecast of the action and of the receiver, and both improve even for players the model never saw in training. Broadcast tracking needs one more step: the provider's estimates of players outside the camera view use later frames. We replace them with an honest state, each unseen player standing where he was last seen, which recovers about two fifths of the leaked gain. Finally, a professional analyst judged every action in the 90 minutes of the World Cup final; where he would have chosen another action, the model is less sure of the player's choice too. The code is at https://github.com/andreyshelopugin/WhoIsOnThePitch.",
+   "authors": [
+    "Andrei Shelopugin",
+    "Kirill Klem",
+    "Nikita Vasyukhin"
+   ],
+   "primary": "stat.AP",
+   "categories": [
+    "stat.AP"
+   ],
+   "published": "2026-12-22T18:09:38+00:00",
+   "url": "https://arxiv.org/abs/2612.37769",
+   "pdf": "https://arxiv.org/pdf/2612.37769",
+   "score": 0.6226,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5567,
+    "meters": 0.5751,
+    "methods": 0.6226
+   }
+  },
+  {
+   "id": "2612.38506",
+   "version": 1,
+   "title": "How Models Memorize vs. Generalize: Intervening via Features and Labels",
+   "abstract": "Although deep learning is widely adopted for its capability to fit training data effectively, it often memorizes outliers and/or mislabeled instances, a phenomenon known as label memorization. Despite this, there has been no clear distinction between memorization and generalization at the feature level, and how they interact with label memorization. Hence, in this paper, first, we precisely distinguish feature memorization from feature generalization and define the conditions under which they occur. Second, we investigate the interactions among feature memorization, feature generalization, and label memorization, revealing that label memorization suppresses feature memorization while causing feature generalization. These findings offer a systematic understanding of memorization and generalization in deep neural networks.",
+   "authors": [
+    "Rishi Singhal",
+    "Jung-Eun Kim"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "published": "2026-12-23T07:47:52+00:00",
+   "url": "https://arxiv.org/abs/2612.38506",
+   "pdf": "https://arxiv.org/pdf/2612.38506",
+   "score": 0.597,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5259,
+    "meters": 0.5571,
+    "methods": 0.597
+   }
+  },
+  {
+   "id": "2612.39347",
+   "version": 1,
+   "title": "AFDM-AirComp for Accurate Wireless Aggregation",
+   "abstract": "Over-the-air computation (AirComp) aggregates functions through simultaneous wireless transmissions, but delay-Doppler leakage in doubly selective channels couples the data streams. We develop an affine frequency division multiplexing (AFDM)-AirComp transmitter that jointly selects a common chirp parameter and active-column layout for sum estimation. Cyclic index alignment and column-dependent weights establish a common target coefficient for each candidate. Then, the exact channel and full disturbance covariance yield a center-row aggregation-error bound for selecting the best configuration. Moreover, we employ a full-observation linear minimum mean-square error receiver to estimate all sums through a shared covariance factorization. To reduce candidate-evaluation complexity, we design a path-envelope stopping rule that preserves calibration peaks and selection decisions without discarding channel terms. With accurate channel knowledge, matched-criterion ablations demonstrate performance gains from both chirp and layout adaptation. Under the common transceiver design-time protocol, the results show that the proposed joint selection scheme is more accurate than the scalar orthogonal time frequency space (OTFS)-based aggregation counterpart and requires less transceiver design time than the tested matrix OTFS designs that attain comparable or lower MSE, yielding an accuracy versus transceiver design-time tradeoff for calibrated aggregation.",
+   "authors": [
+    "Zeyang Li",
+    "Zeping Sui",
+    "Carlo Fischione"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-23T15:28:43+00:00",
+   "url": "https://arxiv.org/abs/2612.39347",
+   "pdf": "https://arxiv.org/pdf/2612.39347",
+   "score": 0.5944,
+   "interest": "water",
+   "scores": {
+    "water": 0.5944,
+    "meters": 0.5544,
+    "methods": 0.5619
+   }
+  },
+  {
+   "id": "2612.39723",
+   "version": 1,
+   "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+   "abstract": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into virtual prefix KV slots after the start token so subsequent loops resolve the second hop without CoT. Ablations confirm both components are necessary for post-hoc adaptation. Raw hidden states in identical prefix slots yield zero accuracy, and retrofitting in-place DiscoLoop during brief fine-tuning reaches only 1.7 to 3.7%. Across four open-weight looped models, brief Marlin fine-tuning raises unseen accuracy to 95.5 to 99.6% with 96 to 100% causal swap flips, and single-slot Marlin reaches 85.2% on Ouro without bridge supervision. Overwriting one fixed register on Markovian chains maintains 100% zero-shot accuracy up to 100 hops after short-chain training. On unseen Wikipedia relations, Marlin raises conditioned composability to 83.0%, increases $e_1$-masked real-entity swap sensitivity, and lowers WikiText-2 perplexity. On short prompts on an H100 GPU, four-slot decoding runs 6.3 to 7.0x faster than fixed 24-token CoT. We also document limits on GSM8K, CRUXEval, low-data Greek, sparse SOCRATES coverage, and unmasked Wikipedia swaps. Once equipped with manifold-aligned recurrent KV memory, pretrained looped Transformers execute multi-hop reasoning without explicit CoT.",
+   "authors": [
+    "Konstantinos Sarantinos",
+    "Gregory Sarantinos"
+   ],
+   "primary": "cs.CL",
+   "categories": [
+    "cs.CL",
+    "cs.LG"
+   ],
+   "published": "2026-12-23T18:46:32+00:00",
+   "url": "https://arxiv.org/abs/2612.39723",
+   "pdf": "https://arxiv.org/pdf/2612.39723",
+   "score": 0.5904,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5673,
+    "meters": 0.5572,
+    "methods": 0.5904
+   }
+  },
+  {
+   "id": "2612.39729",
+   "version": 1,
+   "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+   "abstract": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, concurrency, synchronization, and placement. Existing solutions lack visibility into cross-chiplet interactions, overlook physical resource boundaries, or fail to isolate shared resources. In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical link asymmetry, and insufficient die-level isolation. Based on these findings, we propose three design guidelines for chiplet-aware LLM serving: selecting resource-efficient transports according to physical datapaths, coordinating execution through hardware-aware queue placement and synchronization management, and respecting physical resource boundaries through topology-aware placement and die-level partitioning. We build a chiplet-aware serving system atop vLLM and evaluate disaggregated prefill-decode serving across four LLMs ranging from 30B to 671B parameters on an eight-GPU MI300X server. Our prototype achieves up to 5.08x the throughput and 16.3x lower tail latency of colocated serving, while eliminating observed runtime crashes under tensor-parallel serving.",
+   "authors": [
+    "Chihan Cui",
+    "Yang Zhou",
+    "Ming Liu"
+   ],
+   "primary": "cs.DC",
+   "categories": [
+    "cs.DC",
+    "cs.AR",
+    "cs.LG",
+    "cs.OS"
+   ],
+   "published": "2026-12-23T18:48:25+00:00",
+   "url": "https://arxiv.org/abs/2612.39729",
+   "pdf": "https://arxiv.org/pdf/2612.39729",
+   "score": 0.5726,
+   "interest": "water",
+   "scores": {
+    "water": 0.5726,
+    "meters": 0.5474,
+    "methods": 0.5135
+   }
+  },
+  {
+   "id": "2612.38225",
+   "version": 1,
+   "title": "Capabilities of Gemini 4 in Medicine",
+   "abstract": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and care-team interactions, and clinical software operation. We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software. Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort. Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5's accuracy at 6.1-fold lower cost. Gemini 4 sustained deep multi-turn tool use, avoided unwarranted refusals on acute emergency cases, and gained further accuracy with multi-agent verification, code execution, and medical literature. Six partner case studies spanning target discovery, clinical genomics, wet-lab drug design, hospital EHR review, outpatient prescribing, and preventive care showed both the promise and risks of frontier AI in practice: Gemini 4 accelerated research and clinical analysis while surfacing upstream data anomalies, prescribing errors, and safety contradictions, yet post-run audits identified factual and planning gaps underscoring the need for source verification and clinician oversight. Together, these findings mark a foundational step toward abundant, trustworthy medical intelligence across discovery, clinical practice, and care delivery.",
+   "authors": [
+    "Samuel Schmidgall",
+    "Valentin Liévin",
+    "Lin Yang",
+    "Ningren Han",
+    "Anil Palepu",
+    "Wei-Hung Weng",
+    "Debanshu Das",
+    "Feng Li",
+    "Jun Cheng",
+    "Mike Schaekermann",
+    "Jihyeon Lee",
+    "Po-Hsuan Cameron Chen",
+    "Yongshuo Zong",
+    "Ellery Wulczyn",
+    "Ines Mezerreg",
+    "Theo Guidroz",
+    "Théo Moutakanni",
+    "Ulysse Marteau-Ferey",
+    "Charlotte Caucheteux",
+    "Antonin Dauvin",
+    "Maxime Kayser",
+    "Min Woo Sun",
+    "Alex Bijamov",
+    "Alex Castro-Ros",
+    "Flavien Prost",
+    "James Atwood",
+    "Tim Strother",
+    "Alvin Rajkomar",
+    "Andrew Marshall",
+    "Thi Avrahami",
+    "Kate Olszewska",
+    "Iñaki Iturrate",
+    "Dillon Obika",
+    "Yun Liu",
+    "Cheng-Chun Lee",
+    "Beltrán Labrador",
+    "Abbi Ward",
+    "Anca Stefanoiu",
+    "Lu Yang",
+    "Divy Thakkar",
+    "Pablo Duque",
+    "Patrick Siegler",
+    "Supriya Vijay",
+    "Jonathan Krause",
+    "Jeremy Lai",
+    "Bhawesh Kumar",
+    "Qinghan Xue",
+    "Jimmy Hu",
+    "Jonas Kemp",
+    "Pavlos Kollias",
+    "Christopher Semturs",
+    "Peggy Bui",
+    "Jay Hartford",
+    "Justin Chen",
+    "Nichole Young-Lin",
+    "Dave Steiner",
+    "Julian Acosta",
+    "Nnamdi Ezeanochie",
+    "Lily Sooklal",
+    "Nina Gonzalez",
+    "Hannah Lawrence",
+    "Xin Liu",
+    "Daniel McDuff",
+    "Samuel Jacob Margolis",
+    "Shriya G. Reddy",
+    "Bruna Gomes",
+    "Euan A. Ashley",
+    "Daniel McKinnon",
+    "Lynn Feng",
+    "Felix Richter",
+    "Jake A. Kleinmahon",
+    "Arya S. Rao",
+    "Yasha Ektefaie",
+    "Kenneth B. Hsu",
+    "Pardis C. Sabeti",
+    "Dhyey Mavani",
+    "Chaitanya Asawa",
+    "Abhinav Lal",
+    "Akhilesh Gandhi",
+    "Shashank ND",
+    "Jayanth S. Pratap",
+    "Jeffrey K. Jopling",
+    "Seth S. Martin",
+    "Aleksandra Faust",
+    "David Racz",
+    "Jacqueline Shreibati",
+    "Heather Cole-Lewis",
+    "Megan Jones Bell",
+    "Dale R. Webster",
+    "Katherine Chou",
+    "Saurabh Tiwary",
+    "Raia Hadsell",
+    "Joëlle Barral",
+    "Srini Narayanan",
+    "Avinatan Hassidim",
+    "Yossi Matias",
+    "Benoit Schillings",
+    "Heng-Tze Cheng",
+    "David Thacker",
+    "Shwetak Patel",
+    "Michael Howell",
+    "James Manyika",
+    "Pushmeet Kohli",
+    "Vivek Natarajan",
+    "Meet Shah",
+    "Tao Tu"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-23T03:13:58+00:00",
+   "url": "https://arxiv.org/abs/2612.38225",
+   "pdf": "https://arxiv.org/pdf/2612.38225",
+   "score": 0.5642,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5255,
+    "meters": 0.5576,
+    "methods": 0.5642
+   }
+  },
+  {
+   "id": "2612.39085",
+   "version": 1,
+   "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+   "abstract": "Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. Deleting the agent's memory is the standard way to protect the user. We show that, against a service that links choices, deletion can reveal more than keeping the memory, because it also resets the randomness that kept the agent's choices consistent. We define this price of forgetting, the extra leakage of exact deletion, in bits. We prove that, when sessions repeat the same task, a tool storing only a secret seed independent of the user avoids it, and that a memory that only copies past choices never makes deletion worse than having no memory; Lean checks the main steps. Across nine models, three environments built on published agent benchmarks and memories written with the prompts of two deployed memory systems, deleting the memory halfway through fifteen sessions lets the service see 0.35 (95% interval 0.32-0.38) more of the user's three to five acceptable options than keeping it, when the user asks for a repeat purchase and result lists are reordered between sessions. Memory systems should therefore delete the user's data and keep the seed.",
+   "authors": [
+    "Igor Santos-Grueiro"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-23T13:28:24+00:00",
+   "url": "https://arxiv.org/abs/2612.39085",
+   "pdf": "https://arxiv.org/pdf/2612.39085",
+   "score": 0.5577,
+   "interest": "water",
+   "scores": {
+    "water": 0.5577,
+    "meters": 0.5432,
+    "methods": 0.5482
+   }
+  }
+ ]
+}

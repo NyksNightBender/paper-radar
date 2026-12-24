@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 23 December 2026** (17 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 24 December 2026** (16 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.77 | [KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination](https://arxiv.org/abs/2612.36355) | Time-series anomaly detection |
-| 0.75 | [FlowMoG: Fine-Scale Likelihood Calibration of Normalizing Flows for Unified Industrial Anomaly Detection](https://arxiv.org/abs/2612.36502) | Time-series anomaly detection |
-| 0.74 | [A doubly contaminated normal distribution and its finite mixture model](https://arxiv.org/abs/2612.36968) | Time-series anomaly detection |
-| 0.73 | [Deconstructing Time-Series Foundation Model: From Architecture to Attribution](https://arxiv.org/abs/2612.35789) | Time-series anomaly detection |
-| 0.71 | [Malware Family Classification, Temporal Robustness, and Multi-Label Capability Detection on the MABEL Benchmark](https://arxiv.org/abs/2612.36612) | Time-series anomaly detection |
+| 0.76 | [SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection](https://arxiv.org/abs/2612.39027) | Time-series anomaly detection |
+| 0.75 | [Anomaly Detection in Industrial Settings: Are Autoencoders Still Enough?](https://arxiv.org/abs/2612.38447) | Time-series anomaly detection |
+| 0.75 | [Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact](https://arxiv.org/abs/2612.39747) | Water networks |
+| 0.68 | [Badgers: Generating Bad Data from Causal Graphs to Test Data-Driven Software](https://arxiv.org/abs/2612.38777) | Time-series anomaly detection |
+| 0.65 | [SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning](https://arxiv.org/abs/2612.38117) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
