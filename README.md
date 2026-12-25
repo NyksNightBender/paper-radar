@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 24 December 2026** (16 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 25 December 2026** (14 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.76 | [SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection](https://arxiv.org/abs/2612.39027) | Time-series anomaly detection |
-| 0.75 | [Anomaly Detection in Industrial Settings: Are Autoencoders Still Enough?](https://arxiv.org/abs/2612.38447) | Time-series anomaly detection |
-| 0.75 | [Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact](https://arxiv.org/abs/2612.39747) | Water networks |
-| 0.68 | [Badgers: Generating Bad Data from Causal Graphs to Test Data-Driven Software](https://arxiv.org/abs/2612.38777) | Time-series anomaly detection |
-| 0.65 | [SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning](https://arxiv.org/abs/2612.38117) | Time-series anomaly detection |
+| 0.83 | [Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction](https://arxiv.org/abs/2612.40842) | Time-series anomaly detection |
+| 0.83 | [CISE: Time Series Anomaly Detection as Constrained Initial State Estimation](https://arxiv.org/abs/2612.40863) | Time-series anomaly detection |
+| 0.76 | [Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features](https://arxiv.org/abs/2612.39945) | Time-series anomaly detection |
+| 0.72 | [MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms](https://arxiv.org/abs/2612.41219) | Time-series anomaly detection |
+| 0.68 | [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](https://arxiv.org/abs/2612.41423) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why

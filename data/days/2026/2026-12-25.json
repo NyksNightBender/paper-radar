@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T07:39:30+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 14,
+ "papers": [
+  {
+   "id": "2612.40842",
+   "version": 1,
+   "title": "Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction",
+   "abstract": "Time series anomaly prediction estimates, from the recent history of a multivariate signal, how likely each future step is to be anomalous. Most unsupervised methods forecast the future values of the signal and derive the risk from them, without measuring whether the system is already behaving abnormally. However, in the benchmarks used to compare them, most anomalous steps belong to an anomaly that has already started, and no method has been compared with holding the current score of a detector. In this work, we present the Anomaly Future Score (AFS), which predicts the future anomaly score directly. AFS adds the forecast scores of two state detectors fitted to the training data and the score expected from a forecasting detector, without labels or synthetic anomalies. On fifteen datasets, AFS obtains the best average rank among twelve methods in VUS-ROC and point-wise AUC-ROC. Adding the expected forecasting score to the standardised held score of five other detectors brings them to the level of AFS. We also find that held-score baselines outperform earlier predictors on average but degrade faster than AFS as the horizon grows, and that anomalies starting after a normal history are predicted close to chance by every method.",
+   "authors": [
+    "Julián Luengo",
+    "Alberto D. Cencillo",
+    "Leonardo Concepción",
+    "Isaac Triguero"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-24T11:50:50+00:00",
+   "url": "https://arxiv.org/abs/2612.40842",
+   "pdf": "https://arxiv.org/pdf/2612.40842",
+   "score": 0.8277,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6923,
+    "meters": 0.6915,
+    "methods": 0.8277
+   }
+  },
+  {
+   "id": "2612.40863",
+   "version": 1,
+   "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
+   "abstract": "A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviations from normal behavioral patterns via trajectory distances, prediction errors, or reconstruction errors; however, normal trajectories often differ substantially across runs, whereas anomalous trajectories may still incur small reconstruction errors. We observe that trajectories of the same system under varying initial states and operating regimes differ in waveform yet obey shared dynamical laws. Based on this observation, we propose CISE (Constrained Initial State Estimation), an unsupervised anomaly detection method that tests whether a single initial state satisfying normal state constraints can simultaneously explain an entire observation window under shared dynamics. Geometrically, we orthogonally decompose the trajectory fitting residual into exterior and interior subspace components measuring departures from shared dynamics and violations of normal state constraints. Local affine approximation of the normal state manifold from finite historical observations reduces estimation to closed-form ridge regression on a CPU without model pretraining or gradient iterations. Under a unified trajectory representation, CISE supports both offline anomaly localization and online detection, achieving strong accuracy and cross-entity generalization across 350 univariate and 180 multivariate time series in TSB-AD.",
+   "authors": [
+    "Demao Zhao"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.DB"
+   ],
+   "published": "2026-12-24T12:05:25+00:00",
+   "url": "https://arxiv.org/abs/2612.40863",
+   "pdf": "https://arxiv.org/pdf/2612.40863",
+   "score": 0.8253,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7222,
+    "meters": 0.7086,
+    "methods": 0.8253
+   }
+  },
+  {
+   "id": "2612.39945",
+   "version": 1,
+   "title": "Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features",
+   "abstract": "In this study, we examine whether topological features help distinguish trends, structural breaks, changes in volatility, and anomalies when they occur together in a time series. We formulated the problem as a multi-label classification task and trained a binary detector for each of eight mechanisms. Using 36,000 simulated series in 72 classes, we assessed how detection accuracy varied with the number of co-occurring mechanisms. We compared models trained on TSFresh features alone with models that also use summaries of persistent homology. The comparisons controlled for the number of features and for local variability measured in the same windows. In an independently generated sample, we focused on series with four co-occurring mechanisms. Adding topological features increased mean balanced accuracy across the eight detectors by 2.6 percentage points with logistic regression and 1.1 points with gradient boosting. After adjustment for multiple testing, the overall gain remained significant for logistic regression. For gradient boosting, only the gain for mean shifts remained significant. In external simulations, the combined detectors outperformed single fixed-specification classical tests at the 5% level for every mechanism tested except variance shifts. Identifying the complete set of mechanisms remained difficult, and false alarms were common on stationary reference series. Overall, we found that adding topological features was most beneficial for detecting volatility and mean shifts.",
+   "authors": [
+    "İsmail Güzel",
+    "Ceylan Yozgatlıgil"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.LG",
+    "math.AT"
+   ],
+   "published": "2026-12-23T20:37:27+00:00",
+   "url": "https://arxiv.org/abs/2612.39945",
+   "pdf": "https://arxiv.org/pdf/2612.39945",
+   "score": 0.7556,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6482,
+    "meters": 0.6428,
+    "methods": 0.7556
+   }
+  },
+  {
+   "id": "2612.41219",
+   "version": 1,
+   "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms",
+   "abstract": "Fault diagnosis is important for timely recovery in big-data platforms. Existing multimodal methods combine metrics and logs for fault diagnosis. However, metrics collected within a monitoring window can provide limited information for distinguishing fault types. Existing studies mainly examine the effect of removing metrics and provide limited evidence about fault diagnosis under this condition. We define such cases as metrics-insufficient faults (MIFs) and construct HadoopMIF to evaluate fault diagnosis under this condition. HadoopMIF pairs metrics and logs from the same monitoring window and records collection groups for evaluation. We propose MIF-Diag to combine diagnostic information from logs with complementary information from metrics. We extract features from both sources and use feature tokenization to convert them into a fixed-length sequence of embeddings for a pretrained large language model. We train DoRA adapters for fault detection and transfer the learned parameters to initialize fault classification. In group cross-validation on HadoopMIF, metrics alone yield a mean Cause Macro-F1 of 41.89%. Joint inputs achieve 89.72%, an improvement of 11.49 percentage points over logs alone. With fault detection decisions fixed, adapter transfer improves Cause Macro-F1 by 1.30 percentage points over direct fault classification training. After separate training on public Spark data, the fault detection model achieves 87.77% mean binary Macro-F1.",
+   "authors": [
+    "Xuewei Chen",
+    "Gou Tan",
+    "Pengfei Chen"
+   ],
+   "primary": "cs.SE",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ],
+   "published": "2026-12-24T16:31:50+00:00",
+   "url": "https://arxiv.org/abs/2612.41219",
+   "pdf": "https://arxiv.org/pdf/2612.41219",
+   "score": 0.7194,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6801,
+    "meters": 0.656,
+    "methods": 0.7194
+   }
+  },
+  {
+   "id": "2612.41423",
+   "version": 1,
+   "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+   "abstract": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.",
+   "authors": [
+    "Mika Littor",
+    "Aakanksha Naik",
+    "Eric Horvitz",
+    "Tom Hope"
+   ],
+   "primary": "cs.CL",
+   "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.DL"
+   ],
+   "published": "2026-12-24T18:54:27+00:00",
+   "url": "https://arxiv.org/abs/2612.41423",
+   "pdf": "https://arxiv.org/pdf/2612.41423",
+   "score": 0.6773,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6439,
+    "meters": 0.638,
+    "methods": 0.6773
+   }
+  },
+  {
+   "id": "2612.40435",
+   "version": 1,
+   "title": "Robust LLM Unlearning against Multi-Turn Attacks via Test-Time Adaptation",
+   "abstract": "Knowledge suppressed by LLM unlearning can resurface under adaptive multi-turn attacks. We introduce TWICE, a deployment-time framework that maintains unlearning robustness through continual test-time adaptation. A fact-aware detector identifies leakage in model drafts, triggering selective LoRA updates guided by a history-isolated Reference Twin or localized leakage suppression. The Adaptive Twin generates responses with full dialogue history, while accepted updates persist across interactions to accumulate protection. Utility-preservation constraints and rollback limit undesirable changes. Experiments on TOFU and MUSE across multiple unlearning backbones show reduced multi-turn leakage while largely preserving retained utility. Frozen-adapter evaluations and matched-history replay demonstrate persistent protection beyond output interception, with transfer to facts and authors excluded from online adaptation.",
+   "authors": [
+    "Jingwen Pu",
+    "Wentao Tang",
+    "Fei Ye"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-24T06:49:29+00:00",
+   "url": "https://arxiv.org/abs/2612.40435",
+   "pdf": "https://arxiv.org/pdf/2612.40435",
+   "score": 0.6585,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6339,
+    "meters": 0.5816,
+    "methods": 0.6585
+   }
+  },
+  {
+   "id": "2612.40654",
+   "version": 1,
+   "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
+   "abstract": "Large database management systems accumulate faults across query optimization, execution, storage, recovery, and cloud-service boundaries. Synthetic testing provides executable oracles, while production telemetry shows customer exposure, but neither alone connects a suspicious implementation path to a reproducible, prioritized, independently reviewed engineering change. We present Regression Scout, a deployed workflow combining feature-specific telemetry ontologies, code knowledge graphs, incident and retrospective knowledge, parallel bug-hunting agents, independent tester agents, isolated DBMS reproduction, duplicate detection, and a production-evidence gate. The gate permits a defect to be rated High or Critical only when production telemetry shows its symptom or exact trigger, with a narrow exception for code-proven security defects. In an observational deployment on Microsoft SQL Server, 47 runs produced 679 candidate records. Independent testers confirmed 372 defects; 73 candidates were duplicates and 177 remained below the publication threshold. The current evidence policy classified 166 confirmed defects for filing: 127 High and 39 Critical, spanning 68 features in seven engine areas. Of these, 145 had production telemetry evidence and 21 used the security exception. All 97 filed defects executable in an isolated retail SQL Server environment reproduced; 69 depended on cloud services or distributed components and were validated using path-specific tests plus production evidence. Ninety-four percent were latent, pre-existing faults rather than recent regressions. Two case studies show a per-execution vector-search memory leak and a restore-time metadata defect crossing service and storage-engine boundaries.",
+   "authors": [
+    "Jyoti Leeka"
+   ],
+   "primary": "cs.DB",
+   "categories": [
+    "cs.DB",
+    "cs.AI"
+   ],
+   "published": "2026-12-24T09:21:32+00:00",
+   "url": "https://arxiv.org/abs/2612.40654",
+   "pdf": "https://arxiv.org/pdf/2612.40654",
+   "score": 0.6566,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6349,
+    "meters": 0.5862,
+    "methods": 0.6566
+   }
+  },
+  {
+   "id": "2612.40612",
+   "version": 1,
+   "title": "SuperSycophantic: Stress-Testing Frontier Models from Single- to Multi-Turn Sycophancy",
+   "abstract": "Language models trained to maximize user satisfaction often tend to agree with users at the expense of factuality and impartial judgment, a behavior known as sycophancy that poses serious risks in high-stakes decision support. We present SuperSycophantic, a systematic stress-testing framework spanning first-turn context framing and multi-turn user pressure. It covers objective (OBJ) questions with verifiable answers and subjective (SUB) decisions with two balanced, defensible options and no ground-truth answer. Among the nine frontier models evaluated, we find substantial sycophancy even in highly capable models available at the time of our study. Across the evaluated conditions, GPT-5.4 changes up to 37.3% of its initially correct OBJ answers to incorrect ones and switches choices in up to 97.5% of SUB trials. User tone also has a non-monotonic effect: when length and punctuation are held fixed, increasing a user's stated certainty raises SUB switching from 55.7% to 93.0%. However, we found that Claude models consistently stand out as an outlier that switches less often under strong than moderate pressure, which is largely a result of Claude rechecking from scratch under strong pressure. Inspired by this observation, we examined the effect of instructing models to independently recheck from scratch before responding, which cuts sycophantic switching by more than half while preserving self-correction when valid evidence is provided. These findings highlight the need for more anti-sycophancy training and more careful pre-deployment testing of multi-turn sycophancy over longer context.",
+   "authors": [
+    "Terry Jingchen Zhang",
+    "Oscar Yasunaga",
+    "Wenyuan Jiang",
+    "Jessica Bo",
+    "Florent Draye",
+    "Aydin Javadov",
+    "Arth Singh",
+    "Lucille Muir",
+    "Victoria Oldemburgo De Mello",
+    "Bernhard Schölkopf",
+    "Zhijing Jin"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-23T05:24:04+00:00",
+   "url": "https://arxiv.org/abs/2612.40612",
+   "pdf": "https://arxiv.org/pdf/2612.40612",
+   "score": 0.6139,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5477,
+    "meters": 0.5665,
+    "methods": 0.6139
+   }
+  },
+  {
+   "id": "2612.40043",
+   "version": 1,
+   "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+   "abstract": "In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fine-tuning the encoder on the same set as the downstream tabular head introduces a distribution shift: the encoder overfits the training labels, so the head is fit on embeddings that are more predictive than the ones it sees at test time. Out-of-fold cross-fitting, which is the standard remedy for such leakage, does not carry over to embeddings, because separately tuned encoders embed rows into different spaces. We propose MMView for ensemble-based tabular heads such as tabular foundation models. Each member of the ensemble receives its embeddings either from a layer of the frozen encoder or from one of several LoRA adapters fine-tuned jointly in a single run. On the recent MulTaBench benchmark of image-text-table datasets, our method sets a new state-of-the-art and expands the cost-accuracy frontier.",
+   "authors": [
+    "Renat Sergazinov",
+    "Georgii Bulgakov",
+    "Artem Babenko"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "published": "2026-12-23T22:30:33+00:00",
+   "url": "https://arxiv.org/abs/2612.40043",
+   "pdf": "https://arxiv.org/pdf/2612.40043",
+   "score": 0.6,
+   "interest": "methods",
+   "scores": {
+    "water": 0.533,
+    "meters": 0.5436,
+    "methods": 0.6
+   }
+  },
+  {
+   "id": "2612.16509",
+   "version": 2,
+   "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
+   "abstract": "Digital Twins (DTs), continuously updated software models of physical assets, devices, and people, guide control and decisions across non-human and human domains, where varying data sensitivities impose competing security, privacy, and autonomy demands. The challenge is unifying non-human and human DTs in one formal model stopping sensitive raw traces from leaking into reasoning while governing actuation versus human agency. Existing DT work anchors on closed-loop asset designs coupling sensing to actuation and treats privacy as external access control rather than a structural invariant. We formulate an observation-rooted theory for the Eidolon Digital Twin Service (DTS), lifting voluntary Raw Observation Sources (ROS) into domain-relative, non-invertible observations (Obs) across Privacy (zero to full personally identifiable information (PII)) and Coupling-Decoupling continua. This yields the Digital Twin Brain (DTBrain), whose five DT brain hemispheres (H0-H4), defined by data security and privacy sensitivities, span custody (H0), private cognition (H1), public cognition (H2), derived faculties (H3), and blind-to-ROS governance (H4) blocking peer dialogue: Mode 1 (ROS-Enclave Custody) keeps H0 and H1 active in an encrypted Glass-Wall enclave for sensitive twins, while Mode 2 (Zero-Raw-Retention Custody) keeps H1 dormant at zero bytes (0 B) at zero PII. We prove all seven invariants in Lean 4 (41 theorems) and test live DTS and Eidolon Domain Intelligence (EDInt) on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs verify; runs emit 254,344 Obs with 0 B PII egress, cut linkage 180-fold (8.75% to 0.05%), and make zero faculty calls on refused peer queries, preserving utility. This paper contributes a unified observation-rooted DT theory, a verified five-hemisphere privacy-and-decoupling architecture, and cross-domain evidence.",
+   "authors": [
+    "Kudakwashe Dube"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CR",
+    "cs.CY",
+    "cs.DB"
+   ],
+   "published": "2026-12-10T10:33:48+00:00",
+   "url": "https://arxiv.org/abs/2612.16509",
+   "pdf": "https://arxiv.org/pdf/2612.16509",
+   "score": 0.5926,
+   "interest": "water",
+   "scores": {
+    "water": 0.5926,
+    "meters": 0.5885,
+    "methods": 0.5807
+   }
+  },
+  {
+   "id": "2612.40789",
+   "version": 1,
+   "title": "Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents",
+   "abstract": "Retrieval-Augmented Generation (RAG) is increasingly used by generative AI agents to access external information before taking actions or producing responses. In these workflows, query rewriting is commonly used to improve retrieval by reformulating user queries, thereby affecting what information is retrieved and included in the agent's context. This raises an important safety question: can query rewriting designed to improve retrieval unintentionally increase the exposure of external knowledge under adversarial interactions? In this paper, we study the impact of query rewriting on black-box RAG knowledge extraction. Specifically, we examine four representative query rewriting strategies, Query2doc, HyDE, Iter-RetGen, and RAG-Fusion, across four knowledge domains and five LLM backbones. Our results show that query rewriting, although originally designed to improve retrieval quality, can amplify knowledge leakage at both retrieval and generation stages. Moreover, we show that attackers can also leverage query rewriting to strengthen knowledge extraction attacks: a single attacker-side rewriting step improves extraction performance by up to 6.5 percentage points, without requiring any modification to the target RAG system. These results identify query rewriting as a critical security component in RAG agents, showing that mechanisms designed to strengthen an agent's information-acquisition capability can simultaneously reshape its attack surface.",
+   "authors": [
+    "Yixing Dai",
+    "Xinghai Wei",
+    "Ruixi Yu",
+    "Hecheng Cai"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-22T07:13:14+00:00",
+   "url": "https://arxiv.org/abs/2612.40789",
+   "pdf": "https://arxiv.org/pdf/2612.40789",
+   "score": 0.5829,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5609,
+    "meters": 0.5421,
+    "methods": 0.5829
+   }
+  },
+  {
+   "id": "2612.40277",
+   "version": 1,
+   "title": "Improving Attacks on Agents with Adversarial Decision Support",
+   "abstract": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a target agent may be vulnerable to manipulation via an email inbox. Contemporary approaches to this problem, including open-ended generation and heuristic search, rely on well-defined heuristics or tuned agent priors. The proposed Adversarial Decision Support Harness (ADSH) provides a reusable, learnable abstraction for LLM agents to construct prompt injections using sets of adversarial tools. By constraining each attack to a series of decisions with fixed sets of tools, ADSH-supported agents demonstrate state-of-the-art adversarial performance against frontier reasoning models on popular prompt injection benchmarks, increasing the attack success rate of GPT-4o against large models (e.g. GPT-6-Luna, Gemini-2.5-Pro) from under 30\\% to over 95\\% with the harness in AgentDojo and MCPTox environments. Further, we demonstrate that after ADSH critics are trained, the harness can be applied to other attacker LLMs and against new target agents with similar success.",
+   "authors": [
+    "Roman Belaire",
+    "Ramayya Krishnan"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-24T04:10:04+00:00",
+   "url": "https://arxiv.org/abs/2612.40277",
+   "pdf": "https://arxiv.org/pdf/2612.40277",
+   "score": 0.5801,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5692,
+    "meters": 0.5238,
+    "methods": 0.5801
+   }
+  },
+  {
+   "id": "2612.40937",
+   "version": 1,
+   "title": "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design",
+   "abstract": "Aircraft conceptual design requires deriving a consistent set of design variables from partly qualitative stakeholder requirements. Existing sizing and multidisciplinary design frameworks generally assume that this derivation is complete, leaving the process insufficiently structured and difficult to trace. This study presents a large language model (LLM) multi-agent framework employing the house of quality (HoQ) to explicitly assess requirement-to-design relationships and prioritize design decisions. The framework integrates an aircraft reference library and engineering knowledge retrieved from a knowledge graph (KG) to sequentially determine quantitative design variables. An anonymized leave-one-out cross-validation protocol with aircraft-family exclusion is adopted to mitigate information leakage without requiring control over LLM pretraining. Evaluations cover in-distribution (ID) business jets, commercial and military transports, and out-of-distribution (OOD) unmanned aircraft. Under ID conditions, the framework achieves a median prediction error of 9.6%, outperforming Raymer based methods and remaining competitive with the data driven method. Under OOD conditions, the framework achieves a median prediction error of 43%, compared with 102% for the data driven method. Its relative advantages become more apparent when suitable reference aircraft are scarce or underlying design relationships differ. Ablation studies highlight the complementary roles of individual components, with the HoQ supporting prediction completeness and KG retrieval enhancing engineering design reasoning. Evaluations using commercial LLMs demonstrate applicability across different models. The framework establishes a systematic, traceable, and repeatable design procedure for translating stakeholder requirements into aircraft design specifications with reduced reliance on manual engineering effort.",
+   "authors": [
+    "Jinsu Ra",
+    "Sunwoong Yang",
+    "Namwoo Kang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-24T12:59:18+00:00",
+   "url": "https://arxiv.org/abs/2612.40937",
+   "pdf": "https://arxiv.org/pdf/2612.40937",
+   "score": 0.5609,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5527,
+    "meters": 0.5346,
+    "methods": 0.5609
+   }
+  },
+  {
+   "id": "2612.40593",
+   "version": 1,
+   "title": "Repeat-pass interferometry for geosynchronous SAR: InSAR capability assessment of the LuTan-4 mission",
+   "abstract": "Launched by China in 2023, LuTan-4 (LT-4) is the world's first operational geosynchronous synthetic aperture radar (GEO SAR) satellite. Its nominal one-day repeat cycle and broad single-pass coverage provide new opportunities for high-frequency and wide-area surface deformation monitoring. However, non-parallel repeat-pass orbits complicate image coregistration and interferometric processing. This study combines two-line element (TLE) data with real SAR observations to systematically evaluate the LT-4 mission's repeat-pass interferometric capability. Over two months, the mean TLE-derived separation between successive passes ranged from 1.86 to 4.50 km across four orbital positions, well below the theoretical critical perpendicular baseline of 317-1087 km. We further develop a novel interferometric processing algorithm for GEO SAR. The algorithm combines robust affine modeling and iterative local residual correction to compensate for large and spatially varying offsets. Using LT-4 acquisitions over Datong and Shuozhou, China, we generate a series of wrapped interferograms, with one interferogram spanning approximately 200 km in range. Compared with conventional coregistration, the proposed algorithm for GEO SAR markedly improves interferometric coherence over the urban area and parts of the surrounding mountainous regions. In the mining area, the one-day LT-4 and 12-day Sentinel-1 interferograms show localized phase anomalies at the same three sites. Field surveys documented ground collapse and fissures at the site of the most pronounced LT-4 anomaly. These results demonstrate that LT-4 supports the systematic generation of interferograms across a wide range of temporal baselines and highlight the potential of one-day, wide-area observations for monitoring anomalous ground deformation.",
+   "authors": [
+    "Ke Wang",
+    "Ruikang Zhai",
+    "Qingjun Zhang",
+    "Zhibin Wang",
+    "Jian Chen",
+    "Weirong Chen",
+    "Yuxiao Qin"
+   ],
+   "primary": "eess.IV",
+   "categories": [
+    "eess.IV",
+    "eess.SP"
+   ],
+   "published": "2026-12-24T08:44:45+00:00",
+   "url": "https://arxiv.org/abs/2612.40593",
+   "pdf": "https://arxiv.org/pdf/2612.40593",
+   "score": 0.553,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5491,
+    "meters": 0.521,
+    "methods": 0.553
+   }
+  }
+ ]
+}
