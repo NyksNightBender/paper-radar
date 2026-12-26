@@ -1,0 +1,296 @@
+{
+ "week": "2026-W52",
+ "start": "2026-12-21",
+ "end": "2026-12-25",
+ "days": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25"
+ ],
+ "generated_at": "2026-12-26T07:15:56+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 95,
+ "papers": [
+  {
+   "id": "2612.40842",
+   "version": 1,
+   "title": "Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction",
+   "abstract": "Time series anomaly prediction estimates, from the recent history of a multivariate signal, how likely each future step is to be anomalous. Most unsupervised methods forecast the future values of the signal and derive the risk from them, without measuring whether the system is already behaving abnormally. However, in the benchmarks used to compare them, most anomalous steps belong to an anomaly that has already started, and no method has been compared with holding the current score of a detector. In this work, we present the Anomaly Future Score (AFS), which predicts the future anomaly score directly. AFS adds the forecast scores of two state detectors fitted to the training data and the score expected from a forecasting detector, without labels or synthetic anomalies. On fifteen datasets, AFS obtains the best average rank among twelve methods in VUS-ROC and point-wise AUC-ROC. Adding the expected forecasting score to the standardised held score of five other detectors brings them to the level of AFS. We also find that held-score baselines outperform earlier predictors on average but degrade faster than AFS as the horizon grows, and that anomalies starting after a normal history are predicted close to chance by every method.",
+   "authors": [
+    "Julián Luengo",
+    "Alberto D. Cencillo",
+    "Leonardo Concepción",
+    "Isaac Triguero"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-24T11:50:50+00:00",
+   "url": "https://arxiv.org/abs/2612.40842",
+   "pdf": "https://arxiv.org/pdf/2612.40842",
+   "score": 0.8277,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6923,
+    "meters": 0.6915,
+    "methods": 0.8277
+   },
+   "date": "2026-12-25"
+  },
+  {
+   "id": "2612.40863",
+   "version": 1,
+   "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
+   "abstract": "A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviations from normal behavioral patterns via trajectory distances, prediction errors, or reconstruction errors; however, normal trajectories often differ substantially across runs, whereas anomalous trajectories may still incur small reconstruction errors. We observe that trajectories of the same system under varying initial states and operating regimes differ in waveform yet obey shared dynamical laws. Based on this observation, we propose CISE (Constrained Initial State Estimation), an unsupervised anomaly detection method that tests whether a single initial state satisfying normal state constraints can simultaneously explain an entire observation window under shared dynamics. Geometrically, we orthogonally decompose the trajectory fitting residual into exterior and interior subspace components measuring departures from shared dynamics and violations of normal state constraints. Local affine approximation of the normal state manifold from finite historical observations reduces estimation to closed-form ridge regression on a CPU without model pretraining or gradient iterations. Under a unified trajectory representation, CISE supports both offline anomaly localization and online detection, achieving strong accuracy and cross-entity generalization across 350 univariate and 180 multivariate time series in TSB-AD.",
+   "authors": [
+    "Demao Zhao"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.DB"
+   ],
+   "published": "2026-12-24T12:05:25+00:00",
+   "url": "https://arxiv.org/abs/2612.40863",
+   "pdf": "https://arxiv.org/pdf/2612.40863",
+   "score": 0.8253,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7222,
+    "meters": 0.7086,
+    "methods": 0.8253
+   },
+   "date": "2026-12-25"
+  },
+  {
+   "id": "2612.34302",
+   "version": 1,
+   "title": "Retrieving Historical Forecast Errors for Time Series Anomaly Detection",
+   "abstract": "A forecaster may repeatedly miss the same peak during normal operation. An anomaly detector that ranks errors by magnitude can then overlook a smaller error with no historical precedent. We propose predictive discrepancy retrieval (PDR), which compares errors in the predicted value and local shape with errors recorded in an unlabeled history of the target series. A geometric bound gives sufficient conditions for a smaller error to outrank a recurrent one. Across three frozen forecasters and three benchmark tracks, PDR consistently improves mean volume under the precision--recall surface (VUS-PR) over likelihood scoring. With Chronos-2, it raises VUS-PR from 0.4147 to 0.5023 on univariate TSB-AD, from 0.3395 to 0.3686 on multivariate TSB-AD and from 0.2929 to 0.3355 on mTSBench. When we hold the search rule fixed, observed window statistics achieve the highest mean on both TSB-AD tracks and raw forecast errors lead on mTSBench.",
+   "authors": [
+    "Manikandan Ravikiran",
+    "Aditi Gautam"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-21T08:40:32+00:00",
+   "url": "https://arxiv.org/abs/2612.34302",
+   "pdf": "https://arxiv.org/pdf/2612.34302",
+   "score": 0.8105,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6866,
+    "meters": 0.6943,
+    "methods": 0.8105
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "id": "2612.31805",
+   "version": 1,
+   "title": "FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage",
+   "abstract": "Real-world flow networks are only partially observed. Sensors are typically installed on only a subset of edges, leaving much of the network without direct measurements. As a result, the network state is only partially known, and anomalous events outside sensor coverage can easily go undetected. We introduce FlowGMAE, a physics-constrained graph learning framework for learning virtual sensors on partially observed networks. We make three main contributions: (1) a physics-guided graph masked autoencoder operating on the full physical network, with incidence-aware message passing and adaptive masking; (2) a decoder in which conservation directly parameterizes the reconstruction space, analytically determining the constrained component of missing flow while learning only the remaining degrees of freedom; and (3) transferable virtual sensing that combines a time-series foundation model (TSFM) with graph learning for zero-shot transfer and anomaly detection beyond sensor coverage. Experiments on physical flow networks show that FlowGMAE substantially improves flow reconstruction over diverse baselines, with particularly strong gains as the distance from observed sensors increases. Moreover, anomalies on unobserved edges remain detectable from the reconstructed flows, demonstrating the potential of virtual sensing to extend monitoring beyond the physical sensor network.",
+   "authors": [
+    "Delaram Pirhayatifard"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-19T00:56:16+00:00",
+   "url": "https://arxiv.org/abs/2612.31805",
+   "pdf": "https://arxiv.org/pdf/2612.31805",
+   "score": 0.789,
+   "interest": "water",
+   "scores": {
+    "water": 0.789,
+    "meters": 0.7089,
+    "methods": 0.7348
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "id": "2612.31122",
+   "version": 1,
+   "title": "External Knowledge Augmented Anomaly Detection",
+   "abstract": "Anomaly detection is an important problem in pattern classification and data mining. It is often an essential part of many business operations and mission-critical tasks. As the data scales in size and complexity, it is becoming increasingly challenging. Instead of attempting to learn about the underlying data distribution, we tackle the problem by examining the locality of data points. Our random projection forests based approach can efficiently learn about the local neighborhood of data points for anomaly detection. One aspect often missing in the literature is the use of external knowledge to help anomaly detection. For a long running system, those historically detected anomaly instances often become an important source of knowledge. Also it is possible to stitch additional features from external data or to generate additional features that reflect our meta knowledge in terms of probability ranges. Such different forms of knowledge leads to additional information that we can leverage to construct anomaly detection algorithms. Experiments show that these additional information substantially improves anomaly detection.",
+   "authors": [
+    "Ryan Berry",
+    "Haiping Xu",
+    "Donghui Yan"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "stat.ME"
+   ],
+   "published": "2026-12-18T16:41:59+00:00",
+   "url": "https://arxiv.org/abs/2612.31122",
+   "pdf": "https://arxiv.org/pdf/2612.31122",
+   "score": 0.7829,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7205,
+    "meters": 0.67,
+    "methods": 0.7829
+   },
+   "date": "2026-12-21"
+  },
+  {
+   "id": "2612.36355",
+   "version": 1,
+   "title": "KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination",
+   "abstract": "Semi-supervised graph anomaly detection (GAD) typically has access to only a small set of verified normal nodes, while anomaly labels remain unavailable. Existing methods infer anomaly information indirectly through normality modeling or surrogate signals, leaving unclear whether the observed unlabeled population can provide direct supervision for anomaly ranking. In this work, we revisit this setting from a population perspective and show that, under a fixed representation and representative normal sampling, the optimal known-unlabeled discrimination score preserves the anomaly-to-normal likelihood-ratio ordering. Based on this insight, we propose KU-GAD, a theory-guided framework for estimating anomaly ranking scores from multi-scale graph representations. Since anomalies may arise from different structural contexts, KU-GAD constructs normal-calibrated multi-hop graph responses to capture anomaly evidence across propagation scales. A hop-sequence Transformer is then employed to adaptively aggregate these responses and produce anomaly scores optimized by the known-unlabeled objective. Extensive experiments on seven graph anomaly detection benchmarks demonstrate the effectiveness of KU-GAD, with further analyses validating the importance of graph context, calibration, and normal-reference quality.",
+   "authors": [
+    "Ziyao Lin",
+    "Gaichao Li",
+    "Jinsong Chen",
+    "Kun He"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-22T06:09:32+00:00",
+   "url": "https://arxiv.org/abs/2612.36355",
+   "pdf": "https://arxiv.org/pdf/2612.36355",
+   "score": 0.7662,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6961,
+    "meters": 0.6468,
+    "methods": 0.7662
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "id": "2612.39027",
+   "version": 1,
+   "title": "SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection",
+   "abstract": "Given millions of invoices flagged daily by enterprise anomaly detectors, how can we reliably separate genuine errors from benign anomalies without drowning human investigators, when a single missed error can cost millions and vendor-specific retraining is infeasible? We present SimGuard, a context-aware error-detection framework built on two ideas: asymmetric temperature decoupling in the InfoNCE loss, which prevents feature suppression on heterogeneous tabular data, and a curriculum over the denominator temperature $τ_{\\mathrm{denom}}$ and corruption rate $p_{\\mathrm{corr}}$ that sharpens hard-negative discrimination without losing rare-error sensitivity. At inference, SimGuard retrieves the k most similar historical cases within a vendor partition and filters anomalies that match known benign patterns via a similarity-weighted vote over investigator-verified labels. SimGuard operates as a post-hoc filtering layer downstream of foundation-model classifiers such as TabPFN (Hollmann et al., 2025), whose high recall (0.92) generates excessive false positives that domain-specific filtering must resolve. On enterprise-scale invoice datasets SimGuard reduces flagged anomalies by 15% while keeping recall loss below 1%; paired with TabPFN on public fraud benchmarks it achieves Santander F1 of 0.53 (vs. TabPFN alone 0.51) and Credit Card Fraud F1 of 0.77 to 0.78 (vs. 0.73) at volume reductions of 9.4% to 31.0%. Each SimGuard prediction comes with its retrieved neighbors as case-level explanations, and the system absorbs new error patterns by adding investigator-labeled cases to the repository, with no retraining required (full results in App. D).",
+   "authors": [
+    "Amir Raza",
+    "Mayank Jauhari",
+    "Vikash Sharma",
+    "Vipul Joshi",
+    "Boris N Oreshkin",
+    "Anurag Tripathi"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-23T12:49:29+00:00",
+   "url": "https://arxiv.org/abs/2612.39027",
+   "pdf": "https://arxiv.org/pdf/2612.39027",
+   "score": 0.7586,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6955,
+    "meters": 0.6504,
+    "methods": 0.7586
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "id": "2612.39945",
+   "version": 1,
+   "title": "Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features",
+   "abstract": "In this study, we examine whether topological features help distinguish trends, structural breaks, changes in volatility, and anomalies when they occur together in a time series. We formulated the problem as a multi-label classification task and trained a binary detector for each of eight mechanisms. Using 36,000 simulated series in 72 classes, we assessed how detection accuracy varied with the number of co-occurring mechanisms. We compared models trained on TSFresh features alone with models that also use summaries of persistent homology. The comparisons controlled for the number of features and for local variability measured in the same windows. In an independently generated sample, we focused on series with four co-occurring mechanisms. Adding topological features increased mean balanced accuracy across the eight detectors by 2.6 percentage points with logistic regression and 1.1 points with gradient boosting. After adjustment for multiple testing, the overall gain remained significant for logistic regression. For gradient boosting, only the gain for mean shifts remained significant. In external simulations, the combined detectors outperformed single fixed-specification classical tests at the 5% level for every mechanism tested except variance shifts. Identifying the complete set of mechanisms remained difficult, and false alarms were common on stationary reference series. Overall, we found that adding topological features was most beneficial for detecting volatility and mean shifts.",
+   "authors": [
+    "İsmail Güzel",
+    "Ceylan Yozgatlıgil"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.LG",
+    "math.AT"
+   ],
+   "published": "2026-12-23T20:37:27+00:00",
+   "url": "https://arxiv.org/abs/2612.39945",
+   "pdf": "https://arxiv.org/pdf/2612.39945",
+   "score": 0.7556,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6482,
+    "meters": 0.6428,
+    "methods": 0.7556
+   },
+   "date": "2026-12-25"
+  },
+  {
+   "id": "2612.38447",
+   "version": 1,
+   "title": "Anomaly Detection in Industrial Settings: Are Autoencoders Still Enough?",
+   "abstract": "Anomaly detection is a rapidly growing field, and Autoencoders have become a widely adopted method for identifying anomalous samples through the use of a threshold on the reconstruction error. In this study, we introduce a novel extension of Convolutional Autoencoders to address the challenge of handling datasets with multiple categories, such as the MVTec AD dataset containing industrial products. Previous solutions for this benchmark have utilized separate models for different sub-categories, like objects and textures. Our approach instead utilizes a single model, trained on all classes simultaneously, with the incorporation of denoising and contractive strategies to improve anomaly detection performance. Additionally, a classification module is integrated on the latent space to determine the optimal threshold for each class, resulting in a significant improvement of over 1.5 times compared to the baseline model.",
+   "authors": [
+    "Dennis Rotondi",
+    "Leonardo Lavalle"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "published": "2026-12-22T15:15:10+00:00",
+   "url": "https://arxiv.org/abs/2612.38447",
+   "pdf": "https://arxiv.org/pdf/2612.38447",
+   "score": 0.7515,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7009,
+    "meters": 0.6624,
+    "methods": 0.7515
+   },
+   "date": "2026-12-24"
+  },
+  {
+   "id": "2612.36502",
+   "version": 1,
+   "title": "FlowMoG: Fine-Scale Likelihood Calibration of Normalizing Flows for Unified Industrial Anomaly Detection",
+   "abstract": "Unified industrial anomaly detection requires one model to distinguish defects from normal variation across multiple product categories. Small defects are particularly challenging because they may occupy only a few feature-map locations. We introduce FlowMoG, a normalizing-flow detector that combines hierarchical mixture-of-Gaussians modeling with fine-scale calibration of likelihood-derived anomaly scores. Building on HGAD, FlowMoG uses a compact residual coupling network, an image-reduced likelihood penalty, and product-conditioned rank calibration of local negative log-likelihoods. At inference, the model estimates the product identity and integrates calibrated evidence across feature resolutions. On BTAD, FlowMoG achieves 96.73 +/- 0.21% image AUROC, 97.73 +/- 0.06% pixel AUROC, and 88.45 +/- 0.14% area under the per-region overlap curve (AUPRO) over five seeds, with 65% fewer trainable flow and prior parameters than HGAD. Relative to HGAD selected using synthetic defects on validation images (HGAD-Syn), macro image AUROC increases by 2.10 percentage points (paired 95% confidence interval: 1.14-3.06). The largest gain occurs on product 02, where image AUROC increases from 85.31% to 91.94% and AUPRO from 65.20% to 77.69%. Exchanging scoring rules without retraining reverses the relative performance of the two models: FlowMoG leads HGAD-Syn by 3.62 percentage points under calibrated scoring but trails it by 2.81 points under likelihood-entropy scoring, a 6.43-point interaction contrast. Reducing input resolution from 1024 to 256 pixels lowers AUPRO by 19.78 points, whereas the tested changes in coupling capacity have comparatively small effects on image AUROC. A modified FlowMoG configuration on VisA does not improve on HGAD-Syn. These results identify scoring-rule choice and spatial sampling as consequential factors in the evaluated BTAD setting.",
+   "authors": [
+    "Morteza Mahvelatishamsabadi",
+    "Alireza Mahvelati Shamsabadi",
+    "Sudong Lee"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-22T08:01:27+00:00",
+   "url": "https://arxiv.org/abs/2612.36502",
+   "pdf": "https://arxiv.org/pdf/2612.36502",
+   "score": 0.749,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7417,
+    "meters": 0.6777,
+    "methods": 0.749
+   },
+   "date": "2026-12-23"
+  }
+ ]
+}
