@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T08:19:19+00:00",
+ "generated_at": "2026-12-29T15:50:27+00:00",
  "model": "BAAI/bge-small-en-v1.5",
  "interests": [
   {
@@ -16,7 +16,7 @@
    "name": "Time-series anomaly detection"
   }
  ],
- "count": 35,
+ "count": 36,
  "papers": [
   {
    "id": "2612.43676",
@@ -100,6 +100,33 @@
     "water": 0.6436,
     "meters": 0.6156,
     "methods": 0.7528
+   }
+  },
+  {
+   "id": "2612.45359",
+   "version": 1,
+   "title": "A predictive framework for non-stationary change-point detection",
+   "abstract": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation. For each candidate change point, the detector maintains a separate predictor based on either plug-in estimation or Bayesian posterior prediction. We use the supermartingale property of the predictive likelihood ratios under the no-change law to bound the average run length to false alarm from below. We then bound the worst-case detection delay in terms of cumulative prediction regret. When the time required to accumulate a given amount of information is asymptotically the same across change points, we derive a matching minimax lower bound. Under suitable regularity conditions, each procedure is first-order asymptotically optimal if the positive part of its cumulative prediction regret is negligible relative to the cumulative post-change Kullback--Leibler information. Numerical experiments illustrate how prediction error affects detection delay at targeted false-alarm rates.",
+   "authors": [
+    "Alex Huang",
+    "Jonghyeok Lee",
+    "Yao Xie"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "math.ST",
+    "stat.ME"
+   ],
+   "published": "2026-12-28T18:49:54+00:00",
+   "url": "https://arxiv.org/abs/2612.45359",
+   "pdf": "https://arxiv.org/pdf/2612.45359",
+   "score": 0.7509,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7086,
+    "meters": 0.682,
+    "methods": 0.7509
    }
   },
   {
