@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T02:24:15+00:00",
+ "generated_at": "2026-12-29T08:19:19+00:00",
  "model": "BAAI/bge-small-en-v1.5",
  "interests": [
   {
@@ -16,8 +16,63 @@
    "name": "Time-series anomaly detection"
   }
  ],
- "count": 6,
+ "count": 35,
  "papers": [
+  {
+   "id": "2612.43676",
+   "version": 1,
+   "title": "Iterative feedback-based time-series anomaly detection with adaptive diffusion models",
+   "abstract": "Anomaly detection in time series data is crucial across various applications. To enhance detection performance, imputation techniques, which follow a scheme of observed point selection-masked value estimation-anomaly determination, have been employed to capture complex correlations in time series data using advanced diffusion models. However, these imputation-based methods heavily rely on the user expertise and might suffer from performance degradation due to data distortion during the imputation process. To address these issues, we propose an Iterative Feedback-based Anomaly Detection framework with adaptive diffusion, IFAD. In this framework, we introduce an iterative feedback-based point selection scheme that identifies suitable normal points without depending on user experience. Further, we develop an adaptive conditional diffusion model with a dynamic weight-based data smoothing strategy, which can adjust the importance of observed points during the imputation process to generate smoothed data and enhance detection performance. Experimental results demonstrate that IFAD achieves significant improvements over state-of-the-art methods.",
+   "authors": [
+    "Chunjing Xiao",
+    "Xianghe Du",
+    "Xueru Song",
+    "Yuxia Xue",
+    "Minghao Wu",
+    "Kevin Chetty"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-27T15:15:44+00:00",
+   "url": "https://arxiv.org/abs/2612.43676",
+   "pdf": "https://arxiv.org/pdf/2612.43676",
+   "score": 0.8235,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6948,
+    "meters": 0.708,
+    "methods": 0.8235
+   }
+  },
+  {
+   "id": "2612.43683",
+   "version": 1,
+   "title": "Mitigating parameter-induced uncertainty in autoencoder-based anomaly explanation",
+   "abstract": "With the widespread application of autoencoders in anomaly detection, providing reliable explanations for detected anomalies has become increasingly important for enhancing the credibility and practical utility of anomaly detection results. Most existing explanation methods rely on the learned parameters of autoencoders to quantify the contribution of individual features to an anomaly. However, in the presence of inherent noise in training data, different parameter configurations can achieve comparable reconstruction performance, introducing uncertainty into anomaly explanations. In this study, we investigate the influence of parameter freedom on autoencoder-based anomaly explanation and propose a Gaussian noise augmentation strategy to mitigate its effects. We first theoretically demonstrate that the freedom in the learned reconstruction function can cause perturbations in anomalous features to propagate to normal features, leading to the misidentification of anomalous attributes. To address this issue, we augment the training set with Gaussian-perturbed copies of selected observations and train the autoencoder to reconstruct both the original and perturbed observations. We further establish a theoretical connection between Gaussian augmentation and the regularization of the reconstruction residual Jacobian, revealing how the proposed strategy constrains the response of the autoencoder to input perturbations. Experiments on synthetic and real-world datasets demonstrate that the proposed strategy can reduce cross-feature error propagation and improve the stability of anomaly explanations across independent training runs. The results further reveal the relationship between explanation stability and localization accuracy, providing insights into the development of reliable autoencoder-based anomaly explanation methods.",
+   "authors": [
+    "Yafei Shen",
+    "Yaning Liu",
+    "Zhechen Zhang",
+    "Ling Yang"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.LG"
+   ],
+   "published": "2026-12-27T15:18:34+00:00",
+   "url": "https://arxiv.org/abs/2612.43683",
+   "pdf": "https://arxiv.org/pdf/2612.43683",
+   "score": 0.7711,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6871,
+    "meters": 0.6339,
+    "methods": 0.7711
+   }
+  },
   {
    "id": "2612.41767",
    "version": 1,
@@ -48,6 +103,166 @@
    }
   },
   {
+   "id": "2612.42518",
+   "version": 1,
+   "title": "CLEAR: Contextual Learning based Explanations for Anomaly Reasoning",
+   "abstract": "Erroneous or fraudulent invoices present significant risks to financial operations in online marketplaces, and anomaly detection offers a better solution to mitigate those risks. Despite advances in machine learning-based anomaly detection, the black-box nature of these models limits their adoption in Finance, where manual review is required. Human investigators often struggle to review numerous flagged invoices due to the absence of clear, contextual explanations, resulting in only 40% of true defects being detected by investigator. We propose CLEAR, a multi stage model-agnostic framework that combines contrastive learning and large language models (LLMs) to generate context-rich, human-readable explanations. CLEAR projects anomalous examples into a latent space to find semantically similar, non-anomalous counterparts and identifying key distinguishing features using localized interpretable models. These features are passed to a context-aware LLM fine-tuned with historical investigator feedback to generate concise summaries, improving investigation efficiency from 40% to 50% and enabling estimated substantial annual savings while providing interpretability through real-case comparisons and contextual semantics.",
+   "authors": [
+    "Vikash Sharma",
+    "Mayank Jauhari",
+    "Vipul Joshi",
+    "Anurag Tripathi",
+    "Amir Raza"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-26T03:55:47+00:00",
+   "url": "https://arxiv.org/abs/2612.42518",
+   "pdf": "https://arxiv.org/pdf/2612.42518",
+   "score": 0.7451,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6678,
+    "meters": 0.6282,
+    "methods": 0.7451
+   }
+  },
+  {
+   "id": "2612.43697",
+   "version": 1,
+   "title": "Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection",
+   "abstract": "Dynamic graph anomaly detection is crucial for identifying abnormal interactions in a wide range of real-world systems, such as social media, e-commerce, and cybersecurity. Existing methods commonly encode graph snapshots independently and subsequently aggregate their temporal representations, limiting their ability to preserve temporally relevant long-range evidence while explicitly capturing fine-grained structural evolution across snapshots. Moreover, directly extending the historical observation window may introduce irrelevant information and excessive computational cost. To address these challenges, we propose CHGNN, a Context-Aware Hierarchical Graph Neural Network that jointly captures long- and short-term dependencies for edge-level anomaly detection in dynamic graphs. For long-term modeling, CHGNN employs a temporal-decay graph diffusion strategy that assigns larger sampling budgets to recent snapshots and smaller budgets to distant ones, and then connects the sampled subgraphs through shared target nodes to construct a compact global graph. This design enables efficient cross-temporal information propagation while suppressing less relevant historical information. For short-term modeling, a context-aware hierarchical aggregation mechanism treats adjacent snapshots as contextual environments to encode fine-grained structural transitions, while attention-based propagation on the global graph captures long-term structural evolution. A learnable feature-wise gating module subsequently integrates the complementary short- and long-term representations for anomaly scoring. Experiments on five benchmark datasets against twelve representative baselines under three anomaly ratios show that CHGNN achieves the highest mean AUC across all evaluated settings. Ablation and sensitivity analyses further confirm its effectiveness and robustness.",
+   "authors": [
+    "Chunjing Xiao",
+    "Yunshu Zhang",
+    "Haoyuan Wang",
+    "Fei Xie",
+    "Jin Zhang",
+    "Chong Tang",
+    "Ying Ma"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.SI"
+   ],
+   "published": "2026-12-27T15:33:12+00:00",
+   "url": "https://arxiv.org/abs/2612.43697",
+   "pdf": "https://arxiv.org/pdf/2612.43697",
+   "score": 0.7418,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6873,
+    "meters": 0.6461,
+    "methods": 0.7418
+   }
+  },
+  {
+   "id": "2612.41998",
+   "version": 1,
+   "title": "Hidden Markov model-based fault detection and diagnosis",
+   "abstract": "Process plants rely on fault detection and diagnosis to stay safe and productive. In practice a monitoring statistic raises the alarm and a separate classifier diagnoses the fault, so the two answers can disagree and the onset stays unknown. Switching models that make each plant condition a hidden state can give all three answers, but they have been tested on a few faults and have rarely estimated the onset. We make the plant condition the hidden state of a hidden Markov model with vector autoregressive emissions; its filter gives the alarm and diagnosis, its backward pass the onset. On Tennessee Eastman faults, 95.6% of post-onset samples were both alarmed and correctly diagnosed, against at most 88.6% for detector and classifier pipelines and 78.7% for supervised detectors. On this benchmark one posterior thus replaced a detector and a classifier, with onsets about as accurate as change-point estimates.",
+   "authors": [
+    "Jin Liu",
+    "Liang Cao"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-25T09:40:19+00:00",
+   "url": "https://arxiv.org/abs/2612.41998",
+   "pdf": "https://arxiv.org/pdf/2612.41998",
+   "score": 0.7323,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7281,
+    "meters": 0.7029,
+    "methods": 0.7323
+   }
+  },
+  {
+   "id": "2612.43678",
+   "version": 1,
+   "title": "IAU-Bench: A New Benchmark Towards Fine-Grained Industrial Anomaly Understanding with Multimodal Large Language Models",
+   "abstract": "As industrial inspection moves toward flexible quality control, detecting abnormality alone is often insufficient. A useful inspection model should understand what is abnormal, where the evidence appears, and how the defect affects the inspected object, so that anomaly decisions are grounded in object-specific visual evidence. Existing industrial anomaly resources mainly support recognition/localization protocols or evaluation-only question answering, leaving understanding-oriented supervision and automatic evaluation misaligned. To bridge this gap, we introduce IAU-Bench, a new training-and-evaluation dataset for Industrial Anomaly Understanding. In this dataset, each example pairs a normal reference with a query image and asks a multiple-choice question about anomaly evidence, object context, or defect implications. In total, IAU-Bench contains 91,308 questions over 111 object categories and 362 defect categories, with answer labels and four-stage inspection traces. Based on IAU-Bench, we post-train Qwen3-VL-8B-Instruct into Anomaly-IAU-8B with supervised fine-tuning and rule-based Group Relative Policy Optimization (GRPO). Anomaly-IAU reaches 90.2/67.2 accuracy/BERTScore-F1 on IAU-Bench and 84.20 average accuracy on MMAD, with gains concentrated on defect analysis, description, localization, and object-level reasoning. These results show that anomaly understanding supervision helps models move from defect detection to evidence-grounded industrial judgment and remains effective on an external benchmark.",
+   "authors": [
+    "Dongqing Liu",
+    "Mengshi Qi"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-27T15:15:52+00:00",
+   "url": "https://arxiv.org/abs/2612.43678",
+   "pdf": "https://arxiv.org/pdf/2612.43678",
+   "score": 0.7308,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6904,
+    "meters": 0.6396,
+    "methods": 0.7308
+   }
+  },
+  {
+   "id": "2612.43145",
+   "version": 1,
+   "title": "EXCEED: Distribution-Free False Discovery Control for Anomaly Localization from Nominal Images Only",
+   "abstract": "Anomaly segmentation systems flag image regions whose anomaly score exceeds a threshold. In one-class inspection, thresholds must be calibrated without defective examples, leaving the false discovery rate (FDR) of flagged locations uncontrolled. We study distribution-free FDR control for anomaly localisation using only n nominal calibration images under arbitrary spatial dependence and location-varying nominal score distributions. We show that the two natural conformal approaches fail: location-wise p-values impose a resolution barrier where Benjamini-Hochberg cannot flag fewer than m/(alpha*(n+1)) of m units, whereas pooling p-values across locations can yield FDR approaching one on nominal images as n grows. We introduce EXCEED, a localisation procedure using compound e-values derived from exceedance counts of calibration images, pixels, or connected regions by splitting an image-level conformal e-value across units. Under image exchangeability and null dominance, e-BH controls the FDR of flagged regions, and of flagged pixels beyond a detector-dependent influence radius, in finite samples under arbitrary dependence. The guarantee persists under mass-adding calibration contamination and implies image-level false-alarm control. We also establish a localisation boundary: when defect and nominal exceedances are indistinguishable, no FDR-controlling rule can reliably localise defects with fewer than lambda*(1-alpha)/alpha exceedances (nominal count lambda), which EXCEED attains asymptotically. Across 27 categories of MVTec AD and VisA with three frozen-feature detectors, EXCEED exceeded target region-level FDR in 1 of 54 local-detector cells versus 19 for max-nominal and 31 for pooled BH. Code: https://github.com/salimkhazem/Exceed.git",
+   "authors": [
+    "Salim Khazem"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.LG",
+    "stat.ML"
+   ],
+   "published": "2026-12-21T01:04:20+00:00",
+   "url": "https://arxiv.org/abs/2612.43145",
+   "pdf": "https://arxiv.org/pdf/2612.43145",
+   "score": 0.7175,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6614,
+    "meters": 0.6008,
+    "methods": 0.7175
+   }
+  },
+  {
+   "id": "2612.44287",
+   "version": 1,
+   "title": "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents",
+   "abstract": "LLM agents execute interdependent steps, allowing local errors to propagate through subsequent actions. Runtime detectors must identify such errors from the observed trajectory prefix. Changing tasks, tools, and policies can introduce new failure patterns, while feedback on detection errors arrives only later and cannot be used by a static detector. We study adaptation from delayed feedback under three deployment requirements: uninterrupted detection, validated updates, and budgeted LLM inference, which caps the fraction of steps analyzed by the LLM. We propose SERAM, a self-evolving runtime detector that keeps its LLM frozen and couples an editable behavior graph with lightweight retrieval and scoring models. The graph encodes agent behaviors, transitions, and anomaly rules; the lightweight models handle most steps and escalate uncertain cases to LLM analysis within the budget. Given delayed labels, SERAM groups errors by retrieved behavior nodes, revises their rules or adds nodes, and retrains the lightweight models to incorporate the revised knowledge. Updates are prepared asynchronously and deployed only after passing predefined validation checks on held-out feedback. We evaluate under a streaming protocol that releases labels in batches so that updates affect only subsequent predictions, on StreamAD, a new benchmark with step-level labels and measured step timings. Across the full test stream, self-evolution improves average precision (AP) by 10.25% over the frozen counterpart. Self-evolution also reduces mean detection latency by 33% relative to the frozen counterpart. Overall, SERAM improves AP by 62% over the strongest baseline and is the only evaluated LLM-based detector whose mean latency is below the agents' mean step time. Code is available at https://github.com/ChengAoShen/SERAM.",
+   "authors": [
+    "ChengAo Shen",
+    "Wenchao Yu",
+    "Jingchao Ni",
+    "Wei Cheng",
+    "Yanchi Liu",
+    "Haifeng Chen"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-28T05:43:20+00:00",
+   "url": "https://arxiv.org/abs/2612.44287",
+   "pdf": "https://arxiv.org/pdf/2612.44287",
+   "score": 0.7169,
+   "interest": "methods",
+   "scores": {
+    "water": 0.666,
+    "meters": 0.6268,
+    "methods": 0.7169
+   }
+  },
+  {
    "id": "2612.41815",
    "version": 1,
    "title": "Asymptotic Properties and Bias-Corrected Oblique Extensions of Random Forests in High-Dimension, Low-Sample-Size Settings",
@@ -70,6 +285,32 @@
     "water": 0.6034,
     "meters": 0.601,
     "methods": 0.7132
+   }
+  },
+  {
+   "id": "2612.42991",
+   "version": 1,
+   "title": "Robust gradient boosting for functional regression",
+   "abstract": "Scalar-on-function regression methods often rely on minimizing a squared loss function, resulting in predictors that are potentially highly sensitive to the presence of outliers in the training set. While robust estimation methods for functional regression have been proposed in the literature, they have some important limitations. On the one hand, many existing robust procedures are restricted to functional linear models, which fail to capture more realistic relationships between the response and the explanatory variables. On the other hand, non-parametric functional regression methods rely on distance-based kernel approaches, which can become computationally prohibitive for moderate to large datasets, and also be affected by sparsity in the infinite-dimensional functional space. To address these challenges, we propose a robust tree-based gradient boosting framework for scalar-on-function regression. Using binary trees designed for functional predictors as base learners, our method scales well to large datasets and can easily be tuned to adapt to different levels of complexity of the regression function. Extensive simulation studies show that our proposal can handle well a wide range of regression function forms, and different types of outliers. This is in contrast to many existing alternatives that can be particularly vulnerable to outliers in the functional predictor space. We further illustrate the effectiveness of our method through a case study predicting solar radiation from temperature curves, where it outperforms the competing alternatives.",
+   "authors": [
+    "Xiaomeng Ju",
+    "Matias Salibian-Barrera"
+   ],
+   "primary": "stat.ME",
+   "categories": [
+    "stat.ME",
+    "stat.CO",
+    "stat.ML"
+   ],
+   "published": "2026-12-26T19:05:28+00:00",
+   "url": "https://arxiv.org/abs/2612.42991",
+   "pdf": "https://arxiv.org/pdf/2612.42991",
+   "score": 0.7069,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6007,
+    "meters": 0.6517,
+    "methods": 0.7069
    }
   },
   {
@@ -96,6 +337,136 @@
    }
   },
   {
+   "id": "2612.44320",
+   "version": 1,
+   "title": "DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States",
+   "abstract": "Continuous-time dynamic graphs (CTDGs) represent interactions as timestamped events, as in social, e-learning, and decentralized finance (DeFi) networks. Existing models trade sequence cost against memory capacity: Transformer encoders become expensive on long histories unless events are merged into coarse patches, while memory-based models compress each node's history into a single vector where different behaviors can overwrite each other. We propose DyG-LA, which pairs a chunked linear-attention sequence encoder (RWKV-6), whose cost scales linearly on long histories, with multi-head Matrix-Valued Hidden States (MVHS) that store each node's memory in separate matrix subspaces rather than a single vector. DyG-LA also uses recency-weighted shared-neighbor counts, learns adaptive weights over its components for each prediction, and is trained with a causal mix of random and past-edge negative examples (without future leakage). Across twelve DyGLib benchmarks (3 seeds), DyG-LA outperforms eight published baselines trained with random negatives on 9 of 12 datasets under both Historical (87.17% macro AP) and Inductive (83.90%) evaluation, and stays ahead of DyGFormer and GraphMixer retrained with the same objective on UCI and on Wikipedia Historical evaluation. This training also improves frozen-backbone node classification by 1.73 to 2.70 ROC-AUC points over random-only training. On UCI and Wikipedia, DyG-LA trains 2.66-2.80x faster per epoch than DyGFormer, and at history length 2048 its encoder uses 2.86x less GPU memory than unpatched DyGFormer. On the 12.58M-event DeXposure DeFi network, singular value decomposition (SVD) of the learned MVHS matrices enables direct inspection of single-role and multi-role entities without a separate explanation model.",
+   "authors": [
+    "Hayatullah Hassanpour",
+    "Josue Obregon"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-28T06:22:22+00:00",
+   "url": "https://arxiv.org/abs/2612.44320",
+   "pdf": "https://arxiv.org/pdf/2612.44320",
+   "score": 0.686,
+   "interest": "methods",
+   "scores": {
+    "water": 0.617,
+    "meters": 0.6211,
+    "methods": 0.686
+   }
+  },
+  {
+   "id": "2612.43055",
+   "version": 1,
+   "title": "Diagnosing Target Recovery in Rule-Defined Clinical Benchmarks",
+   "abstract": "Rule-defined proxy labels make clinical benchmarks tractable, but when the supplied features retain the information the rule reads, high predictive performance may reflect recovery of the labeling rule rather than clinical validity. We audit our own benchmark linking MIMIC-CXR and MIMIC-IV, which achieved a cross-validated, rule-defined unsafe-detection AUROC of 1.00. The audit identifies three mechanisms: direct target recovery from supplied features, an image-processing route selected by label-linked availability, and case-level category assignments written back as measurements. Twelve development checks, including label permutation and feature ablation, failed to expose these mechanisms. We evaluate target reconstruction, uniform-route rescoring, and distinct-value analysis, with exact cross-validation seed invariance as a warning sign. Across four public datasets, the diagnostics identify deterministic recovery where features retain the labeling rule's inputs and raise no alarm in the early-prediction settings examined. An audit of a published emergency-department benchmark identifies none of the targeted constructions. In controlled leak-injection experiments, the alarms detect the tested exact constructions but miss partial label copies and a temporal leak that raises AUROC from 0.810 to 0.851. In a separate cohort of 935 studies, report-derived edema categories predict the binary rule-based acceptance decision with mean AUROC 0.573 across seven open-weight model annotators. This descriptive analysis provides no clinical gold standard, but distinguishes rule recovery from association with report-based evidence. The findings motivate provenance-aware audits and validation against evidence not used to construct the labels.",
+   "authors": [
+    "Lili Wang",
+    "Jing Li",
+    "Xiaowen Sun",
+    "Xiangyu Hu",
+    "Zhuangzhuang Gu",
+    "Jian Liu",
+    "Srihari Nelakuditi",
+    "Yan Tong"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-26T22:05:57+00:00",
+   "url": "https://arxiv.org/abs/2612.43055",
+   "pdf": "https://arxiv.org/pdf/2612.43055",
+   "score": 0.6651,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6237,
+    "meters": 0.6174,
+    "methods": 0.6651
+   }
+  },
+  {
+   "id": "2612.44094",
+   "version": 1,
+   "title": "PATROL-VL: Dual-Rate Surveillance Video Inspection and Stateless Explicit-Window Question Answering via Drift-Free Anchored Motion Potentials",
+   "abstract": "Inspecting continuous surveillance video streams imposes two competing demands: high-frequency temporal prioritization to surface salient moments, and on-demand visual question answering (QA) to interrogate selected intervals. Dense 1 Hz execution of billion-parameter video-language models (VLMs) incurs prohibitive latency, whereas coarse periodic polling introduces piecewise-constant score plateaus that degrade temporal ordering. We present PATROL-VL (Periodic Anomaly Triage and Replay-grounded Observation Language Model), a dual-rate surveillance inspection architecture coupling a shared Qwen3.5-4B reader across two stateless request paths with a 6,816-parameter convolutional motion potential at 1 Hz. Every 5 s (0.2 Hz), a low-rank decision head scores a trailing 4 s asymmetric visual token pyramid (222 tokens) to establish a semantic log-odds anchor $z(k)$; between refreshes, the motion student maps $8\\times 8$ log luma-difference tiles to a scalar potential $u(t)$ and emits drift-free updates $s(t) = z(k) + u(t) - u(k)$. Across three end-to-end seeds, PATROL-VL improves within-video frame ROC-AUC over 5 s score holding by +3.30 percentage points (95% paired cluster-bootstrap CI [1.30, 5.26]) on UCF-Crime and +11.54 points ([6.44, 16.71]) under zero-shot transfer to ShanghaiTech, while cutting 4B VLM calls by 79.64% and accelerating mean execution by 4.89x (0.56 ms on skipped ticks). An exact pairwise decomposition proves that ~81% of each gain stems from reversing strict cross-boundary orderings rather than intra-block tie breaking. On a 512-question benchmark, the parent reader attains 87.70% accuracy, and a single-process replay audit confirms bit-exact coexistence of explicit-window QA and scheduled triage.",
+   "authors": [
+    "Yaoyuan Yan",
+    "Haoxiang Jie",
+    "Haitao Ye",
+    "Kailin Wang"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.LG"
+   ],
+   "published": "2026-12-28T01:47:31+00:00",
+   "url": "https://arxiv.org/abs/2612.44094",
+   "pdf": "https://arxiv.org/pdf/2612.44094",
+   "score": 0.6584,
+   "interest": "methods",
+   "scores": {
+    "water": 0.61,
+    "meters": 0.6128,
+    "methods": 0.6584
+   }
+  },
+  {
+   "id": "2612.42673",
+   "version": 1,
+   "title": "Track-Gated Mismatched Filtering for Weak-Target Detection in AFDM Vehicular ISAC",
+   "abstract": "In affine frequency division multiplexing (AFDM) for integrated sensing and communication, random data generate sidelobes that hide a weak target close to a strong one. Since the monostatic receiver knows the transmitted block, a mismatched filter can null the response of the strong target in a region of interest, so that its leakage and data sidelobes are removed without estimating it, with a small signal-to-noise ratio (SNR) loss. In the present work, we show that the leakage of an off-grid strong target does not depend on the modulation, so that the transmitter techniques that reshape the data sidelobes do not reduce it, and that a null set with half-cell spacing is required. We derive the SNR loss of the filter and restrict its null set to the gates predicted by the tracker. With 512-symbol 16-QAM blocks, the loss is reduced from 2.3 to 0.45 dB, and a target 26 dB weaker than the strong one, at the center of a cell, is detected with a probability of 0.88, whereas the matched filter, receive windows, reciprocal filters and a neural network do not exceed 0.06. Over 64 coherent blocks, the gated filter detects targets 7 to 11 dB weaker than a windowed matched filter. For a vehicle with several unresolved scatterers, its performance does not depend on their number, unlike that of a greedy cancellation, if the weak target is more than one cell away. A projected maximum-likelihood stage estimates the weak target within 1.3 times the Cramer-Rao bound.",
+   "authors": [
+    "Omar Alnaseri",
+    "Yassine Himeur",
+    "Shadi Atalla"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-26T09:31:14+00:00",
+   "url": "https://arxiv.org/abs/2612.42673",
+   "pdf": "https://arxiv.org/pdf/2612.42673",
+   "score": 0.6477,
+   "interest": "water",
+   "scores": {
+    "water": 0.6477,
+    "meters": 0.5771,
+    "methods": 0.6092
+   }
+  },
+  {
+   "id": "2612.42339",
+   "version": 1,
+   "title": "DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation",
+   "abstract": "Generative recommenders replace flat million-scale item embedding tables with compact $L$-token Semantic IDs (SIDs) from residual quantization of pretrained content embeddings. Existing offline evaluations share a structural flaw: the SID tokenizer is fit on the full multi-year item catalog before leave-last-one-out splitting, leaking future item distributions and hiding longitudinal codebook drift. We introduce DriftSID-Bench, an open-source, strictly causal 12-window benchmark of 396,166 chronological interactions across 22,993 users and 12,259 items in three permissively licensed domains (fashion, media, knowledge), where 57.3% of items arrive after the $T_4$ tokenizer freeze, yielding 83,304 Day-0 cold-start events. Evaluating four tokenizers and six sequential recommenders across three seeds yields four findings. First, scale-aware orthogonal projection (SRQ-VAE) reduces inter-level residual coupling $|\\cos(e_l, r_{l+1})|$ by $1.9\\times$ to $6.7\\times$ vs. Euclidean RQ-VAE and achieves the lowest out-of-distribution collision rate in all domains. Second, continuous dense retrieval (Dense-SASRec) beats discrete SID models on zero-shot Day-0 cold recall by $1.9\\times$ to $6.7\\times$ as leaf collisions bury cold items behind warm incumbents, whereas discrete prefix-decoded SIDs sharpen Head-Repeat memorization by up to $2.1\\times$ in compact parameter footprints. Third, parallel Multi-Token Prediction with joint listwise ranking loss (MTP-Rank) cuts single-query GPU P99 decode latency by $1.3\\times$ to $2.3\\times$ over 3-step Trie Beam Search while leading discrete SID models on Day-0 cold recall. Fourth, refitting a codebook at $T_8$ mutates over 99% of historical tuples and collapses frozen-recommender accuracy by 34% to 92%, whereas retraining recommender weights over a frozen SRQ-VAE codebook recovers up to 97% of a full joint re-index.",
+   "authors": [
+    "Rishabh Misra"
+   ],
+   "primary": "cs.IR",
+   "categories": [
+    "cs.IR",
+    "cs.LG"
+   ],
+   "published": "2026-12-25T19:00:54+00:00",
+   "url": "https://arxiv.org/abs/2612.42339",
+   "pdf": "https://arxiv.org/pdf/2612.42339",
+   "score": 0.6352,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5548,
+    "meters": 0.5881,
+    "methods": 0.6352
+   }
+  },
+  {
    "id": "2612.41755",
    "version": 1,
    "title": "Orthogonal Preconditioning Axes in Heavy-Tailed Output Spaces: Local Adaptivity Meets Global Spectral Conditioning",
@@ -117,6 +488,58 @@
     "water": 0.6023,
     "meters": 0.5747,
     "methods": 0.633
+   }
+  },
+  {
+   "id": "2612.42423",
+   "version": 1,
+   "title": "Opinion-conviction decoupling explains late-campaign electoral swings and how socio-technical counter-strategies neutralize them",
+   "abstract": "Voters' core political convictions exhibit strong temporal stability, yet democratic elections can experience abrupt late-campaign volatility that confounds pre-election polling. While single-round polling discrepancies have occurred across major democracies, experiencing consecutive late-campaign reversals in opposite directions across sequential rounds is an empirical anomaly. This study analyzes this two-round divergence using an empirical digital twin of the 2026 Brazilian presidential election, where a runoff reversal followed an eve-of-election conservative surge. Coupling a census-calibrated urban multiplex network, broadcast media, and algorithmic platforms, the model reproduces longitudinal survey trajectories and official ballot totals ($R^2 = 0.9955$, root-mean-square error $0.85$ percentage points). I show that fast-opinion elasticity temporarily decouples expressed voting choices from stable convictions. Amplified by asymmetric candidate aversion ($3.5\\times$ faster accumulation than decay), this decoupling enables dark-social cascades to overturn leads during polling blackouts, while coordinated socio-technical counter-strategies can rapidly neutralize these swings.",
+   "authors": [
+    "César Rennó-Costa"
+   ],
+   "primary": "physics.soc-ph",
+   "categories": [
+    "physics.soc-ph",
+    "cs.SI",
+    "stat.AP"
+   ],
+   "published": "2026-12-25T23:08:13+00:00",
+   "url": "https://arxiv.org/abs/2612.42423",
+   "pdf": "https://arxiv.org/pdf/2612.42423",
+   "score": 0.6316,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5499,
+    "meters": 0.5585,
+    "methods": 0.6316
+   }
+  },
+  {
+   "id": "2612.44796",
+   "version": 1,
+   "title": "Does Noise Hide the Prompt? Provable Injectivity and Prompt Recovery in Diffusion Language Models",
+   "abstract": "Hidden states of autoregressive language models are known to be injective: different prompts almost surely produce distinct representations, enabling prompt recovery. Diffusion language models appear to offer natural protection, as bidirectional attention typically mixes noise into prompt representations, suggesting that an observed hidden state might stem from alternative prompts under different noise. Resolving this ambiguity is challenging, as existing analyses are limited to fixed, noiseless inputs, whereas uniqueness must now hold across all possible noise. We address this challenge both theoretically and empirically. Theoretically, we prove that diffusion language models remain injective across both discrete models (e.g., LLaDA, Dream, SDAR, DiffusionGemma) and continuous ones (e.g., ELF): each hidden state almost surely determines a unique prompt, regardless of the noise, at every layer and denoising step. This guarantee extends to models trained with standard optimizers under suitable conditions, and is supported by empirical validation. To demonstrate the practical risk, we further introduce two prompt recovery attacks that require no knowledge of the noise: NoiseFit, which jointly optimizes over the prompt and noise, and TokenProbe, a probe-based method that matches each hidden vector to its token in the full vocabulary. Across three continuous models, TokenProbe recovers at least 96% of prompt tokens at every tested layer and step. Overall, our results show that noise in diffusion language models does not hide the prompt in hidden states, which should be protected given their high risk of prompt leakage.",
+   "authors": [
+    "Simone Vigasio",
+    "Qiongxiu Li"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "cs.CR"
+   ],
+   "published": "2026-12-28T12:56:46+00:00",
+   "url": "https://arxiv.org/abs/2612.44796",
+   "pdf": "https://arxiv.org/pdf/2612.44796",
+   "score": 0.6303,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5749,
+    "meters": 0.5679,
+    "methods": 0.6303
    }
   },
   {
@@ -169,6 +592,416 @@
     "water": 0.6273,
     "meters": 0.5646,
     "methods": 0.5801
+   }
+  },
+  {
+   "id": "2612.42428",
+   "version": 1,
+   "title": "Which Geometry Predicts Generalization Depends on What You Vary --- Activation or Optimizer?",
+   "abstract": "Recent work introduced Renyi sharpness, a reparameterization-invariant measure of loss-Hessian geometry, and reported that it correlates strongly with the generalization gap. That evidence comes from varying the optimizer while the activation function is held fixed. We fix the optimizer (SGD) and vary the activation function across seven functions, datasets, and architectures, and compare weight-space, input-space, and activation-level measures by their signed Kendall rank correlation with the gap. Renyi sharpness is weak and changes sign across settings (mean Kendall tau +0.07). In contrast, the input Jacobian and the negative-branch leak, the mean squared activation slope on negative pre-activations, are positively associated with the gap in every setting of our main comparison (mean tau +0.63 and +0.82). Gating only the negative branch provides causal evidence that the leak contributes to input sensitivity. Scaling down the negative branch improves clean accuracy most for high-leak activations, by up to 2.45 points, and by up to 10.85 points on a wide residual network. A leak penalty added to the training loss mainly affects clean accuracy, while the input-Jacobian penalty drives corruption robustness. Which geometry predicts generalization depends on the axis along which models vary.",
+   "authors": [
+    "Halima Akhter",
+    "Gangqing Hu",
+    "Gianfranco Doretto",
+    "Donald A. Adjeroh"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-25T23:15:21+00:00",
+   "url": "https://arxiv.org/abs/2612.42428",
+   "pdf": "https://arxiv.org/pdf/2612.42428",
+   "score": 0.6248,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5661,
+    "meters": 0.5622,
+    "methods": 0.6248
+   }
+  },
+  {
+   "id": "2612.42430",
+   "version": 1,
+   "title": "OpenPAL: An Open Pet and Animal Longitudinal Data Standard",
+   "abstract": "Animal health and behaviour research is accumulating rich public wearable, bioacoustic, and clinical datasets, yet lacks a shared machine-learning data standard. Because each archive invents its own folder layout, identity rules, and split conventions, teams repeatedly rewrite fragile loading scripts while silent data flaws distort model evaluations. We introduce OpenPAL, an open, Parquet-native longitudinal data standard and Python toolchain that separates archival records from declarative machine-learning task rules. OpenPAL stores animal identities, study sessions, immutable native-rate signals, and annotations in linked tables, combining straightforward multi-dataset reuse with built-in quality, leakage, and licence checks. Applied across fifteen public companion-animal and livestock datasets spanning inertial sensors, bioacoustics, and activity logs, OpenPAL supports compact adapters, exports Croissant metadata, cuts multi-corpus script code by three-quarters in a three-corpus comparison, and adds 6% validation overhead over native Parquet. Pooling three related canine vocalisation corpora shows that identical recordings and individual animals can be shared across releases. In a constructed four-breed task, removing exact duplicates leaves accuracy on one shared dog's test clips at 96%, whereas identity-aware filtering lowers it to 46%. Separately, signal hashing flags identical feline accelerometer segments carrying different behaviour labels missed by file checksums, and keeping observation counts halves daily activity error from 47% to 22%.",
+   "authors": [
+    "Mingcheng Zhu",
+    "Jinning Liang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-25T23:27:17+00:00",
+   "url": "https://arxiv.org/abs/2612.42430",
+   "pdf": "https://arxiv.org/pdf/2612.42430",
+   "score": 0.6197,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5565,
+    "meters": 0.5999,
+    "methods": 0.6197
+   }
+  },
+  {
+   "id": "2612.44616",
+   "version": 1,
+   "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
+   "abstract": "When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given recipient. This ambiguity can lead to privacy leakage even when the agent delivers the correct results to the intended recipient. Strict controls can block legitimate submissions, while permissive checks may miss sensitive fields in attachments. We introduce PrivRepair, a runtime privacy defense for multi-skill workflows based on task-aware bidirectional tracing and repair. From the full task history, PrivRepair infers task requirements and permitted disclosures for each purpose and recipient. It traces dependencies backward from the current operation and forward from restricted fields to identify potential disclosure paths. PrivRepair recommends changing output fields or script settings along those paths. The agent checks that the regenerated file omits restricted fields and retains required content. We compare PrivRepair with no defense on SkillRelay and CompoSkill using Qwen3.8-Flash in OpenClaw. Across the two benchmarks, mean confirmed leakage falls from 59.90% to 1.04% and mean safe task success rises from 39.32% to 91.93%.",
+   "authors": [
+    "Peng Ying",
+    "Zhongnian Li",
+    "Xinzheng Xu",
+    "Zhixiao Wang"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-28T10:34:10+00:00",
+   "url": "https://arxiv.org/abs/2612.44616",
+   "pdf": "https://arxiv.org/pdf/2612.44616",
+   "score": 0.6182,
+   "interest": "water",
+   "scores": {
+    "water": 0.6182,
+    "meters": 0.5587,
+    "methods": 0.5668
+   }
+  },
+  {
+   "id": "2612.44457",
+   "version": 1,
+   "title": "Trajectory-Consistent Diffusion Policies for Offline Reinforcement Learning",
+   "abstract": "Diffusion policies have emerged as a powerful policy class for offline reinforcement learning (RL) due to their ability to model complex, multimodal action distributions through iterative denoising. However, in offline RL, expressivity alone is not enough. Generated actions are supposed to remain within value-reliable regions of the action space to avoid extrapolation error. We find that standard diffusion policies often produce unstable denoising trajectories whose intermediate and final action candidates drift toward weakly supported regions, making critic-guided action selection unreliable and degrading teacher quality for one-step distillation. This issue is particularly pronounced on mixed-quality offline datasets, where suboptimal behaviors amplify trajectory instability. To address this problem, we propose Trajectory Consistency Rectification (TCR), a framework designed to promote denoising stability during both training and inference. At inference time, TCR aggregates locally consistent, high-value action candidates across denoising steps to suppress critic-unreliable outliers. During training, it adaptively reweights denoising steps to improve trajectory-level coherence. We show that this stabilization provides a more reliable teacher for one-step flow-matching distillation. Extensive experiments on D4RL and OGBench show that TCR consistently improves over diffusion-policy baselines, with significant gains in sparse-reward domains like AntMaze and Adroit. Moreover, one-step policies distilled from TCR achieve competitive performance among efficient single-step methods. These results suggest that enhancing the temporal consistency of denoising trajectories is a key ingredient for robust diffusion policy in offline reinforcement learning. Code is available at: https://github.com/yichaofu/TCR-Diffusion.",
+   "authors": [
+    "Yichao Fu",
+    "Shangde Gao",
+    "Zhuoling Li",
+    "Wen Wang",
+    "Shangqi Gao",
+    "Ke Liu"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.RO"
+   ],
+   "published": "2026-12-28T08:21:42+00:00",
+   "url": "https://arxiv.org/abs/2612.44457",
+   "pdf": "https://arxiv.org/pdf/2612.44457",
+   "score": 0.6119,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5647,
+    "meters": 0.561,
+    "methods": 0.6119
+   }
+  },
+  {
+   "id": "2612.44278",
+   "version": 1,
+   "title": "Don't Summarize, Tether: Breaking Epistemic Decoupling in Long-Horizon Search Agent",
+   "abstract": "Long-horizon search agents must synthesize evidence across documents within bounded context windows, where eviction can remove decisioncritical details. Revisiting trajectories across existing paradigms, we find that agents can answer correctly while losing supporting evidence or retrieve the correct documents while answering incorrectly. We term this disconnect epistemic decoupling and identify two underlying failure modes. Evidence evaporation occurs when lossy summarization discards source qualifiers, while hypothesis contamination occurs when unscoped histories carry stale judgments across candidate switches. We propose TETHER, an evidence-tethered framework that preserves access to source evidence after eviction while confining judgments to the active candidate. SourceAnchored Evidence Views (SAEV) separates active evidence from persistent pointers to verified spans, enabling exact recovery of evicted passages. CandidateScoped State Updates (CSSU) binds the verification state to the active candidate, resetting stale assessments and citations upon candidate switches. Across three benchmarks and two backbones, TETHER outperforms seven baselines in both accuracy and evidence grounding. On DeepSeek-V4.1-Flash, it surpasses the strongest respective baselines by 32.99 percentage points in BrowseComp-Plus accuracy and 20.35 points in MuSiQue-Ans support F1, with ablations confirming post-eviction recovery and zero stale-pointer leakage.",
+   "authors": [
+    "Fengyuan Ran",
+    "Chao Yang",
+    "Ziyan Yang",
+    "Haoyu Yao",
+    "Chenguo Lin",
+    "Ke Sun",
+    "Minghui Zhou"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-28T05:34:07+00:00",
+   "url": "https://arxiv.org/abs/2612.44278",
+   "pdf": "https://arxiv.org/pdf/2612.44278",
+   "score": 0.6076,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5503,
+    "meters": 0.5342,
+    "methods": 0.6076
+   }
+  },
+  {
+   "id": "2612.43682",
+   "version": 1,
+   "title": "You Can't Read My Mind: Non-interactive Secure Autoregressive LLM Inference",
+   "abstract": "Large Language Models (LLMs) excel at autoregressive generation but typically require server-side deployment, raising the risk of sensitive-data leakage. Fully Homomorphic Encryption (FHE) enables secure LLM inference directly over ciphertexts. However, autoregressive inference under FHE remains underexplored and faces challenges in both efficiency and generation quality. Token-by-token generation requires expensive vocabulary-wide operations, while approximate token selection over the vocabulary introduces semantic errors and unintended mixtures of token embeddings. These operations recur at every decoding step, making their computational costs and approximation errors a bottleneck to practical inference under FHE. To address these challenges, we propose TELEX, a non-interactive framework for secure autoregressive LLM inference. We introduce a novel inference flow: the server performs reasoning over ciphertexts, while a lightweight client model generates the answer locally using the returned reasoning latents. This design keeps vocabulary-dependent operations outside FHE evaluation. Fixed-length reasoning in encrypted latent space further reduces encrypted decoding from an average of 26.7 steps to 5 on GSM8K-Aug. To accelerate the decoding stage under FHE, we introduce a layout-compatible KV-cache decoding algorithm that efficiently reuses the prefill KV-cache without packing-format conversion. We implement TELEX as an end-to-end system that achieves near-lossless generation quality and substantial efficiency gains. TELEX achieves an $85.91\\times$ per-step decoding speedup compared to MOAI. On a single H200 GPU, we report an amortized time of 49.9 seconds per query for the decoding stage and an end-to-end time of 14.8 minutes per query. TELEX is the first open-source system to support end-to-end, non-interactive autoregressive LLM inference under FHE.",
+   "authors": [
+    "Jiahao Zhong",
+    "Xiangning Wang",
+    "Linru Zhang",
+    "Yongsen Zheng",
+    "Yujing Sun",
+    "Ziyao Liu",
+    "Huaxiong Wang",
+    "Kwok-Yan Lam"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-27T15:18:11+00:00",
+   "url": "https://arxiv.org/abs/2612.43682",
+   "pdf": "https://arxiv.org/pdf/2612.43682",
+   "score": 0.6048,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5868,
+    "meters": 0.5797,
+    "methods": 0.6048
+   }
+  },
+  {
+   "id": "2612.44586",
+   "version": 1,
+   "title": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
+   "abstract": "Post-training quantization (PTQ) is crucial for efficient LLM deployment but often suffers from activation outliers, leading to significant accuracy degradation. Traditional calibration methods rely on static datasets, which may fail to capture the model's most quantization-sensitive features. In this work, we propose Quantization-guided Relative Prompt Evolution (QRPE), a training-free framework that synthesizes calibration data by optimizing prompts based on quantization feedback. Instead of relying on ground-truth labels, QRPE leverages a relative comparison mechanism: it generates a group of candidate outputs, evaluates their quantization robustness by using quantization loss as a reward signal, and evolves the generation prompt through natural language feedback to favor \"quantization-friendly\" patterns. Experiments across four model families demonstrate the effectiveness of QRPE. On Qwen3-8B, QRPE improves average accuracy by 1.19 points over GPTQ and 0.62 points over FAQ under INT4 quantization across five commonsense reasoning and scientific knowledge benchmarks. We further show that QRPE generalizes across quantizers with different internal objectives, and that replacing the quantization loss with a random reward underperforms QRPE in every setting we evaluate, supporting the contribution of the reward signal.",
+   "authors": [
+    "Haiyang Xiao",
+    "Weiqing Li",
+    "Guohua Liu",
+    "Yuewei Zhang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "published": "2026-12-28T10:07:07+00:00",
+   "url": "https://arxiv.org/abs/2612.44586",
+   "pdf": "https://arxiv.org/pdf/2612.44586",
+   "score": 0.6031,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5719,
+    "meters": 0.586,
+    "methods": 0.6031
+   }
+  },
+  {
+   "id": "2612.43389",
+   "version": 1,
+   "title": "Sci-Universe: Scaling Verifiable Scientific Environments via Trajectory Rewinding",
+   "abstract": "Autonomous scientific agents need executable, deterministically verifiable environments pairing a researcher's specification, a pre-task workspace, and offline checks. Unlike software engineering, where public pull requests provide issues, repositories, and tests, computational science relies on specialized empirical data and brittle toolchains that resist a priori synthesis and rarely include tests. Scalable pipelines fail under this gap: forward synthesis constructs fully synthetic sandboxes, whereas lossy trace reuse substitutes language world models or compromises offline isolation, verbatim intent, or uncapped verification. We introduce Sci-Universe, a three-stage framework for faithful trajectory rewinding from recorded research sessions: (1) 8-discipline, 56-subdiscipline taxonomic sifting and precision-first grading to remove disciplinary skew and clerical noise; (2) dual-track rewinding separating user intent from verbatim pre-task restoration inside custom offline containers under a no-leak latch; and (3) reference-decoupled verification compiling deterministic checks from frozen requirements without discarding hard assertions missed by a reference solver. Sci-Universe shifts scientific environment scaling from fully synthetic construction toward faithfully rewinding real research.",
+   "authors": [
+    "Yuxuan Cai",
+    "Jie Zhou",
+    "Yutao Yang",
+    "Zhilong Ge",
+    "Xinzhi Wang",
+    "Yuting Shao",
+    "Pei Chu",
+    "Tengyuan Fan",
+    "Han Guo",
+    "Xiaoyang Wang",
+    "Yangzhe Peng",
+    "Jiahui Peng",
+    "Zhifei Ren",
+    "Yuhong Liu",
+    "Jia Yu",
+    "Chao Xu",
+    "Guangyu Wang",
+    "Lin Du",
+    "Bihao Zhan",
+    "Bo Mao",
+    "Wenkai Ji",
+    "Qianjun Pan",
+    "Tianqi Yu",
+    "Jiakai He",
+    "Xin Li",
+    "Qin Chen",
+    "Wei Li",
+    "Jiantao Qiu",
+    "Zhenong Jin",
+    "Conghui He",
+    "Liang He"
+   ],
+   "primary": "cs.CY",
+   "categories": [
+    "cs.CY",
+    "cs.AI",
+    "cs.SE"
+   ],
+   "published": "2026-12-27T09:25:36+00:00",
+   "url": "https://arxiv.org/abs/2612.43389",
+   "pdf": "https://arxiv.org/pdf/2612.43389",
+   "score": 0.5947,
+   "interest": "methods",
+   "scores": {
+    "water": 0.581,
+    "meters": 0.5557,
+    "methods": 0.5947
+   }
+  },
+  {
+   "id": "2612.42394",
+   "version": 1,
+   "title": "Bounding Token Divergence to Unlock Stable Reinforcement Learning for Large Language Models",
+   "abstract": "Decoupled reinforcement learning from verifiable rewards (RLVR) relies on separate inference and training engines that, despite sharing identical weights, assign different token-level probabilities due to floating-point non-determinism and stochastic expert routing. The resulting importance-sampling corruption destabilizes policy-gradient training, particularly for Mixture-of-Experts (MoE) models. We first examine IcePop, a token-level ratio mask that eliminates extreme discrepancies between inference and training probabilities and restores training stability. Analysis reveals, however, that any constant ratio threshold over-masks low-probability tokens because the softmax partition function attenuates perturbations for frequent tokens while leaving rare tokens disproportionately vulnerable to them. We then propose KPop, which replaces the fixed ratio window with a symmetric binary KL divergence criterion. The binary KL naturally widens its tolerance at low token probability and tightens it at high probability, matching the heteroscedastic noise structure. The symmetric formulation further eliminates directional leakage inherent in one-sided constraints. Experiments on dense and MoE architectures across mathematical reasoning benchmarks show that KPop retains significantly more rare-token gradient signal than existing methods while improving both training stability and final evaluation accuracy.",
+   "authors": [
+    "Yan Sun",
+    "Jia Guo",
+    "Zhenyu Huang",
+    "Zihao Wang",
+    "Zujie Wen",
+    "Zhiqiang Zhang",
+    "Jun Zhou",
+    "Stanley Kok"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "published": "2026-12-25T21:30:34+00:00",
+   "url": "https://arxiv.org/abs/2612.42394",
+   "pdf": "https://arxiv.org/pdf/2612.42394",
+   "score": 0.5932,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5713,
+    "meters": 0.5471,
+    "methods": 0.5932
+   }
+  },
+  {
+   "id": "2612.44150",
+   "version": 1,
+   "title": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting",
+   "abstract": "Long-term memory enables personalized language agents to accumulate user knowledge through ongoing interactions. Reliable memory management also requires selective forgetting: suppressing information and its subsequent influence according to user intent, temporal validity, and long-term value, while preserving valid memories. Existing evaluations emphasize recall and temporal updating, leaving retrieval exposure, indirect leakage, residual behavioral influence, and non-target retention insufficiently assessed. We introduce MEMFORGET, a benchmark covering temporal updating, revoked preference decoupling, user-driven privacy erasure, value-aware discrimination, and localized targeted forgetting. It evaluates both memory retrieval and generated behavior, with data quality supported by rule-based checks, LLM-assisted screening, and human review. Evaluating six long-term memory agents and five full-context LLMs, we find that no system satisfies all forgetting constraints. External memory architectures sometimes underperform a full-context baseline using the same backbone. Revoked preferences can still influence decisions; direct and indirect privacy-erasure accuracy differs by up to 52 percentage points; and agents achieve only 2% to 15% target forgetting. Further analysis shows that adjusting retrieval budgets changes the balance between recall and leakage but cannot provide a safeguard for selective forgetting. These findings indicate that reliable forgetting requires coordinated memory management, retrieval, and generation control. MEMFORGET provides fine-grained diagnostics for developing such systems.",
+   "authors": [
+    "Wenjing Tan",
+    "Xiaowen Huang",
+    "Jitao Sang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-28T02:56:46+00:00",
+   "url": "https://arxiv.org/abs/2612.44150",
+   "pdf": "https://arxiv.org/pdf/2612.44150",
+   "score": 0.5839,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5456,
+    "meters": 0.5689,
+    "methods": 0.5839
+   }
+  },
+  {
+   "id": "2612.44194",
+   "version": 1,
+   "title": "JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports",
+   "abstract": "Fetal brain magnetic resonance imaging (MRI) provides a quantitative basis for assessing prenatal neurodevelopment and characterizing congenital anomalies. Nonetheless, representative three-dimensional (3D) datasets remain scarce due to acquisition challenges, data-sharing restrictions, and limited clinical coverage. However, report-guided 3D fetal brain MRI generation models that accurately reproduce both developmental morphology and focal pathology remain lacking. To address this gap, we propose JEPGeR, a report-guided generative framework that combines joint-embedding predictive architectures (JEPAs) with conditional flow matching. JEPGeR separately encodes qualitative findings, acquisition metadata, and left and right lateral ventricular widths to derive semantic and spatial constraints via dual-level semantic fusion and 3D tissue layout prediction. It further strengthens anatomical constraints during generation by predicting anatomical representations of clean MRI volumes from noisy, partially masked inputs and using these representations to directly modulate multiscale velocity decoding. In extensive experiments on a large-scale retrospective dataset of 12,227 dual-sequence image-report pairs, JEPGeR outperformed seven adapted 3D synthesis baselines (e.g., MAISI-v2, MedSynV2, and RAGText2CT), ranking first in 3D anatomical fidelity, report alignment, and biometric accuracy in both sequences. Its localized anatomical control, gestational consistency, and clinical concordance were further demonstrated in counterfactual editing, mechanistic analysis, developmental centile modeling, and blinded radiological assessment. Together, JEPGeR establishes a practical framework for constructing diverse synthetic cohorts to advance research on fetal neurodevelopment and rare congenital anomalies.",
+   "authors": [
+    "Yijin Li",
+    "Zixuan Deng",
+    "Hongjia Yang",
+    "Ruiqi Liu",
+    "Zihan Li",
+    "Yifei Chen",
+    "Xuguang Bai",
+    "Yi Liao",
+    "Haibo Qu",
+    "Mingxuan Liu",
+    "Qiyuan Tian"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-28T03:45:27+00:00",
+   "url": "https://arxiv.org/abs/2612.44194",
+   "pdf": "https://arxiv.org/pdf/2612.44194",
+   "score": 0.5752,
+   "interest": "methods",
+   "scores": {
+    "water": 0.4998,
+    "meters": 0.5053,
+    "methods": 0.5752
+   }
+  },
+  {
+   "id": "2612.44017",
+   "version": 1,
+   "title": "Whole-Body Safety in Multiagent Manipulation via Reciprocal Barrier Allocation and Graph Neural Networks",
+   "abstract": "Multiple robotic manipulators, each treated as an agent, operating in a confined and non-convex workspace typically face the following coupled safety problem: Maintaining separation depends on how neighboring agents move, while whole-body containment depends on the full geometry of each arm. Centralized coordination can handle these interactions but requires global information and shared computation, whereas our method avoids a central arbiter and online negotiation. In particular, we propose a distributed safety framework that uses reciprocal barrier allocation to assign complementary shares of each pairwise separation constraint to participating agents. Each agent enforces its share using locally available relative kinematics, while a physics-structured relational Graph Neural Network (GNN) captures interagent dynamics and provides a disturbance prior for robust safety filtering. We further introduce a differentiable whole-body containment metric that characterizes articulated-link geometry without requiring conservative bounds or computationally expensive distance-field queries over sampled workspace points. We use an online leakage-regularized correction and momentum observer to bound the remaining estimation error, which is incorporated into a high-order Control Barrier Function (CBF) quadratic program to enforce both inter-agent separation and whole-body containment. We prove forward invariance of the containment and pairwise separation sets under bilateral compliance and establish boundedness of the online estimator. Experiments with up to four manipulators demonstrate collision-free and contained operation across multiple disturbance conditions, including a cyclic hand-off scenario or when there is a non-complying agent.",
+   "authors": [
+    "Phuc Truong Hung Nguyen",
+    "Minh Duc Pham",
+    "Phuc Truong Loc Nguyen",
+    "Truong Thanh Hung Nguyen",
+    "Hoang-Loc Cao",
+    "Khang Vo Thanh Nguyen",
+    "Truong Thinh Nguyen",
+    "Long Tran-Thanh",
+    "Hung Cao"
+   ],
+   "primary": "cs.RO",
+   "categories": [
+    "cs.RO",
+    "cs.MA",
+    "eess.SY"
+   ],
+   "published": "2026-12-27T23:19:33+00:00",
+   "url": "https://arxiv.org/abs/2612.44017",
+   "pdf": "https://arxiv.org/pdf/2612.44017",
+   "score": 0.5728,
+   "interest": "water",
+   "scores": {
+    "water": 0.5728,
+    "meters": 0.5311,
+    "methods": 0.5525
+   }
+  },
+  {
+   "id": "2612.42483",
+   "version": 1,
+   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+   "abstract": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, and team-agent task. We distinguish the number of human users from the number of software agents and organize the literature around six themes. Second, we compare mechanisms for information sharing, team memory, requirement processing and task planning, collaborative execution, privacy and permission governance, and result verification and feedback reuse. We distinguish evidence from real teams, single-human studies, simulated multi-user settings, and pure-agent benchmarks, and catalog selected code and data resources. Third, we examine how locally successful mechanisms can fail across stages and outline open problems in decision-state tracking, permission continuity, commitment stability under replanning, and joint human--machine cost evaluation. This synthesis provides a basis for designing, governing, and evaluating team agents. All the related resources, including research papers, open-source data, and projects, are collected for the community in https://github.com/hw082/awesome-team-agents.",
+   "authors": [
+    "Jianxing Liu",
+    "Wan Huang",
+    "Siqi Meng",
+    "Yilin Xiao",
+    "Yu Liu",
+    "Lihong Wang",
+    "Xixi Rao",
+    "Xiangkun Wang",
+    "Chaofan Pan",
+    "Xuemei Cao",
+    "Chuang Zhou",
+    "Junnan Dong",
+    "Shengyuan Chen",
+    "Qinggang Zhang",
+    "Xiao Huang",
+    "Xin Yang",
+    "Lingfei Ren"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-26T02:31:14+00:00",
+   "url": "https://arxiv.org/abs/2612.42483",
+   "pdf": "https://arxiv.org/pdf/2612.42483",
+   "score": 0.5507,
+   "interest": "water",
+   "scores": {
+    "water": 0.5507,
+    "meters": 0.5273,
+    "methods": 0.5348
    }
   }
  ]

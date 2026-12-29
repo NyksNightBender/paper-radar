@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 29 December 2026** (6 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 29 December 2026** (35 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
+| 0.82 | [Iterative feedback-based time-series anomaly detection with adaptive diffusion models](https://arxiv.org/abs/2612.43676) | Time-series anomaly detection |
+| 0.77 | [Mitigating parameter-induced uncertainty in autoencoder-based anomaly explanation](https://arxiv.org/abs/2612.43683) | Time-series anomaly detection |
 | 0.75 | [SPOT-FM: A Zero-Shot Hypothesis Test for Tabular Anomalies via In-Context Synthetic Contrasts](https://arxiv.org/abs/2612.41767) | Time-series anomaly detection |
-| 0.71 | [Asymptotic Properties and Bias-Corrected Oblique Extensions of Random Forests in High-Dimension, Low-Sample-Size Settings](https://arxiv.org/abs/2612.41815) | Time-series anomaly detection |
-| 0.70 | [Expressivity of Lightweight Decompose-and-Share Time-Series Forecasters: From Error Analysis to Kronecker Lifting](https://arxiv.org/abs/2612.41920) | Time-series anomaly detection |
-| 0.63 | [Orthogonal Preconditioning Axes in Heavy-Tailed Output Spaces: Local Adaptivity Meets Global Spectral Conditioning](https://arxiv.org/abs/2612.41755) | Time-series anomaly detection |
-| 0.63 | [FADGS-PSS: Feature Augmentation on Divergent Geodesic Surface in the Pre-Shape Space](https://arxiv.org/abs/2612.41928) | Time-series anomaly detection |
+| 0.75 | [CLEAR: Contextual Learning based Explanations for Anomaly Reasoning](https://arxiv.org/abs/2612.42518) | Time-series anomaly detection |
+| 0.74 | [Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection](https://arxiv.org/abs/2612.43697) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
