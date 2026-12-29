@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T02:24:15+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 6,
+ "papers": [
+  {
+   "id": "2612.41767",
+   "version": 1,
+   "title": "SPOT-FM: A Zero-Shot Hypothesis Test for Tabular Anomalies via In-Context Synthetic Contrasts",
+   "abstract": "We formulate zero-shot tabular anomaly detection as a composite hypothesis test. $H_0$ states that a fresh query row is drawn from a reference distribution. The alternative is defined by a sampler law. We present SPOT-FM, whose frozen Tab2D predictions serve as a learned, data-adaptive test statistic, instantiated from a user-supplied reference set with no per-dataset training. The test's alternative hypothesis is constructed via minimal-subset perturbation of a fresh inlier row. We prove a data-dependent lower bound on the probability that a uniform-sampler contrast exits the empirical quantile box (Thm. G.1), establish invariance of the test statistic under permutations of the constructed labeled support (Thm. G.5), and decompose deployment risk into pre-training risk, task shift, and a signed sampler-label residual (Prop. G.6). Inference averages predictions over 216 configurations. A split-conformal rank against held-out inliers controls the per-query false-positive rate when those inliers and the null query are exchangeable given the fixed support. On 17 tabular benchmarks SPOT-FM obtains 0.912 average AUC-ROC and 0.735 AUC-PR. Its scores exceed the reported FoMo-0D values (Shen et al., 2025) on 12/17 datasets on each metric, with higher mean AUC-ROC and lower mean AUC-PR.",
+   "authors": [
+    "Mayank Jauhari",
+    "Amir Raza",
+    "Abishek Sankararaman",
+    "Anurag Tripathi",
+    "Vipul Joshi",
+    "Vikash Sharma",
+    "Boris N. Oreshkin"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-25T04:51:57+00:00",
+   "url": "https://arxiv.org/abs/2612.41767",
+   "pdf": "https://arxiv.org/pdf/2612.41767",
+   "score": 0.7528,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6436,
+    "meters": 0.6156,
+    "methods": 0.7528
+   }
+  },
+  {
+   "id": "2612.41815",
+   "version": 1,
+   "title": "Asymptotic Properties and Bias-Corrected Oblique Extensions of Random Forests in High-Dimension, Low-Sample-Size Settings",
+   "abstract": "We analyze two-class random forests in the high-dimension, low-sample-size (HDLSS) regime, where the feature dimension d diverges to infinity while class sample sizes n_1 and n_2 remain fixed. First, we prove that axis-aligned random forests fail under dense weak signals: any tree on n = n_1 + n_2 points inspects at most n - 1 coordinates, and a forest of B trees inspects at most B(n - 1), so the balanced misclassification rate converges to 1/2 whenever the maximum coordinate-wise signal-to-noise ratio vanishes, even as the squared mean separation Delta^2 = ||mu_1 - mu_2||^2 diverges. We also show combinatorially that greedy Gini splitting selects spurious pure-noise splits with zero training impurity with probability tending to one. Second, we examine depth-1 mean-difference oblique random forests (ORFs). Although oblique splits lift the coordinate bottleneck, standard ORFs inherit an HDLSS bias proportional to tr(Sigma_1)/n_1 - tr(Sigma_2)/n_2, causing class collapse under heteroscedasticity or imbalance; moreover, bootstrap resampling amplifies this bias by (2n_i - 1)/n_i. Third, we propose a bias-corrected oblique random forest (BC-ORF) combining subsampling without replacement with an exact finite-sample trace correction, and prove its consistency under mild non-strongly spiked eigenvalue conditions. Under a strongly spiked eigenvalue model, we derive BC-ORF's exact non-zero limiting error and show that dual-space spike deflation restores consistency. Synthetic experiments (including single-point outlier contamination) and leakage-free cross-validation on three public microarray benchmarks (Leukemia, CNS, GLI-85) support the theory and clarify when subsampling ensembles and deflation improve generalization.",
+   "authors": [
+    "Yugo Nakayama"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.LG",
+    "math.ST"
+   ],
+   "published": "2026-12-25T06:08:51+00:00",
+   "url": "https://arxiv.org/abs/2612.41815",
+   "pdf": "https://arxiv.org/pdf/2612.41815",
+   "score": 0.7132,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6034,
+    "meters": 0.601,
+    "methods": 0.7132
+   }
+  },
+  {
+   "id": "2612.41920",
+   "version": 1,
+   "title": "Expressivity of Lightweight Decompose-and-Share Time-Series Forecasters: From Error Analysis to Kronecker Lifting",
+   "abstract": "Decompose-and-share forecasters such as SparseTSF and SWIFT split the look-back window into components, forecast each with one shared linear predictor, and recombine them. This paper asks whether their accuracy depends on the decomposition or on how components exchange information. All such linear models share one structured matrix form, which shows that changing the decomposition does not increase expressivity: a transform followed by its inverse, such as the DCT or SWIFT's Haar wavelet, gives the SparseTSF class. The approximation error splits into two parts: cross-phase leakage, the information from other phases that a shared predictor cannot use, and phase dispersion, the cost of sharing. $K$ Kronecker terms remove a known share of the leakage. We propose the Kronecker-lifted shared forecaster (KL-SF), which keeps one shared predictor and learns to combine phases, with variants matched to the budgets of SparseTSF and SWIFT-Linear. On seven benchmarks, leakage dominates dispersion. Fitted by least squares, KL-SF beats the linear cores and SWIFT-Linear in almost all settings. Trained end-to-end, it improves on the SparseTSF and SWIFT cores, is on par with SparseTSF at equal size, matches SWIFT-Linear on three of six datasets, and trails it slightly on the rest. It clearly beats DLinear, matches CycleNet with several times fewer parameters, and trails FITS, mainly on Weather. Gains are largest where leakage is high and at short horizons, and come mostly from a small coupling that links all phases. At a larger budget, several Kronecker terms work better than a single term with a full coupling matrix.",
+   "authors": [
+    "Hoang-Thang Ta"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-25T08:11:19+00:00",
+   "url": "https://arxiv.org/abs/2612.41920",
+   "pdf": "https://arxiv.org/pdf/2612.41920",
+   "score": 0.7046,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6391,
+    "meters": 0.6653,
+    "methods": 0.7046
+   }
+  },
+  {
+   "id": "2612.41755",
+   "version": 1,
+   "title": "Orthogonal Preconditioning Axes in Heavy-Tailed Output Spaces: Local Adaptivity Meets Global Spectral Conditioning",
+   "abstract": "Modern matrix-orthogonalized optimizers accelerate hidden transformer layers, yet leave heavy-tailed vocabulary output matrices on diagonal AdamW. We prove and verify across a $34\\mathrm{M}$--$252\\mathrm{M}$ Chinchilla ladder that local coordinate adaptivity and global spectral conditioning form orthogonal preconditioning axes addressing distinct pathologies. Under Zipfian skew, negative softmax gradients on unchosen rare tokens share a rank-$1$ mode aligned with the residual mean $\\bar{h}$: diagonal AdamW equalizes row scales across frequencies yet projects this drift onto $\\mathrm{sign}(\\bar{h})$, collapsing embeddings ($\\mathrm{SR}=2.9$--$3.7$). Conversely, dropping second moments fails at steep skew: raw Muon bloats head-to-tail row norms ($2.86\\times$) and hurts rare tokens, while AF-Muon V2 stays collapsed ($\\mathrm{SR}=3.84$) at $9.4\\times$ slower embedding steps. Composing both axes via transposed $\\mathrm{NS}_5$ over AdamW moments (EmbOrth: $8$ lines, $0.0$ MB extra state, $<0.5\\%$ step overhead) retains Hybrid Muon's compute scaling while flattening Fisher-Rao pullback spectra ($-82.9\\%$ at $252\\mathrm{M}$), cutting peak activations $51.5\\%$--$73.2\\%$, and reducing static $\\mathrm{W8A8}$ error $2.81$ pp vs. Hybrid Muon ($18.75$ pp vs. AdamW) at minimal perplexity trade-off. Causal switching, untied dissection, and bias falsification isolate this effect to the softmax output head, establishing a Bulk-vs.-Crest law: spectral conditioning acts not as a perplexity trick, but as an independent geometric lever governing residual outliers and low-bit deployability.",
+   "authors": [
+    "Pengbo Wang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "published": "2026-12-25T04:30:00+00:00",
+   "url": "https://arxiv.org/abs/2612.41755",
+   "pdf": "https://arxiv.org/pdf/2612.41755",
+   "score": 0.633,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6023,
+    "meters": 0.5747,
+    "methods": 0.633
+   }
+  },
+  {
+   "id": "2612.41928",
+   "version": 1,
+   "title": "FADGS-PSS: Feature Augmentation on Divergent Geodesic Surface in the Pre-Shape Space",
+   "abstract": "While data augmentation is crucial in small-sample deep learning scenarios, existing methods often fail to produce sufficiently diverse and semantically consistent samples from limited data. To address the limitation, we propose a Feature Augmentation framework on Divergent Geodesic Surface in the Pre-Shape Space (FADGS-PSS) for the small-sample deep learning and machine learning. Our method introduces a controllable divergence factor to explore regions beyond the original data distribution and increase feature diversity. The divergence factor flexibly balances augmentation diversity and downstream confidence, which is a key trade-off in small-sample regimes. To ensure sample quality, a dual feature selection mechanism is also designed to prune low-confidence outliers and diversity-guided representative selection for downstream tasks. To the best of our knowledge, the proposed framework is the first work that systematically integrates the Geodesic surfaces with controllable divergence into general deep learning pipelines. Extensive experiments on multiple benchmarks demonstrate that incorporating the FADGS-PSS improves the performance of various deep architectures and classifiers in small-sample scenarios and outperforms existing feature augmentation methods. Visualizations further suggest that the augmented feature vectors retain semantic information from the original samples while exhibiting greater diversity.",
+   "authors": [
+    "Gan Hu",
+    "Yuexing Han"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-25T08:22:19+00:00",
+   "url": "https://arxiv.org/abs/2612.41928",
+   "pdf": "https://arxiv.org/pdf/2612.41928",
+   "score": 0.6287,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5558,
+    "meters": 0.5602,
+    "methods": 0.6287
+   }
+  },
+  {
+   "id": "2612.41533",
+   "version": 1,
+   "title": "Refusal Erosion Predicts Which Individually Safe LoRA Adapters Become Unsafe When Merged",
+   "abstract": "Merging LoRA adapters that each refuse harmful requests can produce a model that complies with them, and finding such combinations by testing merges is expensive. We ask what the network reveals about which adapters collude. On 55 public adapters for Qwen2.5-0.5B-Instruct with exhaustive labels for all 1,485 merged pairs, and on a hub with planted colluding pairs, collusion is concentrated: five adapters take part in 88.7% of the colluding pairs, and none of the 570 pairs of adapters that refused every probe alone became unsafe. One forward pass per adapter measures its refusal erosion, the shift of the last-token residual along the refusal direction. Erosion composes almost additively under merging (correlation 0.89 for pairs and for merges of up to 12 adapters, 0.94 on Qwen2.5-1.5B-Instruct), merged compliance rises with merged erosion, and summed single-adapter erosion ranks colluding pairs without merging anything (AUROC 0.889; 0.86 for pairs of non-leaking adapters on the larger model, where such pairs do collude). A refusal-margin model explains these findings and turns them into an audit: suspect pairs are tested first, pairs of two leaking adapters directly, and the rest are covered by merges whose summed erosion stays within a budget, which keeps the certificate of covering-design audits. In real audits of two hubs, it finds every colluding pair (106 and 86) with 9% and 7% fewer merge queries than a fixed capacity of three adapters, which misses 15 and 3.",
+   "authors": [
+    "Orkhan Javadli",
+    "Anni Zimina",
+    "Javad Javadov"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.LG"
+   ],
+   "published": "2026-12-24T20:56:22+00:00",
+   "url": "https://arxiv.org/abs/2612.41533",
+   "pdf": "https://arxiv.org/pdf/2612.41533",
+   "score": 0.6273,
+   "interest": "water",
+   "scores": {
+    "water": 0.6273,
+    "meters": 0.5646,
+    "methods": 0.5801
+   }
+  }
+ ]
+}

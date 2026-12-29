@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 25 December 2026** (14 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 29 December 2026** (6 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.83 | [Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction](https://arxiv.org/abs/2612.40842) | Time-series anomaly detection |
-| 0.83 | [CISE: Time Series Anomaly Detection as Constrained Initial State Estimation](https://arxiv.org/abs/2612.40863) | Time-series anomaly detection |
-| 0.76 | [Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features](https://arxiv.org/abs/2612.39945) | Time-series anomaly detection |
-| 0.72 | [MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms](https://arxiv.org/abs/2612.41219) | Time-series anomaly detection |
-| 0.68 | [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](https://arxiv.org/abs/2612.41423) | Time-series anomaly detection |
+| 0.75 | [SPOT-FM: A Zero-Shot Hypothesis Test for Tabular Anomalies via In-Context Synthetic Contrasts](https://arxiv.org/abs/2612.41767) | Time-series anomaly detection |
+| 0.71 | [Asymptotic Properties and Bias-Corrected Oblique Extensions of Random Forests in High-Dimension, Low-Sample-Size Settings](https://arxiv.org/abs/2612.41815) | Time-series anomaly detection |
+| 0.70 | [Expressivity of Lightweight Decompose-and-Share Time-Series Forecasters: From Error Analysis to Kronecker Lifting](https://arxiv.org/abs/2612.41920) | Time-series anomaly detection |
+| 0.63 | [Orthogonal Preconditioning Axes in Heavy-Tailed Output Spaces: Local Adaptivity Meets Global Spectral Conditioning](https://arxiv.org/abs/2612.41755) | Time-series anomaly detection |
+| 0.63 | [FADGS-PSS: Feature Augmentation on Divergent Geodesic Surface in the Pre-Shape Space](https://arxiv.org/abs/2612.41928) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
