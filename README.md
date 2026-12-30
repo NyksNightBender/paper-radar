@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 29 December 2026** (36 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 30 December 2026** (16 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.82 | [Iterative feedback-based time-series anomaly detection with adaptive diffusion models](https://arxiv.org/abs/2612.43676) | Time-series anomaly detection |
-| 0.77 | [Mitigating parameter-induced uncertainty in autoencoder-based anomaly explanation](https://arxiv.org/abs/2612.43683) | Time-series anomaly detection |
-| 0.75 | [SPOT-FM: A Zero-Shot Hypothesis Test for Tabular Anomalies via In-Context Synthetic Contrasts](https://arxiv.org/abs/2612.41767) | Time-series anomaly detection |
-| 0.75 | [A predictive framework for non-stationary change-point detection](https://arxiv.org/abs/2612.45359) | Time-series anomaly detection |
-| 0.75 | [CLEAR: Contextual Learning based Explanations for Anomaly Reasoning](https://arxiv.org/abs/2612.42518) | Time-series anomaly detection |
+| 0.73 | [Tropical Cyclone Recurving Detection Using Deep Learning](https://arxiv.org/abs/2612.46806) | Time-series anomaly detection |
+| 0.68 | [ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation](https://arxiv.org/abs/2612.45895) | Time-series anomaly detection |
+| 0.68 | [GNSS Interference Source Localization by Dual-attribute Scoring method with ADS-B Crowdsourcing Data](https://arxiv.org/abs/2612.46456) | Time-series anomaly detection |
+| 0.68 | [Regime-Aware Forecasting with Adaptive Conformal Prediction and Switch-Localization Uncertainty](https://arxiv.org/abs/2612.45630) | Time-series anomaly detection |
+| 0.67 | [After the First Misread: Local Error Propagation in Rewritable Associative Memory](https://arxiv.org/abs/2612.46963) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why

@@ -1,0 +1,455 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T07:54:00+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 16,
+ "papers": [
+  {
+   "id": "2612.46806",
+   "version": 1,
+   "title": "Tropical Cyclone Recurving Detection Using Deep Learning",
+   "abstract": "This study investigates a deep learning-based temporal anomaly detection framework for identifying tropical cyclone recurving events from cyclone-centred infrared satellite imagery. A shared ImageNet-pretrained ResNet50 backbone extracts features from image pairs separated by three hours. The extracted features are concatenated, projected into a 2048-dimensional embedding space and $L_2$-normalized. Feature adaptation combines a compactness objective with an Elastic Weight Consolidation (EWC)-inspired regularizer to learn a normal-reference representation. Anomaly scores are then computed using the mean Euclidean distance to the two nearest reference embeddings. The framework is evaluated on twelve tropical cyclones, with four used for normal-reference training and eight for testing. For each test sequence, the maximum anomaly score is selected as a candidate temporal anchor and compared with the available reference recurving annotations. Exact temporal alignment is obtained for four cyclones, while seven exhibit a discrepancy of no more than three hours. These results indicate the potential of satellite-based temporal anomaly analysis using deep learning for retrospective recurving localization.",
+   "authors": [
+    "Niladri B. Puhan",
+    "Hemant Kumar",
+    "P. S. Raghava Reddy",
+    "Sandeep Pattnaik",
+    "Smarth Bansal"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-29T15:33:44+00:00",
+   "url": "https://arxiv.org/abs/2612.46806",
+   "pdf": "https://arxiv.org/pdf/2612.46806",
+   "score": 0.7262,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6844,
+    "meters": 0.6573,
+    "methods": 0.7262
+   }
+  },
+  {
+   "id": "2612.45895",
+   "version": 1,
+   "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
+   "abstract": "Healthcare claims fraud detection seeks to identify suspicious billing and prevent fraudulent payments. Graph-based methods capture relationships among healthcare entities, but anomaly scores alone do not provide interactive explanations, integrate billing statistics, time series, and policy text, or reveal recurring fraud patterns. We present ClaimPilot, an agentic system for auditable investigation of anomalous Medicare claims. The system builds a heterogeneous claims graph from public synthetic Medicare records and applies AHEAD and GAD-NR to identify anomalous entities. A large language model (LLM) agent coordinates four local explanation tools: detector attribution, statistical analysis, temporal analysis, and policy pattern mapping. Global concept rules summarize recurring detector behavior, while cross-view analysis checks whether complementary evidence supports a finding or suggests a legitimate explanation. Through natural-language conversations, domain experts can inspect supporting records and visualizations, test alternative explanations, and refine the investigation across multiple rounds. ClaimPilot assembles the findings into evidence-linked reports that help experts interpret anomalies and select claims for further review.",
+   "authors": [
+    "Xiangyu Wen",
+    "Xuchen Li",
+    "Ronald Hagan",
+    "Ning Wang",
+    "Kaixiong Zhou"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.IR",
+    "cs.LG"
+   ],
+   "published": "2026-12-29T04:12:24+00:00",
+   "url": "https://arxiv.org/abs/2612.45895",
+   "pdf": "https://arxiv.org/pdf/2612.45895",
+   "score": 0.6784,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6463,
+    "meters": 0.6148,
+    "methods": 0.6784
+   }
+  },
+  {
+   "id": "2612.46456",
+   "version": 1,
+   "title": "GNSS Interference Source Localization by Dual-attribute Scoring method with ADS-B Crowdsourcing Data",
+   "abstract": "Global navigation satellite system (GNSS) interference can cause navigation quality degradation, reporting interruptions, or kinematic inconsistencies in Automatic Dependent Surveillance-Broadcast (ADS-B) data.Although anomaly-detection labels provide spatial evidence for localization, false positives, missed detections, and nonuniform flight-route sampling degrade position estimation. To address these factors, an event-adaptive label-field log-score localization (LFL) method is proposed to estimate the GNSS interference source position by utilizing both normal and anomalous ADS-B observations.For each candidate source location, LFL calibrates a distance-dependent logistic response according to the event normal and anomalous ADS-B observations.Candidate scores combine anomalous-observation support with penalties for assigning high anomaly probabilities to normal observations. LFL is evaluated using two retrospective events with three label fields each, together with controlled semi-synthetic experiments that preserve measured flight trajectories. Across the six event-screening combinations, the median geodesic distance to the reference source locations is 12.3 km for LFL, compared with 17.4 km for the line-of-sight-only baseline. Across six controlled settings, incorporating the normal-observation score reduces median localization error relative to scoring anomalous observations alone. High missed-detection rates, sparse source-related anomalies, and strongly directional effects increase localization error. These results support localization from imperfect ADS-B labels when both classes retain informative spatial contrast compatible with the radial response.",
+   "authors": [
+    "Xiang Tian",
+    "Zhipeng Wang",
+    "Xin Chen"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-29T11:55:47+00:00",
+   "url": "https://arxiv.org/abs/2612.46456",
+   "pdf": "https://arxiv.org/pdf/2612.46456",
+   "score": 0.6782,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6104,
+    "meters": 0.6073,
+    "methods": 0.6782
+   }
+  },
+  {
+   "id": "2612.45630",
+   "version": 1,
+   "title": "Regime-Aware Forecasting with Adaptive Conformal Prediction and Switch-Localization Uncertainty",
+   "abstract": "Time series with regime switches pose a coupled inference problem: abrupt changes degrade forecasting performance, destabilize predictive uncertainty, and make regime boundaries uncertain. We introduce a unified regime-aware framework addressing forecasting, latent regime discovery, predictive uncertainty quantification, and switch-localization uncertainty. The framework uses a deep switching state-space model (DS$^3$M) as its forecasting backbone, whose discrete latent states jointly support nonlinear prediction and regime identification without a separate change-point detector. Its forecasts are combined with Aggregated Adaptive Conformal Inference (AgACI), which adapts to changes in the residual distribution while aggregating multiple adaptation rates to avoid manual tuning. To quantify uncertainty in regime boundaries, we introduce a switch-localization uncertainty layer that constructs candidate sets using Bayesian, conformal, bootstrap, and block-permutation procedures. We evaluate the framework on six datasets and through controlled synthetic experiments covering forecasting accuracy, regime recovery, predictive-interval calibration, and switch localization. DS$^3$M provides competitive forecasts and interpretable latent regime structure, while AgACI yields narrow intervals among well-calibrated methods without manual rate selection. The localization procedures reveal when regime boundaries are precisely identified and when heterogeneous changes lead to substantial localization uncertainty. These results highlight the importance of jointly assessing predictive and switch-localization uncertainty in nonlinear regime-switching time series.",
+   "authors": [
+    "Echo Diyun Lu",
+    "Charles Findling",
+    "Marianne Clausel",
+    "Alessandro Leite",
+    "Wei Gong",
+    "Pierric Kersaudy"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-28T22:33:55+00:00",
+   "url": "https://arxiv.org/abs/2612.45630",
+   "pdf": "https://arxiv.org/pdf/2612.45630",
+   "score": 0.6765,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6113,
+    "meters": 0.6376,
+    "methods": 0.6765
+   }
+  },
+  {
+   "id": "2612.46963",
+   "version": 1,
+   "title": "After the First Misread: Local Error Propagation in Rewritable Associative Memory",
+   "abstract": "When an associative memory overwrites a value, it may have to retrieve the old value to subtract it. A wrong prediction then changes what the memory will read next. We study a single matrix storing $\\lfloor d^2/(54\\log d)\\rfloor$ random keys with $d$ random codewords under uniform random overwrites. Although the fraction of misclassified keys stays vanishingly small over a common superpolynomial horizon with high probability, hard subtraction incurs $Θ(d)$ expected errors on the first misread key's next $d$ visits. A first error within $d^5$ edits is rare at this load. Two signed rules use anomalously negative scores to restore a mistakenly subtracted codeword and incur $O_τ(1)$ expected errors after the same fault for any fixed threshold $τ\\in[1/2,1)$. The separation holds from clean initialization for fixed $τ\\in[.62,1)$. Fractional nonnegative subtraction can also suppress repeated errors while a residual persists.",
+   "authors": [
+    "Yucheng Xiao"
+   ],
+   "primary": "cs.DS",
+   "categories": [
+    "cs.DS",
+    "cs.LG"
+   ],
+   "published": "2026-12-29T17:05:17+00:00",
+   "url": "https://arxiv.org/abs/2612.46963",
+   "pdf": "https://arxiv.org/pdf/2612.46963",
+   "score": 0.6717,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6282,
+    "meters": 0.5802,
+    "methods": 0.6717
+   }
+  },
+  {
+   "id": "2612.46394",
+   "version": 1,
+   "title": "Noise-Aware Spatial Sampling of Magnetic Flux Leakage Fields With Circular Sensor Arrays",
+   "abstract": "Magnetic flux leakage (MFL) inspection of cylindrical ferromagnetic structures such as pipelines and wire ropes commonly uses a circular array of $C$ sensors scanned over $N$ axial positions. Raising $C$ or $N$ recovers finer defect detail and sharpens localization, but increases hardware and data overhead, especially since adding circumferential sensors $C$ is costlier than adding axial samples $N$. Rather than selecting $(C, N)$ empirically, we develop a physics-based spatial sampling framework grounded in exterior cylindrical magnetostatics. Starting from a coupled angular-axial lift-off decay bound, we combine field attenuation with sensor noise to define the observable spatial band. Because unfiltered point sensors still fold out-of-band harmonics into this band, we next derive a computable alias-plus-noise error bound that translates target reconstruction accuracy and finite-scan mismatch into a concrete sampling grid $(C, N)$. Since defect localization relies on spatial derivatives that amplify residual aliasing, we further formulate an alias-aware Fisher information matrix and Cramér-Rao bound (CRB) to assess template-based localization precision on the chosen grid. Certified grids use at most 4.7% more samples than a finite flat-spectrum benchmark. In surface-charge slot simulations, a hardware-weighted design achieves 4.6 dB spatial denoising using 3.86 times the samples of the 49x57 nominal grid, and empirical localization standard deviations are within 4.5% of the CRB. Overall, this framework provides a quantitative analytical basis for balancing hardware cost, reconstruction fidelity, and localization precision in circular-array MFL sensor design.",
+   "authors": [
+    "Siyu You",
+    "Boyuan Gu",
+    "Shengbo Xu",
+    "Shuaiqi Cheng",
+    "Huayi Gou"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-29T11:10:32+00:00",
+   "url": "https://arxiv.org/abs/2612.46394",
+   "pdf": "https://arxiv.org/pdf/2612.46394",
+   "score": 0.6556,
+   "interest": "water",
+   "scores": {
+    "water": 0.6556,
+    "meters": 0.5705,
+    "methods": 0.6042
+   }
+  },
+  {
+   "id": "2612.45970",
+   "version": 1,
+   "title": "Privacy Leakage Before Exact Recovery: Spatiotemporal Mutual Information Bounds for Decentralized Federated Learning",
+   "abstract": "Decentralized federated learning (DFL) removes the server but does not remove privacy leakage; it redistributes leakage over the communication graph and makes privacy exposure a spatio-temporal process. In this setting, honest-but-curious colluding nodes accumulate information by observing repeated exchanges over time, and two collusion sets of the same size can induce sharply different risks when they occupy different positions in the topology. This paper develops a mutual-information framework for quantifying that finite-horizon, placement-dependent leakage gap. Starting from the recursion for decentralized stochastic gradient descent (D-SGD), the paper derives a protocol-exact stacked observation model for colluding nodes. The resulting theory yields a projection bound on cumulative leakage under a quadratic Gaussian model. It also clarifies how posterior uncertainty contracts before ideal noiseless exact recovery is even conceivable. At a one-bit threshold, adding this bound raises the low-leakage certification rate from 54.2% to 84.8%. Earlier observations can help a coalition suppress interference in subsequent aggregate messages and reverse leakage rankings before exact recovery. Across five topology classes, a structural criterion established or ruled out second-round reversals in 94.3% of comparisons where neither coalition could isolate the target input. Experiments on MNIST, CIFAR-10, and CINIC-10 show that, under aggregation, coalitions selected by Gaussian mutual information achieve higher mean image reconstruction quality than those selected by distance. On CINIC-10, initial gradient separability is associated with higher mean reconstruction quality at matched distances. The overall security implication is that DFL privacy is jointly determined by topology, placement, and horizon rather than by collusion-set size alone.",
+   "authors": [
+    "Han Sun",
+    "Chenyu Zhang",
+    "Xinchen Lyu"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CR",
+    "cs.DC"
+   ],
+   "published": "2026-12-29T05:33:47+00:00",
+   "url": "https://arxiv.org/abs/2612.45970",
+   "pdf": "https://arxiv.org/pdf/2612.45970",
+   "score": 0.6529,
+   "interest": "water",
+   "scores": {
+    "water": 0.6529,
+    "meters": 0.586,
+    "methods": 0.6343
+   }
+  },
+  {
+   "id": "2612.47153",
+   "version": 1,
+   "title": "Trojan Workers in Decentralized LLM Inference",
+   "abstract": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve defensive disruption. We run an exact local simulation of layer-sharded inference on two open-weight models (Ministral-3-8B and Qwen3-4B) and evaluate generated Python programs in an isolated unit-test sandbox. Our stealthy Trojan worker estimates the next token from its single layer's hidden state alone, then nudges activations strictly along directions typical of normal runs and within normal magnitude bounds. Our single-layer Trojan strategy succeeds at both evading statistical anomaly monitors and altering generated code. Aligning edits with normal activation directions drops per-token detection AUROC from near-perfect on random or norm-matched noise down to near-chance, avoiding rollback alarms so most tokens still flow through the Trojan worker. These stealthy edits alter generated Python programs on roughly half to over two-thirds of affected tasks and break working solutions, though aggregate pass@1 stays flat on compact 4B-8B models because breaking working programs is offset by flipping failing outputs into passing. Overall, single-layer monitor evasion with active output perturbation is achievable in layer-sharded swarms, leaving net functional sabotage to be tested on larger models or with coordinated multi-layer workers.",
+   "authors": [
+    "Niccolò Ronchetti"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+   ],
+   "published": "2026-12-29T18:47:22+00:00",
+   "url": "https://arxiv.org/abs/2612.47153",
+   "pdf": "https://arxiv.org/pdf/2612.47153",
+   "score": 0.6333,
+   "interest": "water",
+   "scores": {
+    "water": 0.6333,
+    "meters": 0.5772,
+    "methods": 0.616
+   }
+  },
+  {
+   "id": "2612.46383",
+   "version": 1,
+   "title": "DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization",
+   "abstract": "We aim to alleviate the substantial computational and memory demands of Diffusion Transformers (DiTs) via Post-Training Quantization (PTQ). State-of-the-art PTQ methods typically employ group quantization or rotation-based techniques to achieve low-bit quantization; however, directly applying these methods to DiT models introduces novel challenges: 1) the activation/outlier distributions vary significantly across timesteps, and 2) conditional inputs to the adaptive normalization layers (adaLN) prevent offline rotation and weight absorption (as the adaLN parameters, $γ$ and $β$, must be calculated online from these inputs). To address these challenges, we propose a timestep-aware and rotation-efficient Diffusion Transformer Quantization (DiTQ) framework. Concretely, our method performs group quantization by categorizing the channels into groups. To handle the first challenge, we introduce a Timestep-Aware Reordered Grouping (TAG) strategy, which creates timestep-dependent groups for dynamic group-wise quantization. To address the second challenge, we introduce Dynamic-Size Partial Rotation (DSPR), which applies local rotations to selected outlier groups. Empirically, DiTQ improves the FID by 2.42 points over the baseline for DiT-XL/2 under W4A4 quantization on ImageNet 256$\\times$256 with 100 denoising steps, while requiring only 2.39% of the online rotation computation cost of full rotation. Extensive experiments demonstrate the effectiveness and generalizability of our proposed DiTQ framework.",
+   "authors": [
+    "Guanru Wang",
+    "Yuan Gao",
+    "Weizhong Zhang",
+    "Jin-Gang Yu",
+    "Gui-Song Xia"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-29T11:01:29+00:00",
+   "url": "https://arxiv.org/abs/2612.46383",
+   "pdf": "https://arxiv.org/pdf/2612.46383",
+   "score": 0.6223,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5878,
+    "meters": 0.5876,
+    "methods": 0.6223
+   }
+  },
+  {
+   "id": "2612.45723",
+   "version": 1,
+   "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+   "abstract": "Unlike single-agent systems, multi-agent systems (MAS) built on large language models coordinate tasks across agents with different roles and permissions. This collaboration allows attacks to reach agents with broader permissions through messages or shared state, and individually permitted actions to combine into harm. Existing evaluations leave gaps in connecting attack propagation to verified consequences. Single-agent benchmarks assess attacks on individual agents; attribution from multi-agent traces does not itself establish service effects, and traditional cyber ranges primarily evaluate infrastructure security. Scaling evaluation also creates a tension between efficient environment reuse and containment of residual state. We present MASRange, a live cyber range that recreates declared agent dependencies in fresh trial environments, links interactions through call trees, and verifies outcomes against security properties using service records. We evaluate four attacks across GPT-4.1 and Gemini 3.1 Pro. In memory poisoning, clerk agents that never saw the original email scheduled payments to an account not on file in 23 of 24 memory-poisoning trials, revealing downstream actions absent from the target agent's breach rate. Trace-based scoring and service verdicts disagreed in 1 of 148 trials, exposing a leak the service rule missed after a relaying agent truncated the tracked identifier. These findings show why MAS evaluation must follow effects across agents and validate the rules used to recognize harm.",
+   "authors": [
+    "Nahom Birhan",
+    "Nanzi Yang",
+    "Daniel Takabi"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CR",
+    "cs.MA"
+   ],
+   "published": "2026-12-29T00:58:00+00:00",
+   "url": "https://arxiv.org/abs/2612.45723",
+   "pdf": "https://arxiv.org/pdf/2612.45723",
+   "score": 0.6223,
+   "interest": "water",
+   "scores": {
+    "water": 0.6223,
+    "meters": 0.5452,
+    "methods": 0.5985
+   }
+  },
+  {
+   "id": "2612.46307",
+   "version": 1,
+   "title": "ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping",
+   "abstract": "EEG-based dementia classification often degrades under clinically realistic subject-wise evaluation due to non-stationarity and large inter-subject variability. A key modeling limitation is relation compression: many EEG-GNN pipelines encode functional connectivity as scalar edge weights and blur interaction structure during message passing, while models may also exploit subject-specific cues. We propose ST-BiT, a Spatio-Temporal Bipartite Transformer that represents electrodes as node tokens and functional interactions as explicit, learnable edge tokens. Edge tokens preserve pairwise coupling patterns and are updated only from their endpoint electrodes via incidence-masked cross-attention, while electrode tokens aggregate information only from incident edges. Window-wise sparse graphs are constructed from time-sample correlations of band-limited signals to sparsify and initialize edge tokens. ST-BiT combines this interaction-preserving backbone with temporal self-attention, lightweight band attention, and domain-adversarial alignment to reduce subject bias. On OpenNeuro ds006036 (eyes-open with photic stimulation), using leakage-free subject-wise stratified 5-fold cross-validation with nested model selection, ST-BiT achieves 93.0% accuracy for CN vs. (AD+FTD) and 76.1% for CN/AD/FTD, outperforming classical ML and GNN baselines under identical folds. To assess robustness across recording states and align with prior work on this cohort, we also evaluate on the ds004504 (eyes-closed) dataset.",
+   "authors": [
+    "Siddhant Ujjain",
+    "Vaibhav Kagathara",
+    "Pooja Singh",
+    "Tapan Gandhi",
+    "Sandeep Kumar"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-29T09:51:17+00:00",
+   "url": "https://arxiv.org/abs/2612.46307",
+   "pdf": "https://arxiv.org/pdf/2612.46307",
+   "score": 0.6158,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5718,
+    "meters": 0.5934,
+    "methods": 0.6158
+   }
+  },
+  {
+   "id": "2612.46011",
+   "version": 1,
+   "title": "Meaningful Probabilistic Data Deletion Under Dependencies",
+   "abstract": "Deleting a sensitive value does not prevent its re-inference from retained data through dependencies. Blocking this leakage often requires additional deletions. Recent work formalizes a guarantee we call Semantic Erasure Against Leakage (Seal): the adversary's belief in the deleted value must not exceed its prior based on background knowledge alone. Enforcing Seal can cause substantial over-deletion, suppressing data that raises belief only slightly above the prior. We study Differential Seal (Diff-Seal), a relaxation that bounds this increase by a user-chosen multiplicative factor. The adversary observes both the retained data and the deletion pattern, i.e., which cells were deleted. The bound holds for any adversary whose inferences rely on background knowledge and known dependencies. We model exact and approximate dependencies as weighted rules and bound the inferences they support from retained data. We separately control leakage from the deletion pattern through masking privacy, a guarantee in the style of differential privacy. We prove how these bounds compose, develop two mechanisms satisfying Diff-Seal, and establish limits on how much any mechanism satisfying masking privacy can adapt its mask to the deleted value. On seven datasets, capping belief at 1.25 times the baseline prior avoids 33% to 65% of the auxiliary deletions made by a minimal Seal mask.",
+   "authors": [
+    "Vishal Chakraborty",
+    "Youri Kaminsky",
+    "Sharad Mehrotra",
+    "Felix Naumann",
+    "Sarvesh Pandey",
+    "Arnav Abhijit Dhariya"
+   ],
+   "primary": "cs.DB",
+   "categories": [
+    "cs.DB"
+   ],
+   "published": "2026-12-29T06:12:09+00:00",
+   "url": "https://arxiv.org/abs/2612.46011",
+   "pdf": "https://arxiv.org/pdf/2612.46011",
+   "score": 0.6097,
+   "interest": "water",
+   "scores": {
+    "water": 0.6097,
+    "meters": 0.5548,
+    "methods": 0.6075
+   }
+  },
+  {
+   "id": "2612.46914",
+   "version": 1,
+   "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+   "abstract": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a controlled boundary-integrity benchmark for multi-tenant agent memory. Across 14,400 responses from two open-weights instruction-tuned models, boundary-preserving retrieval produces 0 of 2,400 boundary-invalid recalls, while cross-boundary retrieval produces 2,378 of 2,400 boundary-invalid recalls (99.1%). This is a failure rate conditional on exposure: it measures what the agent does once evidence from several tenants reaches its context, not how often deployed systems put it there. Neither cautious prompting nor per-tenant block rendering materially reduces the failure. We further show that opaque fragment provenance is insufficient for post-hoc verification: reliable verification requires a trusted signal of whether the supplying fragments share a boundary, which a store can provide without revealing tenant identity.",
+   "authors": [
+    "Aditya Jain",
+    "Anmol Pandey",
+    "Liang Chen"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "published": "2026-12-29T16:43:44+00:00",
+   "url": "https://arxiv.org/abs/2612.46914",
+   "pdf": "https://arxiv.org/pdf/2612.46914",
+   "score": 0.597,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5855,
+    "meters": 0.5506,
+    "methods": 0.597
+   }
+  },
+  {
+   "id": "2612.45793",
+   "version": 1,
+   "title": "SLNR-Based Distributed DRL Beamforming for Multi-Cell Interference Mitigation",
+   "abstract": "A deep reinforcement learning (DRL)-based framework for interference mitigation in multi-cell cellular networks through joint local channel estimation, beamforming design, and power allocation is proposed. Unlike conventional methods that typically require perfect, global channel state information (CSI) or rely on outdated CSI estimates, the proposed approach exploits only the received uplink pilot signals to exploit the beamforming structure. It jointly estimates downlink CSI, transmit beam- forming, and power allocation to maximize the overall sum-rate during training. Downlink CSI is estimated using uplink pilots in both orthogonal and pilot contamination scenarios. While most existing DRL-based methods use the signal-to-interference-plus- noise ratio (SINR)-based reward, which requires global CSI, the proposed method adopts a signal-to-leakage-plus-noise ratio (SLNR)-based reward, which depends solely on locally available information at each base station. This SLNR-based design enables fully distributed learning without requiring inter-cell signaling. Simulation results show that the proposed algorithm achieves performance close to state-of-the-art SINR-based methods that assume perfect and global CSI, while significantly outperforming existing learning-based approaches in terms of sum-rate.",
+   "authors": [
+    "Madan Dahal",
+    "Mojtaba Vaezi"
+   ],
+   "primary": "eess.SP",
+   "categories": [
+    "eess.SP"
+   ],
+   "published": "2026-12-29T02:27:28+00:00",
+   "url": "https://arxiv.org/abs/2612.45793",
+   "pdf": "https://arxiv.org/pdf/2612.45793",
+   "score": 0.5804,
+   "interest": "water",
+   "scores": {
+    "water": 0.5804,
+    "meters": 0.5522,
+    "methods": 0.5466
+   }
+  },
+  {
+   "id": "2612.45905",
+   "version": 1,
+   "title": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+   "abstract": "Scientific ideation sets the direction of a research project and is the starting point of automated research systems. Existing methods either wrap the model in workflows that imitate the visible process of human ideation or train it to map a research gap directly to an idea. Both tell the model to think but not how to think, so the reasoning behind an idea stays unstructured and the idea it produces is often vague. Drawing on how scientists actually think, we propose \\textbf{CreaThink}, which teaches a language model how to think by turning the methods of creative thought into typed cognitive operations of its own reasoning. Six operators, three that deepen the idea under consideration and three that move the reasoning to a new one, make every step a declared and checkable move, and the mechanism the reasoning converges on is written into a full proposal. Learning to think this way requires training trajectories, yet ideation has no verifiable answer to certify them, so we construct a trajectory dataset by oracle-guided synthesis: a teacher reasons from a published paper's research gap toward its idea, using the paper only as navigation under anti-leakage constraints, and fine-tuning on the surviving trajectories yields a model that thinks with these operations natively. \\textbf{CreaThink} outperforms all baselines on every InnoEval dimension and raises the total by \\textbf{8.9\\%}, achieves the best overall score on LiveIdeaBench with a \\textbf{9.2\\%} gain in originality, and distills into an 8B model that surpasses all same-backbone baselines by \\textbf{18.7\\%}.",
+   "authors": [
+    "Keyu Zhao",
+    "Qingbin Zeng",
+    "Fengli Xu",
+    "Fanjin Zhang",
+    "Yong Li",
+    "Jie Tang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-29T04:20:48+00:00",
+   "url": "https://arxiv.org/abs/2612.45905",
+   "pdf": "https://arxiv.org/pdf/2612.45905",
+   "score": 0.5788,
+   "interest": "meters",
+   "scores": {
+    "water": 0.5531,
+    "meters": 0.5788,
+    "methods": 0.5608
+   }
+  },
+  {
+   "id": "2612.46199",
+   "version": 1,
+   "title": "OR-Talk: Occlusion-Robust Lip Synchronization via Selective Appearance Transport",
+   "abstract": "Audio-driven lip synchronization modifies mouth motion according to a target speech signal while preserving identity and head pose. Under facial occlusion, existing methods often distort or remove foreground occluders, since preserving occluder appearance conflicts with audio-driven control of mouth shape. We propose OR-Talk, which formulates occluder recovery as an appearance transport problem. Based on this formulation, we introduce Occlusion Adaptive Transport (OAT) to selectively transfer the appearance cues needed for occluder reconstruction from the identity features to the decoder. To avoid leaking mouth information during this process, we construct paired identity conditions with matched head poses but different mouth shapes. This design preserves occluder appearance while keeping the mouth shape controlled by the input audio. Experiments show competitive performance on standard benchmarks and substantially improved robustness to facial occlusion. Under 50--100\\% mouth occlusion, OR-Talk improves PSNR by 6.65dB and reduces OCC-E by 51.6\\% compared with X-Dub.",
+   "authors": [
+    "Zhiming Gao",
+    "Zhupeng Jiang",
+    "Yujing Ren",
+    "Xinyi Jiang",
+    "Wenzhu Yang",
+    "Yujian Liu",
+    "Peng Cao",
+    "Xiaoli Liu"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "published": "2026-12-29T08:34:29+00:00",
+   "url": "https://arxiv.org/abs/2612.46199",
+   "pdf": "https://arxiv.org/pdf/2612.46199",
+   "score": 0.541,
+   "interest": "water",
+   "scores": {
+    "water": 0.541,
+    "meters": 0.5276,
+    "methods": 0.5254
+   }
+  }
+ ]
+}
