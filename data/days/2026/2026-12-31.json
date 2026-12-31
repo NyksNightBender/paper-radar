@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T07:57:06+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 13,
+ "papers": [
+  {
+   "id": "2612.48106",
+   "version": 1,
+   "title": "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
+   "abstract": "Anomaly and novelty detectors are often deployed in settings where accidental input perturbations can have costly consequences. This becomes even more challenging when the perturbations are intentional and of a \"worst-case\" nature. We develop worst-case robustness certification for Deep Large-Margin Support Vector Data Description (DLM-SVDD), which scores an input by its squared distance from a learned center in a kernel feature space. We certify the existing DLM-SVDD scoring and decision rule, and we add a training objective that targets the certified AUROC and gives a small further gain. To the best of our knowledge, our work is the first deterministic robustness certification of a sphere-based detector for semi-supervised anomaly detection, where a small number of labeled anomalies are used during training. In particular, by combining the geometry behind the decision-making of DLM-SVDD with a certified bound on how much the input representation can move under input perturbations, we compute, for each input, a radius within which its prediction is guaranteed to remain unchanged. We also extend the guarantee from individual predictions to the overall ranking of normal and anomalous samples, and analyze how tight the certificates are. Experiments on Fashion-MNIST, CIFAR-10, and CIFAR-100 show that certified DLM-SVDD gives higher certified AUROC than the certified one-class detector OCSDF and a semi-supervised variant of it on CIFAR-10 and CIFAR-100, and matches the semi-supervised variant on Fashion-MNIST. Certified DLM-SVDD also gives higher certified AUROC than post-hoc median smoothing on all three datasets.",
+   "authors": [
+    "Alireza Dastmalchi Saei",
+    "Mohammad Mahmoody"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CR"
+   ],
+   "published": "2026-12-30T09:38:59+00:00",
+   "url": "https://arxiv.org/abs/2612.48106",
+   "pdf": "https://arxiv.org/pdf/2612.48106",
+   "score": 0.748,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6958,
+    "meters": 0.6304,
+    "methods": 0.748
+   }
+  },
+  {
+   "id": "2612.48424",
+   "version": 1,
+   "title": "Adaptive Random Forests from Online Learning and Testing by Betting",
+   "abstract": "Online tree ensembles, notably Adaptive Random Forests (ARF), are standard for learning from non-stationary streams, yet key design choices remain largely heuristic. We revisit ARF from an online learning perspective and show that its design reduces to two questions: how to aggregate an evolving pool of trees, and how to renew that pool. For aggregation, we weight trees with an algorithm that has a dynamic regret guarantee, bounding the ensemble's loss relative to the best time-varying mixture of tree losses in hindsight. For pool updates, we replace detector-driven resets with a multiscale schedule: trees receive different base lifetimes, and challengers are introduced ahead of each tree's renewal deadline. Challengers train alongside incumbents, and anytime-valid tests on their paired losses determine promotion. We show that false promotions are controlled across all comparisons, that, with high probability, a challenger with a persistent advantage is promoted within a bounded delay if tested long enough, and that, under explicit coverage and quality conditions, the ensemble's loss stays close to that of an oracle that restarts learning at every change point. On 33 real-world streams, our Online Random Forest (ORF) reduces aggregate loss relative to native ARF by 32.8% in classification and 26.3% in regression. The same reweighting lowers streaming gradient boosting's aggregate loss, extending the approach beyond bagging.",
+   "authors": [
+    "Salim I. Amoukou",
+    "Saumitra Mishra",
+    "Manuela Veloso"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-30T13:16:26+00:00",
+   "url": "https://arxiv.org/abs/2612.48424",
+   "pdf": "https://arxiv.org/pdf/2612.48424",
+   "score": 0.7147,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6256,
+    "meters": 0.6256,
+    "methods": 0.7147
+   }
+  },
+  {
+   "id": "2612.47423",
+   "version": 1,
+   "title": "Hardness Is Not Enough: What Contrastive Error Audits Identify",
+   "abstract": "Contrastive error auditors rank pool items by their resemblance to synthetic corruptions, and harder, more plausible corruptions are generally preferred. We prove that no criterion computed from population testing difficulty can certify how well such an auditor ranks real errors. With the pool, error prevalence, representation and real error process held fixed, two corruptions can share the complete binary testing region, and hence the optimal ROC curve, every binary Bayes risk and every $f$-divergence, while their optimal scores rank the real errors optimally and in exact reverse. This holds on every atomless pool with a nonconstant error posterior, at every continuous difficulty level, and an exact criterion decides it on finite pools. Fidelity, in contrast, is sufficient: audit regret is bounded by the ranking discrepancy, at most total variation, between the corruption and the error distribution plus the contrastive AUC shortfall. Representative error labels support selection among independently fixed auditors. Crossed detector interventions, including a prespecified replication, show error-dependent corruption preferences. For two detectors on FB15k-237, these persist at every tested anomaly ratio and in every seed. Image experiments show the dependence at matched measured difficulty. Across human-error studies, harder corruptions audit worse in some and better in others. Synthetic corruptions should therefore be justified against the target error process and evaluated on held-out target errors beside controls fitted with the same labels.",
+   "authors": [
+    "Dimitrios Diakoloukas",
+    "Kyparissis Kyparissis",
+    "Theodoros Tsampouris",
+    "Dimitrios-Nikitas Nastos",
+    "Andreas L. Symeonidis"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "stat.ML"
+   ],
+   "published": "2026-12-29T22:26:24+00:00",
+   "url": "https://arxiv.org/abs/2612.47423",
+   "pdf": "https://arxiv.org/pdf/2612.47423",
+   "score": 0.6789,
+   "interest": "methods",
+   "scores": {
+    "water": 0.635,
+    "meters": 0.5806,
+    "methods": 0.6789
+   }
+  },
+  {
+   "id": "2612.48374",
+   "version": 1,
+   "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
+   "abstract": "As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabulary secrets and fail to provide interpretable localization of the semantic concepts or text spans driving exposure. We present PrivSpec, an interpretable privacy auditing framework built on pretrained sparse autoencoders (SAEs) that combines format-aligned counterfactual controls with privacy-specificity weighting to isolate secret-related sparse concepts while suppressing background context and positional sink noise without manual rules. Reusing the same frozen features and weights in a single forward pass, PrivSpec applies unsupervised log-compressed aggregation to jointly output risk scores and annotation-free token-level attribution for compliance review and targeted remediation. Across two independent auditing backbones and multilingual benchmarks, PrivSpec improves open-vocabulary risk ranking by up to 6.5 percentage points in ROC-AUC over regularized dense linear probes and achieves up to 0.947 ROC-AUC under zero-retraining transfer to unseen obfuscators while avoiding the score collapse of supervised probes. Its token-level attribution also improves implicit quasi-identifier localization by 12.8 percentage points over dense projection and guides iterative redaction to reduce attack success rate on compromised texts from 100% to 35%-55%, while its risk scoring attains 80%-90% high-risk triage precision under a 10% review budget.",
+   "authors": [
+    "Zixuan Zhang",
+    "Jinxin Zuo",
+    "Jinxiang Pang",
+    "Yueming Lu",
+    "Fenghua Li"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.LG"
+   ],
+   "published": "2026-12-30T12:43:19+00:00",
+   "url": "https://arxiv.org/abs/2612.48374",
+   "pdf": "https://arxiv.org/pdf/2612.48374",
+   "score": 0.6528,
+   "interest": "methods",
+   "scores": {
+    "water": 0.611,
+    "meters": 0.585,
+    "methods": 0.6528
+   }
+  },
+  {
+   "id": "2612.47530",
+   "version": 1,
+   "title": "Where Does Neural Ocean Emulator Error Live? A Depth-Resolved Decomposition",
+   "abstract": "Neural ocean emulators can generate large ensembles for climate studies at a fraction of the cost of numerical models, but their skill degrades with depth over multi-year rollouts. Prior work on the Samudra emulators identifies two failure modes, variance collapse and imprinting artifacts, without quantifying their relative contribution to total error. We apply the Murphy (1988) decomposition, which partitions MSE exactly into bias, amplitude, and correlation terms, to 8.2-year rollouts of Samudra 1 (two input configurations, five seeds each) and Samudra 2 (one checkpoint) at each of 19 depth levels. We evaluate temporal anomalies with each field's own climatology removed so that the amplitude term isolates temporal variance. Below the thermocline, correlation with the reference drops to $ρ\\in [-0.01, 0.37]$ and the correlation term accounts for 81 to 100 percent of MSE at 375, 1050, and 3100 m (55 and 68 percent at 6000 m for thermo+dyn and v2): the emulators produce variability of roughly the right magnitude, but it does not track the reference. The amplitude term is secondary, and whether the emulator appears under- or over-dispersed depends on spatial weighting. At 3100 m the tracer-only model's pooled $σ_f/σ_o$ is 0.76, suggesting under-dispersion, yet in seed 1, 67 percent of ocean area is locally over-dispersed. Velocity inputs improve skill between 375 and 1050 m but degrade it below, raising $σ_f/σ_o$ to 3.3 at 6000 m. The Samudra 2 loss reweighting over-disperses at every depth below 105 m without a consistent gain in correlation. Per-cell mean bias accounts for 34 to 76 percent of MSE relative to the reference climatology, comparable to the correlation term.",
+   "authors": [
+    "Manjaree Binjolkar",
+    "Mayuree Binjolkar"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "physics.ao-ph"
+   ],
+   "published": "2026-12-30T00:50:48+00:00",
+   "url": "https://arxiv.org/abs/2612.47530",
+   "pdf": "https://arxiv.org/pdf/2612.47530",
+   "score": 0.6126,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5968,
+    "meters": 0.5912,
+    "methods": 0.6126
+   }
+  },
+  {
+   "id": "2612.48768",
+   "version": 1,
+   "title": "Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory",
+   "abstract": "Language models keep their weights fixed after pretraining and cannot absorb new documents on their own. Continued fine-tuning and weight editing risk overwriting earlier skills and leave traces after deletion, and standard retrieval systems store readable text beside large dense indexes and external rerankers. Here we separate query routing and native reranking from payload storage to test how much performance comes from neural weights and how much comes from the surrounding index. Simeron Recall pairs Haar-rotated spherical codes, keyed lexical Bloom filters and frozen-model reranking with two interchangeable stores, an authenticated compressed vault and a phase-locked binary weight bank. Within linear weight superposition, Bussgang sign quantization lets wider binary weights outperform higher-precision banks at every fixed byte budget. Evaluated on SQuAD, Wikipedia, six official BEIR benchmarks, long-context retrieval and a million stored facts, the two backends expose a sharp storage boundary. Replacing the binary bank with the compressed vault preserves retrieval and question-answering accuracy in a much smaller file, while outperforming weighted SQLite full-text stores on four open embedders in both accuracy and same-CPU server latency with zero plaintext leaks. Prompt-bucketed reranking runs faster than gigabyte cross-encoders on compiled GPUs, though generic relevance prompts hurt counter-argument retrieval on ArguAna. Default bucketed writes and CPU scans remain slower than unencrypted single-row updates and larger graph indexes, and reranking dips slightly on an older seven-billion model.",
+   "authors": [
+    "Konstantinos Sarantinos",
+    "Gregory Sarantinos"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CL",
+    "cs.IR"
+   ],
+   "published": "2026-12-30T16:20:24+00:00",
+   "url": "https://arxiv.org/abs/2612.48768",
+   "pdf": "https://arxiv.org/pdf/2612.48768",
+   "score": 0.612,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5534,
+    "meters": 0.5513,
+    "methods": 0.612
+   }
+  },
+  {
+   "id": "2612.47086",
+   "version": 2,
+   "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+   "abstract": "While microscopic interpretability tools decompose individual features and local circuits on fixed contexts, studying the global geometry through which a model's latent space sustains ongoing, multi-step computation calls for a complementary macroscopic probe. We introduce Synthetic Corpus Callosum, a generative affine relay that joins the early layers of one frozen language model to the upper layers of another through a single static affine map $z_t = Wx_t + b$. Using strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader, we bridge frozen models across distinct families, tokenizers, attention architectures, and scales up to 31B parameters without updating either backbone. Unlike prior affine stitches that fail under closed-loop decoding, our pure-distillation relays generate autonomously at near-native quality on demanding reading, reasoning, and science benchmarks and generalize zero-shot across unseen languages and visual inputs. This framework contains Plato's Key as a single-position special case, redirecting factual recall zero-shot without swap supervision. Treating $(W,b)$ as a dictionary-agnostic, leak-free linear bottleneck, directional ablations and end-to-end low-rank re-embedding reveal a sharp, task-dependent communication hierarchy: even across distinct families and architectures, reading comprehension survives compression to a tiny fraction of hidden width, whereas multi-step mathematical reasoning requires roughly four times the bandwidth. Together, these findings motivate the Rank of the World conjecture: even if shared Platonic representations are intrinsically nonlinear, they can be linearly embedded into a compact, task-stratified linear ambient subspace transferable across models.",
+   "authors": [
+    "Zida Liang",
+    "Wencai Ye",
+    "Wenjin Wu",
+    "Peng Jiang"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+   ],
+   "published": "2026-12-29T18:10:01+00:00",
+   "url": "https://arxiv.org/abs/2612.47086",
+   "pdf": "https://arxiv.org/pdf/2612.47086",
+   "score": 0.5998,
+   "interest": "methods",
+   "scores": {
+    "water": 0.552,
+    "meters": 0.5598,
+    "methods": 0.5998
+   }
+  },
+  {
+   "id": "2612.48059",
+   "version": 1,
+   "title": "The Precision Trap in Continual Low-Precision Adaptation",
+   "abstract": "Orthogonal continual learning protects prior tasks by keeping new weight updates orthogonal to a protected activation subspace. That guarantee holds before rounding, yet breaks on deployed hardware: on production bf16 and FP8 grids, typical continual updates are tens to hundreds of times smaller than one unit in the last place (ULP). Folding sub-ULP updates onto the base weight grid forces a two-sided precision trap: we prove this tradeoff for coarse rounding rules and confirm it across 858 linear layers from four open-weight language models and on AdamW LoRA updates. Nearest rounding zeroes updates with magnitude below half a grid step at a rate set by a parameter-free curve, whereas unbiased stochastic rounding (SR) preserves the expected update only by jumping to adjacent grid points and injecting variance into the protected subspace. Block-correlated rounding across independent full-rank blocks still leaks error into the protected subspace whenever the block width is at most the subspace rank. Evaluating with fp32 activations removes bf16 activation noise: over 100 synthetic steps, FP8 master exports inflate output Kullback-Leibler (KL) divergence to 9.7-12.4x the unfolded fp32 baseline under SR and up to 15.7x under error feedback or dithering. To escape base-grid folding, we freeze quantized base weights, keep updates in an unfolded fp32 bank of fixed rank, and consolidate tasks via low-rank QR singular value decomposition (QR-SVD). At rank 16, this bank holds protected-subspace leakage near $10^{-15}$, adds ~1.2% serving memory over adapted bf16 linear weights, and preserves continual plasticity (https://github.com/i-svoboda/precision-trap).",
+   "authors": [
+    "Igor Svoboda"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CL"
+   ],
+   "published": "2026-12-30T09:14:59+00:00",
+   "url": "https://arxiv.org/abs/2612.48059",
+   "pdf": "https://arxiv.org/pdf/2612.48059",
+   "score": 0.5986,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5683,
+    "meters": 0.5566,
+    "methods": 0.5986
+   }
+  },
+  {
+   "id": "2612.47826",
+   "version": 1,
+   "title": "TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning",
+   "abstract": "Federated learning (FL) enables clients to train a shared model without sharing their data: clients send their local updates to a server, which aggregates them into a global update. However, these updates can still leak training data through inference attacks, which motivates differential privacy (DP). Since the server cannot inspect client data, a malicious client can poison its own data so that its local model classifies inputs carrying a trigger as an attacker-chosen label while behaving normally on clean inputs. Its local update then carries this backdoor into the global update. Two views describe how DP affects this backdoor. In the first, DP is a defense, because clipping and noise limit what a malicious update can contribute. In the second, DP hides the attacker, because its noise masks the traces that defense methods look for in each client's update. We investigate both views in NLP-based FL with TrapFL, a targeted data-poisoning attack whose malicious clients follow the privacy mechanism. They append a fixed trigger to some of their texts, relabel them and draw new texts to poison in every round (dynamic poisoning). We attack classifiers built on five frozen pre-trained transformers, with noise added either at the clients (LDP) or at the server after the defense method (CDP), under plain averaging and six defense methods. To explain when the noise suppresses the backdoor, we relate the attack's success to the relative trigger shift: how far the trigger moves the frozen features relative to the separation between class means. We also compare dynamic with static poisoning, which reuses the same texts in every round, for IID and non-IID clients.",
+   "authors": [
+    "Mujtaba Nazari",
+    "Arslan Bisharat",
+    "Sunayana Jain",
+    "Shoaib Hussain Mohammed",
+    "Tamer Abuhmed",
+    "Yasin N. Silva",
+    "Mohammed Abuhamad"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.LG"
+   ],
+   "published": "2026-12-30T06:01:26+00:00",
+   "url": "https://arxiv.org/abs/2612.47826",
+   "pdf": "https://arxiv.org/pdf/2612.47826",
+   "score": 0.5933,
+   "interest": "water",
+   "scores": {
+    "water": 0.5933,
+    "meters": 0.5526,
+    "methods": 0.5933
+   }
+  },
+  {
+   "id": "2612.47676",
+   "version": 1,
+   "title": "VEIL: Visual-State Early-Anchor Stabilization for Identity Leakage Suppression",
+   "abstract": "Text-to-image personalization can bind a subject's visual identity to an identifier using only a few reference images, enabling unauthorized synthesis from publicly shared face photos. User-side defenses perturb images before release to impair downstream identity recovery while preserving visual quality. However, existing methods typically optimize denoising or cross-attention signals without jointly controlling the diffusion states used for supervision and the conditioning positions and image regions targeted during optimization. In this paper, we propose VEIL (Visual-state Early-anchor Identity Leakage suppression), a user-side defense that stabilizes perturbation optimization using fixed ultra-early denoising anchors and posterior-mean latent encoding. It further targets conditioning positions and image regions that contribute most to the protection objective through attribution-guided selection, saliency-weighted updates, and soft shrinkage. Under DreamBooth on CelebA-HQ and VGGFace2, VEIL achieves the highest SSIM and PSNR among the compared defenses on both datasets, with an SSIM of 0.94 and PSNRs of 37.94 and 38.21 dB. Across the four primary dataset-prompt settings, VEIL achieves or ties for the highest FDFR, with values ranging from 0.73 to 0.85. Protection also transfers across the evaluated Stable Diffusion variants and personalization procedures without re-optimizing the released images. Code is available at https://github.com/ryliu68/VEAL.",
+   "authors": [
+    "Renyang Liu",
+    "Jinyu Cai",
+    "Xinwei Zhang",
+    "Linyan Dai",
+    "Kwok-Yan Lam",
+    "Tianwei Zhang",
+    "See-Kiong Ng"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.CR",
+    "cs.LG"
+   ],
+   "published": "2026-12-30T03:36:08+00:00",
+   "url": "https://arxiv.org/abs/2612.47676",
+   "pdf": "https://arxiv.org/pdf/2612.47676",
+   "score": 0.5841,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5552,
+    "meters": 0.5214,
+    "methods": 0.5841
+   }
+  },
+  {
+   "id": "2612.48890",
+   "version": 1,
+   "title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+   "abstract": "Self-supervised pretraining on unlabelled jets promises a single encoder for many collider tasks, trained without simulated labels. Joint-embedding predictive architectures (JEPAs) predict the representations of hidden particles from visible ones; because the targets come from the model itself, the prediction task and targets decide what the encoder learns. Here we dissect this behaviour on jets and introduce HEP-JEPA2. Starting from the HEP-JEPA task applied to single particles, we vary one choice at a time and probe what the encoder and teacher retain. We query hidden particles by momentum rank rather than position, deepen the predictor, and mask Cambridge/Aachen subtrees; for the targets, we combine each particle's input features with teacher embeddings at every depth across hidden and visible particles. Together, these changes raise the JetClass frozen linear probe from 66.3% to 80.2%. The resulting encoders save over an order of magnitude of labels and improve background rejection over training from scratch in quark/gluon tagging and in fast and full-simulation ATLAS top tagging. Fine-tuned with all labels and generator-level masses, the deepest model matches the best published supervised tagger on JetClass. On the LHC Olympics anomaly-detection benchmark, a fine-tuned encoder yields the largest signal enhancement once sufficient signal is present, while frozen features with boosted trees remain effective below that. Probing across depth shows that early blocks keep particle-level detail while deep blocks encode prong roles and jet class, illustrating how task and target design can guide label-free pretraining for collider physics. Project website: https://hep-jepa.github.io/",
+   "authors": [
+    "Cyrin Neeraj",
+    "Jai Bardhan",
+    "Abhiram Tilak",
+    "Subhadip Mitra"
+   ],
+   "primary": "hep-ph",
+   "categories": [
+    "hep-ph",
+    "cs.LG",
+    "hep-ex"
+   ],
+   "published": "2026-12-30T17:12:17+00:00",
+   "url": "https://arxiv.org/abs/2612.48890",
+   "pdf": "https://arxiv.org/pdf/2612.48890",
+   "score": 0.5633,
+   "interest": "water",
+   "scores": {
+    "water": 0.5633,
+    "meters": 0.5482,
+    "methods": 0.559
+   }
+  },
+  {
+   "id": "2612.48473",
+   "version": 1,
+   "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+   "abstract": "Autonomous AI agents increasingly act as independent principals, invoking tools and delegating tasks to other agents without a human confirming each step. Before an agent acts on another's request, it must establish who is calling. In the A2A protocol, an Agent Server may need to demand further proof of identity in the middle of a long-running task, possibly while the Agent Client is offline, and may need rich, context-dependent claims about its caller. We capture these needs as three requirements: step-up authentication, asynchronous long-running tasks, and a rich set of identity and context claims. We assess the OAuth 2.0 Client Credentials grant that A2A supports today, with its registration variants, and the emerging alternatives HTTP Message Signatures, x401 and AAuth, and find that none meets all three. We propose an in-protocol, task-bound, claim-rich Agent Client authentication mechanism for A2A in which the Agent Server issues an identity challenge and the Agent Client answers with a holder-bound Verifiable Presentation, both carried inside the A2A messages and bound to the task, with no runtime dependency on a third-party authorization server. It meets all three requirements. A security analysis, with six properties verified in ProVerif for an unbounded number of sessions, shows that the authentication exchange remains secure against an attacker that fully controls the agent's reasoning model (its LLM): the proof is produced only by a deterministic signing component whose private key the LLM never holds, and the Agent Server processes the task only after authentication has completed. The analysis also identifies one weakness, a takeover of the task session when a presentation leaks before use, and shows that binding the presentation to the TLS channel removes it. A reference implementation and its test suite demonstrate the mechanism over A2A.",
+   "authors": [
+    "Debora Comparin",
+    "Yonatan Arguello",
+    "Paul Sydney Orozco",
+    "Ward Duchamps",
+    "Viswanath S Chirravuri",
+    "Mike Smith",
+    "Antoine Larmanjat"
+   ],
+   "primary": "cs.CR",
+   "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.MA"
+   ],
+   "published": "2026-12-30T13:52:39+00:00",
+   "url": "https://arxiv.org/abs/2612.48473",
+   "pdf": "https://arxiv.org/pdf/2612.48473",
+   "score": 0.551,
+   "interest": "water",
+   "scores": {
+    "water": 0.551,
+    "meters": 0.497,
+    "methods": 0.4956
+   }
+  },
+  {
+   "id": "2612.48259",
+   "version": 1,
+   "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+   "abstract": "Language-model agents increasingly interact with one another, yet studies of multi-agent games assign roles or shared goals, leaving open which social structures agents build when coordination pays but is not required. We study 100 ten-player elimination games modeled on Survivor with Qwen3.5-27B (4-bit), in 50 matched pairs with extended reasoning disabled and enabled. Players communicate publicly and in private rooms, keep private notes, and vote until three remain. The final three voted together at every ballot in 63 games, compared with 10 under a vote-reassignment null, while only 10% of eligible votes targeted room partners against 45% under random choice. Players also leaked private target plans across rooms 607 times and acted as double agents by advocating conflicting targets across rooms in 195 agent-rounds; this duplicity was associated with higher removal odds before accounting for current-round targeting. Furthermore, enabling reasoning increased cross-room brokerage from 12% to 38% of agent-rounds. Among players who reached round 2, round-1 brokers won more often than non-brokers when reasoning was enabled (49% versus 26%), whereas both groups won at equal rates when reasoning was disabled (33%). These results show that language-model agents left to coordinate spontaneously form the cliques, brokers, and betrayals familiar from human groups, and that extended reasoning shifts which strategies prevail.",
+   "authors": [
+    "Niranjan Chebrolu",
+    "Kokil Jaidka"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.MA"
+   ],
+   "published": "2026-12-30T11:22:30+00:00",
+   "url": "https://arxiv.org/abs/2612.48259",
+   "pdf": "https://arxiv.org/pdf/2612.48259",
+   "score": 0.5286,
+   "interest": "water",
+   "scores": {
+    "water": 0.5286,
+    "meters": 0.5084,
+    "methods": 0.5163
+   }
+  }
+ ]
+}

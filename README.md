@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/paper-radar](https://nyksnightbender.github.io/paper-radar/)** (daily and weekly digests, archive, RSS)
 
 <!-- LATEST:START -->
-**Closest new papers, 30 December 2026** (16 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
+**Closest new papers, 31 December 2026** (13 scanned, [full digest](https://nyksnightbender.github.io/paper-radar/))
 
 | Score | Paper | Topic |
 | ---: | --- | --- |
-| 0.73 | [Tropical Cyclone Recurving Detection Using Deep Learning](https://arxiv.org/abs/2612.46806) | Time-series anomaly detection |
-| 0.68 | [ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation](https://arxiv.org/abs/2612.45895) | Time-series anomaly detection |
-| 0.68 | [GNSS Interference Source Localization by Dual-attribute Scoring method with ADS-B Crowdsourcing Data](https://arxiv.org/abs/2612.46456) | Time-series anomaly detection |
-| 0.68 | [Regime-Aware Forecasting with Adaptive Conformal Prediction and Switch-Localization Uncertainty](https://arxiv.org/abs/2612.45630) | Time-series anomaly detection |
-| 0.67 | [After the First Misread: Local Error Propagation in Rewritable Associative Memory](https://arxiv.org/abs/2612.46963) | Time-series anomaly detection |
+| 0.75 | [Certified Deep Large-Margin SVDD for Robust Anomaly Detection](https://arxiv.org/abs/2612.48106) | Time-series anomaly detection |
+| 0.71 | [Adaptive Random Forests from Online Learning and Testing by Betting](https://arxiv.org/abs/2612.48424) | Time-series anomaly detection |
+| 0.68 | [Hardness Is Not Enough: What Contrastive Error Audits Identify](https://arxiv.org/abs/2612.47423) | Time-series anomaly detection |
+| 0.65 | [PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders](https://arxiv.org/abs/2612.48374) | Time-series anomaly detection |
+| 0.61 | [Where Does Neural Ocean Emulator Error Live? A Depth-Resolved Decomposition](https://arxiv.org/abs/2612.47530) | Time-series anomaly detection |
 <!-- LATEST:END -->
 
 ## Why
