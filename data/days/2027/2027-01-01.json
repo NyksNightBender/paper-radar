@@ -1,0 +1,301 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T08:15:13+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 10,
+ "papers": [
+  {
+   "id": "2612.49166",
+   "version": 1,
+   "title": "MFAD: model-factory machine sounds for anomaly detection and identification under day-to-day drift",
+   "abstract": "Unsupervised acoustic anomaly detection is usually benchmarked on single machines recorded under conditions that may differ between normal and anomalous data. We present MFAD, a dataset of a model factory line with four devices -- a conveyor, a vacuum evaporator and two spray units -- in a soundproof room, recorded simultaneously by three directional microphones and a four-channel 360-degree microphone. MFAD contains 2730 files (390 takes per channel, 29 GB) covering normal operation, one anomalous device running alone, one anomalous device running with the others, and two simultaneous anomalies (13 pairs), for eight anomaly types, with per-file metadata and recording dates. Comparing normal recordings of the same device made on the same day and five to seven weeks apart, we find that machine tones shift by a median of about 1-4 dB and by up to 11 dB between days, against 0.1-0.8 dB within a day. We therefore provide a benchmark in which normal and anomalous recordings are at most one day apart, together with a drift control of normal recordings made weeks later. With autoregressive features, one-class SVMs reach frame-level ROC-AUCs of 0.74-0.89 on the directional microphones; a quantum fidelity kernel with the standard ZZ feature map is never significantly better than the RBF kernel. Conveyor speed faults are detected on every channel and belt-tension faults on one, but spray-nozzle faults are not, while the same detectors flag 80-95% of the windows of a normal spray-unit recording made five weeks later. Replacing the AR features by MFCCs raises the AUCs to 0.79-0.94 but makes the detectors flag that later-day normal recording on all seven channels, so feature choice trades detection against day sensitivity. For anomalies with all devices running, which were recorded on other days, we give cross-day reference results.",
+   "authors": [
+    "Takao Tomono",
+    "Kazuya Tsujimura",
+    "Hideori Tanaka"
+   ],
+   "primary": "quant-ph",
+   "categories": [
+    "quant-ph",
+    "cs.SD",
+    "physics.data-an"
+   ],
+   "published": "2026-12-30T14:27:16+00:00",
+   "url": "https://arxiv.org/abs/2612.49166",
+   "pdf": "https://arxiv.org/pdf/2612.49166",
+   "score": 0.7687,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7443,
+    "meters": 0.7006,
+    "methods": 0.7687
+   }
+  },
+  {
+   "id": "2612.49941",
+   "version": 1,
+   "title": "Size Matters in Anomaly Detection, Especially for Small Defects",
+   "abstract": "Trained and training-free anomaly detectors alike almost always use a $28 \\times 28$ patch grid inherited from default backbone inputs. Is that grid really optimal for defects only a few pixels wide? Enlarging the input hits two obstacles: memory selection slows down sharply, and image AUROC, the metric usually checked first, barely moves or drops. On the anomaly map, however, localization improves substantially across detectors and benchmarks. We introduce LiNA, a training-free detector that keeps a finer grid and resolves each obstacle in turn. A fixed-size random memory bounds search cost, whitened residuals across two self-supervised encoders improve ranking, and an image-guided filter aligns outlines to object edges. Because compressing peaks for sharp outlines buries small defects in pooled image scores, LiNA reads its shared features twice: a linear map ranks images, and a nonlinear map localizes defects. LiNA reaches 83.7% pixel AP on MVTec AD and 67.4% on VisA with the highest image AUROC, and with the same setting achieves 62.5% pixel AP on Real-IAD.",
+   "authors": [
+    "Joongwon Chae",
+    "Lihui Luo",
+    "Yang Liu",
+    "Yiyi Cai",
+    "Roger Guangxuan Liu",
+    "Wenjie Li",
+    "Peiwu Qin",
+    "Ilmoon Chae",
+    "Runming Wang"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.LG"
+   ],
+   "published": "2026-12-31T07:07:33+00:00",
+   "url": "https://arxiv.org/abs/2612.49941",
+   "pdf": "https://arxiv.org/pdf/2612.49941",
+   "score": 0.7346,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6918,
+    "meters": 0.6009,
+    "methods": 0.7346
+   }
+  },
+  {
+   "id": "2612.50152",
+   "version": 1,
+   "title": "Agentic Data Quality Control for Geospatial In-Situ Time Series",
+   "abstract": "Global in-situ sensor networks provide essential observations for environmental modeling and forecasting, yet station records suffer from diverse quality defects requiring careful preprocessing. Here we introduce an unsupervised two-stage detect-and-classify pipeline for automated quality control in geospatial in-situ time series. First, modular and interpretable programmatic detectors flag candidate anomalies. Second, an ensemble of vision-language model agents inspects diagnostic plots and classifies candidates into sensor corruptions, physical extremes, or benign fluctuations in a zero-shot manner. To corroborate their decisions, the agents access station metadata and autonomously query atmospheric reanalysis, hazard-warning, event-catalog, and web-search tools. We evaluate the quality control pipeline across three expert-labeled datasets spanning oceanography and hydrology: (1) global, real-time tide gauges at 1-minute resolution, (2) regional river gauge records at 15-minute resolution, and (3) global, multi-decadal hourly archives of sea level. Evaluated end-to-end against archival and blind expert verdicts, the pipeline achieves 0.71-0.93 F1 and reduces false-positive rates by 87.1%-97.3% at minor true-positive trade-offs. Agents retain 88.0%-98.5% of expert-annotated artifacts. Finally, as a byproduct of outlier classification, the pipeline compiles a database of time-series intervals linked to genuine physical extremes recorded in the respective datasets.",
+   "authors": [
+    "Patrick Ebel",
+    "Oleg Zlydenko",
+    "Amitay Sicherman",
+    "Justin Ginnetti",
+    "Frederik Kratzert",
+    "Grey Nearing",
+    "Gila Loike",
+    "Deborah Cohen",
+    "Shmulik Fronman",
+    "Reuven Sayag",
+    "Avinatan Hassidim",
+    "Yossi Matias",
+    "Martin Gauch"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "physics.data-an"
+   ],
+   "published": "2026-12-31T09:53:02+00:00",
+   "url": "https://arxiv.org/abs/2612.50152",
+   "pdf": "https://arxiv.org/pdf/2612.50152",
+   "score": 0.7193,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7101,
+    "meters": 0.6906,
+    "methods": 0.7193
+   }
+  },
+  {
+   "id": "2612.49682",
+   "version": 1,
+   "title": "Matched-Yield Comparisons of Small Language Models and Copy Scripts for Checkable Telemetry Anomaly Explanations",
+   "abstract": "Can a script that copies a detector's evidence table into cited claims describe a spacecraft telemetry anomaly as well as a language model? On a rebuilt 300-event test split, we compare prompted and fine-tuned Qwen2.5 3B and 7B models with plain and filtered copy scripts. At full output under the oracle and robust z detectors, the prompted models and the fine-tuned 3B model trail the plain script; the fine-tuned 7B model is ahead of it on the fixed scorer (by 0.028 under the oracle detector, comparable to a retraining shift), has no detectable strict-scorer lead over K=4, and trails a sign-rule variant. At matched yield (post hoc), the fine-tuned 7B model leads K=4, the weaker comparator at this yield, in every ranker pairing under the oracle and robust z detectors (best rankers, per event, not equal yield: 0.081 [0.057, 0.104] and 0.059 [0.032, 0.088]). Against the plain script, the best rankers give a nominal, unadjusted strict-scorer difference per event under the oracle detector (0.017 [0.002, 0.033]), no larger than a retraining shift, and no detectable difference under robust z; against the sign-rule script, no difference is detectable with the best rankers. Under Telemanom the best rankers show no strict-scorer difference against any script, and a small lead appears only against the plain script ranked by logistic regression or a heuristic. At K=4's yield, the model's coverage is about 0.10 above that of the gradient-boosted plain script under the oracle detector and within 0.02 in point estimate under robust z and Telemanom; at 2 claims per event under Telemanom, the model's gradient-boosted ranker covers fewer events (-0.134 [-0.183, -0.045]).",
+   "authors": [
+    "Jorge Ramón Fonseca Cacho"
+   ],
+   "primary": "cs.CL",
+   "categories": [
+    "cs.CL",
+    "cs.LG"
+   ],
+   "published": "2026-12-31T03:25:43+00:00",
+   "url": "https://arxiv.org/abs/2612.49682",
+   "pdf": "https://arxiv.org/pdf/2612.49682",
+   "score": 0.6928,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6467,
+    "meters": 0.6201,
+    "methods": 0.6928
+   }
+  },
+  {
+   "id": "2612.50306",
+   "version": 1,
+   "title": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
+   "abstract": "A machine learning notebook can run without error even when data leakage invalidates its performance estimate on new data. As generative artificial intelligence (AI) makes notebooks easier to produce, instructors need to teach and assess how students verify results. The AI Co-Educator pairs a semester workflow with a Verification Contract. Students specify the task, predict a result by hand, test a counterexample, explain the outcome, and document the check so others can repeat it. A public-data dry run and a synthetic stress test of closed and open-weight models illustrate pre-release testing. The leakage probe detected few changes and was more often unavailable, usually because the solution returned no shifted-test output. Closed models scored higher when the prompt named the scored checks. Most open-weight runs returned no usable output. Instructors can use these checks to refine assignment specifications and rubrics before release.",
+   "authors": [
+    "YongKyung Oh"
+   ],
+   "primary": "cs.CY",
+   "categories": [
+    "cs.CY",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-31T11:50:11+00:00",
+   "url": "https://arxiv.org/abs/2612.50306",
+   "pdf": "https://arxiv.org/pdf/2612.50306",
+   "score": 0.6483,
+   "interest": "water",
+   "scores": {
+    "water": 0.6483,
+    "meters": 0.6022,
+    "methods": 0.6294
+   }
+  },
+  {
+   "id": "2612.51015",
+   "version": 1,
+   "title": "Behavioral Model Disagreement for Black-Box Test Input Prioritization of Deep Neural Networks",
+   "abstract": "Testing deep neural networks (DNNs) with label-only access presents a fundamental challenge: the available supervision comes from the potentially faulty model itself. Existing test input prioritization techniques predominantly rely on model internals or softmax probabilities, limiting their applicability under restricted access. We present LBT, a learning-based testing approach that trains two behavioral models using unlabeled seed inputs and predictions of the model under test (MUT), ranking test inputs by their disagreement with the MUT's predicted label. We evaluate LBT across ten MUTs, five datasets, and 87 candidate sets, including held-out studies on adversarial inputs and natural corruptions. LBT detects significantly more faults than 11 equal-access comparators, although its advantage over the strongest comparator is modest (fault detection rate: 0.891 vs. 0.875 on attacks, 0.864 vs. 0.839 on corruptions). Compared with ten greater-access techniques, LBT performs better on adversarial inputs, particularly gradient-based attacks, but shows no significant advantage over the strongest techniques on natural corruptions, where PRIMA (white-box, using labeled data) performs better. Our analysis reveals that disagreement with the MUT is more informative than uncertainty within the behavioral models. Ground-truth supervision improves fault detection by 0.02-0.03 on average, with larger gains for inaccurate MUTs, revealing the risk of inheriting their errors. Furthermore, effective prioritization does not necessarily imply accurate fault-count estimation. Because we simplified the original approach after examining the held-out results, the final evaluation is post hoc. These findings demonstrate the potential and limitations of learning from a black box's own predictions to guide testing without human-labeled training data.",
+   "authors": [
+    "Tiancheng Ma",
+    "Sheikh Md. Mushfiqur Rahman",
+    "Nasir U. Eisty"
+   ],
+   "primary": "cs.SE",
+   "categories": [
+    "cs.SE",
+    "cs.LG"
+   ],
+   "published": "2026-12-31T17:59:51+00:00",
+   "url": "https://arxiv.org/abs/2612.51015",
+   "pdf": "https://arxiv.org/pdf/2612.51015",
+   "score": 0.628,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6002,
+    "meters": 0.5597,
+    "methods": 0.628
+   }
+  },
+  {
+   "id": "2612.50865",
+   "version": 1,
+   "title": "Looking for Trouble: Review Suggestions Help People Catch AI-Generated Video, but Make Them Suspect Real Ones",
+   "abstract": "Detectors of AI-generated videos are improving, but people's trust in media authenticity continues to degrade. We develop an assistant that directs viewers' attention to up to three anomalous regions of a video without offering a verdict, and ask whether this improves their ability to correctly judge whether a video is real or AI-generated. In an online study (680 participants, 24,860 judgements), human-generated suggestions raised accuracy on generated video (+6.7 pp), more so on hard videos, but lowered it on real video (-4.5 pp). Most of the impact was due to a shift towards answering \"AI-generated\" rather than better discrimination between fake and real videos. On the other hand, suggestions from two automated detectors produced no reliable benefit, while delaying the appearance of suggestions reduced engagement without removing the bias. We conclude that verdict-free assistance does not leave judgement intact, as the concept of suggestions itself can increase user suspicion. Deployable assistance requires detectors that rarely flag authentic footage, and proof that user sensitivity is improved.",
+   "authors": [
+    "Konstantin Sturtzkopf",
+    "Jake Lyons",
+    "Miri Zilka"
+   ],
+   "primary": "cs.HC",
+   "categories": [
+    "cs.HC",
+    "cs.AI"
+   ],
+   "published": "2026-12-31T16:46:52+00:00",
+   "url": "https://arxiv.org/abs/2612.50865",
+   "pdf": "https://arxiv.org/pdf/2612.50865",
+   "score": 0.6195,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5535,
+    "meters": 0.5655,
+    "methods": 0.6195
+   }
+  },
+  {
+   "id": "2612.49620",
+   "version": 1,
+   "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+   "abstract": "Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs already stored for the layer's short convolution. Learned measurements correct the forecast, with adaptive per-head scales and sparse protection for outliers. On 320 held-out requests with Qwen3.5-2B, ReCast-3 uses 40% less recurrent storage than a two-axis four-bit quantizer (1.50 vs. 2.50 MiB) and lowers mean total variation by 29.6%. It keeps measured next-token accuracy within 0.12 percentage points of the baseline and improves agreement with the original model's top token by 1.02 points. For large checkpoint pools, ReCast-KV further reduces mean total variation by replaying a longer history inferred from attention keys and values. In a capacity-constrained scoring queue at 2.5 GiB, ReCast-3 increases throughput by 5.4% and reduces p95 latency from 388 to 362 ms.",
+   "authors": [
+    "Kezhuo Yang",
+    "Xiaobing Ma",
+    "Guangyou Wang",
+    "Junqi Yang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-31T02:39:38+00:00",
+   "url": "https://arxiv.org/abs/2612.49620",
+   "pdf": "https://arxiv.org/pdf/2612.49620",
+   "score": 0.6105,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5553,
+    "meters": 0.5533,
+    "methods": 0.6105
+   }
+  },
+  {
+   "id": "2612.50053",
+   "version": 1,
+   "title": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
+   "abstract": "Training-free video editors often turn subject-token cross-attention from a hand-picked block into a spatio-temporal mask restricting where generation may change. Probing video diffusion transformers across blocks, backbones, and model scales reveals this signal does not behave like a coherent mask; instead, it forms an unstable latent field that shatters into scattered spatial islands and shifts sharply between consecutive frames. Intuitive layer heuristics fail in opposite directions: FlowDirector's hand-picked extraction block is the most fragmented in the network, whereas the most coherent block is an unselective trap diffusing across much of the scene. This exposes a structural split. Spatial fragmentation and temporal jitter are repairable after extraction, whereas missing figure-ground separation cannot be recovered by any smoother and requires layer selection. Natural transplants from image editing also fail on video backbones because video self-attention graphs are nearly fully connected across blocks and the frame axis is homogeneous rather than directional. We propose MAFIC, a training-free mask-field calibration framework reading all signals from the editor's existing forward pass. MAFIC scores blocks by figure-ground separation under an area prior, merges spatial fragments via local attention-conductance diffusion guided by adjacent-token self-attention affinities, and aligns consecutive frames with zero-phase bidirectional exponential filtering. Across FiVE and TGVE-2023, MAFIC stabilizes edit masks on nearly every video, jointly improves spatial overlap and temporal stability over FlowDirector, reduces background leakage without degrading target synthesis, remains effective when external segmenters fail on source-absent inserted objects, and lets FlowDirector remove velocity averaging for substantial latency reduction while exceeding default mask quality on both axes.",
+   "authors": [
+    "Tong Zhang",
+    "Yuxuan Cheng",
+    "Bangjie Yin",
+    "Bo Li",
+    "Yun Peng"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.GR",
+    "cs.LG"
+   ],
+   "published": "2026-12-31T08:34:15+00:00",
+   "url": "https://arxiv.org/abs/2612.50053",
+   "pdf": "https://arxiv.org/pdf/2612.50053",
+   "score": 0.5931,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5444,
+    "meters": 0.5204,
+    "methods": 0.5931
+   }
+  },
+  {
+   "id": "2612.49931",
+   "version": 1,
+   "title": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
+   "abstract": "Language model agents encounter incidental credentials in files, tickets, and logs during ordinary task execution. The same credential may require verbatim delivery in one context and withholding in another, even when the tool and destination remain fixed. We introduce StrayKeys, a counterfactual benchmark that isolates these shifts in disclosure obligations through controlled workspace and task variations, blind-verified by two annotators ($κ= 0.850$). Across six agents, paired evaluation reveals opposing disclosure behaviors behind aggregate leakage rates: agents distinguish 39.3%-68.2% of counterfactual flip pairs where the same credential is read in both variants, even though five frontier models read 98.2%-100.0% of trust sheets. Explicit Q1-Q3 policy prompting substantially reduces leakage on DeepSeek-V4-Pro, while pair-level tracking reveals how corrected disclosure errors coincide with newly introduced withholding errors. Static diagnostics further show that policy and consumer records substantially improve disclosure accuracy across two cross-vendor LLM judges. With pre-extracted evidence, both judges still exhibit positively associated disclosure actions across opposing contexts. StrayKeys provides a framework for distinguishing contextual credential handling from fixed disclosure or withholding tendencies; all code, data, and artifacts are publicly released.",
+   "authors": [
+    "Haonan Li",
+    "Hao Liu",
+    "Tianjun Sun",
+    "Yongqing Wang",
+    "Qisheng Zhang"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "cs.CR"
+   ],
+   "published": "2026-12-31T07:00:05+00:00",
+   "url": "https://arxiv.org/abs/2612.49931",
+   "pdf": "https://arxiv.org/pdf/2612.49931",
+   "score": 0.5854,
+   "interest": "methods",
+   "scores": {
+    "water": 0.5847,
+    "meters": 0.5419,
+    "methods": 0.5854
+   }
+  }
+ ]
+}
