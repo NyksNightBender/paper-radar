@@ -1,0 +1,316 @@
+{
+ "week": "2026-W53",
+ "start": "2026-12-29",
+ "end": "2027-01-01",
+ "days": [
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31",
+  "2027-01-01"
+ ],
+ "generated_at": "2027-01-02T00:42:24+00:00",
+ "model": "BAAI/bge-small-en-v1.5",
+ "interests": [
+  {
+   "key": "water",
+   "name": "Water networks"
+  },
+  {
+   "key": "meters",
+   "name": "Meters and consumption"
+  },
+  {
+   "key": "methods",
+   "name": "Time-series anomaly detection"
+  }
+ ],
+ "count": 75,
+ "papers": [
+  {
+   "id": "2612.43676",
+   "version": 1,
+   "title": "Iterative feedback-based time-series anomaly detection with adaptive diffusion models",
+   "abstract": "Anomaly detection in time series data is crucial across various applications. To enhance detection performance, imputation techniques, which follow a scheme of observed point selection-masked value estimation-anomaly determination, have been employed to capture complex correlations in time series data using advanced diffusion models. However, these imputation-based methods heavily rely on the user expertise and might suffer from performance degradation due to data distortion during the imputation process. To address these issues, we propose an Iterative Feedback-based Anomaly Detection framework with adaptive diffusion, IFAD. In this framework, we introduce an iterative feedback-based point selection scheme that identifies suitable normal points without depending on user experience. Further, we develop an adaptive conditional diffusion model with a dynamic weight-based data smoothing strategy, which can adjust the importance of observed points during the imputation process to generate smoothed data and enhance detection performance. Experimental results demonstrate that IFAD achieves significant improvements over state-of-the-art methods.",
+   "authors": [
+    "Chunjing Xiao",
+    "Xianghe Du",
+    "Xueru Song",
+    "Yuxia Xue",
+    "Minghao Wu",
+    "Kevin Chetty"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-27T15:15:44+00:00",
+   "url": "https://arxiv.org/abs/2612.43676",
+   "pdf": "https://arxiv.org/pdf/2612.43676",
+   "score": 0.8235,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6948,
+    "meters": 0.708,
+    "methods": 0.8235
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "id": "2612.43683",
+   "version": 1,
+   "title": "Mitigating parameter-induced uncertainty in autoencoder-based anomaly explanation",
+   "abstract": "With the widespread application of autoencoders in anomaly detection, providing reliable explanations for detected anomalies has become increasingly important for enhancing the credibility and practical utility of anomaly detection results. Most existing explanation methods rely on the learned parameters of autoencoders to quantify the contribution of individual features to an anomaly. However, in the presence of inherent noise in training data, different parameter configurations can achieve comparable reconstruction performance, introducing uncertainty into anomaly explanations. In this study, we investigate the influence of parameter freedom on autoencoder-based anomaly explanation and propose a Gaussian noise augmentation strategy to mitigate its effects. We first theoretically demonstrate that the freedom in the learned reconstruction function can cause perturbations in anomalous features to propagate to normal features, leading to the misidentification of anomalous attributes. To address this issue, we augment the training set with Gaussian-perturbed copies of selected observations and train the autoencoder to reconstruct both the original and perturbed observations. We further establish a theoretical connection between Gaussian augmentation and the regularization of the reconstruction residual Jacobian, revealing how the proposed strategy constrains the response of the autoencoder to input perturbations. Experiments on synthetic and real-world datasets demonstrate that the proposed strategy can reduce cross-feature error propagation and improve the stability of anomaly explanations across independent training runs. The results further reveal the relationship between explanation stability and localization accuracy, providing insights into the development of reliable autoencoder-based anomaly explanation methods.",
+   "authors": [
+    "Yafei Shen",
+    "Yaning Liu",
+    "Zhechen Zhang",
+    "Ling Yang"
+   ],
+   "primary": "stat.ML",
+   "categories": [
+    "stat.ML",
+    "cs.LG"
+   ],
+   "published": "2026-12-27T15:18:34+00:00",
+   "url": "https://arxiv.org/abs/2612.43683",
+   "pdf": "https://arxiv.org/pdf/2612.43683",
+   "score": 0.7711,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6871,
+    "meters": 0.6339,
+    "methods": 0.7711
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "id": "2612.49166",
+   "version": 1,
+   "title": "MFAD: model-factory machine sounds for anomaly detection and identification under day-to-day drift",
+   "abstract": "Unsupervised acoustic anomaly detection is usually benchmarked on single machines recorded under conditions that may differ between normal and anomalous data. We present MFAD, a dataset of a model factory line with four devices -- a conveyor, a vacuum evaporator and two spray units -- in a soundproof room, recorded simultaneously by three directional microphones and a four-channel 360-degree microphone. MFAD contains 2730 files (390 takes per channel, 29 GB) covering normal operation, one anomalous device running alone, one anomalous device running with the others, and two simultaneous anomalies (13 pairs), for eight anomaly types, with per-file metadata and recording dates. Comparing normal recordings of the same device made on the same day and five to seven weeks apart, we find that machine tones shift by a median of about 1-4 dB and by up to 11 dB between days, against 0.1-0.8 dB within a day. We therefore provide a benchmark in which normal and anomalous recordings are at most one day apart, together with a drift control of normal recordings made weeks later. With autoregressive features, one-class SVMs reach frame-level ROC-AUCs of 0.74-0.89 on the directional microphones; a quantum fidelity kernel with the standard ZZ feature map is never significantly better than the RBF kernel. Conveyor speed faults are detected on every channel and belt-tension faults on one, but spray-nozzle faults are not, while the same detectors flag 80-95% of the windows of a normal spray-unit recording made five weeks later. Replacing the AR features by MFCCs raises the AUCs to 0.79-0.94 but makes the detectors flag that later-day normal recording on all seven channels, so feature choice trades detection against day sensitivity. For anomalies with all devices running, which were recorded on other days, we give cross-day reference results.",
+   "authors": [
+    "Takao Tomono",
+    "Kazuya Tsujimura",
+    "Hideori Tanaka"
+   ],
+   "primary": "quant-ph",
+   "categories": [
+    "quant-ph",
+    "cs.SD",
+    "physics.data-an"
+   ],
+   "published": "2026-12-30T14:27:16+00:00",
+   "url": "https://arxiv.org/abs/2612.49166",
+   "pdf": "https://arxiv.org/pdf/2612.49166",
+   "score": 0.7687,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7443,
+    "meters": 0.7006,
+    "methods": 0.7687
+   },
+   "date": "2027-01-01"
+  },
+  {
+   "id": "2612.41767",
+   "version": 1,
+   "title": "SPOT-FM: A Zero-Shot Hypothesis Test for Tabular Anomalies via In-Context Synthetic Contrasts",
+   "abstract": "We formulate zero-shot tabular anomaly detection as a composite hypothesis test. $H_0$ states that a fresh query row is drawn from a reference distribution. The alternative is defined by a sampler law. We present SPOT-FM, whose frozen Tab2D predictions serve as a learned, data-adaptive test statistic, instantiated from a user-supplied reference set with no per-dataset training. The test's alternative hypothesis is constructed via minimal-subset perturbation of a fresh inlier row. We prove a data-dependent lower bound on the probability that a uniform-sampler contrast exits the empirical quantile box (Thm. G.1), establish invariance of the test statistic under permutations of the constructed labeled support (Thm. G.5), and decompose deployment risk into pre-training risk, task shift, and a signed sampler-label residual (Prop. G.6). Inference averages predictions over 216 configurations. A split-conformal rank against held-out inliers controls the per-query false-positive rate when those inliers and the null query are exchangeable given the fixed support. On 17 tabular benchmarks SPOT-FM obtains 0.912 average AUC-ROC and 0.735 AUC-PR. Its scores exceed the reported FoMo-0D values (Shen et al., 2025) on 12/17 datasets on each metric, with higher mean AUC-ROC and lower mean AUC-PR.",
+   "authors": [
+    "Mayank Jauhari",
+    "Amir Raza",
+    "Abishek Sankararaman",
+    "Anurag Tripathi",
+    "Vipul Joshi",
+    "Vikash Sharma",
+    "Boris N. Oreshkin"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-25T04:51:57+00:00",
+   "url": "https://arxiv.org/abs/2612.41767",
+   "pdf": "https://arxiv.org/pdf/2612.41767",
+   "score": 0.7528,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6436,
+    "meters": 0.6156,
+    "methods": 0.7528
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "id": "2612.45359",
+   "version": 1,
+   "title": "A predictive framework for non-stationary change-point detection",
+   "abstract": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation. For each candidate change point, the detector maintains a separate predictor based on either plug-in estimation or Bayesian posterior prediction. We use the supermartingale property of the predictive likelihood ratios under the no-change law to bound the average run length to false alarm from below. We then bound the worst-case detection delay in terms of cumulative prediction regret. When the time required to accumulate a given amount of information is asymptotically the same across change points, we derive a matching minimax lower bound. Under suitable regularity conditions, each procedure is first-order asymptotically optimal if the positive part of its cumulative prediction regret is negligible relative to the cumulative post-change Kullback--Leibler information. Numerical experiments illustrate how prediction error affects detection delay at targeted false-alarm rates.",
+   "authors": [
+    "Alex Huang",
+    "Jonghyeok Lee",
+    "Yao Xie"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "math.ST",
+    "stat.ME"
+   ],
+   "published": "2026-12-28T18:49:54+00:00",
+   "url": "https://arxiv.org/abs/2612.45359",
+   "pdf": "https://arxiv.org/pdf/2612.45359",
+   "score": 0.7509,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7086,
+    "meters": 0.682,
+    "methods": 0.7509
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "id": "2612.48106",
+   "version": 1,
+   "title": "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
+   "abstract": "Anomaly and novelty detectors are often deployed in settings where accidental input perturbations can have costly consequences. This becomes even more challenging when the perturbations are intentional and of a \"worst-case\" nature. We develop worst-case robustness certification for Deep Large-Margin Support Vector Data Description (DLM-SVDD), which scores an input by its squared distance from a learned center in a kernel feature space. We certify the existing DLM-SVDD scoring and decision rule, and we add a training objective that targets the certified AUROC and gives a small further gain. To the best of our knowledge, our work is the first deterministic robustness certification of a sphere-based detector for semi-supervised anomaly detection, where a small number of labeled anomalies are used during training. In particular, by combining the geometry behind the decision-making of DLM-SVDD with a certified bound on how much the input representation can move under input perturbations, we compute, for each input, a radius within which its prediction is guaranteed to remain unchanged. We also extend the guarantee from individual predictions to the overall ranking of normal and anomalous samples, and analyze how tight the certificates are. Experiments on Fashion-MNIST, CIFAR-10, and CIFAR-100 show that certified DLM-SVDD gives higher certified AUROC than the certified one-class detector OCSDF and a semi-supervised variant of it on CIFAR-10 and CIFAR-100, and matches the semi-supervised variant on Fashion-MNIST. Certified DLM-SVDD also gives higher certified AUROC than post-hoc median smoothing on all three datasets.",
+   "authors": [
+    "Alireza Dastmalchi Saei",
+    "Mohammad Mahmoody"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.CR"
+   ],
+   "published": "2026-12-30T09:38:59+00:00",
+   "url": "https://arxiv.org/abs/2612.48106",
+   "pdf": "https://arxiv.org/pdf/2612.48106",
+   "score": 0.748,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6958,
+    "meters": 0.6304,
+    "methods": 0.748
+   },
+   "date": "2026-12-31"
+  },
+  {
+   "id": "2612.42518",
+   "version": 1,
+   "title": "CLEAR: Contextual Learning based Explanations for Anomaly Reasoning",
+   "abstract": "Erroneous or fraudulent invoices present significant risks to financial operations in online marketplaces, and anomaly detection offers a better solution to mitigate those risks. Despite advances in machine learning-based anomaly detection, the black-box nature of these models limits their adoption in Finance, where manual review is required. Human investigators often struggle to review numerous flagged invoices due to the absence of clear, contextual explanations, resulting in only 40% of true defects being detected by investigator. We propose CLEAR, a multi stage model-agnostic framework that combines contrastive learning and large language models (LLMs) to generate context-rich, human-readable explanations. CLEAR projects anomalous examples into a latent space to find semantically similar, non-anomalous counterparts and identifying key distinguishing features using localized interpretable models. These features are passed to a context-aware LLM fine-tuned with historical investigator feedback to generate concise summaries, improving investigation efficiency from 40% to 50% and enabling estimated substantial annual savings while providing interpretability through real-case comparisons and contextual semantics.",
+   "authors": [
+    "Vikash Sharma",
+    "Mayank Jauhari",
+    "Vipul Joshi",
+    "Anurag Tripathi",
+    "Amir Raza"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG"
+   ],
+   "published": "2026-12-26T03:55:47+00:00",
+   "url": "https://arxiv.org/abs/2612.42518",
+   "pdf": "https://arxiv.org/pdf/2612.42518",
+   "score": 0.7451,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6678,
+    "meters": 0.6282,
+    "methods": 0.7451
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "id": "2612.43697",
+   "version": 1,
+   "title": "Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection",
+   "abstract": "Dynamic graph anomaly detection is crucial for identifying abnormal interactions in a wide range of real-world systems, such as social media, e-commerce, and cybersecurity. Existing methods commonly encode graph snapshots independently and subsequently aggregate their temporal representations, limiting their ability to preserve temporally relevant long-range evidence while explicitly capturing fine-grained structural evolution across snapshots. Moreover, directly extending the historical observation window may introduce irrelevant information and excessive computational cost. To address these challenges, we propose CHGNN, a Context-Aware Hierarchical Graph Neural Network that jointly captures long- and short-term dependencies for edge-level anomaly detection in dynamic graphs. For long-term modeling, CHGNN employs a temporal-decay graph diffusion strategy that assigns larger sampling budgets to recent snapshots and smaller budgets to distant ones, and then connects the sampled subgraphs through shared target nodes to construct a compact global graph. This design enables efficient cross-temporal information propagation while suppressing less relevant historical information. For short-term modeling, a context-aware hierarchical aggregation mechanism treats adjacent snapshots as contextual environments to encode fine-grained structural transitions, while attention-based propagation on the global graph captures long-term structural evolution. A learnable feature-wise gating module subsequently integrates the complementary short- and long-term representations for anomaly scoring. Experiments on five benchmark datasets against twelve representative baselines under three anomaly ratios show that CHGNN achieves the highest mean AUC across all evaluated settings. Ablation and sensitivity analyses further confirm its effectiveness and robustness.",
+   "authors": [
+    "Chunjing Xiao",
+    "Yunshu Zhang",
+    "Haoyuan Wang",
+    "Fei Xie",
+    "Jin Zhang",
+    "Chong Tang",
+    "Ying Ma"
+   ],
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "cs.SI"
+   ],
+   "published": "2026-12-27T15:33:12+00:00",
+   "url": "https://arxiv.org/abs/2612.43697",
+   "pdf": "https://arxiv.org/pdf/2612.43697",
+   "score": 0.7418,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6873,
+    "meters": 0.6461,
+    "methods": 0.7418
+   },
+   "date": "2026-12-29"
+  },
+  {
+   "id": "2612.49941",
+   "version": 1,
+   "title": "Size Matters in Anomaly Detection, Especially for Small Defects",
+   "abstract": "Trained and training-free anomaly detectors alike almost always use a $28 \\times 28$ patch grid inherited from default backbone inputs. Is that grid really optimal for defects only a few pixels wide? Enlarging the input hits two obstacles: memory selection slows down sharply, and image AUROC, the metric usually checked first, barely moves or drops. On the anomaly map, however, localization improves substantially across detectors and benchmarks. We introduce LiNA, a training-free detector that keeps a finer grid and resolves each obstacle in turn. A fixed-size random memory bounds search cost, whitened residuals across two self-supervised encoders improve ranking, and an image-guided filter aligns outlines to object edges. Because compressing peaks for sharp outlines buries small defects in pooled image scores, LiNA reads its shared features twice: a linear map ranks images, and a nonlinear map localizes defects. LiNA reaches 83.7% pixel AP on MVTec AD and 67.4% on VisA with the highest image AUROC, and with the same setting achieves 62.5% pixel AP on Real-IAD.",
+   "authors": [
+    "Joongwon Chae",
+    "Lihui Luo",
+    "Yang Liu",
+    "Yiyi Cai",
+    "Roger Guangxuan Liu",
+    "Wenjie Li",
+    "Peiwu Qin",
+    "Ilmoon Chae",
+    "Runming Wang"
+   ],
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "cs.LG"
+   ],
+   "published": "2026-12-31T07:07:33+00:00",
+   "url": "https://arxiv.org/abs/2612.49941",
+   "pdf": "https://arxiv.org/pdf/2612.49941",
+   "score": 0.7346,
+   "interest": "methods",
+   "scores": {
+    "water": 0.6918,
+    "meters": 0.6009,
+    "methods": 0.7346
+   },
+   "date": "2027-01-01"
+  },
+  {
+   "id": "2612.41998",
+   "version": 1,
+   "title": "Hidden Markov model-based fault detection and diagnosis",
+   "abstract": "Process plants rely on fault detection and diagnosis to stay safe and productive. In practice a monitoring statistic raises the alarm and a separate classifier diagnoses the fault, so the two answers can disagree and the onset stays unknown. Switching models that make each plant condition a hidden state can give all three answers, but they have been tested on a few faults and have rarely estimated the onset. We make the plant condition the hidden state of a hidden Markov model with vector autoregressive emissions; its filter gives the alarm and diagnosis, its backward pass the onset. On Tennessee Eastman faults, 95.6% of post-onset samples were both alarmed and correctly diagnosed, against at most 88.6% for detector and classifier pipelines and 78.7% for supervised detectors. On this benchmark one posterior thus replaced a detector and a classifier, with onsets about as accurate as change-point estimates.",
+   "authors": [
+    "Jin Liu",
+    "Liang Cao"
+   ],
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI"
+   ],
+   "published": "2026-12-25T09:40:19+00:00",
+   "url": "https://arxiv.org/abs/2612.41998",
+   "pdf": "https://arxiv.org/pdf/2612.41998",
+   "score": 0.7323,
+   "interest": "methods",
+   "scores": {
+    "water": 0.7281,
+    "meters": 0.7029,
+    "methods": 0.7323
+   },
+   "date": "2026-12-29"
+  }
+ ]
+}
